@@ -1,0 +1,1174 @@
+{
+  "reviewed": "2026-11-21",
+  "lessons": [
+    {
+      "id": "tk-license",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-license-subject-drawing",
+          "type": "artifact",
+          "purpose": "免許を受けた業者と、免許を出した行政庁を読む"
+        },
+        {
+          "anchor": "tk-license-visual-lab",
+          "type": "spatial",
+          "purpose": "県境を越えるのは、支店か物件か"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "select",
+        "condition": "事務所・物件の配置",
+        "states": [
+          {
+            "key": "0",
+            "label": "本店と支店が甲県内",
+            "reasoning": "法定の事務所が甲県だけにあるので、甲県知事免許の配置です。事務所が二つあるという数だけで大臣免許にはなりません。"
+          },
+          {
+            "key": "1",
+            "label": "本店は甲県、支店は乙県",
+            "reasoning": "二つの都道府県に事務所を置くので、国土交通大臣免許の配置です。知事免許で営業中なら、単に乙県の免許を追加するのでなく免許換えを検討します。"
+          },
+          {
+            "key": "2",
+            "label": "事務所は甲県、物件だけ乙県",
+            "reasoning": "甲県知事免許を受け他の営業要件を満たす業者は、乙県の物件も取り扱えます。物件所在県と事務所所在県を取り違えないことが判断の中心です。"
+          }
+        ],
+        "staticEquivalent": "tk-license-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://laws.e-gov.go.jp/law/327AC1000000176#Mp-At_3",
+        "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-practitioner",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-practitioner-subject-drawing",
+          "type": "artifact",
+          "purpose": "登録と宅建士証を別々に読む"
+        },
+        {
+          "anchor": "tk-practitioner-visual-lab",
+          "type": "spatial",
+          "purpose": "人数を増やすと、必要な専任者はどこで増えるか"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "range",
+        "condition": "業務に従事する人数",
+        "states": [
+          {
+            "key": "0",
+            "label": "業務従事者5人",
+            "reasoning": "5÷5＝1なので、成年者である専任の宅建士は1人以上です。「士」の表示がある席を、ほかの業務従事者の席から区別して数えます。"
+          },
+          {
+            "key": "1",
+            "label": "業務従事者6人",
+            "reasoning": "6÷5＝1.2で、必要な人数は2人以上です。1人では6人に対する5分の1以上の条件を満たさないため、端数を切り捨てません。"
+          },
+          {
+            "key": "2",
+            "label": "業務従事者10人",
+            "reasoning": "10÷5＝2なので2人以上です。分母となる業務従事者の範囲と、分子となる専任者の実際の専任性は別々に確認します。"
+          }
+        ],
+        "staticEquivalent": "tk-practitioner-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://laws.e-gov.go.jp/law/327AC1000000176",
+        "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-office",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-office-subject-drawing",
+          "type": "artifact",
+          "purpose": "人の記録と、取引の記録を並べる"
+        },
+        {
+          "anchor": "tk-office-visual-lab",
+          "type": "spatial",
+          "purpose": "案内所で扱う行為を変えてみる"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "radio",
+        "condition": "この場所で行うこと",
+        "states": [
+          {
+            "key": "0",
+            "label": "分譲の契約・申込みを扱う案内所",
+            "reasoning": "法定の契約・申込みを扱う案内所では、標識に加え、成年者である専任宅建士の設置や事前の届出が問題になります。事務所の5分の1という人数比率をそのまま案内所へ持ち込みません。"
+          },
+          {
+            "key": "1",
+            "label": "物件を展示し案内するだけの案内所",
+            "reasoning": "契約の締結・申込みの受領をしない案内所でも、標識の義務を確認します。一方、その行為を条件とする専任設置・事前届出を、名称が案内所だから一律に追加するわけではありません。"
+          }
+        ],
+        "staticEquivalent": "tk-office-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://laws.e-gov.go.jp/law/327AC1000000176",
+        "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 3
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-guarantee",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-guarantee-subject-drawing",
+          "type": "illustration",
+          "purpose": "二つの資金ルートを、納付先から分ける"
+        },
+        {
+          "anchor": "tk-guarantee-visual-lab",
+          "type": "graph",
+          "purpose": "支店を増やしたときの、二つの額を比べる"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "range",
+        "condition": "本店以外の事務所の数",
+        "states": [
+          {
+            "key": "0",
+            "label": "支店なし",
+            "reasoning": "自己供託は1,000万円、保証協会への分担金は60万円です。二つは選択する制度と納付先が違うため、足し合わせません。"
+          },
+          {
+            "key": "1",
+            "label": "支店1か所",
+            "reasoning": "自己供託は1,500万円、分担金は90万円です。支店追加では、自己供託の営業開始前の手続と、協会社員の設置後2週間以内の追加分担金を区別します。"
+          },
+          {
+            "key": "2",
+            "label": "支店2か所",
+            "reasoning": "自己供託は2,000万円、分担金は120万円です。分担金120万円という出資額から、相手方への弁済限度も120万円だとは推定できません。"
+          }
+        ],
+        "staticEquivalent": "tk-guarantee-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://laws.e-gov.go.jp/law/327AC1000000176",
+        "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-brokerage",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-brokerage-subject-drawing",
+          "type": "artifact",
+          "purpose": "依頼の条件を記した書面を見る"
+        },
+        {
+          "anchor": "tk-brokerage-visual-lab",
+          "type": "relationship",
+          "purpose": "媒介契約の種類で、残る経路が変わる"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "radio",
+        "condition": "媒介契約の種類",
+        "states": [
+          {
+            "key": "0",
+            "label": "一般媒介",
+            "reasoning": "他社への重複依頼ができ、自分で見つけた相手とも取引できます。宅建業法による専任媒介等と同じ登録・定期報告の義務を一律に当てはめません。"
+          },
+          {
+            "key": "1",
+            "label": "専任媒介",
+            "reasoning": "他社への重複依頼はできませんが、自分で見つけた相手との取引はできます。登録は所定の7日以内、業務報告は2週間に1回以上です。登録期限の日数では業者の休業日を除きます。"
+          },
+          {
+            "key": "2",
+            "label": "専属専任媒介",
+            "reasoning": "他社への重複依頼に加え、自分で見つけた相手との取引にも制限があります。登録は所定の5日以内、業務報告は1週間に1回以上です。登録期限と報告間隔を別々に管理します。"
+          }
+        ],
+        "staticEquivalent": "tk-brokerage-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://laws.e-gov.go.jp/law/327AC1000000176",
+        "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-disclosure",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-disclosure-subject-drawing",
+          "type": "artifact",
+          "purpose": "説明書の欄と、記名する人を確かめる"
+        },
+        {
+          "anchor": "tk-disclosure-visual-lab",
+          "type": "relationship",
+          "purpose": "買主の立場だけを変えて、残る義務を調べる"
+        }
+      ],
+      "oldDiagramFixes": [
+        "Preserved tk-disclosure-contract-axis and replaced repeated three-box prose flow with documents positioned on either side of contract formation.",
+        "Clarified that 35条6項 excludes explanation/presentation while 7項 independently requires 宅建士記名; the existing answer and formal questions remain correct."
+      ],
+      "interaction": {
+        "control": "select",
+        "condition": "買主と説明の時点",
+        "states": [
+          {
+            "key": "0",
+            "label": "一般の買主・契約前",
+            "reasoning": "宅建士が契約成立前に説明し、宅建士が記名した法定書面を交付します。宅建士証も相手から請求されるのを待たず提示します。"
+          },
+          {
+            "key": "1",
+            "label": "宅建業者の買主・契約前",
+            "reasoning": "相手が宅建業者であれば法定の説明を要しない特則があります。ただし、法定書面の交付と、その書面への宅建士の記名は残ります。"
+          },
+          {
+            "key": "2",
+            "label": "一般の買主・説明だけ契約後",
+            "reasoning": "書面を先に渡していても、一般の買主への法定の説明が契約後では、契約前に判断する機会を与えたことになりません。交付日と説明日を別々に確認します。"
+          }
+        ],
+        "staticEquivalent": "tk-disclosure-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://laws.e-gov.go.jp/law/327AC1000000176#Mp-At_35",
+        "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-document",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-document-subject-drawing",
+          "type": "relationship",
+          "purpose": "同じ書面を、誰に渡すのか確認する"
+        },
+        {
+          "anchor": "tk-document-visual-lab",
+          "type": "artifact",
+          "purpose": "業者間の売買でも、書面の行先は残る"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "select",
+        "condition": "当事者と交付先",
+        "states": [
+          {
+            "key": "0",
+            "label": "個人間の売買・双方へ交付",
+            "reasoning": "売主Aと買主Bの双方へ交付する配置です。成立した契約の内容を双方が確認し、その後の支払いや引渡しを照合します。"
+          },
+          {
+            "key": "1",
+            "label": "個人間の売買・買主だけへ交付",
+            "reasoning": "売主への交付が欠けています。買主が重要事項説明を受けた側だからという理由で、37条書面の売主への交付を省けません。"
+          },
+          {
+            "key": "2",
+            "label": "当事者双方が宅建業者・双方へ交付",
+            "reasoning": "売主も買主も宅建業者であっても、媒介した業者による37条書面の交付義務は残ります。35条の説明省略の特則を37条へ広げないことがポイントです。"
+          }
+        ],
+        "staticEquivalent": "tk-document-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://laws.e-gov.go.jp/law/327AC1000000176#Mp-At_37",
+        "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-protection",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-protection-subject-drawing",
+          "type": "graph",
+          "purpose": "同じ20％を、二つの別の上限として描く"
+        },
+        {
+          "anchor": "tk-protection-visual-lab",
+          "type": "illustration",
+          "purpose": "売主と買主の立場を入れ替える"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "radio",
+        "condition": "売主・買主の立場",
+        "states": [
+          {
+            "key": "0",
+            "label": "業者が自ら売主・買主は非業者",
+            "reasoning": "8種制限の共通の適用場面です。この後、手付や契約不適合責任など、問題になった規制ごとの要件を確認します。"
+          },
+          {
+            "key": "1",
+            "label": "業者が自ら売主・買主も業者",
+            "reasoning": "買主が宅建業者なので、この共通の非業者買主保護の場面とは異なります。他の宅建業法上の義務や民法上の契約の問題まで消えるわけではありません。"
+          },
+          {
+            "key": "2",
+            "label": "売主は個人・業者は媒介だけ",
+            "reasoning": "媒介業者がいるだけで、業者が自ら売主になる条件を満たすことにはなりません。個人である売主と、依頼を受ける業者を別の人物として読みます。"
+          }
+        ],
+        "staticEquivalent": "tk-protection-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://laws.e-gov.go.jp/law/327AC1000000176",
+        "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-cooling",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-cooling-subject-drawing",
+          "type": "illustration",
+          "purpose": "申込みの場面と、期間の出発点を分ける"
+        },
+        {
+          "anchor": "tk-cooling-visual-lab",
+          "type": "timeline",
+          "purpose": "発信日を1日ずつ動かして境界を見る"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "range",
+        "condition": "書面を発信する日",
+        "states": [
+          {
+            "key": "0",
+            "label": "6月7日・告知から7日目",
+            "reasoning": "6月1日を1日目として数えると、6月7日は7日目です。この例では期間内に書面を発信しており、後日の到達と区別して考えます。"
+          },
+          {
+            "key": "1",
+            "label": "6月8日・告知から8日目",
+            "reasoning": "6月8日は8日目です。期間内の発信であれば、その通知が業者へ届くのが6月10日であっても、発信時の効力を定める規定に照らして判断します。"
+          },
+          {
+            "key": "2",
+            "label": "6月9日・告知から9日目",
+            "reasoning": "法定の告知を受けた日から8日を経過した例です。この制度による撤回等の期間を過ぎています。他の原因による取消しや解除まで一律に不可能になるという意味ではありません。"
+          }
+        ],
+        "staticEquivalent": "tk-cooling-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://laws.e-gov.go.jp/law/327AC1000000176#Mp-At_37_2",
+        "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-advance-payments",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-advance-payments-subject-drawing",
+          "type": "illustration",
+          "purpose": "建物と、先に支払うお金を別に描く"
+        },
+        {
+          "anchor": "tk-advance-payments-visual-lab",
+          "type": "graph",
+          "purpose": "受領額と完成状態を変えて、超えた条件を見る"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "select",
+        "condition": "完成状態・代金・受領累計",
+        "states": [
+          {
+            "key": "0",
+            "label": "未完成・代金4,000万円・累計200万円",
+            "reasoning": "5％は200万円です。累計200万円は5％以下かつ1,000万円以下なので、この金額基準による保全不要の範囲です。「以下」には同額を含みます。"
+          },
+          {
+            "key": "1",
+            "label": "未完成・代金4,000万円・累計210万円",
+            "reasoning": "累計210万円は代金の5.25％です。1,000万円以下でも5％を超えるため、この例では受領前に所定の保全措置が必要です。"
+          },
+          {
+            "key": "2",
+            "label": "完成・代金4,000万円・累計210万円",
+            "reasoning": "完成物件の割合基準は10％で、4,000万円の10％は400万円です。累計210万円は10％以下かつ1,000万円以下なので、同じ210万円でも未完成の例とは判断が変わります。"
+          },
+          {
+            "key": "3",
+            "label": "完成・代金2億円・累計1,200万円",
+            "reasoning": "累計は代金の6％で10％以下ですが、1,000万円を超えます。二つの条件をともに満たさないので、この例では保全措置が必要です。"
+          }
+        ],
+        "staticEquivalent": "tk-advance-payments-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://laws.e-gov.go.jp/law/327AC1000000176#Mp-At_41",
+        "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 5
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-reward",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-reward-subject-drawing",
+          "type": "artifact",
+          "purpose": "報酬の計算書を、税抜と税込に分ける"
+        },
+        {
+          "anchor": "tk-reward-visual-lab",
+          "type": "graph",
+          "purpose": "価格帯を変えて、区分ごとの計算を追う"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "select",
+        "condition": "税抜の売買代金",
+        "states": [
+          {
+            "key": "0",
+            "label": "200万円",
+            "reasoning": "200万円以下の部分だけなので、税抜は200万円×5％＝10万円、税込は11万円です。400万円を超える代金用の「＋6万円」を足しません。"
+          },
+          {
+            "key": "1",
+            "label": "300万円",
+            "reasoning": "最初の200万円は5％で10万円、残る100万円は4％で4万円です。合計14万円へ税等相当額を加え、税込15万4,000円になります。"
+          },
+          {
+            "key": "2",
+            "label": "1,000万円",
+            "reasoning": "200万円×5％＋200万円×4％＋600万円×3％＝36万円が税抜額です。税込は39万6,000円で、速算式（1,000万円×3％＋6万円）×1.1とも一致します。"
+          }
+        ],
+        "staticEquivalent": "tk-reward-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://www.mlit.go.jp/totikensangyo/const/content/001750229.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-reward-cases",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-reward-cases-subject-drawing",
+          "type": "relationship",
+          "purpose": "報酬の入口が二つでも、合計枠は一つ"
+        },
+        {
+          "anchor": "tk-reward-cases-visual-lab",
+          "type": "graph",
+          "purpose": "売主・買主への配分を変えて上限を確認する"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "select",
+        "condition": "税込報酬の配分（万円）",
+        "states": [
+          {
+            "key": "0",
+            "label": "売主121.6・買主50",
+            "reasoning": "合計は171.6万円で、この例の上限2Mに一致します。買主から50万円受ける分だけ、売主側から受ける余地を121.6万円までに抑えています。"
+          },
+          {
+            "key": "1",
+            "label": "売主171.6・買主50",
+            "reasoning": "合計は221.6万円で、上限171.6万円を50万円超えます。代理の依頼者から2Mを受けた後、相手方から別枠で追加できるわけではありません。"
+          },
+          {
+            "key": "2",
+            "label": "売主171.6・買主0",
+            "reasoning": "合計は171.6万円です。相手方からの受領がないなら、依頼者から上限2M以内を受ける構成になります。依頼者との報酬合意なども別に必要です。"
+          }
+        ],
+        "staticEquivalent": "tk-reward-cases-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://www.mlit.go.jp/totikensangyo/const/content/001750229.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-conduct",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-conduct-subject-drawing",
+          "type": "illustration",
+          "purpose": "工事中の住宅と、顧客が目にする広告を見る"
+        },
+        {
+          "anchor": "tk-conduct-visual-lab",
+          "type": "artifact",
+          "purpose": "確認の取得と、広告の面積表示を変える"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "radio",
+        "condition": "確認の状態・広告の表示",
+        "states": [
+          {
+            "key": "0",
+            "label": "確認前・広告は100㎡",
+            "reasoning": "実際と同じ100㎡という表示でも、必要な建築確認前の広告は時期の制限に触れます。内容が正しければ時期の制限も消える、とは考えません。"
+          },
+          {
+            "key": "1",
+            "label": "確認後・広告は100㎡",
+            "reasoning": "必要な確認を受け、面積表示も実際に一致する例です。未完成というだけで一律に広告できないのではなく、必要な許可等と表示内容を分けて確認します。"
+          },
+          {
+            "key": "2",
+            "label": "確認後・広告は120㎡",
+            "reasoning": "確認を受けた後でも、実際100㎡の物件を著しく大きい120㎡として表示する例は、誇大広告の禁止との関係で問題になります。確認済みの表示は内容の正しさを保証しません。"
+          }
+        ],
+        "staticEquivalent": "tk-conduct-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://laws.e-gov.go.jp/law/327AC1000000176",
+        "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    },
+    {
+      "id": "tk-housing-warranty",
+      "referenceDate": "2026-04-01",
+      "verified": "2026-11-21",
+      "stableIDsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "prosePreserved": true,
+      "visuals": [
+        {
+          "anchor": "tk-housing-warranty-subject-drawing",
+          "type": "relationship",
+          "purpose": "責任を負う業者と、資金を備える経路を描く"
+        },
+        {
+          "anchor": "tk-housing-warranty-visual-lab",
+          "type": "cutaway",
+          "purpose": "不具合の場所を変えて、制度の対象を確認する"
+        }
+      ],
+      "oldDiagramFixes": [],
+      "interaction": {
+        "control": "radio",
+        "condition": "不具合が生じた部分",
+        "states": [
+          {
+            "key": "0",
+            "label": "構造耐力上主要な柱の瑕疵",
+            "reasoning": "構造耐力上主要な部分である柱の瑕疵を示しています。新築住宅に関する法定10年責任の対象を検討する部分で、引渡しからの期間などの要件も確認します。"
+          },
+          {
+            "key": "1",
+            "label": "雨水の浸入を防ぐ屋根部分の瑕疵",
+            "reasoning": "雨水の浸入を防止する屋根部分の瑕疵を示しています。屋根という部材名だけでなく、どの機能の不具合かを読み、法定の対象部分へ対応させます。"
+          },
+          {
+            "key": "2",
+            "label": "壁紙だけの剥がれ",
+            "reasoning": "構造や雨水の浸入防止に関係しない壁紙だけの剥がれを示しています。同じ法定10年責任の対象へ直ちに含めませんが、通常の契約不適合責任や保証等まで否定する意味ではありません。"
+          }
+        ],
+        "staticEquivalent": "tk-housing-warranty-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://www.mlit.go.jp/jutakukentiku/jutaku-kentiku.files/kashitanpocorner/rikouhou/qanda.html",
+        "https://laws.e-gov.go.jp/law/411AC0000000081"
+      ],
+      "checks": [
+        "Original detailed prose and metadata retained except recorded diagram replacement",
+        "Old explicit IDs retained and all new explicit IDs unique",
+        "Different pictured states supplied for each choice",
+        "Calculations recomputed in author review; primary MLIT notices reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "Schematic illustrations and specimen fields are original and simplified; they are not official forms.",
+        "AI author review is not external expert supervision."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      },
+      "sourceScope": {
+        "reference": "2026-04-01",
+        "primaryInterpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+        "officialStatuteApi": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "note": "35(6) read with 35(7): explanation exemption does not remove the separate licensed-agent name requirement."
+      }
+    }
+  ],
+  "sourceReview": {
+    "interpretation": "https://www.mlit.go.jp/totikensangyo/const/content/001881261.pdf",
+    "feeNotice": "https://www.mlit.go.jp/totikensangyo/const/content/001750229.pdf",
+    "housingQA": "https://www.mlit.go.jp/jutakukentiku/jutaku-kentiku.files/kashitanpocorner/rikouhou/qanda.html",
+    "notes": "Verified direct MLIT publications. E-Gov HTML had no readable text; primary law API verification is recorded separately when retrieved."
+  },
+  "verification": {
+    "checkedOn": "2026-11-21",
+    "isolatedPreview": {
+      "diagramsInspected": 72,
+      "issues": []
+    },
+    "independentArithmetic": [
+      "Fractions: 4/5/6% yield, 79/80/81m, denominator changes",
+      "Date arithmetic: inclusive eight-day period",
+      "Yen fractions: 1000万円 transaction fee/tax, 2400万円 agent combined cap"
+    ],
+    "assessmentData": "No formal question/scoring data changed; visual activity excluded from score",
+    "deployment": "Parent owns integration and publication"
+  }
+}

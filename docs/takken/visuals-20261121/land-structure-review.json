@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-21",
+  "lessons": [
+    {
+      "id": "tk-land",
+      "scope": "All existing instruction retained; added visual teaching and a three-condition visual activity.",
+      "visuals": [
+        {
+          "anchor": "tk-land-cut-fill-section",
+          "type": "cutaway",
+          "purpose": "Expose the ground or structural parts and the relationship hidden behind a surface view."
+        },
+        {
+          "anchor": "tk-land-visual-lab",
+          "type": "cutaway",
+          "purpose": "地下水と砂の締まり具合を比べる"
+        }
+      ],
+      "cases": [
+        {
+          "key": "a",
+          "label": "緩い砂・浅い地下水位・強い揺れ",
+          "reason": "緩い砂に地下水が多く含まれる層を強い地震動が揺らす条件を重ねています。粒子同士が支え合う力の低下や、沈下・浮上等を検討する手掛かりになります。図から個別の被害の有無や量を断定はできません。"
+        },
+        {
+          "key": "b",
+          "label": "同じ緩い砂だが、地下水面は深い",
+          "reason": "上部の砂層と地下水の位置関係が変わりました。砂という名前だけで同じ挙動とせず、実際の地層、水位、地震動等を調べます。深い層も含む敷地全体の安全を、この図だけで決めるものではありません。"
+        },
+        {
+          "key": "c",
+          "label": "浅い地下水位だが、砂は締まっている",
+          "reason": "水の位置だけでなく、砂の締まり具合を変えています。粒子間の接し方の違いを見て、緩い砂と同じ条件にしません。締まりが良ければ全災害で安全、という意味でもありません。"
+        }
+      ],
+      "assumptions": "地層の違いを読み取るための独自の模式図です。地震動を同じ強い揺れとし、地下水の位置又は砂の締まり具合を変えます。水位や粒子は観測値ではなく、地域の危険度を数値予測する図でもありません。",
+      "control": "select",
+      "staticEquivalent": "All three conditions and complete reasons in comparison disclosure; default diagram rendered in HTML.",
+      "sourceURLs": [
+        "https://www.gsi.go.jp/bousaichiri/bousaichiri41051.html",
+        "https://www.mlit.go.jp/toshi/toshi_fr1_000010.html"
+      ],
+      "checks": {
+        "metadataAndOldAnchorsPreserved": true,
+        "caseCalculationsVerified": "Qualitative conditions only, no invented risk values",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "standaloneSVGReview": "8 illustrated layouts/states inspected in a contact sheet at 1160px and 360px. No clipped/overlapping text or phone page overflow. Full course interactions/themes remain parent release work.",
+        "independentReasoning": "Sand/water/density cases are qualitative and explicitly non-predictive; cover cases recomputed as 50-8=42,55-10=45,50-10=40. Cut/fill geometry crosses original surface at x=126.667 and no structural design prescription is inferred."
+      },
+      "limits": "Illustrative educational diagrams; no site-specific safety or legal compliance determination."
+    },
+    {
+      "id": "tk-structure",
+      "scope": "All existing instruction retained; added visual teaching and a three-condition visual activity.",
+      "visuals": [
+        {
+          "anchor": "tk-structure-load-cutaway",
+          "type": "cutaway",
+          "purpose": "Expose the ground or structural parts and the relationship hidden behind a surface view."
+        },
+        {
+          "anchor": "tk-structure-visual-lab",
+          "type": "spatial",
+          "purpose": "中心までの距離と鉄筋の太さを変える"
+        }
+      ],
+      "cases": [
+        {
+          "key": "a",
+          "label": "中心まで50mm・鉄筋の半径8mm",
+          "reason": "鉄筋の表面は中心より8mm手前にあるため、かぶりは50−8＝42mmです。図でも、コンクリート表面から鉄筋の手前側までを測っています。"
+        },
+        {
+          "key": "b",
+          "label": "中心まで55mm・鉄筋の半径10mm",
+          "reason": "中心までの55mmから半径10mmを引き、かぶり45mmです。中心を深くした分だけでなく、鉄筋の太さも合わせて比べます。"
+        },
+        {
+          "key": "c",
+          "label": "中心まで50mm・鉄筋の半径10mm",
+          "reason": "中心の位置は最初の例と同じですが、鉄筋が太くなっています。表面が手前へ近づくので、かぶりは50−10＝40mmとなります。"
+        }
+      ],
+      "assumptions": "部材の左側表面近くを拡大し、円形の鉄筋とその表面までの距離を同じ縮尺で描いた学習例です。上・下・右の部材端は省略し、左側表面までが最短距離とします。示すのは距離の計算であり、法定必要かぶりや施工の合否は、部位・条件に応じて別に判定します。",
+      "control": "select",
+      "staticEquivalent": "All three conditions and complete reasons in comparison disclosure; default diagram rendered in HTML.",
+      "sourceURLs": [
+        "https://www.thr.mlit.go.jp/Bumon/J76101/homepage/word/ka.html"
+      ],
+      "checks": {
+        "metadataAndOldAnchorsPreserved": true,
+        "caseCalculationsVerified": [
+          42,
+          45,
+          40
+        ],
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "standaloneSVGReview": "8 illustrated layouts/states inspected in a contact sheet at 1160px and 360px. No clipped/overlapping text or phone page overflow. Full course interactions/themes remain parent release work.",
+        "independentReasoning": "Sand/water/density cases are qualitative and explicitly non-predictive; cover cases recomputed as 50-8=42,55-10=45,50-10=40. Cut/fill geometry crosses original surface at x=126.667 and no structural design prescription is inferred."
+      },
+      "limits": "Illustrative educational diagrams; no site-specific safety or legal compliance determination."
+    }
+  ]
+}

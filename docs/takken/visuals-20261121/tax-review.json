@@ -1,0 +1,360 @@
+[
+  {
+    "id": "tk-tax",
+    "staticAnchor": "tk-tax-subject-picture",
+    "interactionAnchor": "tk-tax-visual-lab",
+    "visualPurposes": "課税対象の場面と土地の面積区分",
+    "cases": [
+      {
+        "value": "180",
+        "label": "敷地180㎡",
+        "expected": "課税標準180万円。200㎡を超えた部分は3分の1で扱います。",
+        "worked": "土地1㎡の価格6万円、住宅1戸の床面積100㎡、全域が特例の対象、ほかの調整なしという架空例です。180×6÷6＋0×6÷3＝課税標準180万円。指定した標準税率1.4％を掛けると2.52万円です。"
+      },
+      {
+        "value": "240",
+        "label": "敷地240㎡",
+        "expected": "課税標準280万円。200㎡を超えた部分は3分の1で扱います。",
+        "worked": "土地1㎡の価格6万円、住宅1戸の床面積100㎡、全域が特例の対象、ほかの調整なしという架空例です。200×6÷6＋40×6÷3＝課税標準280万円。指定した標準税率1.4％を掛けると3.92万円です。"
+      },
+      {
+        "value": "400",
+        "label": "敷地400㎡",
+        "expected": "課税標準600万円。200㎡を超えた部分は3分の1で扱います。",
+        "worked": "土地1㎡の価格6万円、住宅1戸の床面積100㎡、全域が特例の対象、ほかの調整なしという架空例です。200×6÷6＋200×6÷3＝課税標準600万円。指定した標準税率1.4％を掛けると8.4万円です。"
+      }
+    ],
+    "sources": [
+      "tax-local-law",
+      "tax-local"
+    ],
+    "verificationDate": "2026-11-21",
+    "witnesses": [
+      {
+        "area": 180,
+        "small": 180,
+        "general": 0,
+        "basisManYen": 180.0,
+        "taxManYen": 2.52
+      },
+      {
+        "area": 240,
+        "small": 200,
+        "general": 40,
+        "basisManYen": 280.0,
+        "taxManYen": 3.92
+      },
+      {
+        "area": 400,
+        "small": 200,
+        "general": 200,
+        "basisManYen": 600.0,
+        "taxManYen": 8.4
+      }
+    ],
+    "bodyPreserved": "Entire original body, metadata, old anchors and assessment data retained",
+    "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+    "staticEquivalent": "All case assumptions, calculations and reasoning in native details; default illustration in initial HTML"
+  },
+  {
+    "id": "tk-acquisition-tax",
+    "staticAnchor": "tk-acquisition-tax-subject-picture",
+    "interactionAnchor": "tk-acquisition-tax-visual-lab",
+    "visualPurposes": "家屋と土地の特例の段階、面積上限による変化",
+    "cases": [
+      {
+        "value": "60",
+        "label": "家屋60㎡",
+        "expected": "計算面積120㎡、減額18万円、土地の税額27万円。",
+        "worked": "土地300㎡、評価額3,000万円、半額特例と3％が適用され、持分は全部、住宅等の要件を全て満たす例です。半額後の単価は1,500÷300＝5万円/㎡。床面積の2倍は120㎡ですが、式では120㎡を使います。5×120×3％＝18万円は4.5万円より大きいためこの額を採用し、当初45万円－18万円＝27万円です。"
+      },
+      {
+        "value": "100",
+        "label": "家屋100㎡",
+        "expected": "計算面積200㎡、減額30万円、土地の税額15万円。",
+        "worked": "土地300㎡、評価額3,000万円、半額特例と3％が適用され、持分は全部、住宅等の要件を全て満たす例です。半額後の単価は1,500÷300＝5万円/㎡。床面積の2倍は200㎡ですが、式では200㎡を使います。5×200×3％＝30万円は4.5万円より大きいためこの額を採用し、当初45万円－30万円＝15万円です。"
+      },
+      {
+        "value": "120",
+        "label": "家屋120㎡",
+        "expected": "計算面積200㎡、減額30万円、土地の税額15万円。",
+        "worked": "土地300㎡、評価額3,000万円、半額特例と3％が適用され、持分は全部、住宅等の要件を全て満たす例です。半額後の単価は1,500÷300＝5万円/㎡。床面積の2倍は240㎡ですが、式では200㎡を使います。5×200×3％＝30万円は4.5万円より大きいためこの額を採用し、当初45万円－30万円＝15万円です。"
+      }
+    ],
+    "sources": [
+      "tax-acquisition",
+      "tax-acquisition-summary"
+    ],
+    "verificationDate": "2026-11-21",
+    "witnesses": [
+      {
+        "floor": 60,
+        "twiceFloor": 120,
+        "usedArea": 120,
+        "reductionManYen": 18.0,
+        "taxManYen": 27.0
+      },
+      {
+        "floor": 100,
+        "twiceFloor": 200,
+        "usedArea": 200,
+        "reductionManYen": 30.0,
+        "taxManYen": 15.0
+      },
+      {
+        "floor": 120,
+        "twiceFloor": 240,
+        "usedArea": 200,
+        "reductionManYen": 30.0,
+        "taxManYen": 15.0
+      }
+    ],
+    "bodyPreserved": "Entire original body, metadata, old anchors and assessment data retained",
+    "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+    "staticEquivalent": "All case assumptions, calculations and reasoning in native details; default illustration in initial HTML"
+  },
+  {
+    "id": "tk-transfer-tax",
+    "staticAnchor": "tk-transfer-tax-subject-picture",
+    "interactionAnchor": "tk-transfer-tax-visual-lab",
+    "visualPurposes": "費用資料と所得計算の段階",
+    "cases": [
+      {
+        "value": "known",
+        "label": "取得費の資料がある",
+        "expected": "控除前の所得1,600万円、控除後の所得1,600万円。",
+        "worked": "売却代金5,000万円、譲渡費用200万円、取得費3,200万円なので、控除前の所得は5,000－3,200－200＝1,600万円です。取得費は減価償却等を調整済みの額です。この条件では特別控除を適用しないものとします。"
+      },
+      {
+        "value": "unknown",
+        "label": "取得費が分からない",
+        "expected": "控除前の所得4,550万円、控除後の所得4,550万円。",
+        "worked": "売却代金5,000万円、譲渡費用200万円、取得費250万円なので、控除前の所得は5,000－250－200＝4,550万円です。取得費が不明なため、この例では売却代金の5％である250万円を使います。この条件では特別控除を適用しないものとします。"
+      },
+      {
+        "value": "home",
+        "label": "3,000万円控除の要件も満たす",
+        "expected": "控除前の所得1,600万円、控除後の所得0万円。",
+        "worked": "売却代金5,000万円、譲渡費用200万円、取得費3,200万円なので、控除前の所得は5,000－3,200－200＝1,600万円です。取得費は減価償却等を調整済みの額です。住宅の特別控除の全要件を満たす指定なので、所得1,600万円を限度に控除し、控除後は0円です。"
+      }
+    ],
+    "sources": [
+      "tax-gain",
+      "tax-home"
+    ],
+    "verificationDate": "2026-11-21",
+    "witnesses": [
+      {
+        "key": "known",
+        "sale": 5000,
+        "cost": 3200,
+        "fees": 200,
+        "gross": 1600,
+        "deduction": 0,
+        "taxable": 1600
+      },
+      {
+        "key": "unknown",
+        "sale": 5000,
+        "cost": 250,
+        "fees": 200,
+        "gross": 4550,
+        "deduction": 0,
+        "taxable": 4550
+      },
+      {
+        "key": "home",
+        "sale": 5000,
+        "cost": 3200,
+        "fees": 200,
+        "gross": 1600,
+        "deduction": 1600,
+        "taxable": 0
+      }
+    ],
+    "bodyPreserved": "Entire original body, metadata, old anchors and assessment data retained",
+    "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+    "staticEquivalent": "All case assumptions, calculations and reasoning in native details; default illustration in initial HTML"
+  },
+  {
+    "id": "tk-home-sale-tax",
+    "staticAnchor": "tk-home-sale-tax-subject-picture",
+    "interactionAnchor": "tk-home-sale-tax-visual-lab",
+    "visualPurposes": "特例の条件と段階税率の区分",
+    "cases": [
+      {
+        "value": "3000",
+        "label": "控除後の所得3,000万円",
+        "expected": "超過部分0万円。復興特別所得税を含む合計426.3万円。",
+        "worked": "3,000万円控除後の課税長期譲渡所得を3,000万円とし、家屋・敷地の10年超所有を含む軽減税率の全要件を満たす独自例です。所得税本体は3,000×10％＋0×15％＝300万円、住民税は3,000×4％＋0×5％＝120万円。復興特別所得税は所得税本体の2.1％で6.3万円、合計426.3万円です。"
+      },
+      {
+        "value": "6000",
+        "label": "控除後の所得6,000万円",
+        "expected": "超過部分0万円。復興特別所得税を含む合計852.6万円。",
+        "worked": "3,000万円控除後の課税長期譲渡所得を6,000万円とし、家屋・敷地の10年超所有を含む軽減税率の全要件を満たす独自例です。所得税本体は6,000×10％＋0×15％＝600万円、住民税は6,000×4％＋0×5％＝240万円。復興特別所得税は所得税本体の2.1％で12.6万円、合計852.6万円です。"
+      },
+      {
+        "value": "7200",
+        "label": "控除後の所得7,200万円",
+        "expected": "超過部分1,200万円。復興特別所得税を含む合計1096.38万円。",
+        "worked": "3,000万円控除後の課税長期譲渡所得を7,200万円とし、家屋・敷地の10年超所有を含む軽減税率の全要件を満たす独自例です。所得税本体は6,000×10％＋1,200×15％＝780万円、住民税は6,000×4％＋1,200×5％＝300万円。復興特別所得税は所得税本体の2.1％で16.38万円、合計1096.38万円です。"
+      }
+    ],
+    "sources": [
+      "tax-home-reduced",
+      "tax-home"
+    ],
+    "verificationDate": "2026-11-21",
+    "witnesses": [
+      {
+        "taxable": 3000,
+        "lower": 3000,
+        "upper": 0,
+        "incomeTax": 300.0,
+        "residentTax": 120.0,
+        "restoration": 6.3,
+        "total": 426.3
+      },
+      {
+        "taxable": 6000,
+        "lower": 6000,
+        "upper": 0,
+        "incomeTax": 600.0,
+        "residentTax": 240.0,
+        "restoration": 12.6,
+        "total": 852.6
+      },
+      {
+        "taxable": 7200,
+        "lower": 6000,
+        "upper": 1200,
+        "incomeTax": 780.0,
+        "residentTax": 300.0,
+        "restoration": 16.38,
+        "total": 1096.38
+      }
+    ],
+    "bodyPreserved": "Entire original body, metadata, old anchors and assessment data retained",
+    "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+    "staticEquivalent": "All case assumptions, calculations and reasoning in native details; default illustration in initial HTML"
+  },
+  {
+    "id": "tk-replacement-gain",
+    "staticAnchor": "tk-replacement-gain-subject-picture",
+    "interactionAnchor": "tk-replacement-gain-visual-lab",
+    "visualPurposes": "購入代金・当年所得・引継取得価額の関係",
+    "cases": [
+      {
+        "value": "7000",
+        "label": "新居を7,000万円で購入",
+        "expected": "当年所得0万円、新居の取得価額3400万円。",
+        "worked": "旧居の売却6,000万円、減価償却等を調整した取得費と譲渡費用の合計2,400万円、買換え特例の全要件を満たす条件です。新居の代金は7,000万円。買換え額が売却額以上のため、この特例による当年の課税対象収入は0万円です。配分する費用は2,400×0÷6,000＝0万円なので、当年の所得は0万円です。新居の取得価額は2,400×6,000÷6,000＋追加支出1,000＝3400万円。購入代金との差3600万円が繰延べ益に対応します。"
+      },
+      {
+        "value": "6000",
+        "label": "新居を6,000万円で購入",
+        "expected": "当年所得0万円、新居の取得価額2400万円。",
+        "worked": "旧居の売却6,000万円、減価償却等を調整した取得費と譲渡費用の合計2,400万円、買換え特例の全要件を満たす条件です。新居の代金は6,000万円。買換え額が売却額以上のため、この特例による当年の課税対象収入は0万円です。配分する費用は2,400×0÷6,000＝0万円なので、当年の所得は0万円です。新居の取得価額は2,400×6,000÷6,000＋追加支出0＝2400万円。購入代金との差3600万円が繰延べ益に対応します。"
+      },
+      {
+        "value": "4000",
+        "label": "新居を4,000万円で購入",
+        "expected": "当年所得1200万円、新居の取得価額1600万円。",
+        "worked": "旧居の売却6,000万円、減価償却等を調整した取得費と譲渡費用の合計2,400万円、買換え特例の全要件を満たす条件です。新居の代金は4,000万円。当年の収入は差額2,000万円、配分する費用は2,400×2,000÷6,000＝800万円なので、当年の所得は1200万円です。新居の取得価額は2,400×4,000÷6,000＋追加支出0＝1600万円。購入代金との差2400万円が繰延べ益に対応します。"
+      }
+    ],
+    "sources": [
+      "tax-under-replacement",
+      "tax-replacement-basis",
+      "tax-replacement"
+    ],
+    "verificationDate": "2026-11-21",
+    "witnesses": [
+      {
+        "purchase": 7000,
+        "receipt": 0,
+        "expense": 0.0,
+        "gain": 0.0,
+        "newBasis": 3400.0,
+        "deferred": 3600.0
+      },
+      {
+        "purchase": 6000,
+        "receipt": 0,
+        "expense": 0.0,
+        "gain": 0.0,
+        "newBasis": 2400.0,
+        "deferred": 3600.0
+      },
+      {
+        "purchase": 4000,
+        "receipt": 2000,
+        "expense": 800.0,
+        "gain": 1200.0,
+        "newBasis": 1600.0,
+        "deferred": 2400.0
+      }
+    ],
+    "bodyPreserved": "Entire original body, metadata, old anchors and assessment data retained",
+    "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+    "staticEquivalent": "All case assumptions, calculations and reasoning in native details; default illustration in initial HTML"
+  },
+  {
+    "id": "tk-home-sale-loss",
+    "staticAnchor": "tk-home-sale-loss-subject-picture",
+    "interactionAnchor": "tk-home-sale-loss-visual-lab",
+    "visualPurposes": "譲渡損失と残債の差額による通算限度",
+    "cases": [
+      {
+        "value": "2300",
+        "label": "契約前日のローン残高2,300万円",
+        "expected": "譲渡損失は1,000万円のまま。この条件の通算対象は300万円です。",
+        "worked": "減価償却等を調整した取得費3,000万円、譲渡費用0円、売却代金2,000万円で、譲渡損失は1,000万円です。売買契約日の前日の対象ローン残高が2,300万円なら、残高から売却代金を引いた額は300万円。通算限度額は負にせず300万円、損失との小さい方は300万円です。国内自宅、1月1日所有5年超、償還期間10年以上の対象ローン等、ほかの適用条件は全て満たすものとします。これは買換えを要しない残債型の制度についての例で、買換え型の制度と混同しません。"
+      },
+      {
+        "value": "2700",
+        "label": "契約前日のローン残高2,700万円",
+        "expected": "譲渡損失は1,000万円のまま。この条件の通算対象は700万円です。",
+        "worked": "減価償却等を調整した取得費3,000万円、譲渡費用0円、売却代金2,000万円で、譲渡損失は1,000万円です。売買契約日の前日の対象ローン残高が2,700万円なら、残高から売却代金を引いた額は700万円。通算限度額は負にせず700万円、損失との小さい方は700万円です。国内自宅、1月1日所有5年超、償還期間10年以上の対象ローン等、ほかの適用条件は全て満たすものとします。これは買換えを要しない残債型の制度についての例で、買換え型の制度と混同しません。"
+      },
+      {
+        "value": "1900",
+        "label": "契約前日のローン残高1,900万円",
+        "expected": "譲渡損失は1,000万円のまま。この条件の通算対象は0万円です。",
+        "worked": "減価償却等を調整した取得費3,000万円、譲渡費用0円、売却代金2,000万円で、譲渡損失は1,000万円です。売買契約日の前日の対象ローン残高が1,900万円なら、残高から売却代金を引いた額は-100万円。通算限度額は負にせず0万円、損失との小さい方は0万円です。残高を下回る価額での売却という条件を満たさないため、この制度で通算する額はありません。これは買換えを要しない残債型の制度についての例で、買換え型の制度と混同しません。"
+      }
+    ],
+    "sources": [
+      "tax-loss-loan",
+      "tax-loss-replacement"
+    ],
+    "verificationDate": "2026-11-21",
+    "witnesses": [
+      {
+        "loan": 2300,
+        "sale": 2000,
+        "loss": 1000,
+        "limit": 300,
+        "usable": 300
+      },
+      {
+        "loan": 2700,
+        "sale": 2000,
+        "loss": 1000,
+        "limit": 700,
+        "usable": 700
+      },
+      {
+        "loan": 1900,
+        "sale": 2000,
+        "loss": 1000,
+        "limit": 0,
+        "usable": 0
+      }
+    ],
+    "bodyPreserved": "Entire original body, metadata, old anchors and assessment data retained",
+    "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+    "staticEquivalent": "All case assumptions, calculations and reasoning in native details; default illustration in initial HTML"
+  }
+]

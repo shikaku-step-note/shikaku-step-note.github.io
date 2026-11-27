@@ -1,0 +1,47 @@
+.tk-visual-lab { margin-block:2rem; padding:clamp(.8rem,3vw,1.4rem); border-block:2px solid var(--teal); background:var(--background); border-radius:0; }
+.tk-visual-lab h3 { margin-block:0 .8rem; }
+.tk-visual-lab figure { margin-block:1.2rem; }
+.tk-visual-lab figcaption { margin-block:.6rem; color:var(--muted); }
+.tk-visual-lab svg { display:block; max-inline-size:100%; block-size:auto; margin-inline:auto; }
+.tk-visual-lab [hidden] { display:none !important; }
+.tk-visual-lab [data-tk-lab-controls], .tk-visual-lab [data-tk-area-controls] { display:flex; flex-wrap:wrap; gap:.65rem 1rem; margin-block:1rem; padding:.8rem; background:var(--paper); border:1px solid var(--line); border-radius:.5rem; min-inline-size:0; }
+.tk-visual-lab legend { padding-inline:.2rem; }
+.tk-visual-lab label { display:block; max-inline-size:100%; }
+.tk-visual-lab select { inline-size:100%; min-inline-size:0; max-inline-size:100%; padding:.6rem; background:var(--paper); color:var(--ink); border:1px solid var(--muted); border-radius:.35rem; }
+.tk-visual-lab input[type=range] { inline-size:min(100%,24rem); min-block-size:2.75rem; accent-color:var(--teal); }
+.tk-visual-lab input[type=radio] { accent-color:var(--teal); margin-inline-end:.45rem; }
+.tk-visual-lab [data-tk-lab-controls]:has(input[type=radio]) label { padding:.5rem; }
+.tk-visual-lab [data-tk-lab-status]:empty { display:none; }
+.tk-visual-lab [data-tk-lab-status], .tk-visual-lab [data-tk-area-status] { color:var(--teal); margin-block:1rem 0; }
+.tk-visual-lab .tk-lab-note { color:var(--muted); font-size:.9rem; margin-block:1rem 0; }
+.tk-visual-lab .tk-lab-static { margin-block:1.3rem .5rem; }
+.tk-visual-lab .tk-lab-static summary { padding:.6rem 0; }
+.tk-visual-lab .tk-lab-static dl { margin-block:1rem; }
+.tk-visual-lab .tk-lab-static dd { margin-inline-start:1rem; margin-block-end:1rem; }
+.tk-subject-illustration, .tk-generated-illustration { margin-block:1.6rem; }
+.tk-subject-illustration svg { display:block; inline-size:100%; max-inline-size:48rem; block-size:auto; margin-inline:auto; }
+.tk-visual-drawing { display:block; max-inline-size:100%; block-size:auto; margin-inline:auto; }
+.tk-tax-sheet { padding:1rem; border:1px solid var(--muted); background:var(--paper); }
+.tk-tax-sheet .tk-money-parts { display:grid; grid-template-columns:minmax(0,1fr); gap:.65rem; }
+.tk-tax-sheet .tk-money-parts > div { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.2rem 1rem; border-block-end:1px solid var(--line); padding-block:.25rem; }
+.tk-generated-illustration img { inline-size:100%; block-size:auto; border-radius:.5rem; }
+.tk-generated-illustration figcaption { margin-block:.7rem; color:var(--muted); }
+.tk-visual-lab .tk-area-views { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; align-items:end; }
+.tk-visual-lab .tk-area-views > * { min-inline-size:0; }
+.tk-visual-lab [data-tk-area-controls] > div { flex:1 1 12rem; min-inline-size:0; display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.35rem; }
+.tk-visual-lab [data-tk-area-controls] input { grid-column:1/-1; inline-size:100%; }
+.tk-visual-lab[data-tk-area-simulator] > dl { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.4rem 1rem; margin-block:1rem; }
+.tk-visual-lab[data-tk-area-simulator] > dl > dt { font-weight:700; }
+.tk-visual-lab[data-tk-area-simulator] > dl > dd { margin:0; text-align:end; }
+.tk-visual-lab .tk-footprint-value { paint-order:stroke; stroke:var(--blue); stroke-width:5px; stroke-linejoin:round; fill:var(--ink); }
+.tk-visual-lab .tk-money-parts { display:flex; gap:1rem; flex-wrap:wrap; }
+.tk-visual-lab .tk-money-parts dt { font-weight:700; }
+.tk-visual-lab .tk-money-parts dd { margin:0; }
+@media (max-width:620px) { .tk-visual-lab .tk-area-views { grid-template-columns:minmax(0,1fr); } }
+@media print {
+  .tk-visual-lab { background:none; border:1px solid var(--line); padding:.8rem; }
+  .tk-visual-lab [data-tk-lab-controls], .tk-visual-lab [data-tk-area-controls], .tk-visual-lab [data-tk-lab-status], .tk-visual-lab [data-tk-area-status], .tk-visual-lab .tk-lab-note { display:none !important; }
+  .tk-visual-lab [data-tk-lab-state], .tk-visual-lab [data-tk-lab-state][hidden] { display:block !important; }
+  .tk-visual-lab [data-tk-lab-state] { break-inside:avoid; }
+  .tk-generated-illustration { break-inside:avoid; }
+}

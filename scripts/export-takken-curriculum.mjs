@@ -11,9 +11,13 @@ import {
   takkenReviewed,
 } from '../src/data/takken.ts';
 import { takkenCoverageNotes } from '../src/data/takken-coverage.ts';
-const lessons = takkenOutline.map((r) => ({
-  data: parse(readFileSync(`src/content/lessons/${r.id}.md`, 'utf8').split('---')[1]),
-}));
+const lessons = takkenOutline.map((r) => {
+  const raw = readFileSync(`src/content/lessons/${r.id}.md`, 'utf8');
+  const tag = raw.match(/<section\b[^>]*\bdata-tk-(?:lab|area-simulator)(?=\s|=|>)[^>]*>/)?.[0];
+  const visualLabId = tag?.match(/\bid="([^"]+)"/)?.[1];
+  if (!visualLabId) throw new Error(`Missing visual activity for ${r.id}`);
+  return { data: parse(raw.split('---')[1]), visualLabId };
+});
 const tests = takkenAssessments(lessons);
 const studyMinutes = lessons.reduce((total, lesson) => total + lesson.data.minutes, 0);
 const site = process.env.SITE_URL || 'https://shikaku-step-note.github.io';
@@ -47,6 +51,7 @@ takkenUnits.forEach((name, i) => {
       `      前提：${l.prerequisite}`,
       `      基礎→標準→応用：本文の例題・条件変更→途中練習→理解度${tests.find((a) => a.id === `${r.id}-check`)?.questions.length ?? 0}問 [${r.id}-check]`,
       `      用語：${r.glossary.map((g) => g.term).join('・')}`,
+      `      図解の条件変更：[${lessons.find((l) => l.data.stableId === r.id).visualLabId}]／操作と結果を比較（得点には含めません）`,
       `      次：${takkenOutline.find((n) => n.order === r.order + 1)?.id ?? 'takken-review-all'}`,
     );
   }
@@ -63,7 +68,7 @@ lines.push(
   '',
   '用語は本文から生成。ユニット総合確認は章末チェックと別の問題、全分野総復習はユニット確認を混ぜて再利用。',
   '模試は第1回と第2回で異なる独自50問。同じ回の一般形式と免除形式は45問を共有。',
-  '各問1点の練習得点。2026年度の合格基準は確認日時点で未公表。合否は判定しません。',
+  '各問1点の独自の練習得点。本試験と同じ難度ではないため、合否は判定しません。公式の合格基準は実施機関の最新の発表で確認します。',
   '科目配分は公開問題を参照した学習用構成で将来の出題配分を保証しません。',
   '',
   '対応表と追加学習',

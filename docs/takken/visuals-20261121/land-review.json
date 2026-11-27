@@ -1,0 +1,1300 @@
+{
+  "reviewed": "2026-11-21",
+  "lawReference": "2026-04-01",
+  "scope": "all15 land/building restriction chapters in units4/5",
+  "lessons": [
+    {
+      "id": "tk-planning",
+      "unit": 4,
+      "title": "都市計画区域・区域区分・用途地域",
+      "visualConcept": {
+        "anchor": "tk-planning-layers",
+        "family": "spatial",
+        "purpose": "都市計画は、建物一棟の図面より広い範囲の土地利用を調整します。次のまちの図では、住宅や畑の見た目だけでなく、敷地の上にどの指定が重なるかを確かめます。",
+        "caption": "まちの道路・住宅・農地に、区域の指定を重ねた模式図です。建築可能性の最終判定図ではありません。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-planning-dossier"
+      ],
+      "activity": {
+        "anchor": "tk-planning-visual-lab",
+        "family": "artifact",
+        "control": "radio",
+        "condition": "敷地のある区域",
+        "cases": [
+          {
+            "key": "a",
+            "label": "市街化区域にある",
+            "summary": "市街化を図る区域です。用途地域などの重なる指定も調べます。",
+            "reason": "市街化区域は、既に市街地を形成している区域と、おおむね10年以内に優先的かつ計画的に市街化を図るべき区域です。図の敷地がこの区域にあると分かっても、住宅の用途や面積等がすべて適合すると決まったわけではありません。用途地域などの指定を次に調べます。",
+            "anchor": "tk-planning-lab-case-a",
+            "visualFamily": "artifact"
+          },
+          {
+            "key": "b",
+            "label": "市街化調整区域にある",
+            "summary": "市街化を抑制する区域です。市街化区域と同じ立地判断はできません。",
+            "reason": "強調区画を市街化調整区域へ移すと、土地利用の方針が変わります。建築や開発の判断では、この区域に対応する立地基準や例外の確認が必要です。土地が自分の所有であることや、住宅が小さいことだけで規制が外れるとはいえません。",
+            "anchor": "tk-planning-lab-case-b",
+            "visualFamily": "artifact"
+          },
+          {
+            "key": "c",
+            "label": "区域区分のない都市計画区域にある",
+            "summary": "区域区分がないことと、用途地域等の制限がないことは別です。",
+            "reason": "非線引きの都市計画区域では、市街化区域と市街化調整区域への区分を定めていません。それでも用途地域が定められる場合や、開発許可の規模基準が適用される場合があります。図から線引きがないと分かった後も、重なる指定を確認します。",
+            "anchor": "tk-planning-lab-case-c",
+            "visualFamily": "artifact"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [],
+      "changedOldDiagram": "tk-planning-layers",
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "planning",
+          "url": "https://laws.e-gov.go.jp/law/343AC0000000100_20250604_507AC0000000051",
+          "title": "e-Gov：都市計画法"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "artifact",
+        "spatial"
+      ]
+    },
+    {
+      "id": "tk-planning-permissions",
+      "unit": 4,
+      "title": "都市計画施設・地区計画と建築の許可・届出",
+      "visualConcept": {
+        "anchor": "tk-planning-permissions-stages",
+        "family": "spatial",
+        "purpose": "計画線の内側に敷地があるという事実と、その事業がどこまで進んでいるかは別の情報です。下の図では、現況の建物より、計画された帯状の区域に注目してください。",
+        "caption": "計画道路の区域と現在の道路を区別し、事業の告示の有無を図面・資料と対応させます。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-planning-permissions-case-ledger"
+      ],
+      "activity": {
+        "anchor": "tk-planning-permissions-visual-lab",
+        "family": "artifact",
+        "control": "select",
+        "condition": "区域・行為・事業の段階",
+        "cases": [
+          {
+            "key": "a",
+            "label": "告示前・計画道路区域で住宅を新築",
+            "summary": "告示前の建築は53条を確認します。54条に適合しても申請不要ではありません。",
+            "reason": "都市計画施設の区域内で建築物を新築する例です。法定の例外がないため53条の許可を検討します。二階以下・地階なし等の54条の類型に該当することは、許可をしなければならない基準の問題であり、許可申請が不要になるという意味ではありません。",
+            "anchor": "tk-planning-permissions-lab-case-a",
+            "visualFamily": "artifact"
+          },
+          {
+            "key": "b",
+            "label": "告示後・事業を妨げる土留めを設置",
+            "summary": "告示後の事業地では65条を確認し、その区域では53条を適用しません。",
+            "reason": "事業認可等の告示後、その事業地内で事業の障害となるおそれのある工作物を建設する条件です。65条の許可を確認します。建築物ではないから対象外、又は53条と65条を常に二重に申請する、という整理はできません。他法令の手続は別に確認します。",
+            "anchor": "tk-planning-permissions-lab-case-b",
+            "visualFamily": "artifact"
+          },
+          {
+            "key": "c",
+            "label": "地区整備計画区域・例外のない住宅建築",
+            "summary": "地区計画の対象行為は、原則として着手30日前までの届出です。",
+            "reason": "ここでは都市計画施設内の53条の例とは別に、地区整備計画が定められた区域で、届出対象の住宅建築をする条件を置いています。29条の開発許可を要する行為等の例外には当たらないので、原則として行為着手30日前までの届出を予定します。",
+            "anchor": "tk-planning-permissions-lab-case-c",
+            "visualFamily": "artifact"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [],
+      "changedOldDiagram": "tk-planning-permissions-stages",
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "planning",
+          "url": "https://laws.e-gov.go.jp/law/343AC0000000100_20250604_507AC0000000051",
+          "title": "e-Gov：都市計画法"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "artifact",
+        "spatial"
+      ]
+    },
+    {
+      "id": "tk-development",
+      "unit": 4,
+      "title": "開発行為・開発許可と工事後の制限",
+      "visualConcept": {
+        "anchor": "tk-development-timeline",
+        "family": "spatial",
+        "purpose": "土地を一部ずつ見る前に、まとめて造成する区域の外周を追います。図の住宅や内部道路は同じ開発区域の中にあり、増設部分だけでなく区域全体の面積で規模を比べます。",
+        "caption": "40mの奥行きを固定し、幅25mなら1,000㎡になる独自の造成計画です。建築物や道路の細部は模式的に示しています。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-development-thresholds"
+      ],
+      "activity": {
+        "anchor": "tk-development-visual-lab",
+        "family": "graph",
+        "control": "range",
+        "condition": "一体の開発区域の面積",
+        "cases": [
+          {
+            "key": "0",
+            "label": "900㎡・基準より100㎡小さい",
+            "summary": "900㎡は1,000㎡未満です。この規模による適用除外を確認します。",
+            "reason": "この例の基準は1,000㎡です。900㎡は基準未満なので、規模に関する適用除外を検討できます。ただし、建築確認や他法令の手続まで不要になるわけではありません。敷地の一部を切り離して比較するのではなく、一体の開発区域全体を測ります。",
+            "anchor": "tk-development-lab-case-0",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "1",
+            "label": "1,000㎡・基準と同じ",
+            "summary": "1,000㎡ちょうどは未満ではありません。例外がないため開発許可を検討します。",
+            "reason": "1,000㎡未満という文言は、ちょうど1,000㎡を含みません。900㎡から100㎡広がると、この適用除外を使えなくなります。「1,000㎡を超えたら」と読み替えると、境界の例を誤って許可不要にしてしまいます。",
+            "anchor": "tk-development-lab-case-1",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "2",
+            "label": "1,200㎡・基準より200㎡大きい",
+            "summary": "1,200㎡全体で比較します。増えた部分200㎡だけを判定しません。",
+            "reason": "1,200㎡は1,000㎡以上です。この例では住宅分譲のための区画形質の変更に当たり、例外もないので、着手前の開発許可を検討します。面積が基準を超えたことと、許可基準に適合して実際に許可されることは別の判断です。",
+            "anchor": "tk-development-lab-case-2",
+            "visualFamily": "graph"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [
+        "40*22.5=900",
+        "40*25=1000",
+        "40*30=1200",
+        "900<1000",
+        "1000 is not <1000"
+      ],
+      "changedOldDiagram": "tk-development-timeline",
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "planning",
+          "url": "https://laws.e-gov.go.jp/law/343AC0000000100_20250604_507AC0000000051",
+          "title": "e-Gov：都市計画法"
+        },
+        {
+          "id": "development",
+          "url": "https://www.mlit.go.jp/toshi/city_plan/toshi_city_plan_tk_000011.html",
+          "title": "国土交通省：開発許可制度"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "graph",
+        "spatial"
+      ]
+    },
+    {
+      "id": "tk-building",
+      "unit": 4,
+      "title": "建築確認・道路・用途と防火",
+      "visualConcept": {
+        "anchor": "tk-building-visual-concept",
+        "family": "spatial",
+        "purpose": "道路幅が足りない場合は、後退の基準となる線を先に決めます。次の図の青い帯は道路として扱う側へ入る部分であり、建築面積の上限から直接引く部分ではありません。",
+        "caption": "道路の中心線とみなし境界を別の線で描き、敷地から除く細い帯を示しました。図の建物は配置を示す模式図です。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-building-scope-matrix"
+      ],
+      "activity": {
+        "anchor": "tk-building-visual-lab",
+        "family": "graph",
+        "control": "radio",
+        "condition": "道路と反対側の条件",
+        "cases": [
+          {
+            "key": "a",
+            "label": "現況3m・両側へ対称に後退",
+            "summary": "片側0.5mを後退し、12×0.5＝6㎡を除いて174㎡です。",
+            "reason": "中心から現在の道路端までは3÷2＝1.5m、みなし境界までは2mなので、片側の後退幅は0.5mです。間口12mを掛けた6㎡を土地から除き、有効な敷地は180－6＝174㎡です。道路全体の不足1mを自分側だけへ割り当てないようにします。",
+            "anchor": "tk-building-lab-case-a",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "b",
+            "label": "現況4m・敷地は道路境界の外側",
+            "summary": "この条件では後退で除く面積は0㎡です。有効敷地は180㎡です。",
+            "reason": "道路幅員4mが確保され、敷地がその道路境界の外側にあるという条件です。幅員不足に伴う追加の後退部分はありません。ただし、ここで確認したのは後退面積だけで、接道長や用途・面積比率など別の制限への適合まで決まったわけではありません。",
+            "anchor": "tk-building-lab-case-b",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "c",
+            "label": "現況3m・反対側が川で境界固定",
+            "summary": "対岸側の境界から4mを確保する例では、自分側1m、除く面積12㎡です。",
+            "reason": "川側の境界線が固定される法定の基本例です。その境界から4mの線をみなし境界とするため、現況3mとの差1mを自分側へ後退します。12×1＝12㎡を除き、有効敷地は168㎡です。両側へ0.5mずつという対称な例とは起点が違います。",
+            "anchor": "tk-building-lab-case-c",
+            "visualFamily": "graph"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [
+        "(4-3)/2=.5",
+        ".5*12=6",
+        "180-6=174",
+        "(4-3)*12=12",
+        "180-12=168"
+      ],
+      "changedOldDiagram": null,
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "building",
+          "url": "https://laws.e-gov.go.jp/law/325AC0000000201_20260401_507AC0000000068",
+          "title": "e-Gov：建築基準法"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "graph",
+        "spatial"
+      ]
+    },
+    {
+      "id": "tk-building-use",
+      "unit": 4,
+      "title": "用途制限・防火の境界と建築協定の読み方",
+      "visualConcept": {
+        "anchor": "tk-building-use-visual-concept",
+        "family": "spatial",
+        "purpose": "同じ40㎡の店でも、家全体が小さくなれば占める割合は大きくなります。図で全体と部分を分けてから、二つの上限をそれぞれ計算します。",
+        "caption": "店舗の床と住宅の床を面積比で塗り分けた模式的な平面図です。実際の間取り設計を示すものではありません。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-building-use-reading",
+        "tk-building-use-crossing"
+      ],
+      "activity": {
+        "anchor": "tk-building-use-visual-lab",
+        "family": "graph",
+        "control": "select",
+        "condition": "建物全体と店舗部分の組合せ",
+        "cases": [
+          {
+            "key": "a",
+            "label": "全体120㎡・店舗40㎡",
+            "summary": "40㎡は50㎡以下で、半分の60㎡以下でもあります。",
+            "reason": "平面図の店舗部分40㎡を、絶対的な上限50㎡と、全体120÷2＝60㎡の両方へ照合します。二つとも満たすので、この例の面積条件を満たします。小さい方の50㎡が、ここでの店舗面積の上限です。",
+            "anchor": "tk-building-use-lab-case-a",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "b",
+            "label": "全体70㎡・店舗40㎡",
+            "summary": "40㎡は50㎡以下ですが、全体の半分35㎡を超えます。",
+            "reason": "店の絶対的な広さは変えず、住宅を含む全体だけを70㎡へ小さくしました。上限の一方が70÷2＝35㎡へ変わり、店舗40㎡はこれを超えます。50㎡以下という一つの条件だけで適合と判断できない理由が、色分けの割合からも分かります。",
+            "anchor": "tk-building-use-lab-case-b",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "c",
+            "label": "全体120㎡・店舗55㎡",
+            "summary": "55㎡は全体の半分60㎡以下ですが、50㎡の上限を超えます。",
+            "reason": "今回は全体の半分という条件を満たしていても、店舗55㎡が50㎡を超えます。住宅側の面積を増やすだけでは、この絶対的な上限を解消できません。どちらの条件が結論を変えたかを言葉で確認してください。",
+            "anchor": "tk-building-use-lab-case-c",
+            "visualFamily": "graph"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [
+        "min(50,120/2)=50",
+        "40<=50 and 40<=60",
+        "40>70/2",
+        "55>50 and 55<=120/2"
+      ],
+      "changedOldDiagram": null,
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "building",
+          "url": "https://laws.e-gov.go.jp/law/325AC0000000201_20260401_507AC0000000068",
+          "title": "e-Gov：建築基準法"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "graph",
+        "spatial"
+      ]
+    },
+    {
+      "id": "tk-density",
+      "unit": 4,
+      "title": "建ぺい率・容積率・高さと面積計算",
+      "visualConcept": {
+        "anchor": "tk-density-three-areas",
+        "family": "spatial",
+        "purpose": "建ぺい率と容積率は、建物の違う面を見ています。敷地の上で覆う部分を見た後、立体図で各階の床を足すと、階数が影響する先を区別できます。",
+        "caption": "同じ建物を、真上からの見え方と床の合計に分けました。比率の分母はどちらも敷地面積です。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-density-calculation-ledger"
+      ],
+      "activity": {
+        "anchor": "tk-density-visual-lab",
+        "family": "spatial-and-cutaway",
+        "control": "two-independent-ranges",
+        "condition": "建築面積と階数",
+        "cases": [],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [
+        "80/200=.4",
+        "80*2/200=.8",
+        "120/200=.6",
+        "120*2/200=1.2",
+        "all 9 footprint values x4 floor counts recomputed"
+      ],
+      "changedOldDiagram": "tk-density-three-areas",
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "building",
+          "url": "https://laws.e-gov.go.jp/law/325AC0000000201_20260401_507AC0000000068",
+          "title": "e-Gov：建築基準法"
+        },
+        {
+          "id": "density",
+          "url": "https://www.mlit.go.jp/jutakukentiku/house/content/001894190.pdf",
+          "title": "国土交通省：容積率制限の説明"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "cutaway",
+        "spatial"
+      ]
+    },
+    {
+      "id": "tk-height-control",
+      "unit": 4,
+      "title": "外壁後退・高さ・斜線・日影の制限を図で読む",
+      "visualConcept": {
+        "anchor": "tk-height-control-road-trace",
+        "family": "spatial",
+        "purpose": "道路斜線の後退緩和では、建物が道路から離れた2mに加え、反対側へ移す2mも算定距離へ入ります。図で実際の道路幅4mと二つの2mを別々に追うと、合計8mになる理由が分かります。",
+        "caption": "実線の建物最前部から、移した反対側の線までを測ります。横・縦とも1mを20単位とした模式断面で、最前部の道路斜線上限は8×1.25＝10mです。建物の他の部分や他の制限は別に確認します。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-height-control-measurement",
+        "tk-height-control-binding-limit"
+      ],
+      "activity": {
+        "anchor": "tk-height-control-visual-lab",
+        "family": "graph",
+        "control": "range",
+        "condition": "真北方向の水平距離",
+        "cases": [
+          {
+            "key": "0",
+            "label": "2m",
+            "summary": "北側斜線7.5mの方が、絶対高さ10mより低い上限です。",
+            "reason": "2×1.25＋5＝7.5mです。この距離では北側斜線が先に効き、二つの制限を同時に満たすには7.5m以下にします。図の青い柱状部分は、高さを調べる一点の上限を示したもので、建物全体の許容形を確定したものではありません。",
+            "anchor": "tk-height-control-lab-case-0",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "1",
+            "label": "4m",
+            "summary": "北側斜線も絶対高さも10mとなります。",
+            "reason": "4×1.25＋5＝10mです。この位置では二つの上限が一致します。一致したからどちらかの規定がなくなるわけではなく、同じ点についてそれぞれの条件を満たしていると理解します。",
+            "anchor": "tk-height-control-lab-case-1",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "2",
+            "label": "6m",
+            "summary": "北側斜線は12.5mですが、絶対高さ10mが残ります。",
+            "reason": "6×1.25＋5＝12.5mです。しかし、絶対高さの10mという別の上限を超えてよいとはいえません。この二つだけで見る場合の上限は10mです。北側へ距離を取ることで斜線は上がっても、もう一つの制限まで消えるわけではありません。",
+            "anchor": "tk-height-control-lab-case-2",
+            "visualFamily": "graph"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [
+        "2*1.25+5=7.5",
+        "4*1.25+5=10",
+        "6*1.25+5=12.5",
+        "min(10,12.5)=10"
+      ],
+      "changedOldDiagram": "tk-height-control-road-trace",
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "building",
+          "url": "https://laws.e-gov.go.jp/law/325AC0000000201_20260401_507AC0000000068",
+          "title": "e-Gov：建築基準法"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "graph",
+        "spatial"
+      ]
+    },
+    {
+      "id": "tk-area-exclusions",
+      "unit": 4,
+      "title": "容積率の算入除外：車庫・地階・共用部分を計算する",
+      "visualConcept": {
+        "anchor": "tk-area-exclusions-visual-concept",
+        "family": "cutaway",
+        "purpose": "床面積の算入除外は、建物の床が消える仕組みではありません。次の断面では、床の合計を保ったまま車庫等の用途を色で示し、実際の面積と除外上限を別々に確認します。",
+        "caption": "一階ごと100㎡の床が五つある模式断面です。色は用途の配分を示し、階や配置の設計例を示すものではありません。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-area-exclusions-garage-ledger",
+        "tk-area-exclusions-cap-table"
+      ],
+      "activity": {
+        "anchor": "tk-area-exclusions-visual-lab",
+        "family": "graph",
+        "control": "radio",
+        "condition": "法定の車庫等の実際の面積",
+        "cases": [
+          {
+            "key": "a",
+            "label": "車庫等80㎡",
+            "summary": "実際80㎡を除き、容積率へ算入する面積は420㎡です。",
+            "reason": "上限100㎡に対し、実際の車庫等は80㎡です。小さい方の80㎡だけを除き、500－80＝420㎡を算入します。図の色は床の用途を示すものであり、上限100㎡の車庫が実際に存在するという意味ではありません。",
+            "anchor": "tk-area-exclusions-lab-case-a",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "b",
+            "label": "車庫等120㎡",
+            "summary": "120㎡全部ではなく上限100㎡を除き、算入面積は400㎡です。",
+            "reason": "車庫等が120㎡へ増えても、全体500㎡から出る上限100㎡は変わりません。除けるのは100㎡までで、車庫として使っている残り20㎡は算入面積に残ります。したがって500－100＝400㎡です。",
+            "anchor": "tk-area-exclusions-lab-case-b",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "c",
+            "label": "車庫等なし",
+            "summary": "車庫がないため除く面積は0㎡です。500㎡のまま算入します。",
+            "reason": "上限100㎡という数字だけがあっても、対象となる車庫の床がなければ除外しません。実際の面積0㎡と上限100㎡を比較して、除くのは0㎡です。上限を必ず全額引く方法が誤りだと、この条件で確認できます。",
+            "anchor": "tk-area-exclusions-lab-case-c",
+            "visualFamily": "graph"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [
+        "500/5=100",
+        "500-min(80,100)=420",
+        "500-min(120,100)=400",
+        "500-min(0,100)=500"
+      ],
+      "changedOldDiagram": null,
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "building",
+          "url": "https://laws.e-gov.go.jp/law/325AC0000000201_20260401_507AC0000000068",
+          "title": "e-Gov：建築基準法"
+        },
+        {
+          "id": "structure",
+          "url": "https://laws.e-gov.go.jp/law/325CO0000000338_20251201_507CO0000000377",
+          "title": "e-Gov：建築基準法施行令"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "cutaway",
+        "graph"
+      ]
+    },
+    {
+      "id": "tk-farmland",
+      "unit": 5,
+      "title": "農地法の3条・4条・5条と転用",
+      "visualConcept": {
+        "anchor": "tk-farmland-procedure-path",
+        "family": "relationship",
+        "purpose": "権利者の変化と用途の変化を、縦横の二軸へ置きます。図の「－」は、この三つの行為類型を選ぶための変化がない欄であり、農業に関する規制が一切ないという意味ではありません。続く場面図では、人と土地を見て同じ二軸を確かめます。",
+        "caption": "3条・4条・5条を、二つの質問の交点へ配置しました。条文を選んだ後に、対象・例外・許可の条件を確認します。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-farmland-decision-matrix"
+      ],
+      "activity": {
+        "anchor": "tk-farmland-visual-lab",
+        "family": "illustration",
+        "control": "radio",
+        "condition": "転用と権利移動の組合せ",
+        "cases": [
+          {
+            "key": "a",
+            "label": "AからBへ売り、Bも畑として使う",
+            "summary": "権利移動あり・転用なしなので、3条の許可を基本に確認します。",
+            "reason": "右側も作物を育てる農地のままですが、利用する権利を持つ人がAからBへ変わっています。この例は3条の許可を基本に確認します。売買という取引名だけで5条にするのではなく、取得後の使い方を読む必要があります。",
+            "anchor": "tk-farmland-lab-case-a",
+            "visualFamily": "illustration"
+          },
+          {
+            "key": "b",
+            "label": "Aが自分の畑を住宅敷地へ変える",
+            "summary": "権利移動なし・転用ありなので、4条の転用許可を確認します。",
+            "reason": "土地を使う権利を持つ人はAのままですが、農地から住宅敷地へ用途が変わります。この例は自己転用であり、4条の許可を確認します。所有者が自分で工事することは、転用の規制から当然に外れる理由にはなりません。",
+            "anchor": "tk-farmland-lab-case-b",
+            "visualFamily": "illustration"
+          },
+          {
+            "key": "c",
+            "label": "AからBへ売り、Bが住宅敷地へ変える",
+            "summary": "権利移動も転用もあるため、5条の転用目的の権利移動を確認します。",
+            "reason": "利用する権利を持つ人がBへ変わり、取得後は住宅敷地として使う条件です。二つの変化があるので5条を確認します。ここで固定した市街化区域外という条件を変える場合には、事前届出による転用の扱い等を別に調べます。",
+            "anchor": "tk-farmland-lab-case-c",
+            "visualFamily": "illustration"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [],
+      "changedOldDiagram": "tk-farmland-procedure-path",
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "farmland",
+          "url": "https://laws.e-gov.go.jp/law/327AC0000000229_20250601_504AC0000000068",
+          "title": "e-Gov：農地法"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "illustration",
+        "relationship"
+      ]
+    },
+    {
+      "id": "tk-landcontrol",
+      "unit": 5,
+      "title": "国土利用計画法・土地取引と地域の規制",
+      "visualConcept": {
+        "anchor": "tk-landcontrol-visual-concept",
+        "family": "spatial",
+        "purpose": "契約書を一枚ずつ読むだけでは、買主がまとめて何を造るかを見落とします。図の下で結ばれた二筆は、一つの住宅地として利用する範囲です。",
+        "caption": "一体利用する二筆の外周を追い、売主が二人でも利用計画は一つという関係を示しています。区画形状は模式図です。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-landcontrol-purchase-ledger",
+        "tk-landcontrol-timing-map"
+      ],
+      "activity": {
+        "anchor": "tk-landcontrol-visual-lab",
+        "family": "graph",
+        "control": "select",
+        "condition": "二筆目の面積と利用計画",
+        "cases": [
+          {
+            "key": "a",
+            "label": "1,200㎡と900㎡・一体の住宅地",
+            "summary": "買いの一団は2,100㎡です。基準以上なので各契約について買主Xの届出を確認します。",
+            "reason": "一体の住宅地にする計画なので1,200＋900＝2,100㎡を一団として考えます。基準2,000㎡以上に達し、各契約について権利取得者Xの通常の事後届出を確認します。各契約が単独で小さいことだけで不要にせず、契約締結日を基準に2週間以内という期限もそれぞれ管理します。",
+            "anchor": "tk-landcontrol-lab-case-a",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "b",
+            "label": "1,200㎡と700㎡・一体の住宅地",
+            "summary": "一団として合計しても1,900㎡です。この例では規模基準に達しません。",
+            "reason": "一体利用という考え方は同じでも、1,200＋700＝1,900㎡なら、市街化区域の2,000㎡以上という規模に達しません。一団にまとめることと、まとめた結果が基準に達することは別の段階です。ほかに取得する一体の土地があるなら、さらに確認します。",
+            "anchor": "tk-landcontrol-lab-case-b",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "c",
+            "label": "1,200㎡と900㎡・相互に別の利用計画",
+            "summary": "一団として扱う前提がない例では、単に同じ買主だから合算するとはいえません。",
+            "reason": "二筆に位置・利用上の関係がなく、相互に別の利用計画で一団に当たらないと明示された例です。単に同じ買主が買うという一点だけで合算はしません。個別にも2,000㎡未満ですが、実際には隣接の有無だけで一団を決めず、主体・物理的一体性・利用目的等の条件を確認します。",
+            "anchor": "tk-landcontrol-lab-case-c",
+            "visualFamily": "graph"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [
+        "1200+900=2100",
+        "1200+700=1900",
+        "2100>=2000",
+        "1900<2000"
+      ],
+      "changedOldDiagram": null,
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "national",
+          "url": "https://laws.e-gov.go.jp/law/349AC1000000092_20250601_504AC0000000068",
+          "title": "e-Gov：国土利用計画法"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "graph",
+        "spatial"
+      ]
+    },
+    {
+      "id": "tk-readjustment",
+      "unit": 5,
+      "title": "土地区画整理・盛土規制・その他の制限",
+      "visualConcept": {
+        "anchor": "tk-readjustment-phase-map",
+        "family": "spatial",
+        "purpose": "まちの形が新しくなっても、使う場所と権利の効力が同じ日に変わるとは限りません。左の従前地、右の新しい区画、そして資料の日付を対応させます。",
+        "caption": "従前地と事業後の区画を並べました。面積・形状・道路配置は学習用の模式例で、所有権と使用収益を別々に読みます。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-readjustment-calculation"
+      ],
+      "activity": {
+        "anchor": "tk-readjustment-visual-lab",
+        "family": "artifact",
+        "control": "radio",
+        "condition": "事業上の時点",
+        "cases": [
+          {
+            "key": "a",
+            "label": "仮換地指定の効力が生じる前",
+            "summary": "まだ使用場所の切替え前です。従前地の権利と利用関係を確認します。",
+            "reason": "この状態では、図の左側が従前の土地です。事業で将来の区画が描かれていることだけで、直ちに右側へ自由に移って使えるわけではありません。実際の使用制限や指定の有無を別に確認します。",
+            "anchor": "tk-readjustment-lab-case-a",
+            "visualFamily": "artifact"
+          },
+          {
+            "key": "b",
+            "label": "仮換地指定の効力発生後",
+            "summary": "開始日の別指定がない例では仮換地を使用しますが、最終的な権利の置換とは区別します。",
+            "reason": "指定の効力が生じ、開始日を別に定めていないこの基本例では、従前の権利の内容に従って仮換地を使用収益し、従前地を使用収益できなくなる関係を確認します。登記や処分の基礎として従前地との対応は残るため、使う場所が右へ移ることと、所有権が最終的に置き換わることを同時扱いしません。",
+            "anchor": "tk-readjustment-lab-case-b",
+            "visualFamily": "artifact"
+          },
+          {
+            "key": "c",
+            "label": "換地処分の公告の翌日",
+            "summary": "原則として換地を従前の宅地とみなす等の法定効果が生じます。",
+            "reason": "この時点では、換地計画で定めた換地を従前の宅地とみなす等の効果を確認します。公告日そのものではなく、その翌日という基本の時点に注意します。面積は200㎡から160㎡へ40㎡減り、40÷200＝20％ですが、その率が土地の価値の減少率と等しいとは限りません。",
+            "anchor": "tk-readjustment-lab-case-c",
+            "visualFamily": "artifact"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [
+        "200-160=40",
+        "40/200=.2"
+      ],
+      "changedOldDiagram": "tk-readjustment-phase-map",
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "readjustment",
+          "url": "https://laws.e-gov.go.jp/law/329AC0000000119_20250601_504AC0000000068",
+          "title": "e-Gov：土地区画整理法"
+        },
+        {
+          "id": "embankment",
+          "url": "https://laws.e-gov.go.jp/law/336AC0000000191_20250601_504AC0000000068",
+          "title": "e-Gov：宅地造成及び特定盛土等規制法"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "artifact",
+        "spatial"
+      ]
+    },
+    {
+      "id": "tk-fill-control",
+      "unit": 5,
+      "title": "盛土規制法の区域・規模・許可と工事中の手続",
+      "visualConcept": {
+        "anchor": "tk-fill-control-procedure",
+        "family": "cutaway",
+        "purpose": "盛土の規模を読むときは、元の地盤面から何がどれだけ変わったかを確かめます。盛った土の色と元の地盤の点線を分けると、高さの対象が見えます。",
+        "caption": "盛土後の地表と元の地盤面を描き分け、崖の高さを縦に測っています。安全な擁壁や施工方法を示す設計図ではありません。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-fill-control-shape-table",
+        "tk-fill-control-regime-compare"
+      ],
+      "activity": {
+        "anchor": "tk-fill-control-visual-lab",
+        "family": "graph",
+        "control": "range",
+        "condition": "盛土で新たに生じる崖の高さ",
+        "cases": [
+          {
+            "key": "0",
+            "label": "1.0m・ちょうど1m",
+            "summary": "この条件だけでは1m超の対象になりません。他の基準がないことも確認します。",
+            "reason": "1mを超えるという条件に、ちょうど1.0mは入りません。この例では面積等の他の対象基準にも当たらないと固定しているので、この盛土の崖の高さだけから30日前届出や許可の対象としません。高さだけが小さければ常に全手続不要、という一般化はできません。",
+            "anchor": "tk-fill-control-lab-case-0",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "1",
+            "label": "1.8m・1m超、2m以下",
+            "summary": "特定盛土等規制区域のこの規模では、原則として着手30日前までの届出を確認します。",
+            "reason": "1.8mは1mを超えるため、届出対象となる工事の規模を確認します。一方、この例の大規模許可の類型である盛土の崖2m超には達しません。別の基準や例外がないという前提で、原則として着手30日前までの届出を検討します。",
+            "anchor": "tk-fill-control-lab-case-1",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "2",
+            "label": "2.8m・2mを超える",
+            "summary": "崖2m超の大規模類型に当たり、着手前の許可を確認します。",
+            "reason": "2.8mは2mを超えています。特定盛土等規制区域の大規模な工事の類型に当たるため、着手前の許可を検討します。届出を30日前に出すだけで、必要な許可に代えることはできません。許可後も工事の規模・工程に応じた検査等を別に確認します。",
+            "anchor": "tk-fill-control-lab-case-2",
+            "visualFamily": "graph"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [
+        "1.0 is not >1",
+        "1.8>1 and 1.8<=2",
+        "2.8>2"
+      ],
+      "changedOldDiagram": "tk-fill-control-procedure",
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "embankment",
+          "url": "https://laws.e-gov.go.jp/law/336AC0000000191_20250601_504AC0000000068",
+          "title": "e-Gov：宅地造成及び特定盛土等規制法"
+        },
+        {
+          "id": "fill-order",
+          "url": "https://laws.e-gov.go.jp/law/337CO0000000016",
+          "title": "e-Gov：宅地造成及び特定盛土等規制法施行令"
+        },
+        {
+          "id": "fill-rule",
+          "url": "https://laws.e-gov.go.jp/law/337M50004000003",
+          "title": "e-Gov：宅地造成及び特定盛土等規制法施行規則"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "cutaway",
+        "graph"
+      ]
+    },
+    {
+      "id": "tk-forest-nature",
+      "unit": 5,
+      "title": "森林法・自然公園法の区域と取得・伐採・開発",
+      "visualConcept": {
+        "anchor": "tk-forest-nature-decision-map",
+        "family": "illustration",
+        "purpose": "森林の図には、まず区域指定を重ね、その上で予定する作業を描きます。木を伐ること、地表の形を変えること、設備を置くことを、同じ一つの作業名へまとめないようにします。",
+        "caption": "森林の上で、木、造成後の建物、太陽光設備という対象を見分けます。地目や所有者だけでなく、実際の行為を読んで手続を選びます。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-forest-nature-purpose-cases"
+      ],
+      "activity": {
+        "anchor": "tk-forest-nature-visual-lab",
+        "family": "graph",
+        "control": "select",
+        "condition": "森林で行う行為の目的",
+        "cases": [
+          {
+            "key": "a",
+            "label": "工場敷地に造成する",
+            "summary": "一般の開発は1ha超が基本です。0.8haはこの規模に達しません。",
+            "reason": "道路のみでも太陽光発電目的でもない一般の形質変更として、1ha超という基準を使います。0.8ha＝8,000㎡は1ha＝10,000㎡を超えません。ただし、林地開発許可のこの規模に達しないことから、伐採届出や別法令の規制まで不要とはいえません。",
+            "anchor": "tk-forest-nature-lab-case-a",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "b",
+            "label": "太陽光発電設備の敷地に造成する",
+            "summary": "太陽光発電設備目的は0.5ha超です。同じ0.8haでも許可対象の規模になります。",
+            "reason": "目的を太陽光発電設備の設置へ変えると、比較する規模が0.5ha超へ変わります。0.8haは0.5haを超えるため、例外のないこの例では林地開発許可を確認します。面積の数字だけを同じ表へ当てはめず、目的が基準を選ぶ理由になることを確認します。",
+            "anchor": "tk-forest-nature-lab-case-b",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "c",
+            "label": "造成せず、立木を伐採するだけ",
+            "summary": "伐採だけか土地の形質変更もあるかを分け、伐採届出等の制度を確認します。",
+            "reason": "土地の区画形質の変更をしない伐採だけの例です。一般造成や太陽光造成の面積基準だけで結論を出さず、伐採及び伐採後の造林の届出の対象・例外を確認します。対象となる通常の伐採で例外がなければ、伐採開始90日前から30日前までの届出という別の時点が関わります。",
+            "anchor": "tk-forest-nature-lab-case-c",
+            "visualFamily": "artifact"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [
+        ".8*10000=8000",
+        ".5*10000=5000",
+        "8000<10000",
+        "8000>5000"
+      ],
+      "changedOldDiagram": "tk-forest-nature-decision-map",
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "forest-land",
+          "url": "https://www.rinya.maff.go.jp/j/tisan/tisan/con_4.html",
+          "title": "林野庁：林地開発許可制度"
+        },
+        {
+          "id": "forest-felling",
+          "url": "https://www.rinya.maff.go.jp/j/keikaku/todokede/batsuzoutodokede.html",
+          "title": "林野庁：伐採及び伐採後の造林の届出等の制度"
+        },
+        {
+          "id": "forest-owner",
+          "url": "https://www.rinya.maff.go.jp/j/keikaku/todokede/",
+          "title": "林野庁：森林の土地の所有者届出制度"
+        },
+        {
+          "id": "natural-parks",
+          "url": "https://www.env.go.jp/park/apply/park_apply.html",
+          "title": "環境省：国立公園における届出・申請"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "artifact",
+        "graph",
+        "illustration"
+      ]
+    },
+    {
+      "id": "tk-landscape-culture",
+      "unit": 5,
+      "title": "景観・埋蔵文化財・公有地の届出と着手時期",
+      "visualConcept": {
+        "anchor": "tk-landscape-culture-action-map",
+        "family": "cutaway",
+        "purpose": "建物の外側に見える景観と、地中に残る遺跡は、同じ敷地に重なることがあります。次の断面のように、変更する場所ごとに手続を分けると、どちらの日程も落とさずに済みます。",
+        "caption": "外壁の変更と地中の掘削は、同じ住宅工事の中でも守る対象が異なります。現物を分けてから、それぞれの予定表へ移します。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-landscape-culture-notification-ledger"
+      ],
+      "activity": {
+        "anchor": "tk-landscape-culture-visual-lab",
+        "family": "timeline",
+        "control": "range",
+        "condition": "着工までに確保する日数",
+        "cases": [
+          {
+            "key": "0",
+            "label": "20日後に着工したい",
+            "summary": "景観の30日、文化財の60日前という準備期間の両方が問題になります。",
+            "reason": "20日の準備では、景観の原則30日経過と、文化財の工事着手60日前までの届出の双方に対して不足します。一つの届出をした事実だけをもって着工可能とは判断せず、それぞれが基準とする行為と時点を確認します。",
+            "anchor": "tk-landscape-culture-lab-case-0",
+            "visualFamily": "timeline"
+          },
+          {
+            "key": "1",
+            "label": "40日後に着工したい",
+            "summary": "景観の30日だけでは判断できません。文化財の60日前という要件が残ります。",
+            "reason": "40日の準備があっても、文化財の原則60日前という要件には足りません。景観の30日を超えたという一つの数字だけで、掘削を含む工事全体の日程を確定しないことが重要です。必要な準備期間の長い制度を落とさず、計画を立て直します。",
+            "anchor": "tk-landscape-culture-lab-case-1",
+            "visualFamily": "timeline"
+          },
+          {
+            "key": "2",
+            "label": "70日後に着工する予定",
+            "summary": "この日数比較では30日と60日の双方を確保しています。他の要件も確認します。",
+            "reason": "70日の準備なら、この簡略化した比較で扱う30日と60日の両方を確保しています。ただし、図が示すのは期間の比較だけです。届出書の内容、指示・勧告等の対応、別の許可や条例など、その計画に必要な条件を別に確認します。",
+            "anchor": "tk-landscape-culture-lab-case-2",
+            "visualFamily": "timeline"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [
+        "20<30 and 20<60",
+        "40>=30 and 40<60",
+        "70>=30 and 70>=60"
+      ],
+      "changedOldDiagram": "tk-landscape-culture-action-map",
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "landscape-law",
+          "url": "https://laws.e-gov.go.jp/law/416AC0000000110/20251001_507AC0000000025",
+          "title": "e-Gov：景観法"
+        },
+        {
+          "id": "cultural-properties",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/maizo.html",
+          "title": "文化庁：埋蔵文化財"
+        },
+        {
+          "id": "public-land",
+          "url": "https://laws.e-gov.go.jp/law/347AC0000000066",
+          "title": "e-Gov：公有地の拡大の推進に関する法律"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "cutaway",
+        "timeline"
+      ]
+    },
+    {
+      "id": "tk-land-regulation-case",
+      "unit": 5,
+      "title": "法令上の制限の総合演習：取得・造成・建築をつなぐ",
+      "visualConcept": {
+        "anchor": "tk-land-regulation-case-visual-concept",
+        "family": "spatial",
+        "purpose": "取得、造成、建築の手続を整理した後は、図面のどの部分が計算へ入るかを確定します。道路として扱う帯を先に取り除き、残った一つの敷地面積を二つの率へ共通に使います。",
+        "caption": "間口10m・奥行26mの元の土地から後退部分を先に除きます。建物の配置は模式的で、図の家自体が各上限に適合する設計を示すものではありません。",
+        "originalSubjectDrawing": true
+      },
+      "retainedAnnotatedTables": [
+        "tk-land-regulation-case-reading-ledger",
+        "tk-land-regulation-case-area-ledger"
+      ],
+      "activity": {
+        "anchor": "tk-land-regulation-case-visual-lab",
+        "family": "graph",
+        "control": "select",
+        "condition": "現況道路と後退の条件",
+        "cases": [
+          {
+            "key": "a",
+            "label": "現況3m・両側へ対称に後退",
+            "summary": "5㎡を除いて255㎡。建築面積153㎡、延べ面積408㎡です。",
+            "reason": "片側の後退は（4－3）÷2＝0.5m、除く面積は0.5×10＝5㎡です。有効敷地260－5＝255㎡を使い、建築面積上限255×0.6＝153㎡となります。道路による容積率4×0.4＝1.6が指定2より小さいので、延べ面積上限は255×1.6＝408㎡です。",
+            "anchor": "tk-land-regulation-case-lab-case-a",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "b",
+            "label": "現況4m・道路境界の外側に敷地",
+            "summary": "後退で除く部分はありません。260㎡から156㎡と416㎡を求めます。",
+            "reason": "この条件では幅員不足に伴う追加の後退がなく、有効敷地は260㎡です。建築面積上限は260×0.6＝156㎡、延べ面積上限は260×1.6＝416㎡です。前の例との差は、どちらの式にも共通する敷地面積が変わったことから生じます。",
+            "anchor": "tk-land-regulation-case-lab-case-b",
+            "visualFamily": "graph"
+          },
+          {
+            "key": "c",
+            "label": "現況3m・川側の境界が固定",
+            "summary": "自分側1mの10㎡を除き、有効250㎡。150㎡と400㎡です。",
+            "reason": "川側の境界から4mを確保する基本例では、自分側の後退は4－3＝1mです。1×10＝10㎡を除くので、有効敷地は250㎡です。建築面積上限250×0.6＝150㎡、延べ面積上限250×1.6＝400㎡となります。対称な後退の0.5mを、そのまま使うことはできません。",
+            "anchor": "tk-land-regulation-case-lab-case-c",
+            "visualFamily": "graph"
+          }
+        ],
+        "noJavaScript": "Default drawing plus readable worked comparisons in details; density has four numerical examples"
+      },
+      "mathematicalWitnesses": [
+        "260-.5*10=255",
+        "255*.6=153",
+        "255*1.6=408",
+        "260*.6=156",
+        "260*1.6=416",
+        "260-1*10=250",
+        "250*.6=150",
+        "250*1.6=400"
+      ],
+      "changedOldDiagram": null,
+      "checks": {
+        "oldAnchorsPreserved": true,
+        "existingFrontmatterUnchanged": true,
+        "existingDetailedTextPreserved": true,
+        "sourceAndReasoningReview": "Selected conditions checked against existing reviewed legal passages and primary source pages; no changes to statutory questions or assessment versions",
+        "conceptContactSheet": "Native SVG contact sheet reviewed; fixed highlighted lots overlapping the road, added the proposed house inside the planning-road strip, clarified underground pottery silhouette and preserved road-specific drawing before the north-height lab",
+        "browser": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "noExternalExpertSupervision": true,
+        "svgMarkupParses": true,
+        "conceptAndFirstStateContactSheet": "Reviewed native SVG renderings for all15; actual website layouts, dark mode, keyboard and touch remain for lead browser checks",
+        "twoNewDifferentFormatFamilies": true,
+        "independentMath": "Exact fraction recomputation covers setbacks, north-height minima, garage caps, integrated parcel outputs and all36 area/floor combinations; development area ratios and conditional thresholds manually checked"
+      },
+      "sources": [
+        {
+          "id": "planning",
+          "url": "https://laws.e-gov.go.jp/law/343AC0000000100_20250604_507AC0000000051",
+          "title": "e-Gov：都市計画法"
+        },
+        {
+          "id": "building",
+          "url": "https://laws.e-gov.go.jp/law/325AC0000000201_20260401_507AC0000000068",
+          "title": "e-Gov：建築基準法"
+        },
+        {
+          "id": "farmland",
+          "url": "https://laws.e-gov.go.jp/law/327AC0000000229_20250601_504AC0000000068",
+          "title": "e-Gov：農地法"
+        },
+        {
+          "id": "national",
+          "url": "https://laws.e-gov.go.jp/law/349AC1000000092_20250601_504AC0000000068",
+          "title": "e-Gov：国土利用計画法"
+        },
+        {
+          "id": "embankment",
+          "url": "https://laws.e-gov.go.jp/law/336AC0000000191_20250601_504AC0000000068",
+          "title": "e-Gov：宅地造成及び特定盛土等規制法"
+        }
+      ],
+      "scopeNotes": "Educational simplified cases with stated conditions; individual ordinance, exceptions, site design and permitting decisions remain separately verified.",
+      "distinctNewFormatFamilies": [
+        "graph",
+        "spatial"
+      ]
+    }
+  ],
+  "sourceChecks": [
+    {
+      "url": "https://www.mlit.go.jp/toshi/city_plan/toshi_city_plan_tk_000011.html",
+      "observed": "Official development purpose and framework; November2 notices are later than the course legal reference and were not applied as April1 rules"
+    },
+    {
+      "url": "https://www.rinya.maff.go.jp/j/tisan/tisan/con_4.html",
+      "observed": "Target private forests, 1ha general development and 0.5ha solar purposes, strictly greater wording checked"
+    },
+    {
+      "url": "https://www.mlit.go.jp/toshi/web/morido.html",
+      "observed": "Regulation by designated area, safety duties and construction-stage procedures checked"
+    }
+  ],
+  "sourceAccessNotes": [
+    "13.4MB MLIT shape-regulation PDF exceeded web extraction size; building calculations use the already reviewed statutory passages and official law references, with newly recomputed independent examples. Lead should complete any independent rendered/legal checks it requires."
+  ],
+  "densityHooks": {
+    "section": "[data-tk-area-simulator]",
+    "controls": "[data-tk-area-controls]",
+    "area": "[data-tk-area-input]",
+    "floors": "[data-tk-floors-input]",
+    "plot": "svg[data-tk-area-plot]",
+    "footprint": "rect[data-tk-footprint]",
+    "roofRidge": "line[data-tk-roof-ridge]",
+    "house": "svg[data-tk-house]",
+    "houseParts": "g[data-tk-house-parts]",
+    "houseDescription": "[data-tk-house-desc]",
+    "areaValue": "[data-tk-area-value]",
+    "floorsValue": "[data-tk-floors-value]",
+    "totalArea": "[data-tk-total-area]",
+    "coverage": "[data-tk-coverage-result]",
+    "far": "[data-tk-far-result]",
+    "footprintLabel": "[data-tk-footprint-label]",
+    "status": "[data-tk-area-status]",
+    "model": "lot200㎡, plan20m×10m shown280px×140px, building frontage14m shown196px, depth=b/14m so rect height=bpx, y53; roof ridge y2=53+b; total=b*n, BCR=b/2%, FAR=b*n/2%."
+  },
+  "checksSummary": {
+    "chapters": 15,
+    "precomputedActivities": 14,
+    "precomputedCases": 42,
+    "independentTwoSliderActivity": 1,
+    "areaFloorCombinationsChecked": 36,
+    "allOriginalAnchorsAndMetadataPreserved": true,
+    "twoDifferentNewVisualFamiliesEveryChapter": true,
+    "assessmentDataOrVersionsChanged": false,
+    "browserCheck": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md"
+  }
+}

@@ -1,0 +1,1083 @@
+{
+  "date": "2026-11-21",
+  "scope": "All 17 rights lessons in units 1 and 2",
+  "base": "f321386",
+  "reviewMethod": "Primary-law text and arithmetic reviewed independently from the rendered scenario outputs. Exact e-Gov API2 source responses retrieved on 2026-11-21 are retained in the prior worktree; legal references and article IDs below identify the text used. Live e-Gov HTML was not readable; MOJ page returned 403 and is not claimed as a newly read source.",
+  "lessons": [
+    {
+      "id": "tk-contract",
+      "unit": 1,
+      "mainVisual": {
+        "anchor": "tk-contract-stages",
+        "family": "illustration",
+        "purpose": "合意をした当事者が、引渡しと支払という別の義務を負います。合意の成立と、約束を実行したかを分けて読みます。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-contract-visual-lab",
+        "family": "artifact",
+        "condition": "未成年者の同意・処分の範囲",
+        "assumptions": "いずれも意思能力があり、土地売買の申込みと承諾が合致した架空の例です。詐術や他の無効・取消原因はないものとします。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "同意のない17歳の土地購入",
+            "result": "申込みと承諾は合致していますが、法定代理人の同意も例外もないため、契約は成立したうえで取り消せます。",
+            "parameters": "取消しうる"
+          },
+          {
+            "key": "b",
+            "label": "法定代理人が同意した購入",
+            "result": "必要な同意があるので、未成年であることだけを理由に取り消すことはできません。",
+            "parameters": "同意あり"
+          },
+          {
+            "key": "c",
+            "label": "処分を許された財産の範囲内",
+            "result": "その処分を許された範囲の行為は、未成年者が単独でできます。無制限に全ての取引が自由になる意味ではありません。",
+            "parameters": "範囲内の行為"
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "radios"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "3_2",
+          "5"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-capacity-followup",
+      "unit": 1,
+      "mainVisual": {
+        "anchor": "tk-capacity-followup-flow",
+        "family": "artifact",
+        "purpose": "催告は、書面が届いた事実だけでなく宛先と求めた返答を読みます。被保佐人本人へ保佐人の追認を得るよう求める場合は、権限のある法定代理人等への催告と結論が変わります。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-capacity-followup-visual-lab",
+        "family": "artifact",
+        "condition": "1か月以上の期間を定めた催告の宛先",
+        "assumptions": "権限と行為の範囲を満たす適法な催告で、いずれも1か月以上の期間内に必要な確答・通知を発しなかった例です。特別の方式が必要な行為は除きます。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "法定代理人へ、追認するか催告",
+            "result": "法定代理人がその権限内の行為について期間内に確答しないと、原則として追認したものとみなされます。",
+            "parameters": "追認とみなす"
+          },
+          {
+            "key": "b",
+            "label": "成年になった本人へ、追認するか催告",
+            "result": "行為能力者となった本人に適法な催告をした場合も、期間内に確答しなければ追認したものとみなされます。",
+            "parameters": "追認とみなす"
+          },
+          {
+            "key": "c",
+            "label": "被保佐人本人へ、保佐人の追認を得るよう催告",
+            "result": "被保佐人本人に、保佐人の追認を得るよう適法に催告した場合、期間内に追認を得た旨の通知を発しなければ取り消したものとみなされます。未成年者本人への同じ催告とは区別します。",
+            "parameters": "取消しとみなす"
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "select"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "20"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-intent",
+      "unit": 1,
+      "mainVisual": {
+        "anchor": "tk-intent-cancel-route",
+        "family": "relationship",
+        "purpose": "AとBの意思表示の問題と、Cを保護する要件は別の判断です。Cが何を知っていたかを確認し、A・B間の無効や取消しが当然に全員へ同じように働くと考えないようにします。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-intent-visual-lab",
+        "family": "relationship",
+        "condition": "転得者Cの認識と過失",
+        "assumptions": "A・Bの土地売買後にBからCへ転売された二つの独立した事例を比べます。左は通謀虚偽表示、右はBの詐欺による取消しで、Cは取消し前に現れた第三者とします。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "Cは善意で、過失もない",
+            "result": "通謀虚偽表示の無効も、詐欺による取消しも、この前提の第三者Cへ対抗できません。",
+            "parameters": "両方で保護"
+          },
+          {
+            "key": "b",
+            "label": "Cは善意だが、過失がある",
+            "result": "虚偽表示の94条2項は善意を要件としますが、詐欺取消しの96条3項では善意かつ無過失が必要です。",
+            "parameters": "保護が分かれる"
+          },
+          {
+            "key": "c",
+            "label": "Cは問題の事情を知っていた",
+            "result": "この前提ではCは善意の第三者ではなく、94条2項又は96条3項による保護は受けません。",
+            "parameters": "この保護なし"
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "select"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "94",
+          "96"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-agency",
+      "unit": 1,
+      "mainVisual": {
+        "anchor": "tk-agency-authority-flow",
+        "family": "relationship",
+        "purpose": "契約の言葉を交わすBとCの線と、効果が帰属するAとCの線は違います。BがAのために行うことを示し、代理権の範囲内で行ったかを確かめます。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-agency-visual-lab",
+        "family": "artifact",
+        "condition": "Bの代理権とAの意思表示",
+        "assumptions": "BはAのためにすることを示してCと売買します。代理権のない場合に表見代理は成立せず、追認前の相手方の取消しや第三者の権利への影響がない基本例です。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "代理権の範囲内で、Aのために契約",
+            "result": "Bが権限内でAのためにすることを示して契約すれば、原則として効果は直接Aへ帰属します。",
+            "parameters": "Aへ効果帰属"
+          },
+          {
+            "key": "b",
+            "label": "代理権なし・Aはまだ追認していない",
+            "result": "表見代理等の別の根拠がない前提では、この契約はAが追認しなければAに対して効力を生じません。",
+            "parameters": "Aの追認待ち"
+          },
+          {
+            "key": "c",
+            "label": "代理権なしだったが、Aが追認した",
+            "result": "追認により、原則として契約の時にさかのぼって効果が生じます。第三者の権利を害せないという留保も確認します。",
+            "parameters": "原則遡及する"
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "radios"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "99",
+          "113",
+          "116"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-prescription",
+      "unit": 1,
+      "mainVisual": {
+        "anchor": "tk-prescription-route",
+        "family": "timeline",
+        "purpose": "上の二本は、起算点が同じと仮定した長さの比較です。実際には権利を行使できる時と、本人がそれを知った時がずれるので、それぞれの満了候補を別に置きます。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-prescription-visual-lab",
+        "family": "graph",
+        "condition": "権利を行使できることを知った年",
+        "assumptions": "2026年に行使可能となった通常の債権について、月日を捨象した年単位の模式図です。生命・身体の損害等の特則、完成猶予・更新はなく、正確な満了日と援用は別途確認します。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "行使可能な2026年に知った",
+            "result": "5年の候補は2031年、10年の候補は2036年です。この単純化した条件では早い2031年が問題になります。",
+            "parameters": 2026
+          },
+          {
+            "key": "b",
+            "label": "行使可能から4年後の2030年に知った",
+            "result": "5年の候補は2035年、10年の候補は2036年です。知った時が遅れても、二つの候補を別々に比較します。",
+            "parameters": 2030
+          },
+          {
+            "key": "c",
+            "label": "行使可能から8年後の2034年に知った",
+            "result": "5年の候補は2039年ですが、行使可能から10年の候補は2036年です。この場合は2036年の方が早く来ます。",
+            "parameters": 2034
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "select"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "166"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-title",
+      "unit": 2,
+      "mainVisual": {
+        "anchor": "tk-title-comparison",
+        "family": "spatial",
+        "purpose": "BとCが競合するのは、同じ土地についての権利です。契約した順と、登記を備えた順を別々に確認します。図の矢印は物理的な土地の移動を意味しません。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-title-visual-lab",
+        "family": "artifact",
+        "condition": "二重売買後、先に登記を備えた人",
+        "assumptions": "Aが同じ土地をB、Cの順に有効に売った例です。Cが背信的悪意者と評価される特別の事情はなく、善意・悪意だけを変えて比べます。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "先に買ったBが先に登記",
+            "result": "有効な二重売買が競合する原則的な例では、Bは先に登記を備えることでCへ所有権を対抗します。",
+            "parameters": "B"
+          },
+          {
+            "key": "b",
+            "label": "後に買ったCが先に登記・Cは善意",
+            "result": "契約はBが先でも、Cが先に登記を備えれば、原則としてCがBへ所有権を対抗します。",
+            "parameters": "C"
+          },
+          {
+            "key": "c",
+            "label": "Cが先に登記・Bの先の売買を知るだけ",
+            "result": "単に先の売買を知っているだけでは、当然に背信的悪意者とはなりません。背信的と評価される追加事情がないこの例では、登記の原則に従います。",
+            "parameters": "C"
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "select"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "176",
+          "177"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-shared-land",
+      "unit": 2,
+      "mainVisual": {
+        "anchor": "tk-shared-land-flow",
+        "family": "spatial",
+        "purpose": "持分2分の1は、庭の左半分を自動的に単独所有する意味ではありません。一つの土地全体に対する割合なので、管理の賛否は各人の持分を合計して判断します。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-shared-land-visual-lab",
+        "family": "graph",
+        "condition": "通常の管理に賛成した共有者",
+        "assumptions": "共有者A・B・Cの持分は1/2・1/3・1/6です。通常の管理について持分過半数の原則だけを判断し、特別の影響や裁判等の特則はない例です。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "Aだけが賛成（持分1/2）",
+            "result": "Aの持分は50％で、過半数には届きません。半数以上と過半数は違います。",
+            "parameters": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "key": "b",
+            "label": "BとCが賛成（1/3＋1/6）",
+            "result": "二人の賛成でも持分の合計は50％です。人数が多いことだけでは管理を決められません。",
+            "parameters": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "key": "c",
+            "label": "AとCが賛成（1/2＋1/6）",
+            "result": "持分合計は3分の2で50％を超えるため、通常の管理についてのこの基準を満たします。",
+            "parameters": [
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "radios"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "252"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-mortgage",
+      "unit": 2,
+      "mainVisual": {
+        "anchor": "tk-mortgage-distribution-route",
+        "family": "illustration",
+        "purpose": "抵当権を設定しても、通常は債務者が建物を使い続けます。貸金が返されないときに換価し、優先順位に従って売却代金から回収する仕組みを考えます。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-mortgage-visual-lab",
+        "family": "graph",
+        "condition": "費用控除後の配当原資",
+        "assumptions": "確定した第一順位Aの債権2,000万円、第二順位Bの債権1,500万円を前提にします。表示額は費用等を控除した配当原資で、他の優先債権・利息等はないものとします。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "2,500万円を配当する",
+            "result": "第一順位Aへ2,000万円、残る500万円を第二順位Bへ配当します。Bの債権1,500万円全てを回収できるとは限りません。",
+            "parameters": [
+              2000,
+              500,
+              0
+            ]
+          },
+          {
+            "key": "b",
+            "label": "3,500万円を配当する",
+            "result": "第一順位Aの2,000万円と第二順位Bの1,500万円を満たし、余剰はありません。",
+            "parameters": [
+              2000,
+              1500,
+              0
+            ]
+          },
+          {
+            "key": "c",
+            "label": "4,000万円を配当する",
+            "result": "AとBを満たした後の500万円が残ります。他の債権や費用がない条件で、所有者への余剰を考えます。",
+            "parameters": [
+              2000,
+              1500,
+              500
+            ]
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "select"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "369",
+          "373"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-performance",
+      "unit": 2,
+      "mainVisual": {
+        "anchor": "tk-performance-setoff-flow",
+        "family": "relationship",
+        "purpose": "相殺では、反対向きの二つの債権を同じ額だけ消します。支払う向きをそろえてから比べると、残った差額を誰が誰へ支払うかを取り違えにくくなります。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-performance-visual-lab",
+        "family": "graph",
+        "condition": "AがBへ負う反対債務の額",
+        "assumptions": "BからAへ支払う債務は100万円で固定します。双方の金銭債権が弁済期にあり、相殺を妨げる性質・特約・差押え等はなく、相殺の意思表示をした例です。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "AからBへ60万円の債務",
+            "result": "双方の60万円が消え、BからAへ支払う100万円のうち40万円が残ります。",
+            "parameters": 60
+          },
+          {
+            "key": "b",
+            "label": "AからBへ100万円の債務",
+            "result": "双方の100万円が同じ額だけ消え、この例では差額は残りません。",
+            "parameters": 100
+          },
+          {
+            "key": "c",
+            "label": "AからBへ140万円の債務",
+            "result": "双方の100万円が消え、今度はAからBへ支払う40万円が残ります。金額だけでなく支払う向きも逆になります。",
+            "parameters": 140
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "select"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "505",
+          "506"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-joint-guarantee",
+      "unit": 2,
+      "mainVisual": {
+        "anchor": "tk-joint-guarantee-flow",
+        "family": "artifact",
+        "purpose": "保証人Cは、借主Bと同じ立場で融資を受けた人ではありません。主たる債務と保証債務の二つを描いてから、どこへ請求できるかを考えます。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-joint-guarantee-visual-lab",
+        "family": "relationship",
+        "condition": "Cが負う債務の種類",
+        "assumptions": "貸主Aに対する未弁済額は100万円です。主債務・保証の方式等は有効で、普通保証の催告の抗弁に関する破産・行方不明の例外はないものとします。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "Cも100万円の連帯債務者",
+            "result": "貸主Aは、未弁済の100万円全額をCへ請求できます。内部分担が半分でも、外部への請求額を当然に50万円へ制限するものではありません。",
+            "parameters": "連帯債務者"
+          },
+          {
+            "key": "b",
+            "label": "Cは普通保証人・催告の抗弁に例外なし",
+            "result": "Cはまず主たる債務者Bへ催告すべき旨を請求できます。保証債務がないことになるのではなく、先に請求する相手の問題です。",
+            "parameters": "普通保証人"
+          },
+          {
+            "key": "c",
+            "label": "Cは連帯保証人",
+            "result": "Cには普通保証の催告・検索の抗弁がありません。主債務が有効で残っているこの例では、AはCへ全額を請求できます。",
+            "parameters": "連帯保証人"
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "radios"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "436",
+          "452",
+          "454"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-remedies",
+      "unit": 2,
+      "mainVisual": {
+        "anchor": "tk-remedies-document-route",
+        "family": "illustration",
+        "purpose": "不具合があるという印象だけでなく、何を約束していたかとの違いを確かめます。その後に修補、代金減額、損害賠償、解除それぞれの要件へ進みます。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-remedies-visual-lab",
+        "family": "timeline",
+        "condition": "買主Bが解除するときの履行状況",
+        "assumptions": "民法の解約手付100万円について、買主Bから解除する基本例です。別の特約等はなく、手付以外に支払った代金があればその返還精算は別に行います。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "売主・買主とも、まだ履行に着手していない",
+            "result": "解約手付100万円の例では、買主Bは手付を放棄して解除する方法を検討できます。",
+            "parameters": "双方未着手"
+          },
+          {
+            "key": "b",
+            "label": "買主だけが代金の一部を支払った",
+            "result": "買主自身が着手したことだけでは、買主からの手付解除を当然に妨げません。相手方である売主の着手を見ます。",
+            "parameters": "買主のみ着手"
+          },
+          {
+            "key": "c",
+            "label": "売主が物件を引き渡した",
+            "result": "売主という相手方が履行に着手しているため、買主Bの557条による手付解除はできません。他の解除原因は別に判断します。",
+            "parameters": "売主が着手"
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "select"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "557"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-services-tort",
+      "unit": 2,
+      "mainVisual": {
+        "anchor": "tk-services-tort-workflow",
+        "family": "illustration",
+        "purpose": "塀の欠陥から生じた被害と、人が不注意で生じさせた被害では、検討する根拠が異なります。占有者と所有者を別の人物として描くと、717条の条件を順に確かめられます。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-services-tort-visual-lab",
+        "family": "relationship",
+        "condition": "塀の瑕疵と損害防止の注意",
+        "assumptions": "工作物の占有者と所有者は別人とし、塀の瑕疵又は人の過失と、通行人の損害との因果関係を各例で指定します。複数の責任が成立する場合を排除する一般則を示す図ではありません。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "塀に瑕疵・占有者の必要な注意なし",
+            "result": "塀の設置又は保存の瑕疵が原因で損害が生じた前提では、まず717条の占有者の責任を検討します。",
+            "parameters": "occupier"
+          },
+          {
+            "key": "b",
+            "label": "塀に瑕疵・占有者は必要な注意をした",
+            "result": "占有者が損害の発生を防止するのに必要な注意をした場合、717条は所有者の賠償責任を定めています。",
+            "parameters": "owner"
+          },
+          {
+            "key": "c",
+            "label": "塀の瑕疵なし・人が過失で物を落とした",
+            "result": "この被害を塀の瑕疵によるものと決めつけず、行為者の故意・過失、権利侵害、因果関係など709条の要件を検討します。",
+            "parameters": "actor"
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "radios"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "709",
+          "717"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-lease",
+      "unit": 2,
+      "mainVisual": {
+        "anchor": "tk-lease-deposit-flow",
+        "family": "cutaway",
+        "purpose": "建物を使う場面でも、左は土地を借りて自分の建物を所有する関係、右は建物自体を借りる関係です。対象が違うため、借地と借家の期間・対抗要件を入れ替えないようにします。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-lease-visual-lab",
+        "family": "graph",
+        "condition": "未払賃料と原状回復の負担",
+        "assumptions": "明渡し後、敷金10万円を精算する例です。借主負担の修繕費は契約と事実から適法に確定し、通常損耗2万円はこの例では借主負担がない条件です。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "未払3万円・借主負担の修繕2万円",
+            "result": "明渡し後の敷金10万円から、確定した未払賃料3万円と借主負担2万円を控除し、5万円を返還する例です。",
+            "parameters": [
+              3,
+              2,
+              5
+            ]
+          },
+          {
+            "key": "b",
+            "label": "未払3万円・通常損耗2万円は借主負担なし",
+            "result": "通常損耗2万円を当然に借主へ転嫁しません。この例では未払賃料3万円だけを控除し、返還は7万円です。",
+            "parameters": [
+              3,
+              0,
+              7
+            ]
+          },
+          {
+            "key": "c",
+            "label": "未払なし・借主負担の修繕2万円",
+            "result": "未払賃料がないので、その分を引くことはできません。確定した借主負担2万円を控除して8万円を返還します。",
+            "parameters": [
+              0,
+              2,
+              8
+            ]
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "select"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "621",
+          "622_2"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-land-lease",
+      "unit": 2,
+      "mainVisual": {
+        "anchor": "tk-land-lease-timeline",
+        "family": "spatial",
+        "purpose": "土地の所有者Aと建物の所有者Bが違います。借地権者自身の登記された建物があるかを、土地の権利を第三者へ主張する場面で確認します。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-land-lease-visual-lab",
+        "family": "timeline",
+        "condition": "借地の契約・更新の段階",
+        "assumptions": "借地借家法が適用される普通借地で、各段階の法定期間より長い合意はありません。更新後の例は更新の成立要件を満たし、旧借地法や定期借地の例ではありません。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "最初の普通借地契約",
+            "result": "これより長い合意がない最初の普通借地は30年です。短い合意をそのまま使って借地権者に不利にしません。",
+            "parameters": 30
+          },
+          {
+            "key": "b",
+            "label": "最初の更新が成立した後",
+            "result": "更新後は最初が20年です。更新の成立要件を満たし、これより長い合意がない条件で期間を置きます。",
+            "parameters": 20
+          },
+          {
+            "key": "c",
+            "label": "2回目以降の更新が成立した後",
+            "result": "その後の更新は10年です。全段階へ当初の30年を繰り返して当てはめないようにします。",
+            "parameters": 10
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "select"
+      },
+      "source": {
+        "id": "lease",
+        "url": "https://laws.e-gov.go.jp/law/403AC0000000090_20230614_505AC0000000053",
+        "articles": [
+          "3",
+          "4",
+          "10"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-building-lease",
+      "unit": 2,
+      "mainVisual": {
+        "anchor": "tk-building-lease-ordinary-flow",
+        "family": "cutaway",
+        "purpose": "定期借家では、契約前の説明と契約の方式、終了前の通知を別々に確認します。後で終了通知をしたことが、契約前の説明不足をさかのぼって解消するわけではありません。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-building-lease-visual-lab",
+        "family": "timeline",
+        "condition": "2年の定期借家の終了通知をした月",
+        "assumptions": "有効な2年の定期建物賃貸借で、契約方式と事前説明等は満たしています。月数は契約開始から数え、終了通知が借主へ届いた時点を示す単純化した例です。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "開始16か月目に終了通知",
+            "result": "満了の1年前から6か月前の通知期間内です。方式・事前説明等を満たすこの例では、24か月目の満了で終了を対抗します。",
+            "parameters": 16
+          },
+          {
+            "key": "b",
+            "label": "開始22か月目に初めて終了通知",
+            "result": "通知が遅れたため、もとの24か月目ではなく、通知から6か月を経過する28か月目を確認します。",
+            "parameters": 22
+          },
+          {
+            "key": "c",
+            "label": "開始26か月目に初めて終了通知",
+            "result": "もとの満了日を過ぎて初めて通知した例です。通知から6か月後の32か月目までを確認します。",
+            "parameters": 26
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "select"
+      },
+      "source": {
+        "id": "lease",
+        "url": "https://laws.e-gov.go.jp/law/403AC0000000090_20230614_505AC0000000053",
+        "articles": [
+          "38"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-inheritance",
+      "unit": 2,
+      "mainVisual": {
+        "anchor": "tk-inheritance-order",
+        "family": "relationship",
+        "purpose": "配偶者と、子又はその系統を先に確定します。人数で均等に割るのではなく、配偶者の法定相続分と、子などの側の合計を分けてから各人へ配分します。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-inheritance-visual-lab",
+        "family": "graph",
+        "condition": "配偶者と一緒に相続する人",
+        "assumptions": "財産6,000万円の法定相続分だけを比較します。遺言、特別受益、寄与分、債務等はなく、各例に示す人以外に先順位の相続人はいません。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "配偶者と子二人",
+            "result": "配偶者は2分の1の3,000万円、子全体も3,000万円です。子二人が同順位なら各1,500万円となります。",
+            "parameters": [
+              3000,
+              3000
+            ]
+          },
+          {
+            "key": "b",
+            "label": "配偶者と父母",
+            "result": "子など先順位の相続人がいない前提では、配偶者4,000万円、父母全体2,000万円です。父母が二人なら各1,000万円です。",
+            "parameters": [
+              4000,
+              2000
+            ]
+          },
+          {
+            "key": "c",
+            "label": "配偶者と兄弟姉妹",
+            "result": "子や直系尊属がいない前提では、配偶者4,500万円、兄弟姉妹全体1,500万円です。兄弟姉妹の遺留分とは別の法定相続分です。",
+            "parameters": [
+              4500,
+              1500
+            ]
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "select"
+      },
+      "source": {
+        "id": "civil",
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089_20260401_506AC0000000033",
+        "articles": [
+          "900"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    },
+    {
+      "id": "tk-condo",
+      "unit": 2,
+      "mainVisual": {
+        "anchor": "tk-condo-decision-route",
+        "family": "cutaway",
+        "purpose": "住戸の中と共用階段では、管理する対象と権限が違います。どの部分への行為なのかを確認してから、必要な決議の種類と賛成数を検討します。",
+        "oldVisualFix": "Replaced the repeated text-box workflow with a topic-specific original drawing; preserved its existing anchor."
+      },
+      "activity": {
+        "anchor": "tk-condo-visual-lab",
+        "family": "graph",
+        "condition": "規約変更への賛成の組合せ",
+        "assumptions": "2026年4月1日以後の新法が適用される規約変更で、全100人・議決権200のうち60人・議決権120が出席しています。規約による加重や特別の影響はなく、他の手続も満たす前提です。",
+        "cases": [
+          {
+            "key": "a",
+            "label": "賛成46人・議決権92",
+            "result": "必要数は人数45人と議決権90です。46人・92は両方を満たすので、この二つの多数要件を満たします。",
+            "parameters": [
+              46,
+              92
+            ]
+          },
+          {
+            "key": "b",
+            "label": "賛成46人・議決権88",
+            "result": "人数は45人以上ですが、議決権が90に足りません。一つの条件を満たしただけで可決としません。",
+            "parameters": [
+              46,
+              88
+            ]
+          },
+          {
+            "key": "c",
+            "label": "賛成44人・議決権92",
+            "result": "議決権は90以上でも、賛成人数が45人に足りません。議決権だけで判断することもできません。",
+            "parameters": [
+              44,
+              92
+            ]
+          }
+        ],
+        "visibleChange": "Actual diagram geometry, ownership/party relationships, contract annotations or proportional calculation changes by selected case.",
+        "noJavaScript": "Default picture is server-rendered; all cases and reasons are readable in the comparison disclosure.",
+        "saved": false,
+        "control": "select"
+      },
+      "source": {
+        "id": "condo",
+        "url": "https://laws.e-gov.go.jp/law/337AC0000000069_20260401_507AC0000000047",
+        "articles": [
+          "31",
+          "39"
+        ],
+        "effectiveReference": "2026-04-01"
+      },
+      "checks": {
+        "originalProseAndMetadataPreserved": true,
+        "oldAnchorsPreserved": true,
+        "duplicateIDs": false,
+        "caseValuesIndependentlyChecked": true,
+        "browserReview": "Integrated Chromium review passed 2026-11-27: all 58 lessons and 171 case states, phone overflow, visual-state switching and keyboard controls; see release-20261127.md",
+        "minimumSVGTextSize": 15,
+        "independentNumericWitnesses": "Passed fractions, priority distributions, offset direction, vote denominators and notice deadlines.",
+        "standaloneSVGReview": "51 case drawings passed bounding-box and label-collision inspection; 17 main drawings reviewed; overlapping intent/agency labels corrected. Standalone gallery at 1160px and 360px; full site/theme/interaction checks remain parent release work."
+      },
+      "limitations": "Educational original examples; do not independently assess every legal exception or individual dispute."
+    }
+  ],
+  "visualReviewArtifacts": [
+    "output/rights-visual-review/contact-sheet.html",
+    "output/rights-visual-review/case-contact-sheet.html"
+  ]
+}

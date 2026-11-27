@@ -1,0 +1,317 @@
+{
+  "reviewed": "2026-11-21",
+  "lessons": [
+    {
+      "id": "tk-valuation",
+      "referenceDate": "2026-04-01",
+      "reviewed": "2026-11-21",
+      "prosePreserved": true,
+      "oldAnchorsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "visuals": [
+        {
+          "anchor": "tk-valuation-subject-drawing",
+          "type": "spatial",
+          "purpose": "単価を、土地全体の金額へ戻してみる"
+        },
+        {
+          "anchor": "tk-valuation-visual-lab",
+          "type": "graph",
+          "purpose": "純収益を変えず、必要な利回りを変える"
+        }
+      ],
+      "interaction": {
+        "condition": "還元利回り",
+        "control": "range",
+        "states": [
+          {
+            "key": "0",
+            "label": "4％",
+            "reasoning": "純収益400万円÷0.04＝10,000万円です。10,000万円×4％＝400万円と逆算できます。純収益が同じなら、必要な利回りが小さいほど価格は高くなります。"
+          },
+          {
+            "key": "1",
+            "label": "5％",
+            "reasoning": "400万円÷0.05＝8,000万円です。600万円という総収益をそのまま割らず、運営費用200万円を引いた400万円を使います。"
+          },
+          {
+            "key": "2",
+            "label": "6％",
+            "reasoning": "400万円÷0.06＝約6,666.7万円です。表示は万円単位で小数第1位に丸めています。利回り6という整数をそのまま分母に入れると、百分率の変換を忘れた別の桁になります。"
+          }
+        ],
+        "staticEquivalent": "tk-valuation-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://www.mlit.go.jp/totikensangyo/totikensangyo_tk4_000024.html"
+      ],
+      "checks": [
+        "Original body, metadata, explicit IDs, questions preserved",
+        "Worked data clearly separated from public statistics",
+        "Direct calculations and geometry independently recomputed",
+        "Primary JHF and RFTC guidance reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "The drawings simplify the surrounding real-world appraisal or funding process, as stated in the adjacent caption.",
+        "No personalized valuation, financing or travel-time prediction."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      }
+    },
+    {
+      "id": "tk-supply",
+      "referenceDate": "2026-04-01",
+      "reviewed": "2026-11-21",
+      "prosePreserved": true,
+      "oldAnchorsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "visuals": [
+        {
+          "anchor": "tk-supply-subject-drawing",
+          "type": "spatial",
+          "purpose": "直線ではなく、道路に沿って距離をたどる"
+        },
+        {
+          "anchor": "tk-supply-visual-lab",
+          "type": "artifact",
+          "purpose": "80mの境界を1mだけ動かしてみる"
+        }
+      ],
+      "interaction": {
+        "condition": "道路距離",
+        "control": "range",
+        "states": [
+          {
+            "key": "0",
+            "label": "79m",
+            "reasoning": "79÷80＝0.9875分です。1分未満の端数を1分として算出するため、表示は徒歩1分です。0分に切り捨てる計算ではありません。"
+          },
+          {
+            "key": "1",
+            "label": "80m",
+            "reasoning": "80÷80＝1分で端数がないため、表示は徒歩1分です。80m以下という境界を含めることを、79mの例と並べて確認します。"
+          },
+          {
+            "key": "2",
+            "label": "81m",
+            "reasoning": "81÷80＝1.0125分です。1分を超える端数を切り上げ、徒歩2分と表示します。四捨五入して1分にする規則ではなく、実際の全員の歩行時間を保証する数字でもありません。"
+          }
+        ],
+        "staticEquivalent": "tk-supply-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://www.rftc.jp/webkanri/kanri/wp-content/uploads/2019/02/h_kiyaku.pdf"
+      ],
+      "checks": [
+        "Original body, metadata, explicit IDs, questions preserved",
+        "Worked data clearly separated from public statistics",
+        "Direct calculations and geometry independently recomputed",
+        "Primary JHF and RFTC guidance reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "The drawings simplify the surrounding real-world appraisal or funding process, as stated in the adjacent caption.",
+        "No personalized valuation, financing or travel-time prediction."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      }
+    },
+    {
+      "id": "tk-housing-finance",
+      "referenceDate": "2026-04-01",
+      "reviewed": "2026-11-21",
+      "prosePreserved": true,
+      "oldAnchorsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "visuals": [
+        {
+          "anchor": "tk-housing-finance-subject-drawing",
+          "type": "artifact",
+          "purpose": "借入れの契約と、返済を受ける権利を結び付ける"
+        },
+        {
+          "anchor": "tk-housing-finance-visual-lab",
+          "type": "relationship",
+          "purpose": "矢印で動くものを、資金・債権・証券へ分ける"
+        }
+      ],
+      "interaction": {
+        "condition": "図で確認する取引",
+        "control": "radio",
+        "states": [
+          {
+            "key": "0",
+            "label": "金融機関から利用者への融資",
+            "reasoning": "金融機関Bが借り手Aへ融資金を交付し、Bに返済を受けるローン債権が生じます。機構や投資家が、通常の買取型の最初の融資を直接実行する図ではありません。"
+          },
+          {
+            "key": "1",
+            "label": "金融機関と機構の債権買取り",
+            "reasoning": "金融機関から機構へ移るのはローン債権で、対価の買取代金は逆向きです。住宅そのものを機構へ売る取引ではありません。金融機関は債権の売却後も管理・回収業務を受託します。"
+          },
+          {
+            "key": "2",
+            "label": "機構の証券発行と資金調達",
+            "reasoning": "機構はローン債権を担保目的で信託する等の手続を経てMBSを発行し、投資家から発行代金を受け取ります。その資金を債権の買取代金へ充てるため、発行する証券と受け取る資金は逆向きです。"
+          }
+        ],
+        "staticEquivalent": "tk-housing-finance-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://www.jhf.go.jp/about/financial/join/outline_kaitori.html",
+        "https://www.jhf.go.jp/about/financial/join/outline_hosyo.html"
+      ],
+      "checks": [
+        "Original body, metadata, explicit IDs, questions preserved",
+        "Worked data clearly separated from public statistics",
+        "Direct calculations and geometry independently recomputed",
+        "Primary JHF and RFTC guidance reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "The drawings simplify the surrounding real-world appraisal or funding process, as stated in the adjacent caption.",
+        "No personalized valuation, financing or travel-time prediction."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      }
+    },
+    {
+      "id": "tk-statistics-reading",
+      "referenceDate": "2026-04-01",
+      "reviewed": "2026-11-21",
+      "prosePreserved": true,
+      "oldAnchorsPreserved": true,
+      "assessmentDataUnchanged": true,
+      "visuals": [
+        {
+          "anchor": "tk-statistics-reading-subject-drawing",
+          "type": "timeline",
+          "purpose": "暦年と年度を、同じ月の軸に重ねる"
+        },
+        {
+          "anchor": "tk-statistics-reading-visual-lab",
+          "type": "graph",
+          "purpose": "比較の基準を変えると、同じ1万戸の意味が変わる"
+        }
+      ],
+      "interaction": {
+        "condition": "基準と比較対象",
+        "control": "select",
+        "states": [
+          {
+            "key": "0",
+            "label": "前年10万戸と当年9万戸",
+            "reasoning": "増減数は9−10＝−1万戸、基準は前年の10万戸です。−1÷10×100＝−10％で、10％減になります。"
+          },
+          {
+            "key": "1",
+            "label": "当年9万戸と翌年10万戸",
+            "reasoning": "増減数は10−9＝1万戸、基準は当年の9万戸です。1÷9×100＝約11.1％増で、前の例の減少率とは分母が異なります。"
+          },
+          {
+            "key": "2",
+            "label": "前年10万戸と翌年10万戸",
+            "reasoning": "比較する二時点の戸数が同じなので、増減数は0、増減率も0％です。これは前年から翌年までの比較であり、翌年の前年比が0％という説明ではありません。"
+          }
+        ],
+        "staticEquivalent": "tk-statistics-reading-visual-lab details.tk-lab-static"
+      },
+      "sources": [
+        "https://www.mlit.go.jp/report/press/joho04_hh_001350.html",
+        "https://www.mlit.go.jp/report/press/joho04_hh_001367.html"
+      ],
+      "checks": [
+        "Original body, metadata, explicit IDs, questions preserved",
+        "Worked data clearly separated from public statistics",
+        "Direct calculations and geometry independently recomputed",
+        "Primary JHF and RFTC guidance reviewed"
+      ],
+      "renderedChecks": {
+        "kind": "Isolated diagram preview, not full Astro runtime",
+        "widths": [
+          880,
+          360
+        ],
+        "allNewStatesIncluded": true,
+        "clippedSvgText": 0,
+        "documentOverflowAt360px": 0,
+        "manual": "All primary/case-one figures; representative phone scenes, timeline, cutaway, parcel, route, cash/claim directions, calendar and dark-mode figures reviewed",
+        "fullSiteIntegration": "Parent QA remains required"
+      },
+      "limitations": [
+        "The drawings simplify the surrounding real-world appraisal or funding process, as stated in the adjacent caption.",
+        "No personalized valuation, financing or travel-time prediction."
+      ],
+      "preservationChecks": {
+        "metadataMatchesBase": true,
+        "oldExplicitIdsPreserved": true,
+        "allIdsUnique": true,
+        "newSvgXmlWellFormed": true,
+        "newFigureCount": 4
+      }
+    }
+  ],
+  "verification": {
+    "checkedOn": "2026-11-21",
+    "isolatedPreview": {
+      "diagramsInspected": 72,
+      "issues": []
+    },
+    "independentArithmetic": [
+      "Fractions: 4/5/6% yield, 79/80/81m, denominator changes",
+      "Date arithmetic: inclusive eight-day period",
+      "Yen fractions: 1000万円 transaction fee/tax, 2400万円 agent combined cap"
+    ],
+    "assessmentData": "No formal question/scoring data changed; visual activity excluded from score",
+    "deployment": "Parent owns integration and publication"
+  }
+}
