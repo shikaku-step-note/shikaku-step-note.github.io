@@ -1,44 +1,100 @@
 ---
 {
-  'stableId': 'ip-organization',
-  'qualification': 'it-passport',
-  'title': '企業活動と組織・PDCA',
-  'description': '経営資源と組織の役割を説明する。PDCAとBCPを業務に当てはめる。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 1,
-  'minutes': 100,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 1,
-  'syllabus': [1],
-  'objectives': ['経営資源と組織の役割を説明する', 'PDCAとBCPを業務に当てはめる'],
-  'prerequisite': '特別なIT経験は不要です。四則計算を使います。',
-  'keywords': ['PDCA', 'BCP', 'ステークホルダ', 'OJT'],
-  'glossary':
-    [
-      { 'term': 'PDCA', 'definition': '計画・実行・評価・改善を繰り返し業務を良くする管理サイクル。' },
-      { 'term': 'BCP', 'definition': '災害などの中断時にも重要業務を継続・復旧するための計画。' },
-      {
-        'term': 'ステークホルダ',
-        'definition': '顧客、従業員、株主など、組織の活動に利害関係を持つ人や組織。',
-      },
-      { 'term': 'OJT', 'definition': '職場の実務を通じて知識や技能を習得する育成方法。' },
-    ],
-  "inlineGlossary": [
-    {"id": "stakeholder", "term": "ステークホルダ"},
-    {"id": "functional-organization", "term": "機能別組織", "definition": "営業、開発、経理など、仕事の機能ごとに人をまとめる組織です。"},
-    {"id": "divisional-organization", "term": "事業部制", "definition": "製品や地域ごとに組織を分け、各事業部に事業に必要な機能や収支の責任を持たせる形です。"},
-    {"id": "matrix-organization", "term": "マトリックス組織", "definition": "機能と製品など、二つの軸を組み合わせる組織です。担当者が所属部門とプロジェクトの両方から指示を受ける場合があります。"},
-    {"id": "ojt", "term": "OJT"},
-    {"id": "pdca", "term": "PDCA"},
-    {"id": "ooda", "term": "OODA", "definition": "観察・状況判断・意思決定・行動を繰り返す考え方です。新しい情報を得るたびに判断や対応を見直します。"},
-    {"id": "bcp", "term": "BCP"},
-    {"id": "bcm", "term": "BCM", "definition": "事業継続管理のことです。事業継続計画（BCP）を作り、訓練や見直しを通して実際に使える状態を保ちます。"},
-    {"id": "escalation", "term": "エスカレーション", "definition": "担当者だけでは判断できない案件を、決められた責任者や専門部署へ引き継ぐことです。"}
+  "stableId": "ip-organization",
+  "qualification": "it-passport",
+  "title": "企業活動と組織・PDCA",
+  "description": "経営資源と組織の役割を説明する。PDCAとBCPを業務に当てはめる。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 1,
+  "minutes": 100,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 1,
+  "syllabus": [
+    1
   ],
+  "objectives": [
+    "経営資源と組織の役割を説明する",
+    "PDCAとBCPを業務に当てはめる"
+  ],
+  "prerequisite": "特別なIT経験は不要です。四則計算を使います。",
+  "keywords": [
+    "PDCA",
+    "BCP",
+    "ステークホルダ",
+    "OJT"
+  ],
+  "glossary": [
+    {
+      "term": "PDCA",
+      "definition": "計画・実行・評価・改善を繰り返し業務を良くする管理サイクル。"
+    },
+    {
+      "term": "BCP",
+      "definition": "災害などの中断時にも重要業務を継続・復旧するための計画。"
+    },
+    {
+      "term": "ステークホルダ",
+      "definition": "顧客、従業員、株主など、組織の活動に利害関係を持つ人や組織。"
+    },
+    {
+      "term": "OJT",
+      "definition": "職場の実務を通じて知識や技能を習得する育成方法。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "stakeholder",
+      "term": "ステークホルダ"
+    },
+    {
+      "id": "functional-organization",
+      "term": "機能別組織",
+      "definition": "営業、開発、経理など、仕事の機能ごとに人をまとめる組織です。"
+    },
+    {
+      "id": "divisional-organization",
+      "term": "事業部制",
+      "definition": "製品や地域ごとに組織を分け、各事業部に事業に必要な機能や収支の責任を持たせる形です。"
+    },
+    {
+      "id": "matrix-organization",
+      "term": "マトリックス組織",
+      "definition": "機能と製品など、二つの軸を組み合わせる組織です。担当者が所属部門とプロジェクトの両方から指示を受ける場合があります。"
+    },
+    {
+      "id": "ojt",
+      "term": "OJT"
+    },
+    {
+      "id": "pdca",
+      "term": "PDCA"
+    },
+    {
+      "id": "ooda",
+      "term": "OODA",
+      "definition": "観察・状況判断・意思決定・行動を繰り返す考え方です。新しい情報を得るたびに判断や対応を見直します。"
+    },
+    {
+      "id": "bcp",
+      "term": "BCP"
+    },
+    {
+      "id": "bcm",
+      "term": "BCM",
+      "definition": "事業継続管理のことです。事業継続計画（BCP）を作り、訓練や見直しを通して実際に使える状態を保ちます。"
+    },
+    {
+      "id": "escalation",
+      "term": "エスカレーション",
+      "definition": "担当者だけでは判断できない案件を、決められた責任者や専門部署へ引き継ぐことです。"
+    }
+  ]
 }
 ---
 
 ## 企業は何のために情報を使うのか
+
+<span id="ip-scope-1-1"></span>
 
 企業は、人の働き、設備や商品、事業に必要な資金、判断に使う情報を組み合わせて活動します。これらを**経営資源**と呼び、一般にヒト・モノ・カネ・情報に分けます。情報も資源に含めるのは、手元の設備や人員が同じでも、需要や在庫を正しく知っているかで使い方が変わるためです。必要な情報が担当者へ届くようにすることは、企業活動を支える仕事の一つになります。
 
@@ -47,6 +103,75 @@
 組織が果たす役割をミッション、将来目指す姿をビジョン、日々の判断や行動の基準をバリューといいます。たとえば「地域で生活必需品を届ける」という役割から「配送が途絶えても重要な品物を届ける」という目標を立て、そのための拠点や情報システムを選びます。目的が先に分かれば、設備の導入後に何を測るべきか判断できます。
 
 社会に対する企業の責任を考えるのがCSRです。SDGsは持続可能な社会に向けて国際的に共有された目標で、GXは脱炭素などに向けて産業や社会の仕組みを変える取組を指します。調達、働き方、製品の回収など、企業のどの行動につながるかを読み取ってください。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-organization-upgrade-foundations"></span>
+
+
+<figure id="ip-organization-original-illustration" class="ip-generated-illustration" data-ip-visual-type="illustration"><img src="/images/it-passport/organization-order-1200.webp" srcset="/images/it-passport/organization-order-600.webp 600w, /images/it-passport/organization-order-1200.webp 1200w" sizes="(max-width: 760px) calc(100vw - 40px), 760px" width="1200" height="800" loading="lazy" decoding="async" alt="一つの注文を扱う営業担当、倉庫担当、経理担当が別々の仕事をする場面"><figcaption>同じ注文でも、受け付け、在庫・出荷の確認、請求の処理では担当する仕事が異なります。誰の情報が次の担当へ必要かを、本文の組織と役割の説明に対応させてください。（当サイトのオリジナル解説画）</figcaption></figure>
+
+## 仕事の責任と、判断する権限を結び付ける
+
+<span id="ip-scope-1-3"></span>
+
+企業は、人、物、資金、情報などの経営資源を使い、顧客へ価値を提供する組織です。資源を持っているだけでは仕事は進まないため、何を目指すか、誰が判断するか、誰が実行するかを定めます。組織図は、その責任と権限の分担を理解する手掛かりになります。
+
+職能別組織は、販売、製造、経理など、専門的な仕事の種類で部門を分けます。専門性を蓄積しやすい一方、顧客の依頼が複数の部門をまたぐと調整が必要です。事業部制では商品や地域などの事業ごとにまとまりを作り、事業の成果に責任を持たせます。どちらが常に優れているかではなく、何を基準に仕事をまとめ、どこへ判断の権限を置くかを比較します。
+
+マトリックス組織は、職能とプロジェクトなど複数の軸を組み合わせます。一人が複数の方向から要求を受けることがあるので、仕事の優先順位や調整方法を明確にする必要があります。組織図の線を増やせば連携がよくなるのではなく、食い違った指示を誰が調整するかまで考えます。
+
+<figure id="ip-organization-upgrade-organization" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="経営の下で販売と経理へ仕事を分ける組織図" viewBox="0 0 480 390" width="480" height="390" style="max-width:100%;height:auto;color:var(--ink)"><circle cx="240" cy="30" r="17" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="216" y="53" width="48" height="48" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><line x1="228" y1="101" x2="228" y2="135" stroke="currentColor" stroke-width="2"/><line x1="252" y1="101" x2="252" y2="135" stroke="currentColor" stroke-width="2"/><text x="240" y="170" font-size="26" text-anchor="middle" fill="currentColor">経営</text><circle cx="90" cy="190" r="17" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="66" y="213" width="48" height="48" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><line x1="78" y1="261" x2="78" y2="295" stroke="currentColor" stroke-width="2"/><line x1="102" y1="261" x2="102" y2="295" stroke="currentColor" stroke-width="2"/><text x="90" y="330" font-size="26" text-anchor="middle" fill="currentColor">販売</text><circle cx="390" cy="190" r="17" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="366" y="213" width="48" height="48" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><line x1="378" y1="261" x2="378" y2="295" stroke="currentColor" stroke-width="2"/><line x1="402" y1="261" x2="402" y2="295" stroke="currentColor" stroke-width="2"/><text x="390" y="330" font-size="26" text-anchor="middle" fill="currentColor">経理</text><line x1="240" y1="135" x2="90" y2="168" stroke="var(--teal)" stroke-width="3"/><line x1="240" y1="135" x2="390" y2="168" stroke="var(--teal)" stroke-width="3"/></svg><figcaption id="ip-organization-upgrade-organization-caption">仕事の種類で部門を分ける例です。販売から経理への受渡しの条件は、組織図とは別に決めます。</figcaption></figure>
+
+<span id="ip-organization-upgrade-case-1"></span>
+
+### 基本例：専門ごとに仕事をまとめる
+
+教材会社で販売は販売部、請求は経理部が担当します。顧客から請求先変更の依頼を受けた販売担当者は、受け付けた内容を経理へ伝えます。専門部門へ分けたことで、請求の方法を統一しやすくなります。一方、誰が顧客へ完了を知らせるか決めていないと、処理は終わっていても顧客には分かりません。部門分担と、仕事の受渡しの責任を併せて定めます。
+
+<figure id="ip-organization-upgrade-load" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="承認依頼の負荷" viewBox="0 0 480 215" width="480" height="215" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">依頼</text><rect x="175" y="42" width="135.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="315.0" y="67" font-size="26" text-anchor="start" fill="currentColor">30件</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">処理能力</text><rect x="175" y="117" width="108.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="288.0" y="142" font-size="26" text-anchor="start" fill="currentColor">24件</text><text x="175" y="175" font-size="26" text-anchor="start" fill="currentColor">棒の上限 40件</text></svg><figcaption id="ip-organization-upgrade-load-caption">一日30件届いて24件処理する条件では、未処理が一日6件増えます。</figcaption></figure>
+
+<span id="ip-organization-upgrade-case-2"></span>
+
+### 標準例：承認待ちの負荷を数量から読む
+
+返品の判断を本部だけが行い、一日に到着する依頼が30件、本部が処理できるのが24件とします。他の変化がなければ未処理は一日6件増えます。現場へ権限を移す案では、どの条件なら現場で判断できるか、例外を誰へ戻すか、判断記録をどう残すかを決めます。待ちが長いからという理由だけで、必要な確認まで外してはいけません。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-organization-visual-lab" aria-labelledby="ip-organization-visual-lab-title"><h3 id="ip-organization-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-organization-lab-choice">比較する条件</label><select id="ip-organization-lab-choice" data-ip-lab-choice><option value="0">本部へ全件</option><option value="1">通常20件を店舗へ</option><option value="2">依頼が40件へ増加</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-label="本部へ全件" data-ip-lab-summary="店舗で0件を扱う条件なら、本部へは30−0＝30件が届きます。数量とともに、店舗の権限、例外、判断記録を確認します。"><h4>本部へ全件</h4><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一日の処理件数" viewBox="0 0 480 215" width="480" height="215" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">本部へ届く</text><rect x="175" y="42" width="135.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="315.0" y="67" font-size="26" text-anchor="start" fill="currentColor">30件</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">本部の能力</text><rect x="175" y="117" width="108.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="288.0" y="142" font-size="26" text-anchor="start" fill="currentColor">24件</text><text x="175" y="175" font-size="26" text-anchor="start" fill="currentColor">棒の上限 40件</text></svg><p>店舗で0件を扱う条件なら、本部へは30−0＝30件が届きます。数量とともに、店舗の権限、例外、判断記録を確認します。</p></div><div data-ip-lab-state="1" data-ip-lab-label="通常20件を店舗へ" data-ip-lab-summary="店舗で20件を扱う条件なら、本部へは30−20＝10件が届きます。数量とともに、店舗の権限、例外、判断記録を確認します。" hidden><h4>通常20件を店舗へ</h4><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一日の処理件数" viewBox="0 0 480 215" width="480" height="215" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">本部へ届く</text><rect x="175" y="42" width="45.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="225.0" y="67" font-size="26" text-anchor="start" fill="currentColor">10件</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">本部の能力</text><rect x="175" y="117" width="108.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="288.0" y="142" font-size="26" text-anchor="start" fill="currentColor">24件</text><text x="175" y="175" font-size="26" text-anchor="start" fill="currentColor">棒の上限 40件</text></svg><p>店舗で20件を扱う条件なら、本部へは30−20＝10件が届きます。数量とともに、店舗の権限、例外、判断記録を確認します。</p></div><div data-ip-lab-state="2" data-ip-lab-label="依頼が40件へ増加" data-ip-lab-summary="店舗で20件を扱う条件なら、本部へは40−20＝20件が届きます。数量とともに、店舗の権限、例外、判断記録を確認します。" hidden><h4>依頼が40件へ増加</h4><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一日の処理件数" viewBox="0 0 480 215" width="480" height="215" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">本部へ届く</text><rect x="175" y="42" width="90.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="270.0" y="67" font-size="26" text-anchor="start" fill="currentColor">20件</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">本部の能力</text><rect x="175" y="117" width="108.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="288.0" y="142" font-size="26" text-anchor="start" fill="currentColor">24件</text><text x="175" y="175" font-size="26" text-anchor="start" fill="currentColor">棒の上限 40件</text></svg><p>店舗で20件を扱う条件なら、本部へは40−20＝20件が届きます。数量とともに、店舗の権限、例外、判断記録を確認します。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>本部へ全件</dt><dd>店舗で0件を扱う条件なら、本部へは30−0＝30件が届きます。数量とともに、店舗の権限、例外、判断記録を確認します。</dd><dt>通常20件を店舗へ</dt><dd>店舗で20件を扱う条件なら、本部へは30−20＝10件が届きます。数量とともに、店舗の権限、例外、判断記録を確認します。</dd><dt>依頼が40件へ増加</dt><dd>店舗で20件を扱う条件なら、本部へは40−20＝20件が届きます。数量とともに、店舗の権限、例外、判断記録を確認します。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-organization-upgrade-case-3"></span>
+
+### 条件変更例：権限を渡す範囲を変える
+
+通常の返品20件は店舗で判断し、例外10件だけを本部へ送る条件へ変えます。本部の処理能力24件に対し依頼は10件となり、今回の数量では承認待ちの増加を抑えられます。ただし店舗が判断する20件の条件を理解し、記録を点検できることが前提です。数量の改善と、適切な判断が行われるかを別に確かめます。
+
+<span id="ip-organization-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+一日に40件届き、本部の処理能力は28件です。通常案件25件を店舗へ任せると本部へ何件残りますか。数量だけでなく何を決める必要がありますか。
+
+<details><summary>解答と考え方を読む</summary><p>本部へ残るのは40−25＝15件です。通常案件の定義、現場の権限、例外時の連絡、判断記録と教育などを決めます。本部が処理できる数量に収まることだけで、権限移譲の適切さを保証しません。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## 組織と人を動かす仕組み
 
@@ -245,6 +370,40 @@
 返品を自動承認する試行で、1日当たりの完了が80件から100件になりました。同じ期間の再受付は4件から15件です。どの記録を確認してから続行を判断しますか。
 
 <details><summary>考え方と答えを確認する</summary><p>試行前後の再受付率は4÷80＝5％、15÷100＝15％です。完了件数は25％増えていますが、再受付が増えた条件を先に調べます。承認条件、本人確認、返金済みかどうかなど、再受付の理由別に記録を分ければ、自動化の対象を修正する場所が見つかります。</p></details>
+
+
+
+
+
+
+
+
+
+
+<!-- ip-strategy-scope-bridge-start -->
+
+<span id="ip-organization-scope-bridge"></span>
+
+## 人への投資と、社会の課題へのIT活用を考える
+
+<span id="ip-scope-1-2"></span>
+
+人的資本経営は、人が持つ知識や技能などを価値を生む資本として捉え、育成や配置を経営の成果へつなげる考え方です。人件費を減らすことだけを目的にする見方とは異なり、どの能力を育て、どの仕事で発揮してもらうかを考えます。研修へ参加した人数という活動の記録と、必要な仕事をできるようになったかという成果の確認も分けます。
+
+基本例として、新人20人へ操作研修を行い、全員が出席した一方、自力で必要な処理を完了できたのは12人だったとします。出席率100％は研修を実施できた事実ですが、業務を習得した人が20人であるという証拠ではありません。どの操作で止まったかを確認し、実務の経験と説明を組み合わせて学び直せるようにします。
+
+<span id="ip-scope-1-4"></span>
+
+社会のデータ活用では、現実の状態をデータで捉え、分析した結果を現実の判断へ戻します。Society5.0は、サイバー空間と現実の空間を高度に融合させ、経済発展と社会的課題の解決を両立する社会を目指す考え方です。データを多く集めること自体より、誰の何の課題へ役立てるかが重要になります。
+
+標準例では、人口が分散する地域で移動の希望を集め、運行経路や便数へ反映する取組を考えます。希望の登録だけをWebに限ると、端末を持たない人の需要が記録へ入りにくくなります。データから決める判断であっても、集める元の範囲を確認し、電話等の別の手段を組み合わせる必要があるかを検討します。
+
+条件を変え、建物の電力使用を削減する目的へITを使うなら、使用量の測定と、必要なサービスを維持した節電を対応させます。単に画面を電子化したことと、エネルギーや業務の仕組みを変えたことは別です。DXは技術を使って事業や業務、提供価値などを変革する取組、GXは脱炭素等へ向けた社会・経済の変革に関係します。名前に共通する文字があっても、目指す対象を区別してください。
+
+新しい練習です。窓口利用者の満足度を上げたい施策で、アプリの配布数だけを成果として報告しました。どんな追加確認が必要でしょうか。実際に使えたか、目的の手続が完了したか、利用できない人が取り残されていないかなどを、対象と目的へ戻って確認します。配布数の達成だけでは、社会的な課題が解決したとは言えません。
+
+<!-- ip-strategy-scope-bridge-end -->
+
 
 ## まとめ
 

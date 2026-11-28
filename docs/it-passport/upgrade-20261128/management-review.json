@@ -1,0 +1,571 @@
+{
+  "checked": "2026-11-28",
+  "scope": "Management units8–12",
+  "beforeLessons": 7,
+  "afterLessons": 12,
+  "existingIDs": [
+    "ip-development",
+    "ip-agile",
+    "ip-project",
+    "ip-reading-project-plans",
+    "ip-resource-planning",
+    "ip-services",
+    "ip-audit"
+  ],
+  "newIDs": [
+    "ip-test-design",
+    "ip-migration-maintenance",
+    "ip-earned-value",
+    "ip-service-level",
+    "ip-facility-continuity"
+  ],
+  "officialTopics": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "source": {
+    "title": "IPA ITパスポート試験シラバスVer.6.5",
+    "url": "https://www.ipa.go.jp/shiken/syllabus/omgdg50000005kn1-att/syllabus_ip_ver6_5.pdf",
+    "pages": "印刷27–33（PDF31–37）",
+    "verified": "2026-11-28"
+  },
+  "pedagogy": {
+    "reference": "https://inuboki.com/ipass/management11-1/",
+    "technique": "最初に管理の目的と対象を教え、役割を具体的な受付記録や測定へ対応させる。章末の図表や語句だけへ理由を任せず、本文で区別を説明する。文章・例題・図版・問題は独自作成。参照先は旧版ITILの区分も含むため構成の模倣や版の同一視をせず、現行IPA範囲の目的と用語を優先。"
+  },
+  "lessons": [
+    {
+      "id": "ip-development",
+      "unit": 8,
+      "status": "existing content retained and deepened",
+      "rationale": "開発全体を見渡す基礎は既存章に保持。試験値の設計と移行照合・切戻しは異なる判断技能なので各新章を追加する。",
+      "newTeachingAnchor": "ip-development-upgrade-foundations",
+      "activityAnchor": "ip-development-visual-lab",
+      "outcomes": [
+        "要件・設計・実行のどこで条件が変わったか見分ける",
+        "機能と品質の条件を対応する試験へ結び付ける"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldProsePreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-development-requirement-record",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-development-verification-window",
+          "family": "timeline"
+        },
+        {
+          "anchor": "ip-development-case-0",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-development-case-1",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-development-case-2",
+          "family": "artifact"
+        }
+      ]
+    },
+    {
+      "id": "ip-agile",
+      "unit": 9,
+      "status": "existing content retained and deepened",
+      "rationale": "モデル選択→反復→役割→成果と進め方の改善は一連の技能として維持。既存の異条件3例と独立課題に、バックログと測定の根拠を補う。",
+      "newTeachingAnchor": "ip-agile-upgrade-foundations",
+      "activityAnchor": "ip-agile-visual-lab",
+      "outcomes": [
+        "反復で何を学ぶかを事実と対応させる",
+        "レビューと振返り、CIの証拠を区別する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldProsePreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-agile-backlog-record",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-agile-work-left",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-agile-case-0",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-agile-case-1",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-agile-case-2",
+          "family": "artifact"
+        }
+      ]
+    },
+    {
+      "id": "ip-project",
+      "unit": 10,
+      "status": "existing content retained and deepened",
+      "rationale": "既存の前進・後退・余裕と複数ケースを保持。EVMは完了認定と費用評価という別の計算技能なので新章へ展開し、元の概説も残す。",
+      "newTeachingAnchor": "ip-project-upgrade-foundations",
+      "activityAnchor": "ip-project-visual-lab",
+      "outcomes": [
+        "WBS・期間・工数・依存関係を区別する",
+        "短縮後の最長経路を再判定する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldProsePreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-project-work-package",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-project-network-foundation",
+          "family": "relationship"
+        },
+        {
+          "anchor": "ip-project-case-0",
+          "family": "relationship"
+        },
+        {
+          "anchor": "ip-project-case-1",
+          "family": "relationship"
+        },
+        {
+          "anchor": "ip-project-case-2",
+          "family": "relationship"
+        }
+      ]
+    },
+    {
+      "id": "ip-reading-project-plans",
+      "unit": 10,
+      "status": "existing content retained and deepened",
+      "rationale": "既存の複数経路・共通作業・短縮費用の読解を保持。基礎の合流と余裕を再導入し、後退計算の判断を静的工程表と実際の棒の変化へ結ぶ。",
+      "newTeachingAnchor": "ip-reading-project-plans-upgrade-foundations",
+      "activityAnchor": "ip-reading-project-plans-visual-lab",
+      "outcomes": [
+        "前進・後退を同じ完了期限へ結び付ける",
+        "余裕を超えた分だけ後続へ伝わる理由を説明する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldProsePreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-reading-project-plans-calendar",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-reading-project-plans-float-sheet",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-reading-project-plans-case-0",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-reading-project-plans-case-1",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-reading-project-plans-case-2",
+          "family": "graph"
+        }
+      ]
+    },
+    {
+      "id": "ip-resource-planning",
+      "unit": 10,
+      "status": "existing content retained and deepened",
+      "rationale": "現行の応援到着・技能・費用・期限の三つの比較ケースを保持。担当順序の意味を前提から教え直し、応援が効かない境界を図示する。",
+      "newTeachingAnchor": "ip-resource-planning-upgrade-foundations",
+      "activityAnchor": "ip-resource-planning-visual-lab",
+      "outcomes": [
+        "依存と担当の空きを同じ工程へ反映する",
+        "順序変更・応援の効果を最終工程まで追う"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldProsePreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-resource-planning-assignment-card",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-resource-planning-person-calendar",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-resource-planning-case-0",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-resource-planning-case-1",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-resource-planning-case-2",
+          "family": "graph"
+        }
+      ]
+    },
+    {
+      "id": "ip-services",
+      "unit": 11,
+      "status": "existing content retained and deepened",
+      "rationale": "既存のSLA・設備・サービス継続の説明と例題を残す。測定区間と設備対策は独立した方法なので新2章で専用の判断・入力練習を補う。",
+      "newTeachingAnchor": "ip-services-upgrade-foundations",
+      "activityAnchor": "ip-services-visual-lab",
+      "outcomes": [
+        "復旧・原因調査・変更の目的を分ける",
+        "受付記録の対象と担当の引継ぎを具体化する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldProsePreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-services-desk-scene",
+          "family": "illustration"
+        },
+        {
+          "anchor": "ip-services-ticket",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-services-case-0",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-services-case-1",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-services-case-2",
+          "family": "artifact"
+        }
+      ]
+    },
+    {
+      "id": "ip-audit",
+      "unit": 12,
+      "status": "existing content retained and deepened",
+      "rationale": "設計・運用・職務分離・証拠評価は既存の一連の監査課程内で段階的に教えられるため、新しい薄い章へ分割しない。既存の規程・面談・ログの三つのケースを保持する。",
+      "newTeachingAnchor": "ip-audit-upgrade-foundations",
+      "activityAnchor": "ip-audit-visual-lab",
+      "outcomes": [
+        "基準・設計・実行の証拠を区別する",
+        "事前承認の一件照合と、欠落資料から言える範囲を説明する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldProsePreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-audit-separation-roles",
+          "family": "relationship"
+        },
+        {
+          "anchor": "ip-audit-duty-record",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-audit-approved-document",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-audit-case-0",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-audit-case-1",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-audit-case-2",
+          "family": "artifact"
+        }
+      ]
+    },
+    {
+      "id": "ip-test-design",
+      "unit": 8,
+      "status": "new complete teaching step",
+      "rationale": "入力区分・境界と試験対象の独立した判断技能",
+      "syllabus": [
+        25
+      ],
+      "outcomes": [
+        "入力の同値クラスと境界からテスト値・期待結果を決める",
+        "部品・連携・全体・受入の対象に応じて試験を選ぶ",
+        "修正と仕様変更を区別し回帰テストの範囲を説明する"
+      ],
+      "activityAnchor": "ip-test-design-visual-lab",
+      "visuals": [
+        {
+          "anchor": "ip-test-design-boundary",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-test-design-test-sheet",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-test-design-case-0",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-test-design-case-1",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-test-design-case-2",
+          "family": "artifact"
+        }
+      ],
+      "workedCases": 3,
+      "independentPracticeAnchor": "ip-test-design-independent"
+    },
+    {
+      "id": "ip-migration-maintenance",
+      "unit": 8,
+      "status": "new complete teaching step",
+      "rationale": "切替え方式とキー照合・切戻しが必要な一連の手順",
+      "syllabus": [
+        25
+      ],
+      "outcomes": [
+        "業務とデータの共有条件から切替え方式を比較する",
+        "件数・合計・キー別照合で異なる誤りを検出する",
+        "切替え後の更新を含む切戻しと保守の確認を説明する"
+      ],
+      "activityAnchor": "ip-migration-maintenance-visual-lab",
+      "visuals": [
+        {
+          "anchor": "ip-migration-maintenance-switch",
+          "family": "timeline"
+        },
+        {
+          "anchor": "ip-migration-maintenance-checklist",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-migration-maintenance-case-0",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-migration-maintenance-case-1",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-migration-maintenance-case-2",
+          "family": "artifact"
+        }
+      ],
+      "workedCases": 3,
+      "independentPracticeAnchor": "ip-migration-maintenance-independent"
+    },
+    {
+      "id": "ip-earned-value",
+      "unit": 10,
+      "status": "new complete teaching step",
+      "rationale": "成果認定と金額による進捗・コスト評価の独立した方法",
+      "syllabus": [
+        27
+      ],
+      "outcomes": [
+        "PV・EV・ACを仕事と支出の記録から求める",
+        "SV・CV・SPI・CPIを計算して進捗と費用を区別する",
+        "残作業の前提を付けた費用見積りと指標の限界を説明する"
+      ],
+      "activityAnchor": "ip-earned-value-visual-lab",
+      "visuals": [
+        {
+          "anchor": "ip-earned-value-point-record",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-earned-value-three-bars",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-earned-value-case-0",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-earned-value-case-1",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-earned-value-case-2",
+          "family": "graph"
+        }
+      ],
+      "workedCases": 3,
+      "independentPracticeAnchor": "ip-earned-value-independent"
+    },
+    {
+      "id": "ip-service-level",
+      "unit": 11,
+      "status": "new complete teaching step",
+      "rationale": "提供区間・重複・除外と測定対象の独立した資料読解",
+      "syllabus": [
+        28,
+        29
+      ],
+      "outcomes": [
+        "SLAの対象と測定条件を読みSLIと目標を対応させる",
+        "停止区間の重複と除外を整理し稼働率を計算する",
+        "平均・割合・拠点別という指標の違いを説明する"
+      ],
+      "activityAnchor": "ip-service-level-visual-lab",
+      "visuals": [
+        {
+          "anchor": "ip-service-level-agreement",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-service-level-union",
+          "family": "timeline"
+        },
+        {
+          "anchor": "ip-service-level-case-0",
+          "family": "timeline"
+        },
+        {
+          "anchor": "ip-service-level-case-1",
+          "family": "timeline"
+        }
+      ],
+      "workedCases": 3,
+      "independentPracticeAnchor": "ip-service-level-independent"
+    },
+    {
+      "id": "ip-facility-continuity",
+      "unit": 11,
+      "status": "new complete teaching step",
+      "rationale": "物理設備・復旧目標・電力量という具体的な判断対象",
+      "syllabus": [
+        28,
+        30
+      ],
+      "outcomes": [
+        "電源・熱・入退室という異なる設備リスクに対策を対応させる",
+        "UPSの保持時間と継続策、RTOとRPOを区別する",
+        "電力と時間から電力量を求め同条件で省エネルギー案を比べる"
+      ],
+      "activityAnchor": "ip-facility-continuity-visual-lab",
+      "visuals": [
+        {
+          "anchor": "ip-facility-continuity-room",
+          "family": "spatial"
+        },
+        {
+          "anchor": "ip-facility-continuity-recovery-record",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-facility-continuity-case-0",
+          "family": "timeline"
+        },
+        {
+          "anchor": "ip-facility-continuity-case-1",
+          "family": "timeline"
+        },
+        {
+          "anchor": "ip-facility-continuity-case-2",
+          "family": "timeline"
+        }
+      ],
+      "workedCases": 3,
+      "independentPracticeAnchor": "ip-facility-continuity-independent"
+    }
+  ],
+  "questionCounts": {
+    "lesson": 61,
+    "unitReview": 21
+  },
+  "independentArithmetic": {
+    "boundary": [
+      17,
+      18,
+      65,
+      66
+    ],
+    "migrationTotals": [
+      250,
+      250,
+      250
+    ],
+    "evm": {
+      "starter": {
+        "PV": 60,
+        "EV": 50,
+        "AC": 40,
+        "SPI": 0.8333333333333334,
+        "CPI": 1.25
+      },
+      "exam": {
+        "BAC": 240,
+        "PV": 120,
+        "EV": 96,
+        "AC": 120,
+        "CPI": 0.8,
+        "SPI": 0.8,
+        "EACSameEfficiency": 300,
+        "EACRemainingBudget": 264
+      }
+    },
+    "serviceAvailability": [
+      97.92,
+      92.71,
+      92.22,
+      90.62
+    ],
+    "facility": {
+      "outage10": "reopened50min, data15minold: RTO60met/RPO10unmet",
+      "energy": [
+        40,
+        36,
+        10
+      ]
+    },
+    "projectPaths": {
+      "B5C3": 9,
+      "B2C3": 7,
+      "B5C6": 10
+    },
+    "resourceOrders": {
+      "Pfirst": 9,
+      "Qfirst": 11,
+      "Qseparate": 9
+    }
+  },
+  "browserReview": "Root integrated review pending; no browser pass claimed by this author",
+  "illustrationRecommendation": {
+    "ip-facility-continuity": "Server-room scene: recognizable racks, cooling, power. Root is generating and integrating separately."
+  },
+  "limitations": [
+    "Numbers and contracts are fictional teaching conditions, not industry service guarantees.",
+    "EAC examples are conditional applications, not claims about mandatory unpublished examination formulas.",
+    "Existing legal and official scoring instructions are not modified.",
+    "Author arithmetic was separately recomputed using Python; independent whole-course/question review remains lead responsibility."
+  ],
+  "authorFinalChecks": {
+    "existingParagraphsAndAnchors": "Preserved; checked programmatically against saved pre-edit content",
+    "SVG": "All source SVG parsed as XML; no duplicate page IDs in author scope",
+    "questions": "Unique IDs and options/keys/numeric accepted structure verified; deliberately plausible nearby distractors revised without changing keys",
+    "Japanese": "Manual concept-first paragraph linkage, definition-before-use, conditions, units, scoped contrast and explanation review. Installed lint invoked but tokenizer unavailable; no lint-success claim.",
+    "signedInput": "Negative residual answer−3 has signed:true for a mobile minus keyboard",
+    "scopeFrozen": "No further author-script reruns after lead integration; those scratch scripts predate final option/signed corrections."
+  }
+}

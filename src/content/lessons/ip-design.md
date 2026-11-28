@@ -1,39 +1,75 @@
 ---
 {
-  'stableId': 'ip-design',
-  'qualification': 'it-passport',
-  'title': '情報デザインと使いやすい画面',
-  'description': '情報の構造と見た目の役割を説明する。アクセシビリティと誤操作防止を考える。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 38,
-  'minutes': 68,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 19,
-  'syllabus': [50, 51],
-  'objectives': ['情報の構造と見た目の役割を説明する', 'アクセシビリティと誤操作防止を考える'],
-  'prerequisite': '直前の「ハードウェアと用途に合う選択」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['UI', 'UX', 'アクセシビリティ', 'ユーザビリティ'],
-  'glossary':
-    [
-      { 'term': 'UI', 'definition': '利用者とシステムが情報や操作をやり取りする接点。' },
-      { 'term': 'UX', 'definition': '製品やサービスの利用を通じて得られる体験。' },
-      {
-        'term': 'アクセシビリティ',
-        'definition': '障害のある人を含め、情報や機能にアクセスして利用できること。',
-      },
-      {
-        'term': 'ユーザビリティ',
-        'definition': '特定の利用者が目的を達成する際の有効さ、効率、満足などに関係する性質。',
-      },
-    ],
-  "inlineGlossary": [
-    {"id": "ui", "term": "UI"},
-    {"id": "ux", "term": "UX"},
-    {"id": "accessibility", "term": "アクセシビリティ"},
-    {"id": "usability", "term": "ユーザビリティ"},
-    {"id": "latch", "term": "LATCH", "definition": "情報の並べ方を考えるための枠組みです。場所、アルファベット順、時間、分類、階層の五つの軸があります。"},
-    {"id": "pictogram", "term": "ピクトグラム", "definition": "施設や行動などを簡潔な図記号で伝えるものです。伝わり方は読み手の知識や文化にも左右されます。"}
+  "stableId": "ip-design",
+  "qualification": "it-passport",
+  "title": "情報デザインと使いやすい画面",
+  "description": "情報の構造と見た目の役割を説明する。アクセシビリティと誤操作防止を考える。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 58,
+  "minutes": 68,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 19,
+  "syllabus": [
+    50,
+    51
   ],
+  "objectives": [
+    "情報の構造と見た目の役割を説明する",
+    "アクセシビリティと誤操作防止を考える"
+  ],
+  "prerequisite": "特別な画面設計の経験は不要です。画面を使って作業する目的から説明します。",
+  "keywords": [
+    "UI",
+    "UX",
+    "アクセシビリティ",
+    "ユーザビリティ"
+  ],
+  "glossary": [
+    {
+      "term": "UI",
+      "definition": "利用者とシステムが情報や操作をやり取りする接点。"
+    },
+    {
+      "term": "UX",
+      "definition": "製品やサービスの利用を通じて得られる体験。"
+    },
+    {
+      "term": "アクセシビリティ",
+      "definition": "障害のある人を含め、情報や機能にアクセスして利用できること。"
+    },
+    {
+      "term": "ユーザビリティ",
+      "definition": "特定の利用者が目的を達成する際の有効さ、効率、満足などに関係する性質。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "ui",
+      "term": "UI"
+    },
+    {
+      "id": "ux",
+      "term": "UX"
+    },
+    {
+      "id": "accessibility",
+      "term": "アクセシビリティ"
+    },
+    {
+      "id": "usability",
+      "term": "ユーザビリティ"
+    },
+    {
+      "id": "latch",
+      "term": "LATCH",
+      "definition": "情報の並べ方を考えるための枠組みです。場所、アルファベット順、時間、分類、階層の五つの軸があります。"
+    },
+    {
+      "id": "pictogram",
+      "term": "ピクトグラム",
+      "definition": "施設や行動などを簡潔な図記号で伝えるものです。伝わり方は読み手の知識や文化にも左右されます。"
+    }
+  ]
 }
 ---
 
@@ -54,6 +90,26 @@
 ## 例：記録の削除画面
 
 「実行」だけのボタンより「学習記録を削除」のように対象を明示します。取り消せない操作では影響と確認を示し、キャンセルできるようにします。エラー時には色だけでなく原因と修正方法を示し、入力を失わないようにします。ユーザテストでは想定利用者が実際に目的を達成できるか観察します。
+
+
+<span id="ip-design-upgrade-teaching"></span>
+
+## 画面の評価は、利用者が仕事を終えられるかで行う
+
+画面の分かりやすさは、色や余白が整っているかだけでは決まりません。利用者が探す情報を見つけ、正しい操作を選び、誤ったときも戻れることが必要です。画面の見た目を変えた後は、どの作業の何が改善したかを確かめます。
+
+基本例は予約人数の入力です。0人では予約できないとき、赤い枠だけでは、必須入力なのか、数字の形式なのか、人数の範囲なのかが伝わりません。「1～6人で入力してください」と欄の近くに示せば、利用者は変更する値を判断できます。説明を理解した後に同じ操作をやり直せるよう、ほかの入力を残すことも必要です。
+
+次は、予約を取り消す操作です。「実行」という名前だけでは対象が曖昧なので、「この予約を取り消す」と操作と対象を示します。取り消し前には影響を確認できるようにし、キャンセルして元の画面へ戻れる状態を用意します。誤操作を防ぐことと、すべての操作に確認画面を足すことは同じではありません。影響の小さい操作まで繰り返し止めると、確認を読まずに進む原因にもなります。
+
+応用では、改善案を同じ作業で比較します。各10人が予約変更を試して、A案で4人、B案で9人が完了したなら、B案はこの条件で完了率が高いと分かります。ただし時間、迷った場所、支援技術での操作などは別の観察です。少人数の結果だけから、どの利用者にも必ず使いやすいとは断定しません。
+
+<figure id="ip-design-screen-layout" data-ip-visual-type="artifact"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="架空の予約画面。入力箇所、誤りの内容、修正方法の位置関係を比較します。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="28" y="17" width="304" height="204" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="46" y="47" font-size="21" text-anchor="start" fill="currentColor">予約内容の変更</text><text x="46" y="83" font-size="18" text-anchor="start" fill="currentColor">人数</text><rect x="45" y="95" width="190" height="37" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="59" y="121" font-size="21" text-anchor="start" fill="currentColor">0</text><rect x="217" y="164" width="96" height="35" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="265" y="188" font-size="17" text-anchor="middle" fill="currentColor">確認する</text><text x="45" y="155" font-size="18" text-anchor="start" fill="currentColor">1～6人で入力してください</text></svg><figcaption>架空の予約画面。入力箇所、誤りの内容、修正方法の位置関係を比較します。</figcaption></figure>
+
+<section class="ip-visual-lab" data-ip-lab id="ip-design-visual-lab"><h3>エラーを読んで修正できる画面を比べる</h3><p>見た目の違いから、利用者がどの情報を得られるようになるかを説明してください。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-design-case-0"><input id="ip-design-case-0" type="radio" name="ip-design-case" value="0" data-ip-lab-choice checked>記号だけのエラー</label><label for="ip-design-case-1"><input id="ip-design-case-1" type="radio" name="ip-design-case" value="1" data-ip-lab-choice>欄の近くで理由を示す</label><label for="ip-design-case-2"><input id="ip-design-case-2" type="radio" name="ip-design-case" value="2" data-ip-lab-choice>理由と入力保持を示す</label></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="記号だけでは、どの値がなぜ不適切か分かりません。色や記号に加え、入力条件を文字で伝える必要があります。"><figure id="ip-design-error-0" data-ip-visual-type="artifact"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="架空の予約画面。入力箇所、誤りの内容、修正方法の位置関係を比較します。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="28" y="17" width="304" height="204" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="46" y="47" font-size="21" text-anchor="start" fill="currentColor">予約内容の変更</text><text x="46" y="83" font-size="18" text-anchor="start" fill="currentColor">人数</text><rect x="45" y="95" width="190" height="37" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="59" y="121" font-size="21" text-anchor="start" fill="currentColor">0</text><rect x="217" y="164" width="96" height="35" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="265" y="188" font-size="17" text-anchor="middle" fill="currentColor">確認する</text><text x="253" y="121" font-size="26" text-anchor="start" fill="currentColor">!</text></svg><figcaption>架空の予約画面。入力箇所、誤りの内容、修正方法の位置関係を比較します。</figcaption></figure><p>記号だけでは、どの値がなぜ不適切か分かりません。色や記号に加え、入力条件を文字で伝える必要があります。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="誤りの欄の近くに条件を書くと、原因と直し方を同じ場所で確認できます。実際の実装ではラベルやエラーを入力欄へ関連付けます。" hidden><figure id="ip-design-error-1" data-ip-visual-type="artifact"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="架空の予約画面。入力箇所、誤りの内容、修正方法の位置関係を比較します。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="28" y="17" width="304" height="204" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="46" y="47" font-size="21" text-anchor="start" fill="currentColor">予約内容の変更</text><text x="46" y="83" font-size="18" text-anchor="start" fill="currentColor">人数</text><rect x="45" y="95" width="190" height="37" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="59" y="121" font-size="21" text-anchor="start" fill="currentColor">0</text><rect x="217" y="164" width="96" height="35" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="265" y="188" font-size="17" text-anchor="middle" fill="currentColor">確認する</text><text x="45" y="155" font-size="18" text-anchor="start" fill="currentColor">1～6人で入力してください</text></svg><figcaption>架空の予約画面。入力箇所、誤りの内容、修正方法の位置関係を比較します。</figcaption></figure><p>誤りの欄の近くに条件を書くと、原因と直し方を同じ場所で確認できます。実際の実装ではラベルやエラーを入力欄へ関連付けます。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="正しい欄まで消さずに修正できることも操作のしやすさです。入力保持、キーボード移動、拡大時の表示を組み合わせて確かめます。" hidden><figure id="ip-design-error-2" data-ip-visual-type="artifact"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="架空の予約画面。入力箇所、誤りの内容、修正方法の位置関係を比較します。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="28" y="17" width="304" height="204" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="46" y="47" font-size="21" text-anchor="start" fill="currentColor">予約内容の変更</text><text x="46" y="83" font-size="18" text-anchor="start" fill="currentColor">人数</text><rect x="45" y="95" width="190" height="37" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="59" y="121" font-size="21" text-anchor="start" fill="currentColor">0</text><rect x="217" y="164" width="96" height="35" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="265" y="188" font-size="17" text-anchor="middle" fill="currentColor">確認する</text><text x="45" y="155" font-size="15" text-anchor="start" fill="currentColor">人数は1～6人。ほかの入力は保持</text></svg><figcaption>架空の予約画面。入力箇所、誤りの内容、修正方法の位置関係を比較します。</figcaption></figure><p>正しい欄まで消さずに修正できることも操作のしやすさです。入力保持、キーボード移動、拡大時の表示を組み合わせて確かめます。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>全ての条件の考え方を読む</summary><dl><dt>記号だけのエラー</dt><dd>記号だけでは、どの値がなぜ不適切か分かりません。色や記号に加え、入力条件を文字で伝える必要があります。</dd><dt>欄の近くで理由を示す</dt><dd>誤りの欄の近くに条件を書くと、原因と直し方を同じ場所で確認できます。実際の実装ではラベルやエラーを入力欄へ関連付けます。</dd><dt>理由と入力保持を示す</dt><dd>正しい欄まで消さずに修正できることも操作のしやすさです。入力保持、キーボード移動、拡大時の表示を組み合わせて確かめます。</dd></dl></details><p>図の条件変更は練習用です。この操作は学習記録の得点には含みません。</p></section>
+
+<figure id="ip-design-usability-results" data-ip-visual-type="graph"><svg viewBox="0 0 360 240" width="720" height="480" role="img" aria-label="同じ課題を10人ずつ試したときの完了人数。見た目の好みとは分け、未完了の理由も観察します。" style="max-width:100%;height:auto;color:var(--ink)"><path d="M42 16v165h292" fill="none" stroke="currentColor" stroke-width="2"/><text x="34" y="188" font-size="16" text-anchor="end" fill="currentColor">0</text><rect x="65.0" y="126.0" width="56" height="54.0" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="65.0" y="115.0" font-size="18" text-anchor="start" fill="currentColor">4</text><text x="65.0" y="210" font-size="16" text-anchor="start" fill="currentColor">案A</text><rect x="151.67" y="58.5" width="56" height="121.5" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="151.66666666666669" y="47.5" font-size="18" text-anchor="start" fill="currentColor">9</text><text x="151.66666666666669" y="210" font-size="16" text-anchor="start" fill="currentColor">案B</text><rect x="238.33" y="72.0" width="56" height="108.0" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="238.33333333333334" y="61.0" font-size="18" text-anchor="start" fill="currentColor">8</text><text x="238.33333333333334" y="210" font-size="16" text-anchor="start" fill="currentColor">案C</text></svg><figcaption>同じ課題を10人ずつ試したときの完了人数。見た目の好みとは分け、未完了の理由も観察します。</figcaption></figure>
+
 
 ## まとめ
 

@@ -1,33 +1,75 @@
 ---
 {
-  'stableId': 'ip-protocols',
-  'qualification': 'it-passport',
-  'title': 'TCP/IP・名前解決とインターネット',
-  'description': '代表的なプロトコルの役割を説明する。アドレスと名前の関係を理解する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 43,
-  'minutes': 73,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 22,
-  'syllabus': [59, 60],
-  'objectives': ['代表的なプロトコルの役割を説明する', 'アドレスと名前の関係を理解する'],
-  'prerequisite': '直前の「LAN・無線とネットワーク構成」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['DNS', 'DHCP', 'TCP', 'TLS'],
-  'glossary':
-    [
-      { 'term': 'DNS', 'definition': 'ドメイン名に対応するIPアドレス等の情報を調べる仕組み。' },
-      { 'term': 'DHCP', 'definition': 'IPアドレスなどのネットワーク設定情報を自動的に配布する仕組み。' },
-      { 'term': 'TCP', 'definition': '順序制御や再送等により信頼性のある転送を提供するプロトコル。' },
-      { 'term': 'TLS', 'definition': '通信の暗号化や相手の認証、改ざん検出等を支えるプロトコル。' },
-    ],
-  "inlineGlossary": [
-    {"id": "dns", "term": "DNS"},
-    {"id": "dhcp", "term": "DHCP"},
-    {"id": "tcp", "term": "TCP"},
-    {"id": "tls", "term": "TLS"},
-    {"id": "udp", "term": "UDP", "definition": "User Datagram Protocolの略です。接続を確立せずにデータを送り、到達や順序はプロトコル自体では保証しません。"},
-    {"id": "nat", "term": "NAT", "definition": "Network Address Translationの略です。通信の途中でIPアドレスを変換し、内部ネットワークと外部の間の通信などに用います。"}
+  "stableId": "ip-protocols",
+  "qualification": "it-passport",
+  "title": "TCP/IP・名前解決とインターネット",
+  "description": "代表的なプロトコルの役割を説明する。アドレスと名前の関係を理解する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 66,
+  "minutes": 73,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 22,
+  "syllabus": [
+    59,
+    60
   ],
+  "objectives": [
+    "代表的なプロトコルの役割を説明する",
+    "アドレスと名前の関係を理解する"
+  ],
+  "prerequisite": "LANの機器と、IPアドレス・ゲートウェイの役割を学習済みであること。",
+  "keywords": [
+    "DNS",
+    "DHCP",
+    "TCP",
+    "TLS"
+  ],
+  "glossary": [
+    {
+      "term": "DNS",
+      "definition": "ドメイン名に対応するIPアドレス等の情報を調べる仕組み。"
+    },
+    {
+      "term": "DHCP",
+      "definition": "IPアドレスなどのネットワーク設定情報を自動的に配布する仕組み。"
+    },
+    {
+      "term": "TCP",
+      "definition": "順序制御や再送等により信頼性のある転送を提供するプロトコル。"
+    },
+    {
+      "term": "TLS",
+      "definition": "通信の暗号化や相手の認証、改ざん検出等を支えるプロトコル。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "dns",
+      "term": "DNS"
+    },
+    {
+      "id": "dhcp",
+      "term": "DHCP"
+    },
+    {
+      "id": "tcp",
+      "term": "TCP"
+    },
+    {
+      "id": "tls",
+      "term": "TLS"
+    },
+    {
+      "id": "udp",
+      "term": "UDP",
+      "definition": "User Datagram Protocolの略です。接続を確立せずにデータを送り、到達や順序はプロトコル自体では保証しません。"
+    },
+    {
+      "id": "nat",
+      "term": "NAT",
+      "definition": "Network Address Translationの略です。通信の途中でIPアドレスを変換し、内部ネットワークと外部の間の通信などに用います。"
+    }
+  ]
 }
 ---
 
@@ -48,6 +90,26 @@ HTTPはWebのデータ転送、HTTPSは<a class="lesson-term" data-lesson-term h
 ## 例：URLを開くまで
 
 URLのホスト名をDNSで調べ、接続先へ通信し、HTTPSなら証明書等を検証してWebの内容を取得します。キャッシュやCDNは応答や配信を助けますが、古い情報の扱いも必要です。検索サービス、メール、SNS、オンライン会議などは、これらの基盤とアプリケーションの組合せで成り立ちます。
+
+
+<span id="ip-protocols-upgrade-teaching"></span>
+
+## 名前、接続、要求の三つを別々に読む
+
+通信プロトコルは、異なる機器が情報をやり取りするための約束です。相手を指定する仕組み、情報を運ぶ仕組み、業務の要求と応答を表す仕組みは、それぞれ担当する範囲が違います。同じWeb利用に複数のプロトコルが関わるのは、一つの約束だけで全てを処理しているわけではないためです。
+
+基本例では、URLに含まれるホスト名からDNSで宛先に関する情報を調べます。DNSはWebページの本文を送る仕組みではありません。宛先への通信を準備し、HTTPSなら相手の証明書などを検証したうえで暗号化された通信を使い、HTTPの要求に対する結果を受け取ります。この順序は学習用の単純化であり、キャッシュやHTTPの版によって処理の細部は変わります。
+
+次に、メールの送受信を考えます。SMTPはメールの送信やサーバ間の配送に使い、POPやIMAPは受信したメールを利用する方法に関わります。Webメールで利用者がブラウザを使っている場合、ブラウザとサービスの間にはHTTPも関係します。画面の見た目だけで、裏側の全ての通信が同じプロトコルだとは判断できません。
+
+機器のIP設定を自動で受け取るDHCPと、名前から宛先情報を調べるDNSも別です。IP設定を受け取れたとしても、名前解決が正しいとは限りません。試験の短い文章では「何を依頼し、何が返るのか」を主語と動作へ分けると、似た略語を役割で選べます。Webの処理を一つの記録で追う練習は、[Web通信の章](../ip-web-communication/)へ進みます。
+
+<figure id="ip-protocols-request-order" data-ip-visual-type="timeline"><svg viewBox="0 0 360 210" width="720" height="420" role="img" aria-label="初回のWeb利用を単純化した学習順序です。キャッシュやHTTPの版などによって実際の処理は異なります。" style="max-width:100%;height:auto;color:var(--ink)"><path d="M28 80h300" fill="none" stroke="currentColor" stroke-width="2"/><path d="M45.0 69v23" fill="none" stroke="currentColor" stroke-width="2"/><text x="45.0" y="53" font-size="18" text-anchor="middle" fill="currentColor">①</text><text x="45.0" y="123" font-size="18" text-anchor="middle" fill="currentColor">名前を</text><text x="45.0" y="148" font-size="18" text-anchor="middle" fill="currentColor">調べる</text><path d="M177.5 69v23" fill="none" stroke="currentColor" stroke-width="2"/><text x="177.5" y="53" font-size="18" text-anchor="middle" fill="currentColor">②</text><text x="177.5" y="123" font-size="18" text-anchor="middle" fill="currentColor">接続を</text><text x="177.5" y="148" font-size="18" text-anchor="middle" fill="currentColor">準備する</text><path d="M310.0 69v23" fill="none" stroke="currentColor" stroke-width="2"/><text x="310.0" y="53" font-size="18" text-anchor="middle" fill="currentColor">③</text><text x="310.0" y="123" font-size="18" text-anchor="middle" fill="currentColor">要求と</text><text x="310.0" y="148" font-size="18" text-anchor="middle" fill="currentColor">応答</text></svg><figcaption>初回のWeb利用を単純化した学習順序です。キャッシュやHTTPの版などによって実際の処理は異なります。</figcaption></figure>
+
+<section class="ip-visual-lab" data-ip-lab id="ip-protocols-visual-lab"><h3>失敗した段階を記録から読む</h3><p>見えているエラーが、どの約束のどの処理に関わるかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-protocols-case">比べる条件</label><select id="ip-protocols-case" data-ip-lab-choice><option value="0">名前解決で失敗</option><option value="1">証明書の検証で失敗</option><option value="2">HTTPの要求へ応答</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="名前から宛先を調べる段階で失敗しているなら、DNSの設定や記録などを確認します。Webサーバの画面が出ないことだけから、サーバ本体の停止とは決められません。"><figure id="ip-protocols-protocol-0" data-ip-visual-type="spatial"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="端末、ルーター、サーバの実際の接続対象を分け、問題が起こる区間を確認します。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="20" y="80" width="90" height="57" rx="4" fill="var(--blue)" stroke="currentColor"/><rect x="27" y="86" width="76" height="41" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M12 141h106l-9 9H21z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="235" y="65" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="84" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="235" y="97" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="116" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="235" y="129" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="148" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="140" y="98" width="54" height="32" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M145 98l-8 -24m52 24l8 -24" fill="none" stroke="currentColor" stroke-width="2"/><text x="65" y="183" font-size="18" text-anchor="middle" fill="currentColor">端末</text><text x="167" y="162" font-size="18" text-anchor="middle" fill="currentColor">ルーター</text><text x="274" y="183" font-size="18" text-anchor="middle" fill="currentColor">サーバ</text><path d="M110 113L139 113l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/><path d="M195 113L235 113l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/><path d="M204 99l19 27m0 -27l-19 27" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="180" y="224" font-size="20" text-anchor="middle" fill="currentColor">LANの外の経路を点検</text></svg><figcaption>端末、ルーター、サーバの実際の接続対象を分け、問題が起こる区間を確認します。</figcaption></figure><p>名前から宛先を調べる段階で失敗しているなら、DNSの設定や記録などを確認します。Webサーバの画面が出ないことだけから、サーバ本体の停止とは決められません。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="名前解決や通信ができても、証明書の対象名や有効期間などが合わなければ安全な相手確認は完了しません。警告を無視して情報を送る方法で解決したとは扱いません。" hidden><figure id="ip-protocols-protocol-1" data-ip-visual-type="artifact"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="証明書は対象名、有効期間、信頼する発行者などを検証する資料です。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="65" y="28" width="225" height="155" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="180" y="60" font-size="23" text-anchor="middle" fill="currentColor">証明書</text><text x="83" y="99" font-size="18" text-anchor="start" fill="currentColor">対象名：予約サイト</text><text x="83" y="132" font-size="18" text-anchor="start" fill="currentColor">有効期間：確認する</text><text x="180" y="220" font-size="19" text-anchor="middle" fill="currentColor">警告を無視して進めない</text></svg><figcaption>証明書は対象名、有効期間、信頼する発行者などを検証する資料です。</figcaption></figure><p>名前解決や通信ができても、証明書の対象名や有効期間などが合わなければ安全な相手確認は完了しません。警告を無視して情報を送る方法で解決したとは扱いません。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="HTTPの404応答を受けたなら、その要求に応答が返っています。通信が全く届かない状態と区別し、URLや対象の公開状態を確認します。" hidden><figure id="ip-protocols-protocol-2" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-protocols-protocol-2-caption"><table><caption id="ip-protocols-protocol-2-caption">Webの応答記録</caption><thead><tr><th scope="col">段階</th><th scope="col">記録</th></tr></thead><tbody><tr><td>名前解決</td><td>成功</td></tr><tr><td>HTTPSの検証</td><td>成功</td></tr><tr><td>HTTP応答</td><td>404：対象なし</td></tr></tbody></table></div><figcaption>要求先の資源が存在しない応答の例です。</figcaption></figure><p>HTTPの404応答を受けたなら、その要求に応答が返っています。通信が全く届かない状態と区別し、URLや対象の公開状態を確認します。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>全ての条件の考え方を読む</summary><dl><dt>名前解決で失敗</dt><dd>名前から宛先を調べる段階で失敗しているなら、DNSの設定や記録などを確認します。Webサーバの画面が出ないことだけから、サーバ本体の停止とは決められません。</dd><dt>証明書の検証で失敗</dt><dd>名前解決や通信ができても、証明書の対象名や有効期間などが合わなければ安全な相手確認は完了しません。警告を無視して情報を送る方法で解決したとは扱いません。</dd><dt>HTTPの要求へ応答</dt><dd>HTTPの404応答を受けたなら、その要求に応答が返っています。通信が全く届かない状態と区別し、URLや対象の公開状態を確認します。</dd></dl></details><p>図の条件変更は練習用です。この操作は学習記録の得点には含みません。</p></section>
+
+<figure id="ip-protocols-request-specimen" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-protocols-request-specimen-caption"><table><caption id="ip-protocols-request-specimen-caption">要求と応答で見る場所</caption><thead><tr><th scope="col">資料の項目</th><th scope="col">意味</th><th scope="col">切り分ける対象</th></tr></thead><tbody><tr><td>URLのホスト名</td><td>接続先を名前で指定</td><td>DNSによる名前解決</td></tr><tr><td>HTTPSの証明書</td><td>相手と名前の対応を検証</td><td>証明書・時刻・信頼関係</td></tr><tr><td>HTTPの応答状態</td><td>要求に対する結果</td><td>対象の有無・認証・サーバ処理</td></tr></tbody></table></div><figcaption>どの段階の情報かを読み、名前解決、暗号化、Webの処理を取り違えないようにします。</figcaption></figure>
+
 
 ## まとめ
 

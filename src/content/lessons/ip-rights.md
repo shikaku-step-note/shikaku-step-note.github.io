@@ -1,32 +1,69 @@
 ---
 {
-  'stableId': 'ip-rights',
-  'qualification': 'it-passport',
-  'title': '知的財産権とソフトウェアの利用',
-  'description': '保護対象に合う権利を選ぶ。利用許諾と著作権を区別する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 7,
-  'minutes': 95,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 2,
-  'syllabus': [4],
-  'objectives': ['保護対象に合う権利を選ぶ', '利用許諾と著作権を区別する'],
-  'prerequisite': '直前の「会計・財務と損益分岐点」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['著作権', '特許権', '商標権', 'ライセンス'],
-  'glossary':
-    [
-      { 'term': '著作権', 'definition': '文章や画像などの創作的な表現に関する権利。' },
-      { 'term': '特許権', 'definition': '登録された技術的な発明を保護する権利。' },
-      { 'term': '商標権', 'definition': '商品やサービスを識別する標識を保護する権利。' },
-      { 'term': 'ライセンス', 'definition': '著作物やソフトウェアなどを利用できる条件を定めた許諾。' },
-    ],
-  "inlineGlossary": [
-    {"id": "copyright", "term": "著作権"},
-    {"id": "patent", "term": "特許権"},
-    {"id": "trademark", "term": "商標権"},
-    {"id": "license", "term": "ライセンス"},
-    {"id": "trade-secret", "term": "営業秘密", "definition": "不正競争防止法で保護される営業秘密には、秘密として管理されていること、役に立つ情報であること、公に知られていないことの三つが必要です。"}
+  "stableId": "ip-rights",
+  "qualification": "it-passport",
+  "title": "知的財産権とソフトウェアの利用",
+  "description": "保護対象に合う権利を選ぶ。利用許諾と著作権を区別する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 9,
+  "minutes": 95,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 2,
+  "syllabus": [
+    4
   ],
+  "objectives": [
+    "保護対象に合う権利を選ぶ",
+    "利用許諾と著作権を区別する"
+  ],
+  "prerequisite": "直前の「会計・財務と損益分岐点」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "著作権",
+    "特許権",
+    "商標権",
+    "ライセンス"
+  ],
+  "glossary": [
+    {
+      "term": "著作権",
+      "definition": "文章や画像などの創作的な表現に関する権利。"
+    },
+    {
+      "term": "特許権",
+      "definition": "登録された技術的な発明を保護する権利。"
+    },
+    {
+      "term": "商標権",
+      "definition": "商品やサービスを識別する標識を保護する権利。"
+    },
+    {
+      "term": "ライセンス",
+      "definition": "著作物やソフトウェアなどを利用できる条件を定めた許諾。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "copyright",
+      "term": "著作権"
+    },
+    {
+      "id": "patent",
+      "term": "特許権"
+    },
+    {
+      "id": "trademark",
+      "term": "商標権"
+    },
+    {
+      "id": "license",
+      "term": "ライセンス"
+    },
+    {
+      "id": "trade-secret",
+      "term": "営業秘密",
+      "definition": "不正競争防止法で保護される営業秘密には、秘密として管理されていること、役に立つ情報であること、公に知られていないことの三つが必要です。"
+    }
+  ]
 }
 ---
 
@@ -45,6 +82,74 @@
 | 意匠権     | 物品などのデザイン           | 外観の創作を守る                     |
 | <a class="lesson-term" data-lesson-term href="#lesson-term-trademark">商標権</a>     | 商品・サービスを識別する標識 | 名前やマークによる出所の識別         |
 | 著作権     | 創作的な表現                 | 公開されていても自由利用とは限らない |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-rights-upgrade-foundations"></span>
+
+## 守る対象と、認められた利用の範囲を別々に読む
+
+知的財産権は、人の知的な活動から生まれたものなどを保護する権利です。一つの商品でも、技術的な発明、外観のデザイン、名称や標識、説明書の文章や写真では、検討する権利が異なります。対象を取り出してから、どの権利が関係するかを整理します。
+
+著作権は、思想又は感情を創作的に表現した著作物を保護します。アイデアや単なる事実そのものと、それを具体的に表した文章・写真・プログラムなどを区別します。作品に著作権の表示がないことだけで、自由に複製や再配布できるとは判断しません。
+
+<span id="ip-scope-4-4"></span>
+
+ライセンスは、利用を認める範囲や条件です。閲覧、複製、改変、配布、商用利用などの行為を分け、どの成果物を誰へ公開するかに合わせて条件を確認します。無料で入手できることと、どんな方法でも使えることは異なります。
+
+<figure id="ip-rights-upgrade-targets" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="計測器、説明書、商品名を対象ごとに分けた図" viewBox="0 0 480 300" width="480" height="300" style="max-width:100%;height:auto;color:var(--ink)"><rect x="15" y="80" width="140" height="125" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><rect x="35" y="100" width="100" height="55" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="85" y="135" font-size="26" text-anchor="middle" fill="currentColor">計測器</text><rect x="180" y="45" width="115" height="170" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><text x="238" y="90" font-size="26" text-anchor="middle" fill="currentColor">説明書</text><line x1="195" y1="115" x2="280" y2="115" stroke="var(--teal)" stroke-width="3"/><line x1="195" y1="140" x2="280" y2="140" stroke="var(--teal)" stroke-width="3"/><line x1="195" y1="165" x2="260" y2="165" stroke="var(--teal)" stroke-width="3"/><rect x="325" y="85" width="140" height="85" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="395" y="123" font-size="26" text-anchor="middle" fill="currentColor">商品名</text><text x="395" y="153" font-size="26" text-anchor="middle" fill="currentColor">SORA</text><text x="85" y="255" font-size="26" text-anchor="middle" fill="currentColor">内部の技術</text><text x="238" y="255" font-size="26" text-anchor="middle" fill="currentColor">文章・写真</text><text x="395" y="255" font-size="26" text-anchor="middle" fill="currentColor">出所の標識</text></svg><figcaption id="ip-rights-upgrade-targets-caption">技術、外観、標識、文章や写真を分けて、関係する権利と要件を確認します。</figcaption></figure>
+
+<span id="ip-rights-upgrade-case-1"></span>
+
+### 基本例：一つの製品を対象ごとに分ける
+
+<span id="ip-scope-4-2"></span>
+
+新しい計測器の内部の技術、外観、商品名、説明書の写真を区別します。技術的な発明には特許、外観のデザインには意匠、出所を示す標識には商標、創作的な写真等には著作権という整理ができます。各制度の保護要件や登録等は異なり、商品全体に一つの権利だけが付くとは考えません。
+
+<figure id="ip-rights-upgrade-license" data-ip-visual-type="artifact"><div class="ip-worked-artifact"><p><strong>画像素材の公開前確認票</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-rights-strategy-doc-license-caption"><table><caption id="ip-rights-strategy-doc-license-caption">画像素材の公開前確認票</caption><thead><tr><th scope="col">行為</th><th scope="col">確認する条件</th></tr></thead><tbody><tr><th scope="row">社内で複製</th><td>社内利用の許諾範囲</td></tr><tr><th scope="row">Webで一般公開</th><td>公衆への公開の条件</td></tr><tr><th scope="row">加工して配布</th><td>改変と再配布の条件</td></tr><tr><th scope="row">クレジット表示</th><td>必要な表示内容</td></tr></tbody></table></div></div><figcaption id="ip-rights-upgrade-license-caption">無料という価格情報だけでは、許される利用行為は決まりません。</figcaption></figure>
+
+<span id="ip-rights-upgrade-case-2"></span>
+
+### 標準例：社内の利用と一般公開を分ける
+
+画像素材の条件が社内資料での複製を認めても、Webサイトでの一般公開まで認めているとは限りません。行おうとする利用が公開であることを確認し、対象となる画像、利用範囲、表示義務などを読みます。ダウンロード済みという事実では、許諾の範囲は広がりません。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-rights-visual-lab" aria-labelledby="ip-rights-visual-lab-title"><h3 id="ip-rights-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label><input type="radio" name="ip-rights-lab-case" data-ip-lab-choice value="0" checked> 社内資料に使う</label><label><input type="radio" name="ip-rights-lab-case" data-ip-lab-choice value="1"> Webへ公開する</label><label><input type="radio" name="ip-rights-lab-case" data-ip-lab-choice value="2"> 改変して配布する</label></fieldset><div data-ip-lab-state="0" data-ip-lab-label="社内資料に使う" data-ip-lab-summary="社内で使う条件を確認します。社内利用の許諾があることだけで、一般公開の許諾まであるとは推測しません。"><h4>社内資料に使う</h4><div class="ip-worked-artifact"><p><strong>予定する利用行為</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-rights-strategy-doc-state0-caption"><table><caption id="ip-rights-strategy-doc-state0-caption">予定する利用行為</caption><thead><tr><th scope="col">対象</th><th scope="col">行為</th><th scope="col">照合先</th></tr></thead><tbody><tr><th scope="row">画像</th><td>社内で複製</td><td>実際の利用条件</td></tr></tbody></table></div></div><p>社内で使う条件を確認します。社内利用の許諾があることだけで、一般公開の許諾まであるとは推測しません。</p></div><div data-ip-lab-state="1" data-ip-lab-label="Webへ公開する" data-ip-lab-summary="利用する範囲が広がっています。公開が許されるか、表示義務等があるかを権利と実際のライセンスで確認します。" hidden><h4>Webへ公開する</h4><div class="ip-worked-artifact"><p><strong>予定する利用行為</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-rights-strategy-doc-state1-caption"><table><caption id="ip-rights-strategy-doc-state1-caption">予定する利用行為</caption><thead><tr><th scope="col">対象</th><th scope="col">行為</th><th scope="col">照合先</th></tr></thead><tbody><tr><th scope="row">画像</th><td>一般公開</td><td>公開・表示の条件</td></tr></tbody></table></div></div><p>利用する範囲が広がっています。公開が許されるか、表示義務等があるかを権利と実際のライセンスで確認します。</p></div><div data-ip-lab-state="2" data-ip-lab-label="改変して配布する" data-ip-lab-summary="改変や配布の条件を確認します。OSSという名称だけで判断せず、著作権表示や文書・ソース等の条件を実際のライセンスで照合します。" hidden><h4>改変して配布する</h4><div class="ip-worked-artifact"><p><strong>予定する利用行為</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-rights-strategy-doc-state2-caption"><table><caption id="ip-rights-strategy-doc-state2-caption">予定する利用行為</caption><thead><tr><th scope="col">対象</th><th scope="col">行為</th><th scope="col">照合先</th></tr></thead><tbody><tr><th scope="row">プログラム</th><td>改変し外部配布</td><td>改変・配布の条件</td></tr></tbody></table></div></div><p>改変や配布の条件を確認します。OSSという名称だけで判断せず、著作権表示や文書・ソース等の条件を実際のライセンスで照合します。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>社内資料に使う</dt><dd>社内で使う条件を確認します。社内利用の許諾があることだけで、一般公開の許諾まであるとは推測しません。</dd><dt>Webへ公開する</dt><dd>利用する範囲が広がっています。公開が許されるか、表示義務等があるかを権利と実際のライセンスで確認します。</dd><dt>改変して配布する</dt><dd>改変や配布の条件を確認します。OSSという名称だけで判断せず、著作権表示や文書・ソース等の条件を実際のライセンスで照合します。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-rights-upgrade-case-3"></span>
+
+### 条件変更例：プログラムを改変して配布する
+
+社内で使うだけだったプログラムを、改変して外部へ配布する条件へ変えます。配布時に著作権表示、ライセンス文書、ソースコード等に関する条件があるかを確認します。OSSという総称だけで条件を決めず、実際のライセンスと行為の組合せを照合します。
+
+<span id="ip-rights-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+素材サイトの画像を使って社内研修資料を作りました。その資料を一般公開したいとき、最初に何を確認しますか。
+
+<details><summary>解答と考え方を読む</summary><p>画像の権利者や実際のライセンスを確認し、一般公開・再配布等の行為が認められているか、表示等の条件があるかを照合します。社内利用の条件や、無料で入手できたという事実だけでは判断できません。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## ライセンスは使い方の条件
 
@@ -208,6 +313,42 @@
 社外公開を許諾された説明図を、別の製品の広告に転用します。許諾書には「研修会の公開ページで掲載可」とあります。文言と今回の使い方のどこが異なりますか。
 
 <details><summary>考え方と答えを確認する</summary><p>今回の用途は別製品の広告です。「研修会の公開ページ」は公開されるという点が同じでも、指定の目的と異なります。別製品の広告への転用が含まれるかを権利者に確認するか、広告で使える素材に替えます。</p></details>
+
+
+
+
+
+
+
+
+
+
+<!-- ip-strategy-scope-bridge-start -->
+
+<span id="ip-rights-scope-bridge"></span>
+
+## 著作者以外の権利と、利用の例外を区別する
+
+<span id="ip-scope-4-1"></span>
+
+著作権に加えて、作品を伝える実演家、レコード製作者、放送事業者などには著作隣接権が関係します。歌の詞や曲を作った人と、その曲を歌って録音した人は同じとは限りません。一つの録音物を使う場合でも、誰のどの権利を確認するかを分ける必要があります。
+
+基本例では、自分で歌詞を書いた曲であっても、別の人が演奏・録音した音源をそのまま広告へ使う場面を考えます。詞や曲について権利を持つことだけで、その音源を自由に使えるとは決まりません。利用する音源と、その実演や録音に関する権利を確認します。
+
+教育機関の授業などには、著作権法が定める権利制限の規定があります。ただし、教育を目的とする利用ならどの主体でも、どんな範囲でも無条件に転載できるという意味ではありません。対象となる機関、授業の過程、必要な範囲、権利者の利益への影響、公衆送信の扱い等の条件を確認します。
+
+標準例として、学校内の特定の授業で必要な範囲を利用する場面と、一般向けのWebサイトで作品を公開する場面を比べます。後者を「勉強に役立つ」という理由だけで授業の規定へ当てはめてはいけません。条件を満たす引用、利用許諾、独自作成など、実際の利用に合う方法を検討します。参照は[文化庁の著作権教材・解説](https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/)（2026年11月28日確認）です。
+
+<span id="ip-scope-4-3"></span>
+
+不正競争防止法では、営業秘密だけでなく、限定提供データに関する保護も定められています。一般に公開された情報、秘密として管理する情報、一定の条件で特定の相手へ提供するデータを、同じものとして扱わないようにします。個別に保護される要件や対象となる行為を確認する必要があります。
+
+<span id="ip-scope-4-5"></span>
+
+条件を変えて、写真に著名人が写っている場合は、写真の著作権だけでなく肖像や氏名等の利用に関わる権利も確認します。パブリシティ権は、氏名や肖像等が持つ顧客吸引力の利用に関わる権利です。新しい練習として、写真の撮影者の許諾を得れば、写っている人の広告利用もすべて認められるかを考えてください。撮影者の著作権と人物の肖像等の扱いは別なので、利用の事実に応じて双方を確認します。
+
+<!-- ip-strategy-scope-bridge-end -->
+
 
 ## まとめ
 

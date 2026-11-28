@@ -1,36 +1,74 @@
 ---
 {
-  'stableId': 'ip-project',
-  'qualification': 'it-passport',
-  'title': 'プロジェクト管理とクリティカルパス',
-  'description': 'クリティカルパスと余裕の求め方を、先行作業と開始・終了時点の表から学びます。工程を短縮した後の再計算、WBS、変更とリスクの管理も練習します。',
-  'order': 19,
-  'minutes': 75,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 10,
-  'syllabus': [27],
-  'objectives': ['WBSとスケジュールを関連付ける', '制約とリスクを踏まえて計画する'],
-  'prerequisite': '直前の「開発プロセス・アジャイルとDevOps」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['WBS', 'クリティカルパス', 'ガントチャート', 'EVM'],
-  'glossary':
-    [
-      { 'term': 'WBS', 'definition': 'プロジェクトの作業や成果物を管理可能な単位へ階層的に分解したもの。' },
-      {
-        'term': 'クリティカルパス',
-        'definition': '作業の依存関係の経路のうち、全体の最短期間を決める最長の経路。',
-      },
-      { 'term': 'ガントチャート', 'definition': '作業の開始・終了や進捗を時間軸の棒で表す図。' },
-      { 'term': 'EVM', 'definition': '計画価値、出来高、実コストから進捗やコストを評価する方法。' },
-    ],
-  "inlineGlossary": [
-    {"id": "wbs", "term": "WBS"},
-    {"id": "critical-path", "term": "クリティカルパス"},
-    {"id": "gantt-chart", "term": "ガントチャート"},
-    {"id": "evm", "term": "EVM"},
-    {"id": "dependency", "term": "依存関係", "definition": "ある作業の開始や完了が、別の作業の進み具合に左右される関係です。"},
-    {"id": "scope", "term": "スコープ", "definition": "プロジェクトで作る成果物と、そのために行う作業の範囲です。"}
+  "stableId": "ip-project",
+  "qualification": "it-passport",
+  "title": "プロジェクト管理とクリティカルパス",
+  "description": "クリティカルパスと余裕の求め方を、先行作業と開始・終了時点の表から学びます。工程を短縮した後の再計算、WBS、変更とリスクの管理も練習します。",
+  "order": 29,
+  "minutes": 100,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 10,
+  "syllabus": [
+    27
   ],
+  "objectives": [
+    "WBSとスケジュールを関連付ける",
+    "制約とリスクを踏まえて計画する"
+  ],
+  "prerequisite": "直前の「開発プロセス・アジャイルとDevOps」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "WBS",
+    "クリティカルパス",
+    "ガントチャート",
+    "EVM"
+  ],
+  "glossary": [
+    {
+      "term": "WBS",
+      "definition": "プロジェクトの作業や成果物を管理可能な単位へ階層的に分解したもの。"
+    },
+    {
+      "term": "クリティカルパス",
+      "definition": "作業の依存関係の経路のうち、全体の最短期間を決める最長の経路。"
+    },
+    {
+      "term": "ガントチャート",
+      "definition": "作業の開始・終了や進捗を時間軸の棒で表す図。"
+    },
+    {
+      "term": "EVM",
+      "definition": "計画価値、出来高、実コストから進捗やコストを評価する方法。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "wbs",
+      "term": "WBS"
+    },
+    {
+      "id": "critical-path",
+      "term": "クリティカルパス"
+    },
+    {
+      "id": "gantt-chart",
+      "term": "ガントチャート"
+    },
+    {
+      "id": "evm",
+      "term": "EVM"
+    },
+    {
+      "id": "dependency",
+      "term": "依存関係",
+      "definition": "ある作業の開始や完了が、別の作業の進み具合に左右される関係です。"
+    },
+    {
+      "id": "scope",
+      "term": "スコープ",
+      "definition": "プロジェクトで作る成果物と、そのために行う作業の範囲です。"
+    }
+  ]
 }
 ---
 
@@ -41,6 +79,29 @@
 計画では、どこまでを成果として作るかを決め、そのための仕事を細かく分けます。成果と作業のまとまりを段階的に分けた構成がWBSです。WBSを作ると、抜けや重複を確認し、担当、必要な時間、費用を見積もる単位をそろえられます。ただし、一覧にしただけでは作業の前後関係や開始日は決まりません。次に、どの仕事の完了を待つ必要があるかを工程表へ表します。
 
 品質、費用、納期は互いに影響します。期限を早めるために応援を増やすと費用が増える場合があり、試験を省けば品質に影響します。変更の判断では、何を変え、どの条件を守るかを関係者と確認します。
+
+
+<span id="ip-project-upgrade-foundations"></span>
+
+## 作るものを分けてから、順序と期間を決める
+
+プロジェクトでは、完成させる成果物と、完成と認める条件を先にそろえます。これがあいまいなまま期間だけを見積もると、担当者によって「終わった」の意味が違い、進捗を比べられません。WBSは、必要な仕事を管理できる単位へ分解した構造です。単にカレンダーへ作業名を並べる表ではなく、漏れなく仕事を捉えるために使います。
+
+分解した仕事には、前に必要な成果、担当、期間、確認方法などを対応させます。期間は開始から終了までにかかる長さ、工数は人が作業する量です。1人で4日という見積りが、2人なら必ず2日になるとは限りません。分担できない判断、引継ぎ、確認の待ちが含まれる場合があるためです。
+
+依存関係は、ある仕事が別の仕事の結果を待つ関係です。担当者が別であっても、料金の決定を待たなければ料金画面を確定できません。反対に、仕事の前提がそろっていても、同じ担当者が別の仕事に入っていれば同時に始められません。順序による制約と、人員による制約を分けることが、工程表の基礎になります。
+
+### 例題　短縮の効果を、後続作業まで追う
+
+準備Aが2日、その後のBが5日、Cが3日、両方の結果を使うDが2日とします。BとCを別の担当者が並行できれば、Aの2日後から動かし、DはBが終わる7日目に始められます。完了は9日後です。Cが5日目に終わることと、Dを5日目に始められることは同じではありません。
+
+Bを2日へ短縮すると、DはCが終わる5日目を待ち、7日後に完了します。Bの作業期間は3日減っても、全体は2日しか短くなりません。短縮で別の経路が最長へ変わったからです。最初に見つけたクリティカルパスを固定して考えるのではなく、案ごとに新しい最長経路を求めます。
+
+期間の短縮には費用、品質、担当者の負担などの影響もあります。短縮した日数だけで案を選ばず、追加費用に見合うか、必要な確認を削っていないかを判断します。進捗と費用を共通の物差しで見る方法は、後の「EVM」の章で学びます。ここではまず、成果物と作業の順序から、何を待つかを説明できるようにします。
+
+<figure id="ip-project-work-package" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-label="WBSの作業単位を具体化した記録"><table><caption>WBSの作業単位を具体化した記録</caption><thead><tr><th scope="col">記録するもの</th><th scope="col">受付システムの例</th></tr></thead><tbody><tr><th scope="row">成果物</th><td>予約画面一式</td></tr><tr><th scope="row">完了の基準</th><td>合意した境界・連携の試験が通る</td></tr><tr><th scope="row">担当</th><td>実装担当と確認担当</td></tr><tr><th scope="row">前提</th><td>料金と取消し条件の合意</td></tr><tr><th scope="row">見積り</th><td>作業日数と必要な技能を別に記録</td></tr></tbody></table></div><figcaption>WBSの作業単位を具体化した記録</figcaption></figure><figure id="ip-project-network-foundation" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 255" width="480" height="382.5" role="img" aria-label="Aの後にBとCを並行し、両方の後にD。A2日、B5日、C3日、D2日。全体9日。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><line x1="66" y1="96" x2="121" y2="65" stroke="currentColor" stroke-width="2"/><line x1="66" y1="124" x2="121" y2="156" stroke="currentColor" stroke-width="2"/><line x1="178" y1="64" x2="246" y2="95" stroke="currentColor" stroke-width="2"/><line x1="178" y1="156" x2="246" y2="125" stroke="currentColor" stroke-width="2"/><circle cx="40" cy="110" r="29" fill="var(--mint)" stroke="currentColor"/><text x="40" y="107" text-anchor="middle" font-size="16">A</text><text x="40" y="127" text-anchor="middle" font-size="15">2日</text><circle cx="150" cy="50" r="29" fill="var(--mint)" stroke="currentColor"/><text x="150" y="47" text-anchor="middle" font-size="16">B</text><text x="150" y="67" text-anchor="middle" font-size="15">5日</text><circle cx="150" cy="170" r="29" fill="var(--mint)" stroke="currentColor"/><text x="150" y="167" text-anchor="middle" font-size="16">C</text><text x="150" y="187" text-anchor="middle" font-size="15">3日</text><circle cx="272" cy="110" r="29" fill="var(--mint)" stroke="currentColor"/><text x="272" y="107" text-anchor="middle" font-size="16">D</text><text x="272" y="127" text-anchor="middle" font-size="15">2日</text><text x="160" y="230" text-anchor="middle" font-size="16">完了は 9日後</text></g></svg><figcaption>数字はこの図の独立した練習条件です。左のAから右のDへ進み、BとCが合流するため、二つの経路を足し合わせず長い方を待ちます。</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-project-visual-lab" data-ip-lab aria-labelledby="ip-project-visual-title"><h3 id="ip-project-visual-title">一つの作業を変え、合流で待つ相手を比べる</h3><p>Aの後にBとC、両方の後にDを行う独立した例です。人員の競合はなく、各作業は終わり次第次へ進めます。各経路を足し、どちらが完了を決めるかを予測します。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-project-choice">変える条件</label><select id="ip-project-choice" data-ip-lab-choice><option value="0">B5日・C3日</option><option value="1">B2日・C3日</option><option value="2">B5日・C6日</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="経路A→B→Dは2＋5＋2＝9日、A→C→Dは7日。DはBの終了を待つので、全体9日です。"><figure id="ip-project-case-0" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 255" width="480" height="382.5" role="img" aria-label="Aの後にBとCを並行し、両方の後にD。A2日、B5日、C3日、D2日。全体9日。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><line x1="66" y1="96" x2="121" y2="65" stroke="currentColor" stroke-width="2"/><line x1="66" y1="124" x2="121" y2="156" stroke="currentColor" stroke-width="2"/><line x1="178" y1="64" x2="246" y2="95" stroke="currentColor" stroke-width="2"/><line x1="178" y1="156" x2="246" y2="125" stroke="currentColor" stroke-width="2"/><circle cx="40" cy="110" r="29" fill="var(--mint)" stroke="currentColor"/><text x="40" y="107" text-anchor="middle" font-size="16">A</text><text x="40" y="127" text-anchor="middle" font-size="15">2日</text><circle cx="150" cy="50" r="29" fill="var(--mint)" stroke="currentColor"/><text x="150" y="47" text-anchor="middle" font-size="16">B</text><text x="150" y="67" text-anchor="middle" font-size="15">5日</text><circle cx="150" cy="170" r="29" fill="var(--mint)" stroke="currentColor"/><text x="150" y="167" text-anchor="middle" font-size="16">C</text><text x="150" y="187" text-anchor="middle" font-size="15">3日</text><circle cx="272" cy="110" r="29" fill="var(--mint)" stroke="currentColor"/><text x="272" y="107" text-anchor="middle" font-size="16">D</text><text x="272" y="127" text-anchor="middle" font-size="15">2日</text><text x="160" y="230" text-anchor="middle" font-size="16">完了は 9日後</text></g></svg><figcaption>Bが長い</figcaption></figure><p>経路A→B→Dは2＋5＋2＝9日、A→C→Dは7日。DはBの終了を待つので、全体9日です。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="B側は6日、C側は7日です。Bを3日短くしても、全体の短縮は9→7の2日で、今度はC側が制約します。" hidden><figure id="ip-project-case-1" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 255" width="480" height="382.5" role="img" aria-label="Aの後にBとCを並行し、両方の後にD。A2日、B2日、C3日、D2日。全体7日。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><line x1="66" y1="96" x2="121" y2="65" stroke="currentColor" stroke-width="2"/><line x1="66" y1="124" x2="121" y2="156" stroke="currentColor" stroke-width="2"/><line x1="178" y1="64" x2="246" y2="95" stroke="currentColor" stroke-width="2"/><line x1="178" y1="156" x2="246" y2="125" stroke="currentColor" stroke-width="2"/><circle cx="40" cy="110" r="29" fill="var(--mint)" stroke="currentColor"/><text x="40" y="107" text-anchor="middle" font-size="16">A</text><text x="40" y="127" text-anchor="middle" font-size="15">2日</text><circle cx="150" cy="50" r="29" fill="var(--mint)" stroke="currentColor"/><text x="150" y="47" text-anchor="middle" font-size="16">B</text><text x="150" y="67" text-anchor="middle" font-size="15">2日</text><circle cx="150" cy="170" r="29" fill="var(--mint)" stroke="currentColor"/><text x="150" y="167" text-anchor="middle" font-size="16">C</text><text x="150" y="187" text-anchor="middle" font-size="15">3日</text><circle cx="272" cy="110" r="29" fill="var(--mint)" stroke="currentColor"/><text x="272" y="107" text-anchor="middle" font-size="16">D</text><text x="272" y="127" text-anchor="middle" font-size="15">2日</text><text x="160" y="230" text-anchor="middle" font-size="16">完了は 7日後</text></g></svg><figcaption>Bを3日短縮</figcaption></figure><p>B側は6日、C側は7日です。Bを3日短くしても、全体の短縮は9→7の2日で、今度はC側が制約します。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="B側は9日、C側は10日です。DはCの終了を待つので10日。条件変更の後は最長経路を計算し直します。" hidden><figure id="ip-project-case-2" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 255" width="480" height="382.5" role="img" aria-label="Aの後にBとCを並行し、両方の後にD。A2日、B5日、C6日、D2日。全体10日。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><line x1="66" y1="96" x2="121" y2="65" stroke="currentColor" stroke-width="2"/><line x1="66" y1="124" x2="121" y2="156" stroke="currentColor" stroke-width="2"/><line x1="178" y1="64" x2="246" y2="95" stroke="currentColor" stroke-width="2"/><line x1="178" y1="156" x2="246" y2="125" stroke="currentColor" stroke-width="2"/><circle cx="40" cy="110" r="29" fill="var(--mint)" stroke="currentColor"/><text x="40" y="107" text-anchor="middle" font-size="16">A</text><text x="40" y="127" text-anchor="middle" font-size="15">2日</text><circle cx="150" cy="50" r="29" fill="var(--mint)" stroke="currentColor"/><text x="150" y="47" text-anchor="middle" font-size="16">B</text><text x="150" y="67" text-anchor="middle" font-size="15">5日</text><circle cx="150" cy="170" r="29" fill="var(--mint)" stroke="currentColor"/><text x="150" y="167" text-anchor="middle" font-size="16">C</text><text x="150" y="187" text-anchor="middle" font-size="15">6日</text><circle cx="272" cy="110" r="29" fill="var(--mint)" stroke="currentColor"/><text x="272" y="107" text-anchor="middle" font-size="16">D</text><text x="272" y="127" text-anchor="middle" font-size="15">2日</text><text x="160" y="230" text-anchor="middle" font-size="16">完了は 10日後</text></g></svg><figcaption>Cが長くなる</figcaption></figure><p>B側は9日、C側は10日です。DはCの終了を待つので10日。条件変更の後は最長経路を計算し直します。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>B5日・C3日</dt><dd>経路A→B→Dは2＋5＋2＝9日、A→C→Dは7日。DはBの終了を待つので、全体9日です。</dd><dt>B2日・C3日</dt><dd>B側は6日、C側は7日です。Bを3日短くしても、全体の短縮は9→7の2日で、今度はC側が制約します。</dd><dt>B5日・C6日</dt><dd>B側は9日、C側は10日です。DはCの終了を待つので10日。条件変更の後は最長経路を計算し直します。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## 依存関係と最短期間
 

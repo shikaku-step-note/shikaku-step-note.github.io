@@ -1,36 +1,74 @@
 ---
 {
-  'stableId': 'ip-cryptography',
-  'qualification': 'it-passport',
-  'title': '暗号・電子署名と証明書',
-  'description': '共通鍵と公開鍵を区別する。署名と証明書の役割を説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 46,
-  'minutes': 73,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 23,
-  'syllabus': [63],
-  'objectives': ['共通鍵と公開鍵を区別する', '署名と証明書の役割を説明する'],
-  'prerequisite': '直前の「攻撃の手口と多層防御」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['共通鍵暗号', '公開鍵暗号', '電子署名', '認証局'],
-  'glossary':
-    [
-      { 'term': '共通鍵暗号', 'definition': '暗号化と復号に同じ鍵を使う暗号方式。' },
-      { 'term': '公開鍵暗号', 'definition': '対になる公開鍵と秘密鍵を使う暗号方式。' },
-      {
-        'term': '電子署名',
-        'definition': '秘密鍵による署名を公開鍵で検証し、作成者確認や改ざん検出等を支える仕組み。',
-      },
-      { 'term': '認証局', 'definition': '公開鍵と主体の対応等を示す証明書を発行する機関。' },
-    ],
-  "inlineGlossary": [
-    {"id": "symmetric-key-cryptography", "term": "共通鍵暗号"},
-    {"id": "public-key-cryptography", "term": "公開鍵暗号"},
-    {"id": "digital-signature", "term": "電子署名"},
-    {"id": "certificate-authority", "term": "認証局"},
-    {"id": "hash-function", "term": "ハッシュ関数", "definition": "データから一定の長さの値を計算する関数です。暗号学的なハッシュは、データが変わっていないかを確かめる用途などに使います。"},
-    {"id": "pki", "term": "PKI", "definition": "公開鍵基盤（Public Key Infrastructure）です。電子証明書の発行や失効の確認などを通じ、公開鍵を信頼して使うための仕組みです。"}
+  "stableId": "ip-cryptography",
+  "qualification": "it-passport",
+  "title": "暗号・電子署名と証明書",
+  "description": "共通鍵と公開鍵を区別する。署名と証明書の役割を説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 72,
+  "minutes": 73,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 23,
+  "syllabus": [
+    63
   ],
+  "objectives": [
+    "共通鍵と公開鍵を区別する",
+    "署名と証明書の役割を説明する"
+  ],
+  "prerequisite": "情報セキュリティの性質と認証の役割を学習済みであること。",
+  "keywords": [
+    "共通鍵暗号",
+    "公開鍵暗号",
+    "電子署名",
+    "認証局"
+  ],
+  "glossary": [
+    {
+      "term": "共通鍵暗号",
+      "definition": "暗号化と復号に同じ鍵を使う暗号方式。"
+    },
+    {
+      "term": "公開鍵暗号",
+      "definition": "対になる公開鍵と秘密鍵を使う暗号方式。"
+    },
+    {
+      "term": "電子署名",
+      "definition": "秘密鍵による署名を公開鍵で検証し、作成者確認や改ざん検出等を支える仕組み。"
+    },
+    {
+      "term": "認証局",
+      "definition": "公開鍵と主体の対応等を示す証明書を発行する機関。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "symmetric-key-cryptography",
+      "term": "共通鍵暗号"
+    },
+    {
+      "id": "public-key-cryptography",
+      "term": "公開鍵暗号"
+    },
+    {
+      "id": "digital-signature",
+      "term": "電子署名"
+    },
+    {
+      "id": "certificate-authority",
+      "term": "認証局"
+    },
+    {
+      "id": "hash-function",
+      "term": "ハッシュ関数",
+      "definition": "データから一定の長さの値を計算する関数です。暗号学的なハッシュは、データが変わっていないかを確かめる用途などに使います。"
+    },
+    {
+      "id": "pki",
+      "term": "PKI",
+      "definition": "公開鍵基盤（Public Key Infrastructure）です。電子証明書の発行や失効の確認などを通じ、公開鍵を信頼して使うための仕組みです。"
+    }
+  ]
 }
 ---
 
@@ -51,6 +89,26 @@
 ## 例：契約書を安全に送る
 
 相手だけ読めるようにする処理と、誰が作成し途中で変わっていないかを検証する処理を区別します。暗号化に使う公開鍵の持ち主を確認しなければ、攻撃者の鍵で暗号化する危険があります。TLSでは証明書等を使った認証と鍵の共有等を経て通信を保護します。秘密鍵を漏らせば、数学的に強い方式でも安全な運用になりません。
+
+
+<span id="ip-cryptography-upgrade-teaching"></span>
+
+## 鍵の持ち主を、確認したい性質から選ぶ
+
+暗号化は、適切な鍵を持つ相手が内容を読めるように情報を変換する仕組みです。署名は、内容の改変や署名に使われた鍵との対応を確認するために使います。どちらにも鍵という言葉が出ますが、同じ向きで同じ処理をするわけではありません。何を秘密にし、誰の関与を確認したいかを先に決めます。
+
+基本例として、受信者Bだけに読んでほしい文書を送ります。公開鍵暗号の単純な例ではBの公開鍵で暗号化し、対応するBの秘密鍵で復号します。送信者Aの公開鍵で暗号化すると、Bに読ませるという目的と鍵の持ち主が一致しません。
+
+次は、Aが送った内容が途中で変わっていないかをBが確かめる例です。AはAの秘密鍵で署名を作り、Bは対応するAの公開鍵で検証します。ハッシュ関数は内容から一定長の値を求めるために用いますが、ハッシュ値を一緒に送るだけでは、攻撃者が本文とハッシュ値を両方変える問題を解決できません。誰の鍵で作られた署名かまで確認する必要があります。
+
+応用では、入手した公開鍵が本当に相手のものかを考えます。証明書は公開鍵と対象の情報を結び付けるための資料で、信頼できる発行関係や対象名、有効期間などを検証します。HTTPSの表示は通信の保護に関する手掛かりですが、掲載情報が必ず正しいことや相手の商取引が必ず安全なことまで保証しません。目的ごとに、成立する性質と残る判断を区別します。
+
+<figure id="ip-cryptography-key-envelope" data-ip-visual-type="illustration"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="封筒は内容、錠の記号は暗号化の役割を示す模式図です。暗号の実際の強度を物理的な錠で説明するものではありません。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="35" y="65" width="125" height="85" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M35 65l63 44 62 -44" fill="none" stroke="currentColor" stroke-width="2"/><rect x="238" y="77" width="69" height="62" rx="4" fill="var(--mint)" stroke="currentColor"/><path d="M249 78v-18a23 23 0 0 1 46 0v18" fill="none" stroke="currentColor" stroke-width="2"/><path d="M168 108L232 108l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="98" y="191" font-size="20" text-anchor="middle" fill="currentColor">送る内容</text><text x="273" y="191" font-size="20" text-anchor="middle" fill="currentColor">暗号化</text><text x="180" y="235" font-size="19" text-anchor="middle" fill="currentColor">読む相手と鍵の役割を分ける</text></svg><figcaption>封筒は内容、錠の記号は暗号化の役割を示す模式図です。暗号の実際の強度を物理的な錠で説明するものではありません。</figcaption></figure>
+
+<section class="ip-visual-lab" data-ip-lab id="ip-cryptography-visual-lab"><h3>目的を変え、誰の鍵を使うか確かめる</h3><p>秘密にする相手と、署名を作る相手を分けて読みます。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-cryptography-case-0"><input id="ip-cryptography-case-0" type="radio" name="ip-cryptography-case" value="0" data-ip-lab-choice checked>内容を秘密に送りたい</label><label for="ip-cryptography-case-1"><input id="ip-cryptography-case-1" type="radio" name="ip-cryptography-case" value="1" data-ip-lab-choice>署名を確かめたい</label><label for="ip-cryptography-case-2"><input id="ip-cryptography-case-2" type="radio" name="ip-cryptography-case" value="2" data-ip-lab-choice>公開鍵の相手を確認したい</label></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="読む相手を受信者に限定したいので、公開鍵暗号の基本例では受信者の公開鍵で暗号化します。実際の通信では共通鍵方式と組み合わせる方式も使われます。"><figure id="ip-cryptography-crypto-0" data-ip-visual-type="relationship"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="公開鍵暗号の単純化した例。受信者の公開鍵で暗号化し、対応する秘密鍵で復号します。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="20" y="52" width="90" height="57" rx="4" fill="var(--blue)" stroke="currentColor"/><rect x="27" y="58" width="76" height="41" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M12 113h106l-9 9H21z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="245" y="45" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="253" y="64" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="245" y="77" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="253" y="96" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="245" y="109" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="253" y="128" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><path d="M113 81L242 81l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="180" y="185" font-size="21" text-anchor="middle" fill="currentColor">受信者の鍵を使う</text><text x="180" y="219" font-size="20" text-anchor="middle" fill="currentColor">対応する秘密鍵で復号</text></svg><figcaption>公開鍵暗号の単純化した例。受信者の公開鍵で暗号化し、対応する秘密鍵で復号します。</figcaption></figure><p>読む相手を受信者に限定したいので、公開鍵暗号の基本例では受信者の公開鍵で暗号化します。実際の通信では共通鍵方式と組み合わせる方式も使われます。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="電子署名は送信者の秘密鍵で作り、対応する公開鍵で検証します。本文を誰にも読ませないこととは別の目的です。秘密鍵が漏れた場合などの前提も考慮します。" hidden><figure id="ip-cryptography-crypto-1" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-cryptography-crypto-1-caption"><table><caption id="ip-cryptography-crypto-1-caption">署名の役割</caption><thead><tr><th scope="col">行為</th><th scope="col">鍵の持ち主</th></tr></thead><tbody><tr><td>署名を作成</td><td>送信者の秘密鍵</td></tr><tr><td>署名を検証</td><td>対応する送信者の公開鍵</td></tr></tbody></table></div><figcaption>署名の作成と検証に使う鍵を対応させます。</figcaption></figure><p>電子署名は送信者の秘密鍵で作り、対応する公開鍵で検証します。本文を誰にも読ませないこととは別の目的です。秘密鍵が漏れた場合などの前提も考慮します。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="相手の名前と鍵の対応を確認するために証明書と信頼関係を検証します。画面上の名称が似ているだけで正規の相手とは判断しません。" hidden><figure id="ip-cryptography-crypto-2" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-cryptography-crypto-2-caption"><table><caption id="ip-cryptography-crypto-2-caption">証明書の確認項目</caption><thead><tr><th scope="col">項目</th><th scope="col">確認する関係</th></tr></thead><tbody><tr><td>対象名</td><td>接続しようとする相手と一致するか</td></tr><tr><td>有効性</td><td>有効期間・失効等の状態</td></tr><tr><td>発行の信頼</td><td>信頼する認証局へのつながり</td></tr></tbody></table></div><figcaption>証明書を持っているという事実だけでは検証は完了しません。</figcaption></figure><p>相手の名前と鍵の対応を確認するために証明書と信頼関係を検証します。画面上の名称が似ているだけで正規の相手とは判断しません。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>全ての条件の考え方を読む</summary><dl><dt>内容を秘密に送りたい</dt><dd>読む相手を受信者に限定したいので、公開鍵暗号の基本例では受信者の公開鍵で暗号化します。実際の通信では共通鍵方式と組み合わせる方式も使われます。</dd><dt>署名を確かめたい</dt><dd>電子署名は送信者の秘密鍵で作り、対応する公開鍵で検証します。本文を誰にも読ませないこととは別の目的です。秘密鍵が漏れた場合などの前提も考慮します。</dd><dt>公開鍵の相手を確認したい</dt><dd>相手の名前と鍵の対応を確認するために証明書と信頼関係を検証します。画面上の名称が似ているだけで正規の相手とは判断しません。</dd></dl></details><p>図の条件変更は練習用です。この操作は学習記録の得点には含みません。</p></section>
+
+<figure id="ip-cryptography-signature-record" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-cryptography-signature-record-caption"><table><caption id="ip-cryptography-signature-record-caption">署名・証明書の確認資料</caption><thead><tr><th scope="col">確認したいこと</th><th scope="col">用いるもの</th><th scope="col">混同しないこと</th></tr></thead><tbody><tr><td>受信内容の改変と署名鍵の対応</td><td>電子署名を検証する公開鍵</td><td>本文を秘密にする暗号化とは目的が異なる</td></tr><tr><td>公開鍵と対象名の対応</td><td>信頼関係を確認した証明書</td><td>名前だけ似た相手を無条件に信用しない</td></tr><tr><td>内容を読める相手の制限</td><td>適切な鍵での暗号化</td><td>送信者の本人確認が自動で全て済むとは限らない</td></tr></tbody></table></div><figcaption>暗号化、署名、証明書は組み合わせて使いますが、確認する性質は同じではありません。</figcaption></figure>
+
 
 ## まとめ
 

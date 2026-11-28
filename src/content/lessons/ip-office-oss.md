@@ -1,35 +1,70 @@
 ---
 {
-  'stableId': 'ip-office-oss',
-  'qualification': 'it-passport',
-  'title': 'オフィスツールとOSS',
-  'description': '表計算の参照と集計を説明する。OSSの利用条件と保守を確認する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 34,
-  'minutes': 73,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 17,
-  'syllabus': [47, 48],
-  'objectives': ['表計算の参照と集計を説明する', 'OSSの利用条件と保守を確認する'],
-  'prerequisite': '直前の「OSとファイルシステム」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['相対参照', '絶対参照', 'ピボットテーブル', 'OSS'],
-  'glossary':
-    [
-      { 'term': '相対参照', 'definition': '数式をコピーした位置に応じて参照先が変わる指定。' },
-      { 'term': '絶対参照', 'definition': '数式をコピーしても指定した行や列の参照先を固定する指定。' },
-      { 'term': 'ピボットテーブル', 'definition': 'データを分類別に集計し、切り口を変えて分析する機能。' },
-      {
-        'term': 'OSS',
-        'definition': '利用・改変・再配布等を認めるライセンスの条件でソースコードが提供されるソフトウェア。',
-      },
-    ],
-  "inlineGlossary": [
-    {"id": "relative-reference", "term": "相対参照"},
-    {"id": "absolute-reference", "term": "絶対参照"},
-    {"id": "pivot-table", "term": "ピボットテーブル"},
-    {"id": "oss", "term": "OSS"},
-    {"id": "mixed-reference", "term": "複合参照", "definition": "表計算の式で列または行の片方だけを固定する参照です。例えば $B3 は列をBに固定し、行はコピー先に応じて動きます。"}
+  "stableId": "ip-office-oss",
+  "qualification": "it-passport",
+  "title": "オフィスツールとOSS",
+  "description": "表計算の参照と集計を説明する。OSSの利用条件と保守を確認する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 53,
+  "minutes": 98,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 17,
+  "syllabus": [
+    47,
+    48
   ],
+  "objectives": [
+    "表計算の参照と集計を説明する",
+    "OSSの利用条件と保守を確認する"
+  ],
+  "prerequisite": "直前の「OSとファイルシステム」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "相対参照",
+    "絶対参照",
+    "ピボットテーブル",
+    "OSS"
+  ],
+  "glossary": [
+    {
+      "term": "相対参照",
+      "definition": "数式をコピーした位置に応じて参照先が変わる指定。"
+    },
+    {
+      "term": "絶対参照",
+      "definition": "数式をコピーしても指定した行や列の参照先を固定する指定。"
+    },
+    {
+      "term": "ピボットテーブル",
+      "definition": "データを分類別に集計し、切り口を変えて分析する機能。"
+    },
+    {
+      "term": "OSS",
+      "definition": "利用・改変・再配布等を認めるライセンスの条件でソースコードが提供されるソフトウェア。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "relative-reference",
+      "term": "相対参照"
+    },
+    {
+      "id": "absolute-reference",
+      "term": "絶対参照"
+    },
+    {
+      "id": "pivot-table",
+      "term": "ピボットテーブル"
+    },
+    {
+      "id": "oss",
+      "term": "OSS"
+    },
+    {
+      "id": "mixed-reference",
+      "term": "複合参照",
+      "definition": "表計算の式で列または行の片方だけを固定する参照です。例えば $B3 は列をBに固定し、行はコピー先に応じて動きます。"
+    }
+  ]
 }
 ---
 
@@ -38,6 +73,27 @@
 文書作成、表計算、プレゼンテーションは、同じ情報でも異なる形へまとめる道具です。文書は文章の順に説明を読むために使い、表計算は値と式の関係を保って繰り返し計算します。プレゼンテーションでは説明を聞く人が要点と根拠を追えるよう、一画面で扱う情報を選びます。
 
 文書の見出しへスタイルを割り当てれば、階層の意味を保ったまま書式をそろえられます。表計算は元のセルを変えると関係する計算結果も変わります。共同編集では、誰が読めるか、誰が変更できるか、誤った変更をどこへ戻すかも、公開範囲や履歴として確認します。
+
+
+<span id="ip-office-oss-upgrade-foundations"></span>
+
+## セルの値と式、配布する形式と利用条件を確認する
+
+表計算ソフトでは、行と列が交わる場所をセルと呼び、列記号と行番号で指定します。B2なら列B・行2です。セルには数値や文字、ほかのセルを使って計算する式などを入れます。画面に同じ360と表示されていても、固定の数値360と、単価×数量の計算結果では、元の値を変えた後の動きが違います。
+
+単価120円をB2、数量3をC2へ置いたなら、金額はB2とC2の値を掛けて360円です。式で関係を残せば、数量を4へ変えたときに480円へ再計算できます。単に360を直接入力したセルは、数量の変更と自動的には連動しません。計算結果が一度合うことに加え、更新したときに正しい関係が保たれるかを確認します。
+
+### 例題　配布後に何をしたいかで形式を選ぶ
+
+受け手が値を再計算したいなら、式や参照関係を扱える形式が必要です。CSVは一般に区切り文字などで値を交換する形式で、表計算固有の装飾や複数シート、計算式の動作まで同じように保存できるとは限りません。PDFで印刷時の見た目を保つ場合も、元の計算式を使って編集する目的とは分けます。どの情報を渡し、どの操作を受け手に求めるかから形式を決めます。
+
+ツール自体を選ぶときは、価格、利用の許諾、保守やサポートを別々に見ます。無料で入手できることは、改変や再配布の許可を意味しません。OSSは、ソースコードの利用や改変、再配布などを認めるライセンスの下で提供されますが、表示や配布などに条件が付く場合があります。個別の条件は実際のライセンスで確認します。
+
+OSSの説明では、[Open Source Initiativeの定義](https://opensource.org/osd)も確認しました。ソースを読めるだけでなく、利用・改変・配布に関する条件まで含めて考える点を押さえます。具体的な著作権や許諾の判断は、法務の章と合わせて確認してください。以下では、式の参照とツールの利用を、独自の例で練習します。
+
+<figure id="ip-office-oss-cell-object" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="480" height="450" role="img" aria-label="ワークシート。列AからC、行1から4。甲の単価はB2の120、数量はC2の3。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><rect x="20" y="30" width="280" height="210" fill="var(--paper)" stroke="currentColor" /><line x1="20" y1="30" x2="20" y2="240" stroke="currentColor" /><line x1="60" y1="30" x2="60" y2="240" stroke="currentColor" /><line x1="140" y1="30" x2="140" y2="240" stroke="currentColor" /><line x1="220" y1="30" x2="220" y2="240" stroke="currentColor" /><line x1="300" y1="30" x2="300" y2="240" stroke="currentColor" /><line x1="20" y1="30" x2="300" y2="30" stroke="currentColor" /><line x1="20" y1="70" x2="300" y2="70" stroke="currentColor" /><line x1="20" y1="112" x2="300" y2="112" stroke="currentColor" /><line x1="20" y1="154" x2="300" y2="154" stroke="currentColor" /><line x1="20" y1="196" x2="300" y2="196" stroke="currentColor" /><line x1="20" y1="240" x2="300" y2="240" stroke="currentColor" /><text x="100" y="57" text-anchor="middle" font-size="16">A</text><text x="180" y="57" text-anchor="middle" font-size="16">B</text><text x="260" y="57" text-anchor="middle" font-size="16">C</text><text x="39" y="97" text-anchor="middle" font-size="16">1</text><text x="39" y="139" text-anchor="middle" font-size="16">2</text><text x="39" y="181" text-anchor="middle" font-size="16">3</text><text x="39" y="223" text-anchor="middle" font-size="16">4</text><text x="100" y="97" text-anchor="middle" font-size="16">商品</text><text x="180" y="97" text-anchor="middle" font-size="16">単価</text><text x="260" y="97" text-anchor="middle" font-size="16">数量</text><text x="100" y="139" text-anchor="middle" font-size="16">甲</text><text x="180" y="139" text-anchor="middle" font-size="16">120</text><text x="260" y="139" text-anchor="middle" font-size="16">3</text><text x="100" y="181" text-anchor="middle" font-size="16">乙</text><text x="180" y="181" text-anchor="middle" font-size="16">200</text><text x="260" y="181" text-anchor="middle" font-size="16">2</text><rect x="221" y="113" width="78" height="40" fill="none" stroke="currentColor" stroke-width="3"/><text x="160" y="276" text-anchor="middle" font-size="15">一つのセルを列と行で指定</text></g></svg><figcaption>C2は列C・行2にある数量3です。列と行の役割を読み、単価B2と数量C2から金額を求める関係を作ります。</figcaption></figure><figure id="ip-office-oss-quantity-amount" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 169" width="480" height="253.5" role="img" aria-label="単価×数量で別々に求める。甲360円,乙400円" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="12" y="23" text-anchor="start" font-size="16">単価×数量で別々に求める</text><text x="12" y="69" text-anchor="start" font-size="16">甲</text><rect x="76" y="52" width="187.2" height="24" fill="var(--mint)" stroke="currentColor" /><text x="263.2" y="95" text-anchor="end" font-size="14">360円</text><text x="12" y="121" text-anchor="start" font-size="16">乙</text><rect x="76" y="104" width="208.0" height="24" fill="var(--blue)" stroke="currentColor" /><text x="284.0" y="147" text-anchor="end" font-size="14">400円</text></g></svg><figcaption>甲は120×3＝360円、乙は200×2＝400円です。見た目の行数ではなく、その行が表す取引の値を使います。</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-office-oss-visual-lab" data-ip-lab aria-labelledby="ip-office-oss-visual-title"><h3 id="ip-office-oss-visual-title">入手できることと、使い方の条件を分ける</h3><p>業務の表を作る場面と、ツールを選ぶ場面の確認を切り替えます。何が残る形式か、何が許される使い方かを判断してください。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-office-oss-choice">変える条件</label><select id="ip-office-oss-choice" data-ip-lab-choice><option value="0">式を含む表の配布</option><option value="1">無料ソフトの条件</option><option value="2">OSSの条件</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="値だけに変換すると、元の式や後から再計算する関係を失う場合があります。配布形式と、受け手が何をしたいかを対応させます。"><figure id="ip-office-oss-case-0" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="利用と配布の確認メモ。ファイル：計算式を保持。表示　　：見た目を整える。注意　　：式と値を区別" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">利用と配布の確認メモ</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">ファイル：計算式を保持</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">表示　　：見た目を整える</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">注意　　：式と値を区別</text></g></svg><figcaption>保存と表示</figcaption></figure><p>値だけに変換すると、元の式や後から再計算する関係を失う場合があります。配布形式と、受け手が何をしたいかを対応させます。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="無料で利用できても、改変や再配布が自由とは限りません。料金と利用許諾の範囲は別の条件です。" hidden><figure id="ip-office-oss-case-1" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="利用と配布の確認メモ。価格　　：無料で入手。許諾　　：条件を別途確認。注意　　：再配布の可否" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">利用と配布の確認メモ</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">価格　　：無料で入手</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">許諾　　：条件を別途確認</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">注意　　：再配布の可否</text></g></svg><figcaption>価格と許諾</figcaption></figure><p>無料で利用できても、改変や再配布が自由とは限りません。料金と利用許諾の範囲は別の条件です。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="OSSにもライセンスがあります。著作権表示や配布時の条件などを確認し、無条件の素材として扱わないようにします。" hidden><figure id="ip-office-oss-case-2" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="利用と配布の確認メモ。ソース　：利用・改変等が可能。条件　　：各ライセンスを確認。注意　　：表示・配布等の義務" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">利用と配布の確認メモ</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">ソース　：利用・改変等が可能</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">条件　　：各ライセンスを確認</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">注意　　：表示・配布等の義務</text></g></svg><figcaption>OSSの利用条件</figcaption></figure><p>OSSにもライセンスがあります。著作権表示や配布時の条件などを確認し、無条件の素材として扱わないようにします。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>式を含む表の配布</dt><dd>値だけに変換すると、元の式や後から再計算する関係を失う場合があります。配布形式と、受け手が何をしたいかを対応させます。</dd><dt>無料ソフトの条件</dt><dd>無料で利用できても、改変や再配布が自由とは限りません。料金と利用許諾の範囲は別の条件です。</dd><dt>OSSの条件</dt><dd>OSSにもライセンスがあります。著作権表示や配布時の条件などを確認し、無条件の素材として扱わないようにします。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## 表計算の参照
 

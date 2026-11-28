@@ -1,33 +1,75 @@
 ---
 {
-  'stableId': 'ip-media',
-  'qualification': 'it-passport',
-  'title': '画像・音声・動画と圧縮',
-  'description': 'デジタル化と容量を計算する。メディア形式と圧縮の違いを説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 39,
-  'minutes': 73,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 20,
-  'syllabus': [52, 53],
-  'objectives': ['デジタル化と容量を計算する', 'メディア形式と圧縮の違いを説明する'],
-  'prerequisite': '直前の「情報デザインと使いやすい画面」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['標本化', '量子化', '可逆圧縮', 'AR'],
-  'glossary':
-    [
-      { 'term': '標本化', 'definition': '連続した信号を一定間隔などで取り出すこと。' },
-      { 'term': '量子化', 'definition': '信号の値を有限個の段階に割り当てること。' },
-      { 'term': '可逆圧縮', 'definition': '伸長により元のデータを完全に復元できる圧縮。' },
-      { 'term': 'AR', 'definition': '現実の景色などにデジタル情報を重ねて提示する拡張現実。' },
-    ],
-  "inlineGlossary": [
-    {"id": "sampling", "term": "標本化"},
-    {"id": "quantization", "term": "量子化"},
-    {"id": "lossless-compression", "term": "可逆圧縮"},
-    {"id": "ar", "term": "AR"},
-    {"id": "raster-image", "term": "ラスター画像", "definition": "画素を格子状に並べ、それぞれの色などで画像を表す方式です。拡大すると個々の画素が目立つことがあります。"},
-    {"id": "vector-image", "term": "ベクター画像", "definition": "線や図形を座標や数式などで表す方式です。表示時に形を描き直すため、拡大しても輪郭を保ちやすくなります。"}
+  "stableId": "ip-media",
+  "qualification": "it-passport",
+  "title": "画像・音声・動画と圧縮",
+  "description": "デジタル化と容量を計算する。メディア形式と圧縮の違いを説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 59,
+  "minutes": 73,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 20,
+  "syllabus": [
+    52,
+    53
   ],
+  "objectives": [
+    "デジタル化と容量を計算する",
+    "メディア形式と圧縮の違いを説明する"
+  ],
+  "prerequisite": "ビット・バイトと四則計算を確認してから進みます。単位は本文でも対応させます。",
+  "keywords": [
+    "標本化",
+    "量子化",
+    "可逆圧縮",
+    "AR"
+  ],
+  "glossary": [
+    {
+      "term": "標本化",
+      "definition": "連続した信号を一定間隔などで取り出すこと。"
+    },
+    {
+      "term": "量子化",
+      "definition": "信号の値を有限個の段階に割り当てること。"
+    },
+    {
+      "term": "可逆圧縮",
+      "definition": "伸長により元のデータを完全に復元できる圧縮。"
+    },
+    {
+      "term": "AR",
+      "definition": "現実の景色などにデジタル情報を重ねて提示する拡張現実。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "sampling",
+      "term": "標本化"
+    },
+    {
+      "id": "quantization",
+      "term": "量子化"
+    },
+    {
+      "id": "lossless-compression",
+      "term": "可逆圧縮"
+    },
+    {
+      "id": "ar",
+      "term": "AR"
+    },
+    {
+      "id": "raster-image",
+      "term": "ラスター画像",
+      "definition": "画素を格子状に並べ、それぞれの色などで画像を表す方式です。拡大すると個々の画素が目立つことがあります。"
+    },
+    {
+      "id": "vector-image",
+      "term": "ベクター画像",
+      "definition": "線や図形を座標や数式などで表す方式です。表示時に形を描き直すため、拡大しても輪郭を保ちやすくなります。"
+    }
+  ]
 }
 ---
 
@@ -48,6 +90,44 @@
 ## 圧縮と応用
 
 可逆圧縮は元へ完全に戻せ、非可逆圧縮は情報の一部を省くため完全には戻せません。ZIPは可逆圧縮の例です。ランレングス法は同じ値の連続をまとめます。CGは画像生成、VRは仮想空間の体験、<a class="lesson-term" data-lesson-term href="#lesson-term-ar">AR</a>は現実に情報を重ねる表現、MRは現実と仮想の関係を扱います。用途に応じて画質、遅延、容量、権利を検討します。
+
+
+<span id="ip-media-upgrade-teaching"></span>
+
+## 何を細かくするのかを、時刻と値に分ける
+
+音声を数値にするときは、時間方向に測る間隔と、測った値を何段階で区別するかを別々に決めます。一定の間隔で値を測るのがサンプリングです。測定値を限られた段階へ丸めるのが量子化で、その後に各段階へビット列を割り当てます。どちらも「細かさ」に関係しますが、変える対象が異なります。
+
+基本例として、1秒に8,000回測り、1回の値に8ビットを使うモノラル音声を考えます。ヘッダなどを除く非圧縮のデータ量は、8,000×8＝64,000ビット/秒です。1バイトは8ビットなので、8,000バイト/秒になります。ビットとバイトを同じ単位として扱うと8倍の違いが出ます。
+
+代表例では、44,100回/秒、16ビット、ステレオの2チャネル、10秒を保存します。測定回数に各値のビット数、チャネル数、時間を掛け、44,100×16×2×10＝14,112,000ビット。8で割ると1,764,000バイトです。この計算は非圧縮で付加情報を除くという仮定に立ち、実際の圧縮ファイル容量をそのまま予測するものではありません。
+
+条件を変えてチャネルを一つにすれば、同じ測定回数・ビット数・時間ではデータ量も半分になります。一方、圧縮形式だけを変えたときは、同じ品質や同じ圧縮率になると限りません。可逆圧縮は元のデータへ完全に戻せる方式、非可逆圧縮は一部の情報を省いて小さくする方式です。文書中の正確な文字や医用記録など、戻した値を完全に一致させる必要のある用途では、この違いが選択条件になります。
+
+<figure id="ip-media-quantization" data-ip-visual-type="graph"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="同じ時刻の測定値を、異なる段階数へ丸めた模式図。サンプリングの間隔は変えていません。" style="max-width:100%;height:auto;color:var(--ink)"><path d="M28 26v145h305" fill="none" stroke="currentColor" stroke-width="2"/><text x="17" y="35" font-size="16" text-anchor="start" fill="currentColor">7</text><text x="16" y="179" font-size="16" text-anchor="start" fill="currentColor">0</text><path d="M43 171V152.42857142857144" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="43" cy="152.42857142857144" r="5" fill="var(--teal)"/><path d="M82 171V115.28571428571429" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="82" cy="115.28571428571429" r="5" fill="var(--teal)"/><path d="M121 171V41.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="121" cy="41.0" r="5" fill="var(--teal)"/><path d="M160 171V59.571428571428584" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="160" cy="59.571428571428584" r="5" fill="var(--teal)"/><path d="M199 171V133.85714285714286" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="199" cy="133.85714285714286" r="5" fill="var(--teal)"/><path d="M238 171V152.42857142857144" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="238" cy="152.42857142857144" r="5" fill="var(--teal)"/><path d="M277 171V78.14285714285714" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="277" cy="78.14285714285714" r="5" fill="var(--teal)"/><path d="M316 171V41.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="316" cy="41.0" r="5" fill="var(--teal)"/><path d="M43 152.42857142857144L82 115.28571428571429L121 41.0L160 59.571428571428584L199 133.85714285714286L238 152.42857142857144L277 78.14285714285714L316 41.0" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="180" y="217" font-size="21" text-anchor="middle" fill="currentColor">8段階で値を表す</text></svg><figcaption>同じ時刻の測定値を、異なる段階数へ丸めた模式図。サンプリングの間隔は変えていません。</figcaption></figure>
+
+<section class="ip-visual-lab" data-ip-lab id="ip-media-visual-lab"><h3>測る時刻は変えず、値の段階数を変える</h3><p>点の数と位置ではなく、縦方向の値の刻みがどう変わるかに注目します。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-media-case">条件の段階</label><input id="ip-media-case" type="range" min="0" max="2" step="1" value="0" data-ip-lab-choice></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="2段階は1ビットで区別できます。細かい振幅の差は同じ値へ丸められるため、元の値との差が大きくなる場合があります。"><figure id="ip-media-sample-0" data-ip-visual-type="graph"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="同じ時刻の測定値を、異なる段階数へ丸めた模式図。サンプリングの間隔は変えていません。" style="max-width:100%;height:auto;color:var(--ink)"><path d="M28 26v145h305" fill="none" stroke="currentColor" stroke-width="2"/><text x="17" y="35" font-size="16" text-anchor="start" fill="currentColor">1</text><text x="16" y="179" font-size="16" text-anchor="start" fill="currentColor">0</text><path d="M43 171V171.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="43" cy="171.0" r="5" fill="var(--teal)"/><path d="M82 171V171.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="82" cy="171.0" r="5" fill="var(--teal)"/><path d="M121 171V41.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="121" cy="41.0" r="5" fill="var(--teal)"/><path d="M160 171V41.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="160" cy="41.0" r="5" fill="var(--teal)"/><path d="M199 171V171.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="199" cy="171.0" r="5" fill="var(--teal)"/><path d="M238 171V171.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="238" cy="171.0" r="5" fill="var(--teal)"/><path d="M277 171V41.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="277" cy="41.0" r="5" fill="var(--teal)"/><path d="M316 171V41.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="316" cy="41.0" r="5" fill="var(--teal)"/><path d="M43 171.0L82 171.0L121 41.0L160 41.0L199 171.0L238 171.0L277 41.0L316 41.0" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="180" y="217" font-size="21" text-anchor="middle" fill="currentColor">2段階で値を表す</text></svg><figcaption>同じ時刻の測定値を、異なる段階数へ丸めた模式図。サンプリングの間隔は変えていません。</figcaption></figure><p>2段階は1ビットで区別できます。細かい振幅の差は同じ値へ丸められるため、元の値との差が大きくなる場合があります。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="4段階は2ビットです。測る時刻は同じまま、値を区別する細かさが増えています。" hidden><figure id="ip-media-sample-1" data-ip-visual-type="graph"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="同じ時刻の測定値を、異なる段階数へ丸めた模式図。サンプリングの間隔は変えていません。" style="max-width:100%;height:auto;color:var(--ink)"><path d="M28 26v145h305" fill="none" stroke="currentColor" stroke-width="2"/><text x="17" y="35" font-size="16" text-anchor="start" fill="currentColor">3</text><text x="16" y="179" font-size="16" text-anchor="start" fill="currentColor">0</text><path d="M43 171V171.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="43" cy="171.0" r="5" fill="var(--teal)"/><path d="M82 171V127.66666666666667" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="82" cy="127.66666666666667" r="5" fill="var(--teal)"/><path d="M121 171V41.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="121" cy="41.0" r="5" fill="var(--teal)"/><path d="M160 171V41.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="160" cy="41.0" r="5" fill="var(--teal)"/><path d="M199 171V127.66666666666667" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="199" cy="127.66666666666667" r="5" fill="var(--teal)"/><path d="M238 171V171.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="238" cy="171.0" r="5" fill="var(--teal)"/><path d="M277 171V84.33333333333334" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="277" cy="84.33333333333334" r="5" fill="var(--teal)"/><path d="M316 171V41.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="316" cy="41.0" r="5" fill="var(--teal)"/><path d="M43 171.0L82 127.66666666666667L121 41.0L160 41.0L199 127.66666666666667L238 171.0L277 84.33333333333334L316 41.0" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="180" y="217" font-size="21" text-anchor="middle" fill="currentColor">4段階で値を表す</text></svg><figcaption>同じ時刻の測定値を、異なる段階数へ丸めた模式図。サンプリングの間隔は変えていません。</figcaption></figure><p>4段階は2ビットです。測る時刻は同じまま、値を区別する細かさが増えています。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="8段階は3ビットです。段階数を増やすと値の刻みは細かくなりますが、各測定値の保存に必要なビット数も増えます。" hidden><figure id="ip-media-sample-2" data-ip-visual-type="graph"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="同じ時刻の測定値を、異なる段階数へ丸めた模式図。サンプリングの間隔は変えていません。" style="max-width:100%;height:auto;color:var(--ink)"><path d="M28 26v145h305" fill="none" stroke="currentColor" stroke-width="2"/><text x="17" y="35" font-size="16" text-anchor="start" fill="currentColor">7</text><text x="16" y="179" font-size="16" text-anchor="start" fill="currentColor">0</text><path d="M43 171V152.42857142857144" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="43" cy="152.42857142857144" r="5" fill="var(--teal)"/><path d="M82 171V115.28571428571429" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="82" cy="115.28571428571429" r="5" fill="var(--teal)"/><path d="M121 171V41.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="121" cy="41.0" r="5" fill="var(--teal)"/><path d="M160 171V59.571428571428584" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="160" cy="59.571428571428584" r="5" fill="var(--teal)"/><path d="M199 171V133.85714285714286" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="199" cy="133.85714285714286" r="5" fill="var(--teal)"/><path d="M238 171V152.42857142857144" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="238" cy="152.42857142857144" r="5" fill="var(--teal)"/><path d="M277 171V78.14285714285714" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="277" cy="78.14285714285714" r="5" fill="var(--teal)"/><path d="M316 171V41.0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="316" cy="41.0" r="5" fill="var(--teal)"/><path d="M43 152.42857142857144L82 115.28571428571429L121 41.0L160 59.571428571428584L199 133.85714285714286L238 152.42857142857144L277 78.14285714285714L316 41.0" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="180" y="217" font-size="21" text-anchor="middle" fill="currentColor">8段階で値を表す</text></svg><figcaption>同じ時刻の測定値を、異なる段階数へ丸めた模式図。サンプリングの間隔は変えていません。</figcaption></figure><p>8段階は3ビットです。段階数を増やすと値の刻みは細かくなりますが、各測定値の保存に必要なビット数も増えます。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>全ての条件の考え方を読む</summary><dl><dt>2段階</dt><dd>2段階は1ビットで区別できます。細かい振幅の差は同じ値へ丸められるため、元の値との差が大きくなる場合があります。</dd><dt>4段階</dt><dd>4段階は2ビットです。測る時刻は同じまま、値を区別する細かさが増えています。</dd><dt>8段階</dt><dd>8段階は3ビットです。段階数を増やすと値の刻みは細かくなりますが、各測定値の保存に必要なビット数も増えます。</dd></dl></details><p>図の条件変更は練習用です。この操作は学習記録の得点には含みません。</p></section>
+
+<figure id="ip-media-pixel-grid" data-ip-visual-type="spatial"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="画素数は面積の積で求めます。ここでは40画素の小さな模式図で、色の段階数と画素の個数を分けます。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="67" y="20" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="95" y="20" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="123" y="20" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="151" y="20" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="179" y="20" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="207" y="20" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="235" y="20" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="263" y="20" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="67" y="48" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="95" y="48" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="123" y="48" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="151" y="48" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="179" y="48" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="207" y="48" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="235" y="48" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="263" y="48" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="67" y="76" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="95" y="76" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="123" y="76" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="151" y="76" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="179" y="76" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="207" y="76" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="235" y="76" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="263" y="76" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="67" y="104" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="95" y="104" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="123" y="104" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="151" y="104" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="179" y="104" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="207" y="104" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="235" y="104" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="263" y="104" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="67" y="132" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="95" y="132" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="123" y="132" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="151" y="132" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="179" y="132" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="207" y="132" width="27" height="27" rx="4" fill="var(--teal)" stroke="currentColor"/><rect x="235" y="132" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="263" y="132" width="27" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="180" y="204" font-size="21" text-anchor="middle" fill="currentColor">8列 × 5行 ＝ 40画素</text><text x="180" y="237" font-size="17" text-anchor="middle" fill="currentColor">1画素に必要なビット数を掛ける</text></svg><figcaption>画素数は面積の積で求めます。ここでは40画素の小さな模式図で、色の段階数と画素の個数を分けます。</figcaption></figure>
+
+
+<span id="ip-media-virtual-reality"></span>
+
+## CG・VR・ARを、利用者が何を見るかから区別する
+
+CG（コンピュータグラフィックス）は、図形や物体の形、色、光、視点などの情報を基に画像を作る技術です。建築物の完成予想や、危険な作業のシミュレーションなどへ利用できます。現実の写真をそのまま記録したものとは限らないため、予想図や訓練の結果を実測の証拠と混同しないことが必要です。
+
+VR（仮想現実）は、仮想的に作った空間を体験する表現です。例えば危険な現場を模した訓練で、利用者が仮想の室内を見回して手順を練習します。現実の現場へ入らなくても体験を作れますが、実物の触感や作業条件まで同じとは限りません。何を再現し、何を省いた訓練かを確認します。
+
+AR（拡張現実）は、現実の景色にデジタル情報を重ねる表現です。実際の機器を映す画面に、点検対象の位置や部品名を重ねる例があります。見ている現実の物体を保ちながら、その物体を理解する情報を加えている点が手掛かりです。
+
+MR（複合現実）は、現実とデジタルの世界を融合して扱う考え方です。例えば現実の床や壁の位置を認識し、それに対応させて仮想の物体を置いたり操作したりする体験があります。用語の区切りは提供する技術や説明の文脈で重なる場合もあるため、機器の名前だけから判断せず、現実を認識する仕組みと仮想物との関係を具体的に読みます。
+
+**比較例**　仮想の工場内だけで避難手順を体験するならVR、実際の機械の映像に点検箇所の矢印を重ねるならARが代表的な説明です。実際の室内の床面を認識して仮想の家具を位置付ける例は、現実とデジタルの関係を扱うMRの考え方として捉えられます。いずれも、遅延や表示のずれが仕事にどんな影響を与えるかを別に点検します。
+
+<details><summary>自力で確認　設備の案内を重ねる目的</summary><p>課題：実際の設備を映す画面に部品名と点検順を重ねています。表示の中心は仮想の別世界ですか、それとも現実の設備へ情報を加えることですか。</p><p>解答：後者で、ARの代表的な使い方です。点検位置のずれや古い説明が作業の誤りにつながらないかを確認します。見やすい表示を作れたことだけで、現実の作業が正しく完了した証拠にはなりません。</p></details>
+
+参考：[Microsoft Learn「Mixed Realityとは」](https://learn.microsoft.com/ja-jp/windows/mixed-reality/discover/mixed-reality)（仕組みと表現の関係を確認、2026年11月28日。掲載例の製品を推奨するものではありません）。
 
 ## まとめ
 

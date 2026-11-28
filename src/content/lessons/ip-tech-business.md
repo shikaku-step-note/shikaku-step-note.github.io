@@ -1,39 +1,75 @@
 ---
 {
-  'stableId': 'ip-tech-business',
-  'qualification': 'it-passport',
-  'title': '技術戦略とビジネスシステム',
-  'description': '技術ロードマップと研究開発を説明する。事業に合うシステムの役割を選ぶ。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 12,
-  'minutes': 100,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 4,
-  'syllabus': [13, 14],
-  'objectives': ['技術ロードマップと研究開発を説明する', '事業に合うシステムの役割を選ぶ'],
-  'prerequisite': '直前の「マーケティングと経営管理システム」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['PoC', '技術ロードマップ', 'オープンイノベーション', 'POS'],
-  'glossary':
-    [
-      { 'term': 'PoC', 'definition': '限定した環境などで技術や構想の実現可能性を検証する取組。' },
-      {
-        'term': '技術ロードマップ',
-        'definition': '市場や製品と技術の発展・導入計画を時間軸で整理したもの。',
-      },
-      {
-        'term': 'オープンイノベーション',
-        'definition': '組織外の知識や技術も取り込み、新たな価値を生む取組。',
-      },
-      { 'term': 'POS', 'definition': '販売時点の商品や数量等の情報を収集する仕組み。' },
-    ],
-  "inlineGlossary": [
-    {"id": "poc", "term": "PoC"},
-    {"id": "technology-roadmap", "term": "技術ロードマップ"},
-    {"id": "open-innovation", "term": "オープンイノベーション"},
-    {"id": "pos", "term": "POS"},
-    {"id": "mot", "term": "MOT", "definition": "技術経営（Management of Technology）です。技術を育て、製品やサービスを通じて事業の成果につなげる考え方です。"},
-    {"id": "wms", "term": "WMS", "definition": "倉庫管理システム（Warehouse Management System）です。入出庫や在庫の場所と数量を管理します。"}
+  "stableId": "ip-tech-business",
+  "qualification": "it-passport",
+  "title": "技術戦略とビジネスシステム",
+  "description": "技術ロードマップと研究開発を説明する。事業に合うシステムの役割を選ぶ。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 17,
+  "minutes": 100,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 4,
+  "syllabus": [
+    13,
+    14
   ],
+  "objectives": [
+    "技術ロードマップと研究開発を説明する",
+    "事業に合うシステムの役割を選ぶ"
+  ],
+  "prerequisite": "直前の「マーケティングと経営管理システム」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "PoC",
+    "技術ロードマップ",
+    "オープンイノベーション",
+    "POS"
+  ],
+  "glossary": [
+    {
+      "term": "PoC",
+      "definition": "限定した環境などで技術や構想の実現可能性を検証する取組。"
+    },
+    {
+      "term": "技術ロードマップ",
+      "definition": "市場や製品と技術の発展・導入計画を時間軸で整理したもの。"
+    },
+    {
+      "term": "オープンイノベーション",
+      "definition": "組織外の知識や技術も取り込み、新たな価値を生む取組。"
+    },
+    {
+      "term": "POS",
+      "definition": "販売時点の商品や数量等の情報を収集する仕組み。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "poc",
+      "term": "PoC"
+    },
+    {
+      "id": "technology-roadmap",
+      "term": "技術ロードマップ"
+    },
+    {
+      "id": "open-innovation",
+      "term": "オープンイノベーション"
+    },
+    {
+      "id": "pos",
+      "term": "POS"
+    },
+    {
+      "id": "mot",
+      "term": "MOT",
+      "definition": "技術経営（Management of Technology）です。技術を育て、製品やサービスを通じて事業の成果につなげる考え方です。"
+    },
+    {
+      "id": "wms",
+      "term": "WMS",
+      "definition": "倉庫管理システム（Warehouse Management System）です。入出庫や在庫の場所と数量を管理します。"
+    }
+  ]
 }
 ---
 
@@ -41,9 +77,75 @@
 
 **技術戦略**は、事業で必要とする価値から、育てる技術と利用する時期を考える活動です。たとえば、検査の人手を減らしたいときは、画像を判定できることに加え、現場の速さに間に合うか、見逃した際の対応はどうするかを確かめます。技術が動くことと、その事業で継続して使えることには、それぞれ確認すべき条件があります。
 
+<span id="ip-scope-13-1"></span>
+
 市場が求める価値、提供する製品、その実現に必要な技術を時間軸でつなぐのが<a class="lesson-term" data-lesson-term href="#lesson-term-technology-roadmap">技術ロードマップ</a>です。順序を並べると、製品を出すまでに何を先に確かめ、いつまでに用意するかを共有できます。
 
 新しい知識や応用を生み出す研究開発をR&Dといいます。結果を予測しきれず、研究成果が直ちに売上へつながるとも限りません。限定した条件で実現可能性などを検証するのが<a class="lesson-term" data-lesson-term href="#lesson-term-poc">PoC</a>です。試作で確認できた範囲と、まだ試していない条件を記録し、次の判断に必要な検証へ進みます。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-tech-business-upgrade-foundations"></span>
+
+## 技術の性能と、事業として使える条件をつなぐ
+
+技術戦略は、事業の目的に必要な技術を見極め、研究開発や導入の進め方を考えるものです。新しい技術だからという理由だけでは、どの顧客へどんな価値を届けるかが決まりません。現状の課題、必要な能力、実用化までの条件を整理して判断します。
+
+技術ロードマップは、目指す事業や製品と、それを実現する技術の段階を時間軸で対応させます。研究で原理を確認すること、試作で動作を確かめること、現場の制約の下で継続利用することは別の段階です。各段階で何の不確実さを減らすかを明確にすると、次に必要な検証を決めやすくなります。
+
+PoCは概念実証で、技術や方法が目的に使えそうかを検証する取組です。実験でよい結果が出ても、処理量、運用負担、保守、安全性、採算などが実際の条件へ合うかは、引き続き確認が必要です。技術の成功を、そのまま事業全体の成功へ広げないようにします。
+
+<figure id="ip-tech-business-upgrade-roadmap" data-ip-visual-type="timeline"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="原理から試作、現場、事業へ段階を進める技術のロードマップ" viewBox="0 0 480 260" width="480" height="260" style="max-width:100%;height:auto;color:var(--ink)"><line x1="40" y1="150" x2="440" y2="150" stroke="currentColor" stroke-width="3"/><circle cx="60" cy="150" r="8" fill="var(--teal)"/><text x="60" y="110" font-size="26" text-anchor="middle" fill="currentColor">研究</text><text x="60" y="205" font-size="26" text-anchor="middle" fill="currentColor">原理</text><circle cx="180" cy="150" r="8" fill="var(--teal)"/><text x="180" y="110" font-size="26" text-anchor="middle" fill="currentColor">試作</text><text x="180" y="205" font-size="26" text-anchor="middle" fill="currentColor">動作</text><circle cx="300" cy="150" r="8" fill="var(--teal)"/><text x="300" y="110" font-size="26" text-anchor="middle" fill="currentColor">現場</text><text x="300" y="205" font-size="26" text-anchor="middle" fill="currentColor">量・条件</text><circle cx="420" cy="150" r="8" fill="var(--teal)"/><text x="420" y="110" font-size="26" text-anchor="middle" fill="currentColor">事業</text><text x="420" y="205" font-size="26" text-anchor="middle" fill="currentColor">継続性</text></svg><figcaption id="ip-tech-business-upgrade-roadmap-caption">単純化した時間軸です。一段階の成功は、次の段階で必要なすべての条件の達成を保証しません。</figcaption></figure>
+
+<span id="ip-tech-business-upgrade-case-1"></span>
+
+### 基本例：見たい課題から検証を決める
+
+工場で不良品の見落としを減らしたい場合、画像判定の全体正解率だけでなく、不良品をどれだけ見逃すかを確かめます。不良品が少ない資料では、すべてを良品と判定しても全体の正解率が高くなることがあるためです。目的に合う資料と指標を選びます。
+
+<figure id="ip-tech-business-upgrade-poc" data-ip-visual-type="artifact"><div class="ip-worked-artifact"><p><strong>画像検査PoC・確認記録</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-tech-business-strategy-doc-poc-caption"><table><caption id="ip-tech-business-strategy-doc-poc-caption">画像検査PoC・確認記録</caption><thead><tr><th scope="col">項目</th><th scope="col">結果</th><th scope="col">次の確認</th></tr></thead><tbody><tr><th scope="row">実験室の判定</th><td>良好</td><td>現場の照明等</td></tr><tr><th scope="row">一枚の処理</th><td>動作</td><td>毎分60個の処理</td></tr><tr><th scope="row">障害時の運用</th><td>未確認</td><td>停止・手動対応</td></tr></tbody></table></div></div><figcaption id="ip-tech-business-upgrade-poc-caption">試作の成功と、現場で継続して使えることを分けます。</figcaption></figure>
+
+<span id="ip-tech-business-upgrade-case-2"></span>
+
+### 標準例：処理量と運用の条件を追加する
+
+試作では一枚の画像を判定できましたが、現場では一分に60個を検査する必要があります。一個当たりの処理時間だけでなく、撮影、搬送、通信、異常時の停止などを含めて間に合うか確認します。判定できるという機能と、必要な量を処理できる性能を区別します。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-tech-business-visual-lab" aria-labelledby="ip-tech-business-visual-lab-title"><h3 id="ip-tech-business-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-tech-business-lab-choice">比較する条件</label><select id="ip-tech-business-lab-choice" data-ip-lab-choice><option value="0">実験室で一枚を判定</option><option value="1">毎分60個を扱う</option><option value="2">屋外へ移す</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-label="実験室で一枚を判定" data-ip-lab-summary="この環境での動作の証拠です。現場の照明・数量・通信まで同じ結果になるとは言えません。"><h4>実験室で一枚を判定</h4><div class="ip-worked-artifact"><p><strong>確認できた事実</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-tech-business-strategy-doc-state0-caption"><table><caption id="ip-tech-business-strategy-doc-state0-caption">確認できた事実</caption><thead><tr><th scope="col">条件</th><th scope="col">証拠</th></tr></thead><tbody><tr><th scope="row">照明固定</th><td>一枚の画像で成功</td></tr></tbody></table></div></div><p>この環境での動作の証拠です。現場の照明・数量・通信まで同じ結果になるとは言えません。</p></div><div data-ip-lab-state="1" data-ip-lab-label="毎分60個を扱う" data-ip-lab-summary="一個の判定から、工程全体が必要な量を処理できるかという問いへ進みます。待ちや搬送の時間も確認します。" hidden><h4>毎分60個を扱う</h4><div class="ip-worked-artifact"><p><strong>追加する現場条件</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-tech-business-strategy-doc-state1-caption"><table><caption id="ip-tech-business-strategy-doc-state1-caption">追加する現場条件</caption><thead><tr><th scope="col">工程</th><th scope="col">確認すること</th></tr></thead><tbody><tr><th scope="row">撮影</th><td>間に合うか</td></tr><tr><th scope="row">判定</th><td>処理量を満たすか</td></tr><tr><th scope="row">搬送</th><td>停止時の動作</td></tr></tbody></table></div></div><p>一個の判定から、工程全体が必要な量を処理できるかという問いへ進みます。待ちや搬送の時間も確認します。</p></div><div data-ip-lab-state="2" data-ip-lab-label="屋外へ移す" data-ip-lab-summary="導入環境が変わっているため、過去の結果が示す範囲を限定し、現場の目的に合うデータと指標で確認します。" hidden><h4>屋外へ移す</h4><div class="ip-worked-artifact"><p><strong>環境変更の確認票</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-tech-business-strategy-doc-state2-caption"><table><caption id="ip-tech-business-strategy-doc-state2-caption">環境変更の確認票</caption><thead><tr><th scope="col">変わる条件</th><th scope="col">確認</th></tr></thead><tbody><tr><th scope="row">照明・天候</th><td>対象データで再検証</td></tr><tr><th scope="row">通信</th><td>停止時の運用</td></tr><tr><th scope="row">保守</th><td>担当と費用</td></tr></tbody></table></div></div><p>導入環境が変わっているため、過去の結果が示す範囲を限定し、現場の目的に合うデータと指標で確認します。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>実験室で一枚を判定</dt><dd>この環境での動作の証拠です。現場の照明・数量・通信まで同じ結果になるとは言えません。</dd><dt>毎分60個を扱う</dt><dd>一個の判定から、工程全体が必要な量を処理できるかという問いへ進みます。待ちや搬送の時間も確認します。</dd><dt>屋外へ移す</dt><dd>導入環境が変わっているため、過去の結果が示す範囲を限定し、現場の目的に合うデータと指標で確認します。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-tech-business-upgrade-case-3"></span>
+
+### 条件変更例：環境が変わったときの再検証
+
+試作時と照明やカメラの角度が変わると、同じ製品でも画像の見え方が変わります。以前の良好な結果だけを根拠に現場での成績を保証せず、導入する環境を反映したデータで検証します。保守や再学習の担当と費用も事業計画へ含めます。
+
+<span id="ip-tech-business-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+倉庫の画像検査が実験室では成功しました。屋外の積込み場へ導入する前に、どの条件を追加確認する必要がありますか。
+
+<details><summary>解答と考え方を読む</summary><p>照明、天候、撮影角度、汚れ、処理量、通信や停止時の運用などを確認します。実験室の結果が示す範囲を限定し、現場の目的に合う資料と指標で検証します。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## 新しい技術をどう生かすか
 
@@ -212,6 +314,38 @@
 第三者の試験装置を使えば検証は半年早まりますが、保守契約がないため翌年は使えません。装置自体の機能は適合しているとします。何を確認してから事業計画へ進みますか。
 
 <details><summary>考え方と答えを確認する</summary><p>保守と更新を誰が担い、翌年も調達できるかを確認します。その装置がない場合の代替案も計画に入れます。機能の合格は、継続して利用者へサービスを届けられるという確認とは別です。</p></details>
+
+
+
+
+
+
+
+
+
+
+<!-- ip-strategy-scope-bridge-start -->
+
+<span id="ip-tech-business-scope-bridge"></span>
+
+## AIへ任せる判断と、人が確認する範囲を定める
+
+AIは、認識、予測、生成などの知的な働きをコンピュータで実現する技術や仕組みを指す広い言葉です。すべてが同じ学習方法や機能を持つわけではありません。入力から何を出力したいか、どんなデータがあり、誤りにどのような影響があるかを整理して使います。
+
+<span id="ip-scope-14-2"></span>
+
+教師あり学習では、入力と正解等の対応があるデータから、予測などのための関係を学びます。教師なし学習は、正解ラベルを与えずに、似たものの集まりなどの構造を見つける方法です。強化学習では、行動の結果として得る報酬等を使って行動の選び方を学びます。詳しい計算は後のAIの章で扱いますが、目的と利用可能なデータの違いをここで押さえます。
+
+基本例では、過去の良品・不良品の画像へ判定結果が付いており、新しい画像を分類したい場合を考えます。教師あり学習が候補です。一方、購買傾向の近い顧客を、事前の正解区分なしにまとめたいなら、教師なし学習の視点が候補になります。名称を選ぶだけでなく、正解の対応があるかを確認してください。
+
+標準例として、生成AIで問い合わせの回答案を作る場面です。もっともらしい文でも、誤った内容や古い情報、偏った情報が含まれる可能性があります。入力する顧客情報の扱い、学習データやサービスの利用条件、出力に関する権利等を確認し、根拠や正確さを人が点検する範囲を決めます。AIが出力したという事実は、内容の正しさの証明ではありません。
+
+条件を変え、採用候補者の判断など、人の権利や機会へ大きく影響する場面へ使うなら、不利益や偏りを生む可能性への配慮が特に必要です。学習データの偏り、判断の説明、異議や誤りを見直す手順などを考えます。人が途中で確認・修正へ関与するヒューマンインザループは、そのための考え方の一つです。
+
+新しい練習です。AIの回答へ出典が付いていないのに、自然な日本語だから正しいとして顧客へ送ろうとしています。どこを改めるべきでしょうか。根拠を一次資料などで確かめ、対象の時点と条件が合うか、顧客情報や権利の扱いに問題がないかを確認します。自然な文章と、正確な根拠のある回答は別の性質です。
+
+<!-- ip-strategy-scope-bridge-end -->
+
 
 ## まとめ
 

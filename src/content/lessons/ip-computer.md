@@ -1,39 +1,76 @@
 ---
 {
-  'stableId': 'ip-computer',
-  'qualification': 'it-passport',
-  'title': 'CPU・メモリ・入出力',
-  'description': '主要装置の役割と記憶階層を説明する。単純な処理時間を計算する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 31,
-  'minutes': 73,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 15,
-  'syllabus': [40, 41, 42],
-  'objectives': ['主要装置の役割と記憶階層を説明する', '単純な処理時間を計算する'],
-  'prerequisite': '直前の「プログラム言語・Webとデータ表現」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['CPU', 'キャッシュメモリ', 'DRAM', 'SSD'],
-  'glossary':
-    [
-      { 'term': 'CPU', 'definition': 'プログラムの命令を解釈し演算や制御を行う中心的な装置。' },
-      {
-        'term': 'キャッシュメモリ',
-        'definition': '頻繁に使うデータ等を高速に利用するための小容量の記憶領域。',
-      },
-      {
-        'term': 'DRAM',
-        'definition': '記憶内容の保持にリフレッシュを必要とし、主記憶に広く用いられる半導体メモリ。',
-      },
-      { 'term': 'SSD', 'definition': 'フラッシュメモリ等を用いてデータを保存する補助記憶装置。' },
-    ],
-  "inlineGlossary": [
-    {"id": "cpu", "term": "CPU"},
-    {"id": "cache-memory", "term": "キャッシュメモリ"},
-    {"id": "dram", "term": "DRAM"},
-    {"id": "ssd", "term": "SSD"},
-    {"id": "clock-frequency", "term": "クロック周波数", "definition": "同期の基準となる信号の周期が、1秒間に何回あるかを表します。同じ値でも、命令に必要な周期数などが違えば処理時間は変わります。"},
-    {"id": "register", "term": "レジスタ", "definition": "CPUの内部で、演算に使う値や命令の実行状態などを一時的に保持する小さな記憶領域です。"}
+  "stableId": "ip-computer",
+  "qualification": "it-passport",
+  "title": "CPU・メモリ・入出力",
+  "description": "主要装置の役割と記憶階層を説明する。単純な処理時間を計算する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 48,
+  "minutes": 98,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 15,
+  "syllabus": [
+    40,
+    41,
+    42
   ],
+  "objectives": [
+    "主要装置の役割と記憶階層を説明する",
+    "単純な処理時間を計算する"
+  ],
+  "prerequisite": "直前の「プログラム言語・Webとデータ表現」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "CPU",
+    "キャッシュメモリ",
+    "DRAM",
+    "SSD"
+  ],
+  "glossary": [
+    {
+      "term": "CPU",
+      "definition": "プログラムの命令を解釈し演算や制御を行う中心的な装置。"
+    },
+    {
+      "term": "キャッシュメモリ",
+      "definition": "頻繁に使うデータ等を高速に利用するための小容量の記憶領域。"
+    },
+    {
+      "term": "DRAM",
+      "definition": "記憶内容の保持にリフレッシュを必要とし、主記憶に広く用いられる半導体メモリ。"
+    },
+    {
+      "term": "SSD",
+      "definition": "フラッシュメモリ等を用いてデータを保存する補助記憶装置。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "cpu",
+      "term": "CPU"
+    },
+    {
+      "id": "cache-memory",
+      "term": "キャッシュメモリ"
+    },
+    {
+      "id": "dram",
+      "term": "DRAM"
+    },
+    {
+      "id": "ssd",
+      "term": "SSD"
+    },
+    {
+      "id": "clock-frequency",
+      "term": "クロック周波数",
+      "definition": "同期の基準となる信号の周期が、1秒間に何回あるかを表します。同じ値でも、命令に必要な周期数などが違えば処理時間は変わります。"
+    },
+    {
+      "id": "register",
+      "term": "レジスタ",
+      "definition": "CPUの内部で、演算に使う値や命令の実行状態などを一時的に保持する小さな記憶領域です。"
+    }
+  ]
 }
 ---
 
@@ -44,6 +81,30 @@
 キーボードなどで取り込む装置が入力装置、画面などへ結果を伝えるものが出力装置です。CPU、記憶、入出力の間をデータが移る通り道をバスと呼びます。遅い仕事を調べるときは、計算と、データを読む・運ぶ・書く処理を分けると、改善すべき場所を絞れます。
 
 <span id="ip-computer-source-reasoning"></span>
+
+
+<span id="ip-computer-upgrade-foundations"></span>
+
+
+<figure id="ip-computer-original-illustration" class="ip-generated-illustration" data-ip-visual-type="illustration"><img src="/images/it-passport/computer-parts-1200.webp" srcset="/images/it-passport/computer-parts-600.webp 600w, /images/it-passport/computer-parts-1200.webp 1200w" sizes="(max-width: 760px) calc(100vw - 40px), 760px" width="1200" height="800" loading="lazy" decoding="async" alt="CPUの冷却部、主記憶のメモリ、保存用の記憶装置を見分けるコンピュータの内部"><figcaption>CPUは冷却部の下、細長いメモリは作業中の内容を置く主記憶、ケーブルにつながる記憶装置は保存用です。部品の役割を見分けるための模式画で、特定製品の配置や互換性を示すものではありません。（当サイトのオリジナル解説画）</figcaption></figure>
+
+## 命令とデータを読み、結果の行き先まで追う
+
+CPUは、命令に従って数値の計算や比較を行い、ほかの装置との受渡しを制御します。命令は「足す」「比較する」などの処理の指示、データはその処理で扱う値です。一般的な仕組みでは、実行に必要な命令やデータを主記憶へ置き、CPUが読み出して処理します。
+
+CPU内のレジスタは、今の演算に使う値や実行の状態などを一時的に置く小さな記憶領域です。主記憶はそれより多くのプログラムやデータを置く場所、SSDなどの補助記憶は電源を切った後も残すファイルの保存先です。役割が違うので、容量が大きい保存装置を増やすことと、実行時に使う主記憶を増やすことは同じ対策にはなりません。
+
+### 例題　保存したことと、処理に使えることを分ける
+
+SSDへ集計用ファイルを保存していても、そのファイルを使う処理では、必要なデータを読み込む時間がかかります。読み込んだ値をCPUが演算し、結果を画面へ出したり、別のファイルへ保存したりします。入力、読み込み、演算、書込みを区別すると、どの段階が遅いかを調べられます。
+
+10と20を足す単純な処理でも、値を読む段階、演算で30を得る段階、その30を指定した場所へ保存する段階を分けられます。CPUの計算が速くなっても、読み込みや保存の時間が同じなら全体は同じ割合では短くなりません。以下の工程表の例で、時間の内訳を別々に変える理由を確かめます。
+
+装置の名前を覚えるときも、「どこにあり、何を置き、いつ必要か」を結び付けます。詳しいCPU内部の設計はこの試験の基礎説明を超えるため追い込みすぎず、命令とデータ、記憶階層、単位をそろえた測定を重点にします。新しい「処理性能」の章では、この基礎からボトルネックの計算を独立して練習します。
+
+<figure id="ip-computer-chip-object" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="480" height="375" role="img" aria-label="CPUの模式図。周囲の端子と、命令に従う演算・制御の役割。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><rect x="95" y="65" width="130" height="110" fill="var(--blue)" stroke="currentColor" /><rect x="116" y="88" width="88" height="64" fill="var(--paper)" stroke="currentColor" /><text x="160" y="129" text-anchor="middle" font-size="25">CPU</text><line x1="104" y1="46" x2="104" y2="65" stroke="currentColor" stroke-width="5"/><line x1="104" y1="175" x2="104" y2="194" stroke="currentColor" stroke-width="5"/><line x1="128" y1="46" x2="128" y2="65" stroke="currentColor" stroke-width="5"/><line x1="128" y1="175" x2="128" y2="194" stroke="currentColor" stroke-width="5"/><line x1="152" y1="46" x2="152" y2="65" stroke="currentColor" stroke-width="5"/><line x1="152" y1="175" x2="152" y2="194" stroke="currentColor" stroke-width="5"/><line x1="176" y1="46" x2="176" y2="65" stroke="currentColor" stroke-width="5"/><line x1="176" y1="175" x2="176" y2="194" stroke="currentColor" stroke-width="5"/><line x1="200" y1="46" x2="200" y2="65" stroke="currentColor" stroke-width="5"/><line x1="200" y1="175" x2="200" y2="194" stroke="currentColor" stroke-width="5"/><line x1="216" y1="46" x2="216" y2="65" stroke="currentColor" stroke-width="5"/><line x1="216" y1="175" x2="216" y2="194" stroke="currentColor" stroke-width="5"/><line x1="77" y1="76" x2="95" y2="76" stroke="currentColor" stroke-width="5"/><line x1="225" y1="76" x2="243" y2="76" stroke="currentColor" stroke-width="5"/><line x1="77" y1="100" x2="95" y2="100" stroke="currentColor" stroke-width="5"/><line x1="225" y1="100" x2="243" y2="100" stroke="currentColor" stroke-width="5"/><line x1="77" y1="124" x2="95" y2="124" stroke="currentColor" stroke-width="5"/><line x1="225" y1="124" x2="243" y2="124" stroke="currentColor" stroke-width="5"/><line x1="77" y1="148" x2="95" y2="148" stroke="currentColor" stroke-width="5"/><line x1="225" y1="148" x2="243" y2="148" stroke="currentColor" stroke-width="5"/><line x1="77" y1="168" x2="95" y2="168" stroke="currentColor" stroke-width="5"/><line x1="225" y1="168" x2="243" y2="168" stroke="currentColor" stroke-width="5"/><text x="160" y="30" text-anchor="middle" font-size="16">命令に従って演算・制御</text><text x="160" y="229" text-anchor="middle" font-size="15">形は模式図。内部の配置は省略</text></g></svg><figcaption>CPUの外形を単純化した図です。計算する対象のデータと、何をするかを指示する命令を読み、演算と制御を行います。</figcaption></figure><figure id="ip-computer-memory-purpose" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-label="記憶の役割を対応させる観察票"><table><caption>記憶の役割を対応させる観察票</caption><thead><tr><th scope="col">場所</th><th scope="col">使う目的</th><th scope="col">電源を切った後</th></tr></thead><tbody><tr><th scope="row">CPU内の小さな記憶</th><td>今の演算や状態</td><td>通常は内容を保持しない</td></tr><tr><th scope="row">主記憶</th><td>実行中のプログラムとデータ</td><td>一般的なDRAMでは保持しない</td></tr><tr><th scope="row">補助記憶</th><td>ファイルなどを長く保存</td><td>SSD等は保持する</td></tr></tbody></table></div><figcaption>記憶の役割を対応させる観察票</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-computer-visual-lab" data-ip-lab aria-labelledby="ip-computer-visual-title"><h3 id="ip-computer-visual-title">入力・演算・結果の保存を、途中状態で読む</h3><p>10と20を足して結果を記録する抽象的な例です。実際のCPUの全命令や回路を再現する図ではありません。状態を切り替え、どこまで完了したかを区別します。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label><input type="radio" name="ip-computer-case" data-ip-lab-choice value="0" checked> 値を取り込む段階</label><label><input type="radio" name="ip-computer-case" data-ip-lab-choice value="1"> 演算した段階</label><label><input type="radio" name="ip-computer-case" data-ip-lab-choice value="2"> 結果を記録した段階</label></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="計算に使う値を記憶から取り込みます。入力したデータと、処理の指示としての命令を区別します。"><figure id="ip-computer-case-0" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="単純化した実行状態。主記憶：入力10、20。CPU内：最初の値10。結果：まだ保存していない" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">単純化した実行状態</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">主記憶：入力10、20</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">CPU内：最初の値10</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">結果：まだ保存していない</text></g></svg><figcaption>値を読む</figcaption></figure><p>計算に使う値を記憶から取り込みます。入力したデータと、処理の指示としての命令を区別します。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="命令に従って値を演算します。計算した結果ができても、目的の保存先へ書き込む処理が残っています。" hidden><figure id="ip-computer-case-1" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="単純化した実行状態。主記憶：入力10、20。CPU内：10＋20＝30。結果：まだ保存していない" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">単純化した実行状態</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">主記憶：入力10、20</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">CPU内：10＋20＝30</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">結果：まだ保存していない</text></g></svg><figcaption>演算する</figcaption></figure><p>命令に従って値を演算します。計算した結果ができても、目的の保存先へ書き込む処理が残っています。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="得られた結果を指定した場所へ記録します。画面への出力や補助記憶への保存など、どの処理まで終えたかを確かめます。" hidden><figure id="ip-computer-case-2" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="単純化した実行状態。主記憶：入力10、20。CPU内：計算結果30。保存先：結果30を記録" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">単純化した実行状態</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">主記憶：入力10、20</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">CPU内：計算結果30</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">保存先：結果30を記録</text></g></svg><figcaption>結果を記録する</figcaption></figure><p>得られた結果を指定した場所へ記録します。画面への出力や補助記憶への保存など、どの処理まで終えたかを確かめます。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>値を取り込む段階</dt><dd>計算に使う値を記憶から取り込みます。入力したデータと、処理の指示としての命令を区別します。</dd><dt>演算した段階</dt><dd>命令に従って値を演算します。計算した結果ができても、目的の保存先へ書き込む処理が残っています。</dd><dt>結果を記録した段階</dt><dd>得られた結果を指定した場所へ記録します。画面への出力や補助記憶への保存など、どの処理まで終えたかを確かめます。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## 工程表から、全体を速くする場所を選ぶ
 

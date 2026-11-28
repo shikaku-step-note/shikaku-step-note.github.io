@@ -1,34 +1,91 @@
 ---
 {
-  'stableId': 'ip-security-controls',
-  'qualification': 'it-passport',
-  'title': '攻撃の手口と多層防御',
-  'description': '代表的な攻撃と対策を対応させる。予防・検知・復旧を組み合わせる。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 45,
-  'minutes': 78,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 23,
-  'syllabus': [63],
-  'objectives': ['代表的な攻撃と対策を対応させる', '予防・検知・復旧を組み合わせる'],
-  'prerequisite': '直前の「情報セキュリティとリスク管理」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['フィッシング', 'WAF', '多要素認証', '最小権限'],
-  'glossary':
-    [
-      { 'term': 'フィッシング', 'definition': '偽の連絡やサイト等へ誘導し認証情報などを盗む手口。' },
-      { 'term': 'WAF', 'definition': 'Webアプリケーションへの攻撃を検知・防御する仕組み。' },
-      { 'term': '多要素認証', 'definition': '知識・所持・生体等の異なる種類の認証要素を組み合わせる方式。' },
-      { 'term': '最小権限', 'definition': '業務に必要な最小限の権限だけを与える原則。' },
-    ],
-  "inlineGlossary": [
-    {"id": "phishing", "term": "フィッシング"},
-    {"id": "waf", "term": "WAF"},
-    {"id": "multi-factor-authentication", "term": "多要素認証"},
-    {"id": "least-privilege", "term": "最小権限"},
-    {"id": "edr", "term": "EDR", "definition": "Endpoint Detection and Responseの略です。パソコンなどの端末の動きを記録し、不審な動きの検知、調査や対応を支援します。"}
+  "stableId": "ip-security-controls",
+  "qualification": "it-passport",
+  "title": "攻撃の手口と多層防御",
+  "description": "代表的な攻撃と対策を対応させる。予防・検知・復旧を組み合わせる。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 69,
+  "minutes": 78,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 23,
+  "syllabus": [
+    63
   ],
+  "objectives": [
+    "代表的な攻撃と対策を対応させる",
+    "予防・検知・復旧を組み合わせる"
+  ],
+  "prerequisite": "リスク管理と、認証・認可の違いを学習済みだと進めやすくなります。",
+  "keywords": [
+    "フィッシング",
+    "WAF",
+    "多要素認証",
+    "最小権限"
+  ],
+  "glossary": [
+    {
+      "term": "フィッシング",
+      "definition": "偽の連絡やサイト等へ誘導し認証情報などを盗む手口。"
+    },
+    {
+      "term": "WAF",
+      "definition": "Webアプリケーションへの攻撃を検知・防御する仕組み。"
+    },
+    {
+      "term": "多要素認証",
+      "definition": "知識・所持・生体等の異なる種類の認証要素を組み合わせる方式。"
+    },
+    {
+      "term": "最小権限",
+      "definition": "業務に必要な最小限の権限だけを与える原則。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "phishing",
+      "term": "フィッシング"
+    },
+    {
+      "id": "waf",
+      "term": "WAF"
+    },
+    {
+      "id": "multi-factor-authentication",
+      "term": "多要素認証"
+    },
+    {
+      "id": "least-privilege",
+      "term": "最小権限"
+    },
+    {
+      "id": "edr",
+      "term": "EDR",
+      "definition": "Endpoint Detection and Responseの略です。パソコンなどの端末の動きを記録し、不審な動きの検知、調査や対応を支援します。"
+    }
+  ]
 }
 ---
+
+
+<span id="ip-security-controls-upgrade-teaching"></span>
+
+## 対策が働く場所と、失敗した後の備えをつなぐ
+
+多層防御は、同じ製品を何個も置くことを意味しません。侵入を減らす、異常を見つける、影響を広げない、正常な業務へ戻すという異なる役割を組み合わせます。どこで何を観測する対策かを分けると、一つの対策が見落とす状況と、次に働く仕組みを説明できます。
+
+基本例では、不要な通信を通信の境界で制限します。ファイアウォールは定めた条件に応じて通信を扱いますが、許可した通信を使って不正な業務依頼が行われる可能性は残ります。取引先を装う請求メールの振込先変更なら、既知の連絡先で確認する業務手順も必要です。
+
+次に、不正なプログラムが端末で動いた例です。端末の動作を調べるEDRと、複数機器のログをまとめて関連を調べるSIEMは、見る範囲が異なります。装置の通知を受けた後、誰が事実を確認し、誰が隔離や復旧を判断するかを決めます。観測結果があることと、原因が確定して被害が解消したことを混同しないようにします。
+
+応用では、権限のある担当者の誤削除を考えます。認証が正しくても、正規の操作で誤った結果になることはあります。削除前の保存状態を戻せるようにし、復元先の安全確認と動作確認まで試す必要があります。攻撃の入口だけに備えを集中させると、この種の事故を拾えません。認証・認可は[権限の章](../ip-auth-access/)、Web攻撃は[攻撃の仕組みの章](../ip-web-attacks/)、初動と復旧は[事故対応の章](../ip-incident-recovery/)で、それぞれの判断を詳しく学びます。
+
+<figure id="ip-security-controls-defense-locations" data-ip-visual-type="spatial"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="左の端末にEDR、中央の通信の境界にファイアウォール、右のWebサーバへ届く要求にWAFを対応させた模式図" style="max-width:100%;height:auto;color:var(--ink)"><g stroke="currentColor" fill="var(--paper)"><rect x="17" y="35" width="94" height="57"/><path d="M10 98h108l-8 10H18z"/><rect x="153" y="33" width="46" height="77" fill="var(--blue)"/><path d="M153 52h46m-46 19h46m-46 19h46M176 33v19m-12 0v19m24 0v19m-12 0v20"/><rect x="249" y="26" width="78" height="32" fill="var(--mint)"/><rect x="249" y="64" width="78" height="32" fill="var(--mint)"/><path d="M243 105l19 8v22q-19 17-38 0v-22z" fill="var(--mint)"/></g><g stroke="var(--teal)" fill="none" stroke-width="2"><path d="M113 65h34l-6-5m6 5l-6 5M202 65h41l-6-5m6 5l-6 5"/></g><g fill="currentColor" font-size="18" text-anchor="middle"><text x="65" y="150">端末のEDR</text><text x="176" y="185">境界のFW</text><text x="283" y="150">WebのWAF</text><text x="180" y="226">観測する場所と役割が違う</text></g></svg><figcaption>端末の動きを調べるEDR、通信の許可を制御するファイアウォール（FW）、Web要求を検査するWAFは、対象が異なります。実際の機器構成を固定する配線図ではなく、働く場所の模式図です。</figcaption></figure>
+
+<section class="ip-visual-lab" data-ip-lab id="ip-security-controls-visual-lab"><h3>観察した問題に合う対策と限界を読む</h3><p>対策の名前だけを選ばず、記録にある対象と、まだ残る作業を確認します。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-security-controls-case">比べる条件</label><select id="ip-security-controls-case" data-ip-lab-choice><option value="0">端末に不審な動き</option><option value="1">Webの入力処理に弱点</option><option value="2">誤削除された記録を戻す</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="EDRは端末上の動きの検知や対応を支援します。検知があったことだけで対応は完了せず、手順に基づく隔離、連絡、影響の確認が必要です。"><figure id="ip-security-controls-layer-0" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-security-controls-layer-0-caption"><table><caption id="ip-security-controls-layer-0-caption">端末の調査記録</caption><thead><tr><th scope="col">観察</th><th scope="col">次に確認すること</th></tr></thead><tbody><tr><td>不審なプロセスが共有先へ接続</td><td>隔離・担当への連絡・ログ保全</td></tr><tr><td>普段と異なる動きの記録</td><td>EDR等が調査を支援</td></tr></tbody></table></div><figcaption>端末の挙動を調べる状況です。</figcaption></figure><p>EDRは端末上の動きの検知や対応を支援します。検知があったことだけで対応は完了せず、手順に基づく隔離、連絡、影響の確認が必要です。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="WAFを置くことだけで、アプリケーション内の弱点が消えるわけではありません。SQLインジェクションなどの仕組みは専用章で学び、根本対策と補助を組み合わせます。" hidden><figure id="ip-security-controls-layer-1" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-security-controls-layer-1-caption"><table><caption id="ip-security-controls-layer-1-caption">アプリケーションの点検記録</caption><thead><tr><th scope="col">観察</th><th scope="col">次に確認すること</th></tr></thead><tbody><tr><td>入力でデータ操作の解釈が変化</td><td>処理を安全に実装し直す</td></tr><tr><td>Web要求に不審な特徴</td><td>WAF等は補助的な検知・防御</td></tr></tbody></table></div><figcaption>要求を検査する対策と、原因となる実装の修正を分けます。</figcaption></figure><p>WAFを置くことだけで、アプリケーション内の弱点が消えるわけではありません。SQLインジェクションなどの仕組みは専用章で学び、根本対策と補助を組み合わせます。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="認証を強くしても、正規の権限で行われる誤操作は残ります。隔離した複製と復元試験で、戻すための備えを点検します。" hidden><figure id="ip-security-controls-layer-2" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-security-controls-layer-2-caption"><table><caption id="ip-security-controls-layer-2-caption">復元試験の記録</caption><thead><tr><th scope="col">観察</th><th scope="col">次に確認すること</th></tr></thead><tbody><tr><td>正規利用者が誤って削除</td><td>削除前の状態を使えるか</td></tr><tr><td>複製は同じ権限で変更可能</td><td>保管・権限・復元手順を見直す</td></tr></tbody></table></div><figcaption>正常なアカウントの誤操作も想定します。</figcaption></figure><p>認証を強くしても、正規の権限で行われる誤操作は残ります。隔離した複製と復元試験で、戻すための備えを点検します。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>全ての条件の考え方を読む</summary><dl><dt>端末に不審な動き</dt><dd>EDRは端末上の動きの検知や対応を支援します。検知があったことだけで対応は完了せず、手順に基づく隔離、連絡、影響の確認が必要です。</dd><dt>Webの入力処理に弱点</dt><dd>WAFを置くことだけで、アプリケーション内の弱点が消えるわけではありません。SQLインジェクションなどの仕組みは専用章で学び、根本対策と補助を組み合わせます。</dd><dt>誤削除された記録を戻す</dt><dd>認証を強くしても、正規の権限で行われる誤操作は残ります。隔離した複製と復元試験で、戻すための備えを点検します。</dd></dl></details><p>図の条件変更は練習用です。この操作は学習記録の得点には含みません。</p></section>
+
+<figure id="ip-security-controls-defense-checklist" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-security-controls-defense-checklist-caption"><table><caption id="ip-security-controls-defense-checklist-caption">対策の適用先を点検する資料</caption><thead><tr><th scope="col">仕組み</th><th scope="col">主に見るもの</th><th scope="col">この仕組みだけでは不足すること</th></tr></thead><tbody><tr><td>ファイアウォール</td><td>通信の許可条件</td><td>業務上の誤承認すべてを防げるわけではない</td></tr><tr><td>WAF</td><td>Webアプリへの要求など</td><td>根本の安全な実装を不要にはしない</td></tr><tr><td>EDR</td><td>端末の挙動・調査情報</td><td>復元できるバックアップを自動で保証しない</td></tr><tr><td>バックアップ</td><td>復旧に使う保存状態</td><td>漏えいや侵入そのものは防がない</td></tr></tbody></table></div><figcaption>製品名の一覧ではなく、何を観測し、どの被害へ備えるかを選ぶための資料です。</figcaption></figure>
+
 
 ## 人を狙う攻撃とマルウェア
 

@@ -1,33 +1,75 @@
 ---
 {
-  'stableId': 'ip-algorithms',
-  'qualification': 'it-passport',
-  'title': 'データ構造とアルゴリズム',
-  'description': '順次・分岐・反復を追跡する。探索とデータ構造を使い分ける。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 28,
-  'minutes': 78,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 14,
-  'syllabus': [36, 37],
-  'objectives': ['順次・分岐・反復を追跡する', '探索とデータ構造を使い分ける'],
-  'prerequisite': '直前の「情報理論・AIと生成AIの活用」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['スタック', 'キュー', '二分探索', 'トレース'],
-  'glossary':
-    [
-      { 'term': 'スタック', 'definition': '最後に入れた要素から取り出す後入れ先出しのデータ構造。' },
-      { 'term': 'キュー', 'definition': '最初に入れた要素から取り出す先入れ先出しのデータ構造。' },
-      { 'term': '二分探索', 'definition': '整列済みの探索範囲を半分ずつ絞って目的の値を探す方法。' },
-      { 'term': 'トレース', 'definition': '処理の各段階で変数や状態の変化を追って動作を確かめること。' },
-    ],
-  "inlineGlossary": [
-    {"id": "stack", "term": "スタック"},
-    {"id": "queue", "term": "キュー"},
-    {"id": "binary-search", "term": "二分探索"},
-    {"id": "trace", "term": "トレース"},
-    {"id": "index-position", "term": "添字", "definition": "配列のどの位置の要素を使うか示す番号です。最初の要素が0番か1番かは、問題の指定を確認します。"},
-    {"id": "assignment", "term": "代入", "definition": "変数などに値を入れる操作です。右辺で求めた値を左辺に入れ、次の処理からその値を使います。"}
+  "stableId": "ip-algorithms",
+  "qualification": "it-passport",
+  "title": "データ構造とアルゴリズム",
+  "description": "順次・分岐・反復を追跡する。探索とデータ構造を使い分ける。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 44,
+  "minutes": 103,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 14,
+  "syllabus": [
+    36,
+    37
   ],
+  "objectives": [
+    "順次・分岐・反復を追跡する",
+    "探索とデータ構造を使い分ける"
+  ],
+  "prerequisite": "直前の「情報理論・AIと生成AIの活用」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "スタック",
+    "キュー",
+    "二分探索",
+    "トレース"
+  ],
+  "glossary": [
+    {
+      "term": "スタック",
+      "definition": "最後に入れた要素から取り出す後入れ先出しのデータ構造。"
+    },
+    {
+      "term": "キュー",
+      "definition": "最初に入れた要素から取り出す先入れ先出しのデータ構造。"
+    },
+    {
+      "term": "二分探索",
+      "definition": "整列済みの探索範囲を半分ずつ絞って目的の値を探す方法。"
+    },
+    {
+      "term": "トレース",
+      "definition": "処理の各段階で変数や状態の変化を追って動作を確かめること。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "stack",
+      "term": "スタック"
+    },
+    {
+      "id": "queue",
+      "term": "キュー"
+    },
+    {
+      "id": "binary-search",
+      "term": "二分探索"
+    },
+    {
+      "id": "trace",
+      "term": "トレース"
+    },
+    {
+      "id": "index-position",
+      "term": "添字",
+      "definition": "配列のどの位置の要素を使うか示す番号です。最初の要素が0番か1番かは、問題の指定を確認します。"
+    },
+    {
+      "id": "assignment",
+      "term": "代入",
+      "definition": "変数などに値を入れる操作です。右辺で求めた値を左辺に入れ、次の処理からその値を使います。"
+    }
+  ]
 }
 ---
 
@@ -38,6 +80,33 @@
 途中の値は、名前を付けた保存場所である変数へ置きます。<a class="lesson-term" data-lesson-term href="#lesson-term-assignment">代入</a>は右辺を計算し、その時点の結果を左の変数へ保存する操作です。変数の値を命令ごとに書く<a class="lesson-term" data-lesson-term href="#lesson-term-trace">トレース</a>を行うと、どの条件でどの値が変わったかを追えます。
 
 変数を更新する手順をつかんだら、[関数の呼出しを追う章](/qualifications/it-passport/ip-function-trace/)で、値が別の処理へ渡り、計算結果が戻る流れを扱います。
+
+
+<span id="ip-algorithms-upgrade-foundations"></span>
+
+## 代入の前後を分け、条件が真のときだけ更新する
+
+プログラムの一行を追うときは、右辺を計算する前の値と、保存した後の値を分けます。たとえばsが3のときに「s←s＋4」を実行すると、右辺は更新前の3を使って7となり、その7をsへ保存します。数学の等式のように、同じ時点のsとs＋4が等しいと主張しているのではありません。
+
+反復では、この更新が何回起こるかを、条件と入力の位置に沿って確かめます。配列は値を順に並べたデータで、添字はその位置を指定する番号です。添字が1始まりなら、三要素は1・2・3です。0始まりの処理系や問題では0・1・2になるため、先頭や終端を思い込みで読むと、一件を飛ばしたり範囲外を読んだりします。
+
+### 例題　境界に一致する値を、条件へ正確に戻す
+
+配列[2,3,4]から3以上だけを足します。sを0で始め、2は条件を満たさないので0のまま、3は「以上」の境界なので加えて3、4も加えて7です。条件を「3より大きい」へ変えると、3は加えなくなり4になります。入力が同じでも、境界を含むかで通る分岐と結果が変わります。
+
+処理の途中で「sは何の合計か」を言葉にすると、トレースを検算できます。二要素を読んだ時点なら、最初の二要素のうち条件を満たした値だけの合計です。最後に全件が同じ規則で処理されたかを確認します。条件を満たした件数を数えるなら1ずつ、値を足すなら要素の値を加えるので、求める量によって更新式を変えます。
+
+以下の本文では、入替え、反復、データ構造などへ進みます。探索と整列の方法選択は新しい独立章でも扱いますが、値の更新と添字の読み方は、どの方法でも必要な基礎としてここで確かめます。
+
+<figure id="ip-algorithms-loop-source" data-ip-visual-type="artifact"><pre tabindex="0" role="region" aria-label="練習用の擬似言語：入力と添字範囲を明示する"><code>a ← [2, 3, 4]  // 添字は1始まり
+s ← 0
+for i を 1 から 3 まで
+    if a[i] ≧ 3
+        s ← s + a[i]
+    endif
+endfor</code></pre><figcaption>練習用の擬似言語：入力と添字範囲を明示する</figcaption></figure><figure id="ip-algorithms-memory-trace" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="480" height="375" role="img" aria-label="添字1始まりの配列2、3、4。現在は添字2、3以上だけの合計は3" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="24" text-anchor="middle" font-size="16">配列の値を一つずつ調べる</text><rect x="24" y="55" width="80" height="65" fill="var(--paper)" stroke="currentColor" /><text x="64" y="96" text-anchor="middle" font-size="24">2</text><text x="64" y="145" text-anchor="middle" font-size="15">添字1</text><rect x="120" y="55" width="80" height="65" fill="var(--mint)" stroke="currentColor" /><text x="160" y="96" text-anchor="middle" font-size="24">3</text><text x="160" y="145" text-anchor="middle" font-size="15">添字2</text><rect x="216" y="55" width="80" height="65" fill="var(--paper)" stroke="currentColor" /><text x="256" y="96" text-anchor="middle" font-size="24">4</text><text x="256" y="145" text-anchor="middle" font-size="15">添字3</text><rect x="93" y="177" width="134" height="48" fill="var(--blue)" stroke="currentColor" /><text x="160" y="209" text-anchor="middle" font-size="20">合計 s＝3</text></g></svg><figcaption>配列は入力の値を保ち、合計sは条件を満たすときだけ更新します。大きく塗った位置だけが今読んでいる要素です。</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-algorithms-visual-lab" data-ip-lab aria-labelledby="ip-algorithms-visual-title"><h3 id="ip-algorithms-visual-title">条件の判定と、変数の更新を一行ずつ追う</h3><p>配列[2,3,4]の添字を1から3まで読み、値が3以上なら合計sへ加えます。初期値は0です。選んだ位置まで処理した後の配列と合計を表示します。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-algorithms-choice">変える条件</label><select id="ip-algorithms-choice" data-ip-lab-choice><option value="0">値2を読んだ後</option><option value="1">値3を読んだ後</option><option value="2">値4を読んだ後</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="値2は条件「3以上」に当てはまらないため、加算せずsは0のままです。"><figure id="ip-algorithms-case-0" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="480" height="375" role="img" aria-label="添字1始まりの配列2、3、4。現在は添字1、3以上だけの合計は0" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="24" text-anchor="middle" font-size="16">配列の値を一つずつ調べる</text><rect x="24" y="55" width="80" height="65" fill="var(--mint)" stroke="currentColor" /><text x="64" y="96" text-anchor="middle" font-size="24">2</text><text x="64" y="145" text-anchor="middle" font-size="15">添字1</text><rect x="120" y="55" width="80" height="65" fill="var(--paper)" stroke="currentColor" /><text x="160" y="96" text-anchor="middle" font-size="24">3</text><text x="160" y="145" text-anchor="middle" font-size="15">添字2</text><rect x="216" y="55" width="80" height="65" fill="var(--paper)" stroke="currentColor" /><text x="256" y="96" text-anchor="middle" font-size="24">4</text><text x="256" y="145" text-anchor="middle" font-size="15">添字3</text><rect x="93" y="177" width="134" height="48" fill="var(--blue)" stroke="currentColor" /><text x="160" y="209" text-anchor="middle" font-size="20">合計 s＝0</text></g></svg><figcaption>添字1まで読んだ状態</figcaption></figure><p>値2は条件「3以上」に当てはまらないため、加算せずsは0のままです。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="値3は境界に一致し「以上」を満たすため、sを0＋3＝3へ更新します。" hidden><figure id="ip-algorithms-case-1" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="480" height="375" role="img" aria-label="添字1始まりの配列2、3、4。現在は添字2、3以上だけの合計は3" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="24" text-anchor="middle" font-size="16">配列の値を一つずつ調べる</text><rect x="24" y="55" width="80" height="65" fill="var(--paper)" stroke="currentColor" /><text x="64" y="96" text-anchor="middle" font-size="24">2</text><text x="64" y="145" text-anchor="middle" font-size="15">添字1</text><rect x="120" y="55" width="80" height="65" fill="var(--mint)" stroke="currentColor" /><text x="160" y="96" text-anchor="middle" font-size="24">3</text><text x="160" y="145" text-anchor="middle" font-size="15">添字2</text><rect x="216" y="55" width="80" height="65" fill="var(--paper)" stroke="currentColor" /><text x="256" y="96" text-anchor="middle" font-size="24">4</text><text x="256" y="145" text-anchor="middle" font-size="15">添字3</text><rect x="93" y="177" width="134" height="48" fill="var(--blue)" stroke="currentColor" /><text x="160" y="209" text-anchor="middle" font-size="20">合計 s＝3</text></g></svg><figcaption>添字2まで読んだ状態</figcaption></figure><p>値3は境界に一致し「以上」を満たすため、sを0＋3＝3へ更新します。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="値4も条件を満たし、sを3＋4＝7へ更新します。反復の終了後は、配列の中の3以上の値の合計になっています。" hidden><figure id="ip-algorithms-case-2" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="480" height="375" role="img" aria-label="添字1始まりの配列2、3、4。現在は添字3、3以上だけの合計は7" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="24" text-anchor="middle" font-size="16">配列の値を一つずつ調べる</text><rect x="24" y="55" width="80" height="65" fill="var(--paper)" stroke="currentColor" /><text x="64" y="96" text-anchor="middle" font-size="24">2</text><text x="64" y="145" text-anchor="middle" font-size="15">添字1</text><rect x="120" y="55" width="80" height="65" fill="var(--paper)" stroke="currentColor" /><text x="160" y="96" text-anchor="middle" font-size="24">3</text><text x="160" y="145" text-anchor="middle" font-size="15">添字2</text><rect x="216" y="55" width="80" height="65" fill="var(--mint)" stroke="currentColor" /><text x="256" y="96" text-anchor="middle" font-size="24">4</text><text x="256" y="145" text-anchor="middle" font-size="15">添字3</text><rect x="93" y="177" width="134" height="48" fill="var(--blue)" stroke="currentColor" /><text x="160" y="209" text-anchor="middle" font-size="20">合計 s＝7</text></g></svg><figcaption>添字3まで読んだ状態</figcaption></figure><p>値4も条件を満たし、sを3＋4＝7へ更新します。反復の終了後は、配列の中の3以上の値の合計になっています。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>値2を読んだ後</dt><dd>値2は条件「3以上」に当てはまらないため、加算せずsは0のままです。</dd><dt>値3を読んだ後</dt><dd>値3は境界に一致し「以上」を満たすため、sを0＋3＝3へ更新します。</dd><dt>値4を読んだ後</dt><dd>値4も条件を満たし、sを3＋4＝7へ更新します。反復の終了後は、配列の中の3以上の値の合計になっています。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## 例：合計を求める
 

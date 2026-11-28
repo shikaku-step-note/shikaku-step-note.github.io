@@ -1,38 +1,99 @@
 ---
 {
-  'stableId': 'ip-finance',
-  'qualification': 'it-passport',
-  'title': '会計・財務と損益分岐点',
-  'description': '財務三表の役割を区別する。利益と損益分岐点を計算する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 4,
-  'minutes': 115,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 1,
-  'syllabus': [3],
-  'objectives': ['財務三表の役割を区別する', '利益と損益分岐点を計算する'],
-  'prerequisite': '直前の「業務分析とデータの可視化」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['貸借対照表', '限界利益', '損益分岐点', '減価償却'],
-  'glossary':
-    [
-      { 'term': '貸借対照表', 'definition': '特定時点の資産、負債、純資産の状態を示す財務諸表。' },
-      { 'term': '限界利益', 'definition': '売上高から変動費を差し引いた額。固定費の回収に充てられる。' },
-      { 'term': '損益分岐点', 'definition': '収益と費用が等しく、利益がゼロになる売上や販売量。' },
-      { 'term': '減価償却', 'definition': '設備などの取得原価を使用期間にわたって費用配分する処理。' },
-    ],
-  "inlineGlossary": [
-    {"id": "balance-sheet", "term": "貸借対照表"},
-    {"id": "income-statement", "term": "損益計算書", "definition": "一定期間の収益、費用、利益を示す表です。貸借対照表はある時点の状態を表し、損益計算書は期間の成果を表します。"},
-    {"id": "cash-flow-statement", "term": "キャッシュフロー計算書", "definition": "一定期間の現金や現金同等物の増減を、営業・投資・財務の活動別に示す表です。"},
-    {"id": "variable-cost", "term": "変動費", "definition": "販売量や生産量に応じて総額が変わる費用です。商品一つを作るための材料費などが当たります。"},
-    {"id": "fixed-cost", "term": "固定費", "definition": "一定の期間・操業範囲では、販売量や生産量が変わっても総額が変わらない費用です。店舗の家賃などが当たります。"},
-    {"id": "contribution-margin", "term": "限界利益"},
-    {"id": "break-even", "term": "損益分岐点"},
-    {"id": "return-on-investment", "term": "ROI", "definition": "投資利益率（Return on Investment）です。投資額に対して得られる利益や効果の割合を示し、計算では問題文の定義に従います。"},
-    {"id": "depreciation", "term": "減価償却"},
-    {"id": "current-ratio", "term": "流動比率", "definition": "流動資産を流動負債で割って求める、短期の支払能力の目安です。通常は百分率で表します。"},
-    {"id": "accounts-receivable", "term": "売掛金", "definition": "掛けで商品などを販売した後、代金をまだ受け取っていないときの請求権です。貸借対照表では資産に当たります。"}
+  "stableId": "ip-finance",
+  "qualification": "it-passport",
+  "title": "会計・財務と損益分岐点",
+  "description": "財務三表の役割を区別する。利益と損益分岐点を計算する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 4,
+  "minutes": 115,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 1,
+  "syllabus": [
+    3
   ],
+  "objectives": [
+    "財務三表の役割を区別する",
+    "利益と損益分岐点を計算する"
+  ],
+  "prerequisite": "直前の「業務分析とデータの可視化」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "貸借対照表",
+    "限界利益",
+    "損益分岐点",
+    "減価償却"
+  ],
+  "glossary": [
+    {
+      "term": "貸借対照表",
+      "definition": "特定時点の資産、負債、純資産の状態を示す財務諸表。"
+    },
+    {
+      "term": "限界利益",
+      "definition": "売上高から変動費を差し引いた額。固定費の回収に充てられる。"
+    },
+    {
+      "term": "損益分岐点",
+      "definition": "収益と費用が等しく、利益がゼロになる売上や販売量。"
+    },
+    {
+      "term": "減価償却",
+      "definition": "設備などの取得原価を使用期間にわたって費用配分する処理。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "balance-sheet",
+      "term": "貸借対照表"
+    },
+    {
+      "id": "income-statement",
+      "term": "損益計算書",
+      "definition": "一定期間の収益、費用、利益を示す表です。貸借対照表はある時点の状態を表し、損益計算書は期間の成果を表します。"
+    },
+    {
+      "id": "cash-flow-statement",
+      "term": "キャッシュフロー計算書",
+      "definition": "一定期間の現金や現金同等物の増減を、営業・投資・財務の活動別に示す表です。"
+    },
+    {
+      "id": "variable-cost",
+      "term": "変動費",
+      "definition": "販売量や生産量に応じて総額が変わる費用です。商品一つを作るための材料費などが当たります。"
+    },
+    {
+      "id": "fixed-cost",
+      "term": "固定費",
+      "definition": "一定の期間・操業範囲では、販売量や生産量が変わっても総額が変わらない費用です。店舗の家賃などが当たります。"
+    },
+    {
+      "id": "contribution-margin",
+      "term": "限界利益"
+    },
+    {
+      "id": "break-even",
+      "term": "損益分岐点"
+    },
+    {
+      "id": "return-on-investment",
+      "term": "ROI",
+      "definition": "投資利益率（Return on Investment）です。投資額に対して得られる利益や効果の割合を示し、計算では問題文の定義に従います。"
+    },
+    {
+      "id": "depreciation",
+      "term": "減価償却"
+    },
+    {
+      "id": "current-ratio",
+      "term": "流動比率",
+      "definition": "流動資産を流動負債で割って求める、短期の支払能力の目安です。通常は百分率で表します。"
+    },
+    {
+      "id": "accounts-receivable",
+      "term": "売掛金",
+      "definition": "掛けで商品などを販売した後、代金をまだ受け取っていないときの請求権です。貸借対照表では資産に当たります。"
+    }
+  ]
 }
 ---
 
@@ -43,6 +104,70 @@
 一方、<a class="lesson-term" data-lesson-term href="#lesson-term-income-statement">損益計算書</a>（P/L）は、一定期間に得た収益から、その収益に対応する費用を引いて利益を示します。代金の受取日や支払日だけで集計していないため、利益と現金の増減が一致するとは限りません。商品を後払いで販売したときは、売上が立っても、代金を受け取るまでは預金は増えません。
 
 現金や現金同等物がどこから入り、何に使われたかを示すのが<a class="lesson-term" data-lesson-term href="#lesson-term-cash-flow-statement">キャッシュフロー計算書</a>です。通常の商売に関わる営業活動、設備の購入などの投資活動、借入れや返済などの財務活動に分けます。借入金を受け取れば手元資金は増えますが、その借入れ自体が売上や利益になるわけではありません。同じ取引を三つの表で読むと、資金が多いことと収益性が高いことを区別できます。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-finance-upgrade-foundations"></span>
+
+## 利益を、収益と費用の対応から読み取る
+
+収益は事業活動によって得た成果を金額で表したもの、費用はその成果を得るために消費した価値などを表します。利益は収益から費用を差し引いた差額です。現金を受け取った額と支払った額の差とは、対象と時点が違うことがあります。
+
+損益計算書には、売上総利益、営業利益、経常利益など、異なる段階の利益があります。売上から売上原価を引いた額と、さらに販売費及び一般管理費を差し引いた額を同じ名称で扱わないようにします。問題がどの利益を求めているか、与えられた費用がどの段階に含まれるかを確認します。経常利益は、営業利益へ受取利息などの営業外収益を加え、支払利息などの営業外費用を引いた額です。営業利益15万円に受取利息1万円、支払利息2万円があれば、経常利益は14万円となります。
+
+比較には、額と率の両方が役立ちます。利益額が大きい会社でも、売上規模が違えば利益率の大小は変わります。率は利益÷売上高×100で求め、分子に使った利益の名称を明記します。この後の財務諸表の章では入出金との違い、損益分岐点の章では販売量と利益の関係をさらに詳しく扱います。
+
+<figure id="ip-finance-upgrade-pl" data-ip-visual-type="artifact"><div class="ip-worked-artifact"><p><strong>簡略損益計算書（万円）</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-finance-strategy-doc-pl-caption"><table><caption id="ip-finance-strategy-doc-pl-caption">簡略損益計算書（万円）</caption><thead><tr><th scope="col">段階</th><th scope="col">金額</th></tr></thead><tbody><tr><th scope="row">売上</th><td>100</td></tr><tr><th scope="row">売上原価</th><td>60</td></tr><tr><th scope="row">売上総利益</th><td>40</td></tr><tr><th scope="row">販売費及び一般管理費</th><td>25</td></tr><tr><th scope="row">営業利益</th><td>15</td></tr></tbody></table></div></div><figcaption id="ip-finance-upgrade-pl-caption">どの段階まで費用を差し引いた利益かを確認します。</figcaption></figure>
+
+<span id="ip-finance-upgrade-case-1"></span>
+
+### 基本例：売上から利益まで段階を分ける
+
+売上100万円、売上原価60万円、販売費及び一般管理費25万円です。売上総利益は40万円、営業利益は15万円です。40万円と15万円はいずれも利益ですが、差し引いた費用の範囲が違います。営業利益を求める問いで40万円と答えると、販売や管理の費用を見落としています。
+
+<figure id="ip-finance-upgrade-profit" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="売上百万円の内訳" viewBox="0 0 480 290" width="480" height="290" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">原価</text><rect x="175" y="42" width="108.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="288.0" y="67" font-size="26" text-anchor="start" fill="currentColor">60万円</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">販管費</text><rect x="175" y="117" width="45.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="225.0" y="142" font-size="26" text-anchor="start" fill="currentColor">25万円</text><text x="10" y="216" font-size="26" text-anchor="start" fill="currentColor">営業利益</text><rect x="175" y="192" width="27.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="207.0" y="217" font-size="26" text-anchor="start" fill="currentColor">15万円</text><text x="175" y="250" font-size="26" text-anchor="start" fill="currentColor">棒の上限 100万円</text></svg><figcaption id="ip-finance-upgrade-profit-caption">売上100万円は、原価60、販管費25、営業利益15万円に分かれます。</figcaption></figure>
+
+<span id="ip-finance-upgrade-case-2"></span>
+
+### 標準例：利益の大きさを、売上規模へ戻す
+
+A社の売上200万円、営業利益20万円なら営業利益率10％です。B社は売上100万円、営業利益15万円なので15％です。利益額はAが大きく、売上に対する割合はBが大きいという二つの結果が得られます。何を比較したいかを決めてから指標を使います。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-finance-visual-lab" aria-labelledby="ip-finance-visual-lab-title"><h3 id="ip-finance-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-finance-lab-choice">比較する条件</label><select id="ip-finance-lab-choice" data-ip-lab-choice><option value="0">基本条件</option><option value="1">販売費が5万円増加</option><option value="2">追加売上と費用を反映</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-label="基本条件" data-ip-lab-summary="売上総利益は100−60＝40万円。さらに販管費25万円を引くと営業利益は15万円です。増減する費用の段階を確認します。"><h4>基本条件</h4><div class="ip-worked-artifact"><p><strong>利益の段階を再計算（万円）</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-finance-strategy-doc-state0-caption"><table><caption id="ip-finance-strategy-doc-state0-caption">利益の段階を再計算（万円）</caption><thead><tr><th scope="col">項目</th><th scope="col">金額</th></tr></thead><tbody><tr><th scope="row">売上</th><td>100</td></tr><tr><th scope="row">原価</th><td>60</td></tr><tr><th scope="row">売上総利益</th><td>40</td></tr><tr><th scope="row">販管費</th><td>25</td></tr><tr><th scope="row">営業利益</th><td>15</td></tr></tbody></table></div></div><p>売上総利益は100−60＝40万円。さらに販管費25万円を引くと営業利益は15万円です。増減する費用の段階を確認します。</p></div><div data-ip-lab-state="1" data-ip-lab-label="販売費が5万円増加" data-ip-lab-summary="売上総利益は100−60＝40万円。さらに販管費30万円を引くと営業利益は10万円です。増減する費用の段階を確認します。" hidden><h4>販売費が5万円増加</h4><div class="ip-worked-artifact"><p><strong>利益の段階を再計算（万円）</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-finance-strategy-doc-state1-caption"><table><caption id="ip-finance-strategy-doc-state1-caption">利益の段階を再計算（万円）</caption><thead><tr><th scope="col">項目</th><th scope="col">金額</th></tr></thead><tbody><tr><th scope="row">売上</th><td>100</td></tr><tr><th scope="row">原価</th><td>60</td></tr><tr><th scope="row">売上総利益</th><td>40</td></tr><tr><th scope="row">販管費</th><td>30</td></tr><tr><th scope="row">営業利益</th><td>10</td></tr></tbody></table></div></div><p>売上総利益は100−60＝40万円。さらに販管費30万円を引くと営業利益は10万円です。増減する費用の段階を確認します。</p></div><div data-ip-lab-state="2" data-ip-lab-label="追加売上と費用を反映" data-ip-lab-summary="売上総利益は130−78＝52万円。さらに販管費33万円を引くと営業利益は19万円です。増減する費用の段階を確認します。" hidden><h4>追加売上と費用を反映</h4><div class="ip-worked-artifact"><p><strong>利益の段階を再計算（万円）</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-finance-strategy-doc-state2-caption"><table><caption id="ip-finance-strategy-doc-state2-caption">利益の段階を再計算（万円）</caption><thead><tr><th scope="col">項目</th><th scope="col">金額</th></tr></thead><tbody><tr><th scope="row">売上</th><td>130</td></tr><tr><th scope="row">原価</th><td>78</td></tr><tr><th scope="row">売上総利益</th><td>52</td></tr><tr><th scope="row">販管費</th><td>33</td></tr><tr><th scope="row">営業利益</th><td>19</td></tr></tbody></table></div></div><p>売上総利益は130−78＝52万円。さらに販管費33万円を引くと営業利益は19万円です。増減する費用の段階を確認します。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>基本条件</dt><dd>売上総利益は100−60＝40万円。さらに販管費25万円を引くと営業利益は15万円です。増減する費用の段階を確認します。</dd><dt>販売費が5万円増加</dt><dd>売上総利益は100−60＝40万円。さらに販管費30万円を引くと営業利益は10万円です。増減する費用の段階を確認します。</dd><dt>追加売上と費用を反映</dt><dd>売上総利益は130−78＝52万円。さらに販管費33万円を引くと営業利益は19万円です。増減する費用の段階を確認します。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-finance-upgrade-case-3"></span>
+
+### 条件変更例：売上増加のための追加費用を引く
+
+追加の販促によって売上が30万円増え、追加の売上原価が18万円、販促費が8万円増える見込みです。営業利益の増分は30−18−8＝4万円です。売上30万円の増加を、そのまま利益30万円の増加に読み替えないようにします。
+
+<span id="ip-finance-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+売上150万円、売上原価90万円、販売費及び一般管理費42万円です。売上総利益と営業利益、営業利益率を求めてください。
+
+<details><summary>解答と考え方を読む</summary><p>売上総利益は60万円、営業利益は18万円です。営業利益率は18÷150×100＝12％。費用をどの段階まで差し引いたかと、率の分子をそろえて確かめます。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## 費用を固定費と変動費に分ける
 
@@ -127,6 +252,8 @@
 <details><summary>売上高が同じでも、営業利益率は変わる？</summary><p>値引きなしで売上高が同じでも、発送費や販促費が増えれば営業利益が減ることがあります。逆に売上原価が下がると、他の条件が同じなら売上総利益と営業利益の両方が増えます。どの段階の利益に費用が入るかで考えます。</p></details>
 
 ## 消費税とインボイスの役割
+
+<span id="ip-scope-3-3"></span>
 
 法人税は法人の所得などに関係する税です。消費税は、課税される売上や仕入れなどの取引に関係します。原則的な仕組みでは、課税売上げに係る消費税額から、控除できる仕入れ等の税額を差し引きます。教材上、前者が12万円、後者が8万円で他の調整がないと置けば、差額は4万円です。売上高から仕入金額を直接引く計算ではなく、ここでは与えられた**税額**の差を取っています。
 

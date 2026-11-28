@@ -1,0 +1,520 @@
+[
+  {
+    "id": "ip-organization",
+    "order": 1,
+    "unit": 1,
+    "title": "企業活動と組織・PDCA",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-analysis",
+    "order": 2,
+    "unit": 1,
+    "title": "業務分析とデータの可視化",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-source-bias-decision",
+    "order": 3,
+    "unit": 1,
+    "title": "標本抽出とバイアス：調査の偏りを見抜く",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-finance",
+    "order": 4,
+    "unit": 1,
+    "title": "会計・財務と損益分岐点",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-financial-statements",
+    "order": 5,
+    "unit": 1,
+    "title": "財務諸表の読み方：利益・現金・財政状態をつなぐ",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-cvp-decisions",
+    "order": 6,
+    "unit": 1,
+    "title": "損益分岐点と利益計画：限界利益から販売量を決める",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-reading-business-data",
+    "order": 7,
+    "unit": 1,
+    "title": "経営データの読解演習：改善案を数字で選ぶ",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-inventory-decisions",
+    "order": 8,
+    "unit": 1,
+    "title": "在庫管理と発注方式：欠品を防ぐ数量を決める",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-rights",
+    "order": 9,
+    "unit": 2,
+    "title": "知的財産権とソフトウェアの利用",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-law-ethics",
+    "order": 10,
+    "unit": 2,
+    "title": "情報・労働・取引の法律と倫理",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-privacy-sharing",
+    "order": 11,
+    "unit": 2,
+    "title": "個人情報の利用と提供：同意・委託・安全管理を区別する",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-work-contracts",
+    "order": 12,
+    "unit": 2,
+    "title": "雇用・派遣・請負の違い：指揮命令と取引条件を読む",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-standards",
+    "order": 13,
+    "unit": 2,
+    "title": "標準化と互換性",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-strategy",
+    "order": 14,
+    "unit": 3,
+    "title": "経営戦略と目標・評価",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-marketing",
+    "order": 15,
+    "unit": 3,
+    "title": "マーケティングと経営管理システム",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-business-systems",
+    "order": 16,
+    "unit": 3,
+    "title": "ERP・SCM・CRM・SFA：業務をつなぐ仕組みと使い分け",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-tech-business",
+    "order": 17,
+    "unit": 4,
+    "title": "技術戦略とビジネスシステム",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-engineering-iot",
+    "order": 18,
+    "unit": 5,
+    "title": "生産・設計とIoTシステム",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-ecommerce",
+    "order": 19,
+    "unit": 5,
+    "title": "eビジネスとデジタルサービス",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-system-strategy",
+    "order": 20,
+    "unit": 6,
+    "title": "情報システム戦略と業務プロセス",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-process-modeling",
+    "order": 21,
+    "unit": 6,
+    "title": "業務モデルの読み方：DFD・BPMN・E-R図を使い分ける",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-procurement",
+    "order": 22,
+    "unit": 7,
+    "title": "システム化計画・要件定義・調達",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-requirement-evidence",
+    "order": 23,
+    "unit": 7,
+    "title": "要件と受入条件：要求を測定できる証拠へ変える",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-proposal-selection",
+    "order": 24,
+    "unit": 7,
+    "title": "RFI・RFPと提案比較：必須条件と総費用で調達を判断する",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-development",
+    "order": 25,
+    "unit": 8,
+    "title": "システム開発とテスト・移行",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-test-design",
+    "order": 26,
+    "unit": 8,
+    "title": "テスト設計：同値分割・境界値と変更の影響",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-migration-maintenance",
+    "order": 27,
+    "unit": 8,
+    "title": "システム移行と保守：照合・切替え・切戻し",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-agile",
+    "order": 28,
+    "unit": 9,
+    "title": "開発プロセス・アジャイルとDevOps",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-project",
+    "order": 29,
+    "unit": 10,
+    "title": "プロジェクト管理とクリティカルパス",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-reading-project-plans",
+    "order": 30,
+    "unit": 10,
+    "title": "工程計画の読解演習：期限までに終わる案を選ぶ",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-resource-planning",
+    "order": 31,
+    "unit": 10,
+    "title": "工程表と人員配置：同じ担当者の作業が重なるとき",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-earned-value",
+    "order": 32,
+    "unit": 10,
+    "title": "EVMで進捗と費用を読む：PV・EV・AC",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-services",
+    "order": 33,
+    "unit": 11,
+    "title": "ITサービスと設備・障害対応",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-service-level",
+    "order": 34,
+    "unit": 11,
+    "title": "SLAと稼働率：障害の重なり・除外時間を計算する",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-facility-continuity",
+    "order": 35,
+    "unit": 11,
+    "title": "設備管理と継続性：UPS・空調・RTOとRPO",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-audit",
+    "order": 36,
+    "unit": 12,
+    "title": "システム監査と内部統制",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-binary",
+    "order": 37,
+    "unit": 13,
+    "title": "2進数・集合と論理演算",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-logic-decisions",
+    "order": 38,
+    "unit": 13,
+    "title": "集合と論理条件：かつ・または・否定を読み解く",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-information-coding",
+    "order": 39,
+    "unit": 13,
+    "title": "情報の符号化とデータ量：文字・画像・音声をビットで考える",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-statistics",
+    "order": 40,
+    "unit": 13,
+    "title": "確率・統計とデータの読み方",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-regression-residuals",
+    "order": 41,
+    "unit": 13,
+    "title": "回帰分析の読み方：予測値・残差・最小二乗法",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-ai-data",
+    "order": 42,
+    "unit": 13,
+    "title": "情報理論・AIと生成AIの活用",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-model-evaluation",
+    "order": 43,
+    "unit": 13,
+    "title": "AIモデルの評価：正解率・見逃し・学習データの偏り",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-algorithms",
+    "order": 44,
+    "unit": 14,
+    "title": "データ構造とアルゴリズム",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-search-sort",
+    "order": 45,
+    "unit": 14,
+    "title": "探索と整列：配列を追って方法と終了条件を判断する",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-function-trace",
+    "order": 46,
+    "unit": 14,
+    "title": "擬似言語の関数を読む：引数・戻り値と処理の追い方",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-languages",
+    "order": 47,
+    "unit": 14,
+    "title": "プログラム言語・Webとデータ表現",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-computer",
+    "order": 48,
+    "unit": 15,
+    "title": "CPU・メモリ・入出力",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-processing-performance",
+    "order": 49,
+    "unit": 15,
+    "title": "CPUの処理時間と転送速度：単位とボトルネックを読む",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-architecture",
+    "order": 50,
+    "unit": 16,
+    "title": "システム構成と信頼性・性能",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-virtualization-cloud",
+    "order": 51,
+    "unit": 16,
+    "title": "仮想化とクラウド：共有する資源と管理責任を見分ける",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-os-files",
+    "order": 52,
+    "unit": 17,
+    "title": "OSとファイルシステム",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-office-oss",
+    "order": 53,
+    "unit": 17,
+    "title": "オフィスツールとOSS",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-reading-spreadsheets",
+    "order": 54,
+    "unit": 17,
+    "title": "表計算の読解演習：数式を写して検算する",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-spreadsheet-lookups",
+    "order": 55,
+    "unit": 17,
+    "title": "表計算の表引き：垂直照合と水平照合を使い分ける",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-spreadsheet-aggregation",
+    "order": 56,
+    "unit": 17,
+    "title": "表計算の条件付き集計：合計・件数・平均を検算する",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-hardware",
+    "order": 57,
+    "unit": 18,
+    "title": "ハードウェアと用途に合う選択",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-design",
+    "order": 58,
+    "unit": 19,
+    "title": "情報デザインと使いやすい画面",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-media",
+    "order": 59,
+    "unit": 20,
+    "title": "画像・音声・動画と圧縮",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-database",
+    "order": 60,
+    "unit": 21,
+    "title": "データベースの設計と正規化",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-normalization",
+    "order": 61,
+    "unit": 21,
+    "title": "データの重複と更新異常を防ぐ正規化",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-sql-transactions",
+    "order": 62,
+    "unit": 21,
+    "title": "SQLとトランザクション",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-transaction-recovery",
+    "order": 63,
+    "unit": 21,
+    "title": "同時更新・ロックと障害回復",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-network",
+    "order": 64,
+    "unit": 22,
+    "title": "LAN・無線とネットワーク構成",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-addressing",
+    "order": 65,
+    "unit": 22,
+    "title": "IPアドレスとゲートウェイの役割",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-protocols",
+    "order": 66,
+    "unit": 22,
+    "title": "TCP/IP・名前解決とインターネット",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-web-communication",
+    "order": 67,
+    "unit": 22,
+    "title": "Webの通信・Cookieとキャッシュ",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-security-risk",
+    "order": 68,
+    "unit": 23,
+    "title": "情報セキュリティとリスク管理",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-security-controls",
+    "order": 69,
+    "unit": 23,
+    "title": "攻撃の手口と多層防御",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-web-attacks",
+    "order": 70,
+    "unit": 23,
+    "title": "SQLインジェクション・XSS・CSRFの違い",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-incident-recovery",
+    "order": 71,
+    "unit": 23,
+    "title": "インシデントの初動とバックアップ復旧",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-cryptography",
+    "order": 72,
+    "unit": 23,
+    "title": "暗号・電子署名と証明書",
+    "kind": "retained-and-deepened"
+  },
+  {
+    "id": "ip-auth-access",
+    "order": 73,
+    "unit": 23,
+    "title": "認証・認可と最小権限",
+    "kind": "new-teaching-step"
+  },
+  {
+    "id": "ip-release-decision",
+    "order": 74,
+    "unit": 23,
+    "title": "3分野の総合読解：受入条件と試験記録から導入を判断する",
+    "kind": "retained-and-deepened"
+  }
+]

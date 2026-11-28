@@ -1,39 +1,75 @@
 ---
 {
-  'stableId': 'ip-audit',
-  'qualification': 'it-passport',
-  'title': 'システム監査と内部統制',
-  'description': 'システム監査と内部統制を、申請・承認・操作ログの照合から学びます。職務分離、監査の独立性、規程と実行記録の違い、証拠から言える範囲を練習します。',
-  'order': 23,
-  'minutes': 65,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 12,
-  'syllabus': [31, 32],
-  'objectives': ['監査の独立性と証拠を説明する', '内部統制の目的と限界を理解する'],
-  'prerequisite': '直前の「ITサービスと設備・障害対応」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['システム監査', '職務分離', '内部統制', '監査証拠'],
-  'glossary':
-    [
-      {
-        'term': 'システム監査',
-        'definition': '情報システムのリスクや統制等を独立した立場から証拠に基づき評価する活動。',
-      },
-      {
-        'term': '職務分離',
-        'definition': '不正や誤りを抑えるため、重要な権限や作業を複数の担当へ分けること。',
-      },
-      { 'term': '内部統制', 'definition': '組織の目的達成のため、承認や照合などを組み込んだ仕組み。' },
-      { 'term': '監査証拠', 'definition': '監査上の判断の根拠となる文書や記録、観察等の情報。' },
-    ],
-  "inlineGlossary": [
-    {"id": "systems-audit", "term": "システム監査"},
-    {"id": "segregation-of-duties", "term": "職務分離"},
-    {"id": "internal-control", "term": "内部統制"},
-    {"id": "audit-evidence", "term": "監査証拠"},
-    {"id": "it-general-controls", "term": "IT全般統制", "definition": "システムの開発、変更、運用、アクセス管理など、複数の業務に共通するITの管理の仕組みです。"},
-    {"id": "it-application-controls", "term": "IT業務処理統制", "definition": "入力の妥当性や処理結果の照合など、個々の業務処理を正しく行うための仕組みです。"}
+  "stableId": "ip-audit",
+  "qualification": "it-passport",
+  "title": "システム監査と内部統制",
+  "description": "システム監査と内部統制を、申請・承認・操作ログの照合から学びます。職務分離、監査の独立性、規程と実行記録の違い、証拠から言える範囲を練習します。",
+  "order": 36,
+  "minutes": 90,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 12,
+  "syllabus": [
+    31,
+    32
   ],
+  "objectives": [
+    "監査の独立性と証拠を説明する",
+    "内部統制の目的と限界を理解する"
+  ],
+  "prerequisite": "直前の「ITサービスと設備・障害対応」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "システム監査",
+    "職務分離",
+    "内部統制",
+    "監査証拠"
+  ],
+  "glossary": [
+    {
+      "term": "システム監査",
+      "definition": "情報システムのリスクや統制等を独立した立場から証拠に基づき評価する活動。"
+    },
+    {
+      "term": "職務分離",
+      "definition": "不正や誤りを抑えるため、重要な権限や作業を複数の担当へ分けること。"
+    },
+    {
+      "term": "内部統制",
+      "definition": "組織の目的達成のため、承認や照合などを組み込んだ仕組み。"
+    },
+    {
+      "term": "監査証拠",
+      "definition": "監査上の判断の根拠となる文書や記録、観察等の情報。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "systems-audit",
+      "term": "システム監査"
+    },
+    {
+      "id": "segregation-of-duties",
+      "term": "職務分離"
+    },
+    {
+      "id": "internal-control",
+      "term": "内部統制"
+    },
+    {
+      "id": "audit-evidence",
+      "term": "監査証拠"
+    },
+    {
+      "id": "it-general-controls",
+      "term": "IT全般統制",
+      "definition": "システムの開発、変更、運用、アクセス管理など、複数の業務に共通するITの管理の仕組みです。"
+    },
+    {
+      "id": "it-application-controls",
+      "term": "IT業務処理統制",
+      "definition": "入力の妥当性や処理結果の照合など、個々の業務処理を正しく行うための仕組みです。"
+    }
+  ]
 }
 ---
 
@@ -45,6 +81,29 @@
 根拠になる文書、処理記録、観察の結果などを<a class="lesson-term" data-lesson-term href="#lesson-term-audit-evidence">監査証拠</a>と呼びます。「上司が承認する規程がある」という文書からは、承認を求めるルールの存在を確認できます。そのルールどおりに毎回承認したかは、実際の申請と承認記録を調べる必要があります。証拠が示す対象や時点の範囲を超えて結論を広げないことが重要です。
 
 独立性は、評価する人が対象業務を都合よく評価する関係を避け、客観的な判断を保つために必要です。内部の監査担当者も、指揮命令系統や担当業務との関係を整理して独立性を保ちます。
+
+
+<span id="ip-audit-upgrade-foundations"></span>
+
+## 証拠が示す対象と時点を、結論の範囲へそろえる
+
+監査では、管理の基準と実際の事実を比べます。基準は「どうあるべきか」、証拠は「実際に何が起きたといえるか」を判断する材料です。この二つが違う役割だと分かると、規程があることを、その規程どおりに動いた証拠へ取り違えずに済みます。
+
+統制の設計を調べるときは、誤りや不正を抑える手順が用意されているかを見ます。統制の運用を調べるときは、その手順が対象期間に実際に実施されたかを見ます。「上司の事前承認が必要」という規程があっても、実行後に承認をもらっていれば、その時刻条件を満たしません。承認の記録と、処理の実行記録を同じ一件へ対応させる必要があります。
+
+### 例題　承認されたことと、承認後に動いたことを分ける
+
+申請R41に対する承認が9時10分、実行が9時20分なら、記録上の順序は事前承認と整合しています。ただし、承認者が権限を持つか、承認した対象が実行したものと同じかも確認します。時刻だけが先なら何でもよい、という条件ではありません。
+
+同じ承認が9時30分なら、実行の後です。規程が事前承認を求めている場合、承認欄が埋まっているだけでは不適合を見落とします。逆に実行ログがない場合は、処理が行われたとも、行われなかったとも、この資料だけでは断定できません。欠落の原因と、他に照合できる証拠を調べ、結論へ付ける制約を示します。
+
+職務分離は、このような誤りや不正を一人で完結しにくくする統制です。申請者が自分で承認し、実行もできる状態なら、承認が独立した確認として働かないおそれがあります。小さな組織で完全な分離が難しい場合でも、責任者による事後照合など、リスクに応じた補う管理を検討します。「必ず事故が起きる」「人数が少ないから管理できない」と二者択一にしません。
+
+監査人は独立した立場で評価し、改善を助言し、対応状況を追います。統制を運用する責任をすべて引き受けると、自分の仕事を自分で評価する関係が生まれます。また、抽出した数件が適合しても、それだけで全期間の全取引を保証できません。対象、期間、抽出方法、証拠の信頼性を踏まえ、言える範囲を限定して報告します。以下の本文では、文書・面談・操作記録を組み合わせる具体例へ進みます。
+
+<figure id="ip-audit-separation-roles" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 245" width="480" height="367.5" role="img" aria-label="異なる申請担当、承認上司、運用担当が同じ申請R41を照合する。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">申請・承認・実行を分ける</text><circle cx="53" cy="67" r="17" fill="var(--mint)" stroke="currentColor"/><path d="M31 133V105Q53 85 75 105V133Z" fill="var(--blue)" stroke="currentColor"/><text x="53" y="161" text-anchor="middle" font-size="15">申請担当</text><circle cx="160" cy="67" r="17" fill="var(--mint)" stroke="currentColor"/><path d="M138 133V105Q160 85 182 105V133Z" fill="var(--blue)" stroke="currentColor"/><text x="160" y="161" text-anchor="middle" font-size="15">承認上司</text><circle cx="267" cy="67" r="17" fill="var(--mint)" stroke="currentColor"/><path d="M245 133V105Q267 85 289 105V133Z" fill="var(--blue)" stroke="currentColor"/><text x="267" y="161" text-anchor="middle" font-size="15">運用担当</text><line x1="78" y1="99" x2="132" y2="99" stroke="currentColor" stroke-width="2"/><line x1="188" y1="99" x2="242" y2="99" stroke="currentColor" stroke-width="2"/><text x="105" y="88" text-anchor="middle" font-size="14">照合</text><text x="214" y="88" text-anchor="middle" font-size="14">許可</text><rect x="89" y="185" width="142" height="42" fill="var(--paper)" stroke="currentColor" /><text x="160" y="213" text-anchor="middle" font-size="15">同じ申請 R41</text></g></svg><figcaption>同じ一件について、申請する人、許可する人、実行する人の関係を整理します。図は学習用の役割分担例で、実際にはリスクに応じて権限と補う管理を設計します。</figcaption></figure><figure id="ip-audit-duty-record" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-label="権限表の抜粋：申請・承認・実行を分離する"><table><caption>権限表の抜粋：申請・承認・実行を分離する</caption><thead><tr><th scope="col">役割</th><th scope="col">申請</th><th scope="col">承認</th><th scope="col">実行</th></tr></thead><tbody><tr><th scope="row">申請担当</th><td>可</td><td>不可</td><td>不可</td></tr><tr><th scope="row">承認上司</th><td>確認</td><td>可</td><td>不可</td></tr><tr><th scope="row">運用担当</th><td>参照</td><td>不可</td><td>承認済みだけ可</td></tr><tr><th scope="row">監査担当</th><td>証拠を閲覧</td><td>代行しない</td><td>代行しない</td></tr></tbody></table></div><figcaption>権限表の抜粋：申請・承認・実行を分離する</figcaption></figure><figure id="ip-audit-approved-document" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" width="480" height="387" role="img" aria-label="承認票：照合の単位。申請番号　R41。対象　　　会員台帳。承認者　　上司T。承認時刻　9:10" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V233H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">承認票：照合の単位</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">申請番号　R41</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">対象　　　会員台帳</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">承認者　　上司T</text><line x1="40" y1="190" x2="280" y2="190" stroke="currentColor" opacity=".4"/><text x="40" y="218" text-anchor="start" font-size="15">承認時刻　9:10</text></g></svg><figcaption>実行ログと同じ申請番号・対象を照合します。誰かが別件を承認した記録を、R41の事前承認の証拠として流用しません。</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-audit-visual-lab" data-ip-lab aria-labelledby="ip-audit-visual-title"><h3 id="ip-audit-visual-title">承認欄の有無から、同じ一件の前後関係へ進む</h3><p>規程では権限のある上司の事前承認後に実行します。ここでは同じ申請R41の記録を変え、分かることと、まだ分からないことを分けます。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label><input type="radio" name="ip-audit-case" data-ip-lab-choice value="0" checked> 承認後に実行</label><label><input type="radio" name="ip-audit-case" data-ip-lab-choice value="1"> 実行後に承認</label><label><input type="radio" name="ip-audit-case" data-ip-lab-choice value="2"> 実行記録が欠ける</label></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="同じ申請番号について、記録上は承認が実行より前です。この一件の時刻条件を支持しますが、全件や承認者の権限まで証明したわけではありません。"><figure id="ip-audit-case-0" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="申請R41の照合記録。R41申請　9:00。承認　　 9:10。実行　　 9:20" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">申請R41の照合記録</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">R41申請　9:00</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">承認　　 9:10</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">実行　　 9:20</text></g></svg><figcaption>事前承認が記録される</figcaption></figure><p>同じ申請番号について、記録上は承認が実行より前です。この一件の時刻条件を支持しますが、全件や承認者の権限まで証明したわけではありません。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="規程が事前承認を求めるなら、この一件は時刻の順序が不適合です。承認欄が埋まっているだけでは十分ではありません。" hidden><figure id="ip-audit-case-1" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="申請R41の照合記録。R41申請　9:00。承認　　 9:30。実行　　 9:20" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">申請R41の照合記録</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">R41申請　9:00</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">承認　　 9:30</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">実行　　 9:20</text></g></svg><figcaption>承認が実行の後</figcaption></figure><p>規程が事前承認を求めるなら、この一件は時刻の順序が不適合です。承認欄が埋まっているだけでは十分ではありません。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="実行の事実や時点がこの資料から分かりません。「不正実行があった」とも「全件適合」とも断定せず、追加証拠と記録の管理状況を調べます。" hidden><figure id="ip-audit-case-2" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="申請R41の照合記録。R41申請　9:00。承認　　 9:10。実行　　 記録が見つからない" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">申請R41の照合記録</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">R41申請　9:00</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">承認　　 9:10</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">実行　　 記録が見つからない</text></g></svg><figcaption>実行ログが欠ける</figcaption></figure><p>実行の事実や時点がこの資料から分かりません。「不正実行があった」とも「全件適合」とも断定せず、追加証拠と記録の管理状況を調べます。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>承認後に実行</dt><dd>同じ申請番号について、記録上は承認が実行より前です。この一件の時刻条件を支持しますが、全件や承認者の権限まで証明したわけではありません。</dd><dt>実行後に承認</dt><dd>規程が事前承認を求めるなら、この一件は時刻の順序が不適合です。承認欄が埋まっているだけでは十分ではありません。</dd><dt>実行記録が欠ける</dt><dd>実行の事実や時点がこの資料から分かりません。「不正実行があった」とも「全件適合」とも断定せず、追加証拠と記録の管理状況を調べます。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## 指摘から改善まで
 

@@ -1,33 +1,75 @@
 ---
 {
-  'stableId': 'ip-architecture',
-  'qualification': 'it-passport',
-  'title': 'システム構成と信頼性・性能',
-  'description': '冗長化と負荷分散を区別する。稼働率と性能指標を計算する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 32,
-  'minutes': 78,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 16,
-  'syllabus': [43, 44],
-  'objectives': ['冗長化と負荷分散を区別する', '稼働率と性能指標を計算する'],
-  'prerequisite': '直前の「CPU・メモリ・入出力」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['MTBF', 'MTTR', 'スループット', 'フェールオーバー'],
-  'glossary':
-    [
-      { 'term': 'MTBF', 'definition': '修理可能なシステム等が故障するまでの平均的な稼働時間。' },
-      { 'term': 'MTTR', 'definition': '故障から修復までにかかる平均時間。' },
-      { 'term': 'スループット', 'definition': '単位時間当たりに処理できる仕事量。' },
-      { 'term': 'フェールオーバー', 'definition': '障害時に待機系などへ処理を切り替えること。' },
-    ],
-  "inlineGlossary": [
-    {"id": "mtbf", "term": "MTBF"},
-    {"id": "mttr", "term": "MTTR"},
-    {"id": "throughput", "term": "スループット"},
-    {"id": "failover", "term": "フェールオーバー"},
-    {"id": "raid", "term": "RAID", "definition": "複数のディスクをまとめて使う仕組みです。方式によって性能や故障への強さが変わります。"},
-    {"id": "load-balancer", "term": "ロードバランサ", "definition": "複数のサーバなどへ要求を振り分け、一部の機器に処理が集中するのを抑える仕組みです。"}
+  "stableId": "ip-architecture",
+  "qualification": "it-passport",
+  "title": "システム構成と信頼性・性能",
+  "description": "冗長化と負荷分散を区別する。稼働率と性能指標を計算する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 50,
+  "minutes": 103,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 16,
+  "syllabus": [
+    43,
+    44
   ],
+  "objectives": [
+    "冗長化と負荷分散を区別する",
+    "稼働率と性能指標を計算する"
+  ],
+  "prerequisite": "直前の「CPU・メモリ・入出力」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "MTBF",
+    "MTTR",
+    "スループット",
+    "フェールオーバー"
+  ],
+  "glossary": [
+    {
+      "term": "MTBF",
+      "definition": "修理可能なシステム等が故障するまでの平均的な稼働時間。"
+    },
+    {
+      "term": "MTTR",
+      "definition": "故障から修復までにかかる平均時間。"
+    },
+    {
+      "term": "スループット",
+      "definition": "単位時間当たりに処理できる仕事量。"
+    },
+    {
+      "term": "フェールオーバー",
+      "definition": "障害時に待機系などへ処理を切り替えること。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "mtbf",
+      "term": "MTBF"
+    },
+    {
+      "id": "mttr",
+      "term": "MTTR"
+    },
+    {
+      "id": "throughput",
+      "term": "スループット"
+    },
+    {
+      "id": "failover",
+      "term": "フェールオーバー"
+    },
+    {
+      "id": "raid",
+      "term": "RAID",
+      "definition": "複数のディスクをまとめて使う仕組みです。方式によって性能や故障への強さが変わります。"
+    },
+    {
+      "id": "load-balancer",
+      "term": "ロードバランサ",
+      "definition": "複数のサーバなどへ要求を振り分け、一部の機器に処理が集中するのを抑える仕組みです。"
+    }
+  ]
 }
 ---
 
@@ -38,6 +80,27 @@
 画面表示、業務の計算、データ保存を分担すれば、負荷や変更の影響を分けられます。ただし装置が順にすべて必要なら、一つの停止で全体が止まる場合もあります。構成図では台数に加え、要求がどこを通り、どの部分が動けば続けられるかを読みます。仮想化は物理資源を論理的に分けたりまとめたりする技術で、コンテナも実行環境を分離するために使われます。
 
 仮想マシンでは仮想化した機器の上にOSを含む環境を動かします。コンテナではホストOSのカーネルを共有して、処理の実行環境を分離します。どちらも一台へ複数環境を置けますが、共有する部分と分離の仕組みが異なります。
+
+
+<span id="ip-architecture-upgrade-foundations"></span>
+
+## 構成図を、全体が動くための条件として読む
+
+システムの信頼性を読むときは、装置の台数から式を選ぶ前に、全体のサービスを提供するための条件を書きます。AとBが両方動く必要があるなら、一台の故障でも全体が止まります。AかBの一方だけで必要な処理を行えるなら、両方が止まったときに全体が停止します。
+
+この違いが、直列と並列の基本になります。独立した故障を仮定できるとき、両方が動く確率は各稼働率を掛けます。一方で十分な構成では、両方が停止する確率を求め、それを1から引きます。故障が独立であることや、切替え時間をどう扱うかが式の前提です。
+
+### 例題　二台に増やしても、入口の故障は残る
+
+Aが0.9、Bが0.8で動き、一方だけで必要な処理を行えるとします。両方停止する確率は0.1×0.2＝0.02なので、並列部分は0.98です。ここへ稼働率0.95の共通ルーターが加わり、それも必要なら、全体は0.95×0.98＝0.931になります。並列部分だけの0.98を、共通装置を含むサービス全体へ使わないようにします。
+
+また、通常は二台で負荷を分担できても、片方だけでは処理能力が足りない場合があります。この条件なら、故障中も同じサービス水準を保てるかを別に調べる必要があります。負荷分散と故障への備えは関連しますが、装置を並べた図だけで効果を保証するものではありません。
+
+以下では、MTBFとMTTR、待ち時間や処理量などの評価指標を学びます。新しい「仮想化とクラウド」の章でも、共有している資源と独立している部分を、この構成の読み方から確かめます。
+
+<figure id="ip-architecture-failure-condition" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="480" height="450" role="img" aria-label="一方だけで提供できる並列サーバーAとBの構成図。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">どの停止で全体が止まるか</text><path d="M70 138V80H141M70 138V200H141M221 80H285V200H221M285 138H308" fill="none" stroke="currentColor" stroke-width="2"/><line x1="15" y1="138" x2="70" y2="138" stroke="currentColor" stroke-width="2"/><rect x="141" y="49" width="80" height="70" fill="var(--blue)" stroke="currentColor" /><rect x="149" y="59" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><rect x="149" y="80" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><text x="181" y="114" text-anchor="middle" font-size="16">A</text><rect x="141" y="169" width="80" height="70" fill="var(--blue)" stroke="currentColor" /><rect x="149" y="179" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><rect x="149" y="200" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><text x="181" y="234" text-anchor="middle" font-size="16">B</text><text x="160" y="277" text-anchor="middle" font-size="15">一方だけでも提供できる構成</text></g></svg><figcaption>装置が二つあるだけで並列の式を使えるとは限りません。片方だけで仕事を完了できる条件を確認します。</figcaption></figure><figure id="ip-architecture-availability-comparison" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 221" width="480" height="331.5" role="img" aria-label="前提をそろえた稼働率比較。直列72％,並列98％,入口有93.1％" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="12" y="23" text-anchor="start" font-size="16">前提をそろえた稼働率比較</text><text x="12" y="69" text-anchor="start" font-size="16">直列</text><rect x="76" y="52" width="149.76" height="24" fill="var(--mint)" stroke="currentColor" /><text x="225.76" y="95" text-anchor="end" font-size="14">72％</text><text x="12" y="121" text-anchor="start" font-size="16">並列</text><rect x="76" y="104" width="203.84" height="24" fill="var(--blue)" stroke="currentColor" /><text x="279.84000000000003" y="147" text-anchor="end" font-size="14">98％</text><text x="12" y="173" text-anchor="start" font-size="16">入口有</text><rect x="76" y="156" width="193.648" height="24" fill="var(--mint)" stroke="currentColor" /><text x="269.648" y="199" text-anchor="end" font-size="14">93.1％</text></g></svg><figcaption>同じ条件の理想化したモデルで計算した値です。実際の故障の依存、切替え時間、負荷などを測定した結果ではありません。</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-architecture-visual-lab" data-ip-lab aria-labelledby="ip-architecture-visual-title"><h3 id="ip-architecture-visual-title">同じ二台でも、必要な動作条件を変える</h3><p>Aの稼働率0.9、Bは0.8で固定し、同時故障は独立と仮定します。並列例は一台でもサービスを提供でき、切替え時間を無視するモデルです。構成の条件と式を対応させます。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-architecture-choice">変える条件</label><select id="ip-architecture-choice" data-ip-lab-choice><option value="0">AとBの両方が必要</option><option value="1">AかBの一方でよい</option><option value="2">さらに共通入口0.95が必要</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="独立したA0.9とB0.8の両方が必要なら、稼働率は0.9×0.8＝0.72です。どちらかが止まると全体も止まります。"><figure id="ip-architecture-case-0" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="480" height="450" role="img" aria-label="直列サーバーAとBの構成図。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">どの停止で全体が止まるか</text><line x1="15" y1="125" x2="305" y2="125" stroke="currentColor" stroke-width="2"/><rect x="40" y="75" width="80" height="70" fill="var(--blue)" stroke="currentColor" /><rect x="48" y="85" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><rect x="48" y="106" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><text x="80" y="140" text-anchor="middle" font-size="16">A</text><rect x="200" y="75" width="80" height="70" fill="var(--blue)" stroke="currentColor" /><rect x="208" y="85" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><rect x="208" y="106" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><text x="240" y="140" text-anchor="middle" font-size="16">B</text><text x="160" y="277" text-anchor="middle" font-size="15">直列</text></g></svg><figcaption>両方の動作が必要</figcaption></figure><p>独立したA0.9とB0.8の両方が必要なら、稼働率は0.9×0.8＝0.72です。どちらかが止まると全体も止まります。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="一方だけで必要な能力を満たし、故障が独立、切替えの時間を無視する条件では、両方停止は0.1×0.2＝0.02。全体の稼働率は1−0.02＝0.98です。" hidden><figure id="ip-architecture-case-1" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="480" height="450" role="img" aria-label="一方だけで提供できる並列サーバーAとBの構成図。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">どの停止で全体が止まるか</text><path d="M70 138V80H141M70 138V200H141M221 80H285V200H221M285 138H308" fill="none" stroke="currentColor" stroke-width="2"/><line x1="15" y1="138" x2="70" y2="138" stroke="currentColor" stroke-width="2"/><rect x="141" y="49" width="80" height="70" fill="var(--blue)" stroke="currentColor" /><rect x="149" y="59" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><rect x="149" y="80" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><text x="181" y="114" text-anchor="middle" font-size="16">A</text><rect x="141" y="169" width="80" height="70" fill="var(--blue)" stroke="currentColor" /><rect x="149" y="179" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><rect x="149" y="200" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><text x="181" y="234" text-anchor="middle" font-size="16">B</text><text x="160" y="277" text-anchor="middle" font-size="15">一方だけでも提供できる構成</text></g></svg><figcaption>どちらか一方で提供可能</figcaption></figure><p>一方だけで必要な能力を満たし、故障が独立、切替えの時間を無視する条件では、両方停止は0.1×0.2＝0.02。全体の稼働率は1−0.02＝0.98です。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="A・Bの並列部分0.98に対し、独立した入口の稼働率0.95も必要なら0.95×0.98＝0.931です。二台へ増やしても共通部分の停止は残ります。" hidden><figure id="ip-architecture-case-2" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="480" height="450" role="img" aria-label="一方だけで提供できる並列。共通の入口も必要。サーバーAとBの構成図。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">どの停止で全体が止まるか</text><path d="M70 138V80H141M70 138V200H141M221 80H285V200H221M285 138H308" fill="none" stroke="currentColor" stroke-width="2"/><line x1="15" y1="138" x2="70" y2="138" stroke="currentColor" stroke-width="2"/><rect x="141" y="49" width="80" height="70" fill="var(--blue)" stroke="currentColor" /><rect x="149" y="59" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><rect x="149" y="80" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><text x="181" y="114" text-anchor="middle" font-size="16">A</text><rect x="141" y="169" width="80" height="70" fill="var(--blue)" stroke="currentColor" /><rect x="149" y="179" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><rect x="149" y="200" width="64" height="14" fill="var(--paper)" stroke="currentColor" /><text x="181" y="234" text-anchor="middle" font-size="16">B</text><rect x="18" y="124" width="41" height="28" fill="var(--mint)" stroke="currentColor" /><text x="43" y="181" text-anchor="middle" font-size="14">共通入口</text><text x="160" y="277" text-anchor="middle" font-size="15">一方だけでも提供できる構成</text></g></svg><figcaption>共通入口も必要</figcaption></figure><p>A・Bの並列部分0.98に対し、独立した入口の稼働率0.95も必要なら0.95×0.98＝0.931です。二台へ増やしても共通部分の停止は残ります。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>AとBの両方が必要</dt><dd>独立したA0.9とB0.8の両方が必要なら、稼働率は0.9×0.8＝0.72です。どちらかが止まると全体も止まります。</dd><dt>AかBの一方でよい</dt><dd>一方だけで必要な能力を満たし、故障が独立、切替えの時間を無視する条件では、両方停止は0.1×0.2＝0.02。全体の稼働率は1−0.02＝0.98です。</dd><dt>さらに共通入口0.95が必要</dt><dd>A・Bの並列部分0.98に対し、独立した入口の稼働率0.95も必要なら0.95×0.98＝0.931です。二台へ増やしても共通部分の停止は残ります。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## 継続と処理能力を支える構成
 

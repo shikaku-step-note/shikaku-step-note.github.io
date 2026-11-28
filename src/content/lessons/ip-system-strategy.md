@@ -1,34 +1,82 @@
 ---
 {
-  'stableId': 'ip-system-strategy',
-  'qualification': 'it-passport',
-  'title': '情報システム戦略と業務プロセス',
-  'description': '全体最適と業務改革を説明する。クラウド等の利用形態を比較する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 15,
-  'minutes': 115,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 6,
-  'syllabus': [18, 19, 20, 21],
-  'objectives': ['全体最適と業務改革を説明する', 'クラウド等の利用形態を比較する'],
-  'prerequisite': '直前の「eビジネスとデジタルサービス」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['BPR', 'SaaS', 'TCO', 'As-Is'],
-  'glossary':
-    [
-      { 'term': 'BPR', 'definition': '業務の進め方や仕組みを抜本的に見直す取組。' },
-      { 'term': 'SaaS', 'definition': 'アプリケーションの機能をサービスとして利用する形態。' },
-      { 'term': 'TCO', 'definition': '導入から運用・保守などを含めた総保有コスト。' },
-      { 'term': 'As-Is', 'definition': '分析や改革において把握する現状の姿。' },
-    ],
-  "inlineGlossary": [
-    {"id": "bpr", "term": "BPR"},
-    {"id": "saas", "term": "SaaS"},
-    {"id": "tco", "term": "TCO"},
-    {"id": "as-is", "term": "As-Is"},
-    {"id": "to-be", "term": "To-Be", "definition": "業務やシステムが目指す姿です。現状を表すAs-Isと比べ、変えるべき点を明らかにします。"},
-    {"id": "bpm", "term": "BPM", "definition": "業務プロセス管理（Business Process Management）です。業務の流れを把握し、実施状況を測りながら改善を重ねます。"},
-    {"id": "on-premises", "term": "オンプレミス", "definition": "自組織が管理する設備にシステムを置いて運用する形です。"}
+  "stableId": "ip-system-strategy",
+  "qualification": "it-passport",
+  "title": "情報システム戦略と業務プロセス",
+  "description": "全体最適と業務改革を説明する。クラウド等の利用形態を比較する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 20,
+  "minutes": 115,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 6,
+  "syllabus": [
+    18,
+    19,
+    20,
+    21
   ],
+  "objectives": [
+    "全体最適と業務改革を説明する",
+    "クラウド等の利用形態を比較する"
+  ],
+  "prerequisite": "直前の「eビジネスとデジタルサービス」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "BPR",
+    "SaaS",
+    "TCO",
+    "As-Is"
+  ],
+  "glossary": [
+    {
+      "term": "BPR",
+      "definition": "業務の進め方や仕組みを抜本的に見直す取組。"
+    },
+    {
+      "term": "SaaS",
+      "definition": "アプリケーションの機能をサービスとして利用する形態。"
+    },
+    {
+      "term": "TCO",
+      "definition": "導入から運用・保守などを含めた総保有コスト。"
+    },
+    {
+      "term": "As-Is",
+      "definition": "分析や改革において把握する現状の姿。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "bpr",
+      "term": "BPR"
+    },
+    {
+      "id": "saas",
+      "term": "SaaS"
+    },
+    {
+      "id": "tco",
+      "term": "TCO"
+    },
+    {
+      "id": "as-is",
+      "term": "As-Is"
+    },
+    {
+      "id": "to-be",
+      "term": "To-Be",
+      "definition": "業務やシステムが目指す姿です。現状を表すAs-Isと比べ、変えるべき点を明らかにします。"
+    },
+    {
+      "id": "bpm",
+      "term": "BPM",
+      "definition": "業務プロセス管理（Business Process Management）です。業務の流れを把握し、実施状況を測りながら改善を重ねます。"
+    },
+    {
+      "id": "on-premises",
+      "term": "オンプレミス",
+      "definition": "自組織が管理する設備にシステムを置いて運用する形です。"
+    }
+  ]
 }
 ---
 
@@ -39,6 +87,70 @@
 全体を整理するときの考え方に**EA（Enterprise Architecture）**があります。業務、データ、アプリケーション、技術基盤のように層を分け、それぞれの関係を見ます。同じ顧客が部署ごとに別の番号で記録されていれば、業務の引継ぎに支障が出ることがあります。データの持ち方と仕事の流れを合わせて検討する理由です。
 
 **DX**では、データやデジタル技術を使い、業務や事業のあり方を変えます。紙の申請書を画面で入力できるようにする変更から、申請を必要としていた手続きを見直す変更まで、取り組む範囲は異なります。どこを変えるのか、何が良くなったときに目標達成と判断するのかを先に示すと、導入後の効果を測れます。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-system-strategy-upgrade-foundations"></span>
+
+## システムの導入案を、業務全体の目的から選ぶ
+
+情報システム戦略は、経営や事業の目標を実現するために、情報システムをどう使うかを考えるものです。新しい製品を導入すること自体を目標にせず、どの業務の何を変え、どんな価値へつなげるかを明らかにします。
+
+業務改善では、作業時間だけでなく待ち時間、二重入力、確認の役割、例外対応も調べます。一部の入力を速くしても、その先の承認待ちが長ければ、顧客が待つ全体の時間はあまり減らないかもしれません。業務モデルと実績の記録を対応させて、改善する箇所を選びます。
+
+導入方法には、既製のソフトウェア、クラウドのサービス、個別開発などがあり、目的への適合、運用負担、費用、変更の自由度などを比較します。提供形態だけで優劣を決めず、担当者、利用環境、データや保守の条件まで含めて選びます。
+
+<figure id="ip-system-strategy-upgrade-process" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="申請、承認待ち、確認担当の関係" viewBox="0 0 480 260" width="480" height="260" style="max-width:100%;height:auto;color:var(--ink)"><circle cx="65" cy="40" r="17" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="41" y="63" width="48" height="48" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><line x1="53" y1="111" x2="53" y2="145" stroke="currentColor" stroke-width="2"/><line x1="77" y1="111" x2="77" y2="145" stroke="currentColor" stroke-width="2"/><text x="65" y="180" font-size="26" text-anchor="middle" fill="currentColor">申請者</text><rect x="160" y="55" width="140" height="90" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><text x="230" y="92" font-size="26" text-anchor="middle" fill="currentColor">承認待ち</text><text x="230" y="125" font-size="26" text-anchor="middle" fill="currentColor">90分</text><circle cx="405" cy="40" r="17" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="381" y="63" width="48" height="48" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><line x1="393" y1="111" x2="393" y2="145" stroke="currentColor" stroke-width="2"/><line x1="417" y1="111" x2="417" y2="145" stroke="currentColor" stroke-width="2"/><text x="405" y="180" font-size="26" text-anchor="middle" fill="currentColor">確認担当</text><line x1="95" y1="100" x2="155" y2="100" stroke="var(--teal)" stroke-width="3"/><line x1="305" y1="100" x2="370" y2="100" stroke="var(--teal)" stroke-width="3"/></svg><figcaption id="ip-system-strategy-upgrade-process-caption">入力と確認の作業に加え、担当をまたぐ待ち時間が業務全体へ影響します。</figcaption></figure>
+
+<span id="ip-system-strategy-upgrade-case-1"></span>
+
+### 基本例：部分の改善を全体の時間へ戻す
+
+申請入力10分、承認待ち90分、確認10分の仕事では、合計110分かかります。入力を5分へ短縮しても合計は105分です。入力時間は半減しましたが、全体では5分の改善です。何を分母として改善率を報告しているかも確認します。
+
+<figure id="ip-system-strategy-upgrade-time" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="業務全体にかかる時間" viewBox="0 0 480 290" width="480" height="290" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">元の業務</text><rect x="175" y="42" width="165.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="345.0" y="67" font-size="26" text-anchor="start" fill="currentColor">110分</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">入力短縮</text><rect x="175" y="117" width="157.5" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="337.5" y="142" font-size="26" text-anchor="start" fill="currentColor">105分</text><text x="10" y="216" font-size="26" text-anchor="start" fill="currentColor">待ち短縮</text><rect x="175" y="192" width="75.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="255.0" y="217" font-size="26" text-anchor="start" fill="currentColor">50分</text><text x="175" y="250" font-size="26" text-anchor="start" fill="currentColor">棒の上限 120分</text></svg><figcaption id="ip-system-strategy-upgrade-time-caption">入力10→5分の案は全体105分、待ち90→30分の案は全体50分です。他の条件は同じとします。</figcaption></figure>
+
+<span id="ip-system-strategy-upgrade-case-2"></span>
+
+### 標準例：承認の方法を変える
+
+条件内の申請だけ自動判定し、承認待ちを30分へ短縮できる案なら、入力10＋待ち30＋確認10＝50分です。通常案件を自動化する場合、どの条件を満たせば自動判定できるか、例外を誰が確認するかを決める必要があります。速さの改善と必要な統制の維持を両立させます。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-system-strategy-visual-lab" aria-labelledby="ip-system-strategy-visual-lab-title"><h3 id="ip-system-strategy-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-system-strategy-lab-choice">比較する条件</label><select id="ip-system-strategy-lab-choice" data-ip-lab-choice><option value="0">元の業務</option><option value="1">入力だけ半減</option><option value="2">承認待ちを短縮</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-label="元の業務" data-ip-lab-summary="作業と待ちを合わせて110分です。顧客が待つ全体の時間を確かめます。"><h4>元の業務</h4><div class="ip-worked-artifact"><p><strong>業務の所要時間</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-system-strategy-strategy-doc-state0-caption"><table><caption id="ip-system-strategy-strategy-doc-state0-caption">業務の所要時間</caption><thead><tr><th scope="col">入力</th><th scope="col">待ち</th><th scope="col">確認</th><th scope="col">合計</th></tr></thead><tbody><tr><th scope="row">10分</th><td>90分</td><td>10分</td><td>110分</td></tr></tbody></table></div></div><p>作業と待ちを合わせて110分です。顧客が待つ全体の時間を確かめます。</p></div><div data-ip-lab-state="1" data-ip-lab-label="入力だけ半減" data-ip-lab-summary="入力時間は半減しても全体の改善は5分です。一部分の改善率と全体の成果を区別します。" hidden><h4>入力だけ半減</h4><div class="ip-worked-artifact"><p><strong>業務の所要時間</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-system-strategy-strategy-doc-state1-caption"><table><caption id="ip-system-strategy-strategy-doc-state1-caption">業務の所要時間</caption><thead><tr><th scope="col">入力</th><th scope="col">待ち</th><th scope="col">確認</th><th scope="col">合計</th></tr></thead><tbody><tr><th scope="row">5分</th><td>90分</td><td>10分</td><td>105分</td></tr></tbody></table></div></div><p>入力時間は半減しても全体の改善は5分です。一部分の改善率と全体の成果を区別します。</p></div><div data-ip-lab-state="2" data-ip-lab-label="承認待ちを短縮" data-ip-lab-summary="待ちを短縮できれば全体は50分です。ただし、必要な確認や例外の扱い、実現費用等も併せて確認します。" hidden><h4>承認待ちを短縮</h4><div class="ip-worked-artifact"><p><strong>業務の所要時間</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-system-strategy-strategy-doc-state2-caption"><table><caption id="ip-system-strategy-strategy-doc-state2-caption">業務の所要時間</caption><thead><tr><th scope="col">入力</th><th scope="col">待ち</th><th scope="col">確認</th><th scope="col">合計</th></tr></thead><tbody><tr><th scope="row">10分</th><td>30分</td><td>10分</td><td>50分</td></tr></tbody></table></div></div><p>待ちを短縮できれば全体は50分です。ただし、必要な確認や例外の扱い、実現費用等も併せて確認します。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>元の業務</dt><dd>作業と待ちを合わせて110分です。顧客が待つ全体の時間を確かめます。</dd><dt>入力だけ半減</dt><dd>入力時間は半減しても全体の改善は5分です。一部分の改善率と全体の成果を区別します。</dd><dt>承認待ちを短縮</dt><dd>待ちを短縮できれば全体は50分です。ただし、必要な確認や例外の扱い、実現費用等も併せて確認します。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-system-strategy-upgrade-case-3"></span>
+
+### 条件変更例：導入数を、利用と成果に結び付ける
+
+100人へアカウントを配り、実際の利用者が60人、目的の仕事を完了できた人が45人だったとします。配布数100と利用者60、完了者45は別の指標です。導入したという事実だけで業務改善の成果を達成したとせず、どこで利用や完了を妨げているか調べます。
+
+<span id="ip-system-strategy-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+入力8分、待ち60分、確認12分の業務で、入力を4分へ短縮する案と待ちを20分へ短縮する案があります。他の条件が同じなら、各案の全体時間は何分ですか。
+
+<details><summary>解答と考え方を読む</summary><p>元は80分。入力短縮案は4＋60＋12＝76分、待ち短縮案は8＋20＋12＝40分です。時間だけなら後者の効果が大きい一方、費用や確認の要件なども併せて判断します。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## 業務そのものを見直す
 
@@ -234,3 +346,30 @@ SaaSを選ぶ場合は、導入の速さだけでなく、必要な役割分け�
 別拠点では対象200人、開始160人、完了80人でした。案内を広める仕事と、入力途中で止まる原因を探す仕事のどちらを先に調べると考えますか。
 
 <details><summary>考え方と答えを確認する</summary><p>開始は160÷200＝80％、開始後の完了は80÷160＝50％です。開始した人の半数が完了していないので、最初は入力や手続途中で止まる条件を確かめます。どこで止まるかは、工程別の離脱記録や問い合わせを見て判断します。</p></details>
+
+
+
+
+
+
+
+
+
+
+<!-- ip-strategy-scope-bridge-start -->
+
+<span id="ip-system-strategy-scope-bridge"></span>
+
+## 導入後に使えるようにする仕事も、計画へ含める
+
+デジタルリテラシーは、デジタル技術の意味や使い方を理解し、目的へ効果的に活用する能力です。操作手順を暗記するだけでなく、記録の意味を読み、適切な権限や情報の取扱いを守り、問題が起きたときに助けを求められることも関係します。
+
+基本例では、全員へ利用者IDを配った後、初めて使う人が申請の途中で止まったとします。配布数だけでは、業務で使えたかは分かりません。実際の操作を観察し、説明や研修、相談窓口、画面の改善などを組み合わせます。利用できる人とできない人の差であるデジタルディバイドにも配慮します。
+
+標準例として、個人所有の端末を業務に使うBYODを導入する場合です。端末購入費が減る可能性だけでなく、紛失時、更新、業務データの保存、利用者のプライバシー、退職後の扱いなどの管理条件を確認します。会社所有でないことは、業務情報の管理責任がなくなることを意味しません。
+
+条件変更の例では、同じ業務をSaaSで提供する案へ変えます。アプリケーションの提供や基盤の管理を提供者が担う部分があっても、利用者や権限の登録、入力する情報の扱いなど、利用側が行う仕事は残ります。何を任せ、何を自分で管理するかを合意した範囲で確認します。
+
+新しい練習です。導入後の満足度調査で回答者の多くが毎日使う人でした。利用していない人も含めて導入効果を評価できるでしょうか。回答者が代表する範囲を確認し、未利用の理由や必要な支援を別途調べます。利用者の満足と、全対象者が業務を達成できることを区別します。
+
+<!-- ip-strategy-scope-bridge-end -->

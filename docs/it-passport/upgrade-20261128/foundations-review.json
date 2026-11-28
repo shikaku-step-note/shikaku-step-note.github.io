@@ -1,0 +1,934 @@
+{
+  "checked": "2026-11-28",
+  "scope": "Seven new foundation/application teaching steps, not replacements of old lessons",
+  "lessons": [
+    {
+      "id": "ip-logic-decisions",
+      "unit": 13,
+      "officialItems": [
+        33
+      ],
+      "prerequisite": "「2進数・集合と論理演算」で真と偽の区別を学んだ後に進みます。",
+      "outcomes": [
+        "条件文を集合と対応させて読む",
+        "否定と境界の扱いを説明する",
+        "重なりのある件数を正しく数える"
+      ],
+      "teachingAnchors": [
+        "logic-and-or",
+        "logic-negation",
+        "logic-independent"
+      ],
+      "workedAndPracticeHeadings": [
+        {
+          "anchor": "条件は一人ずつ一件ずつ判定するための基準です",
+          "heading": "条件は、一人ずつ・一件ずつ判定するための基準です"
+        },
+        {
+          "anchor": "かつは両方またはは少なくとも片方を確かめます",
+          "heading": "「かつ」は両方、「または」は少なくとも片方を確かめます"
+        },
+        {
+          "anchor": "基本例会員と購入額を別々に判定する",
+          "heading": "基本例：会員と購入額を別々に判定する"
+        },
+        {
+          "anchor": "数の集合でも同じ判断になります",
+          "heading": "数の集合でも同じ判断になります"
+        },
+        {
+          "anchor": "否定では不等号の境界も反対にします",
+          "heading": "否定では、不等号の境界も反対にします"
+        },
+        {
+          "anchor": "標準例受付できない申込みを漏れなく選ぶ",
+          "heading": "標準例：受付できない申込みを漏れなく選ぶ"
+        },
+        {
+          "anchor": "件数は重なりを一度だけ数えます",
+          "heading": "件数は、重なりを一度だけ数えます"
+        },
+        {
+          "anchor": "応用例アンケートの集計とどちらでもない",
+          "heading": "応用例：アンケートの集計と「どちらでもない」"
+        },
+        {
+          "anchor": "自力で確認する",
+          "heading": "自力で確認する"
+        },
+        {
+          "anchor": "条件文を読むときの順序",
+          "heading": "条件文を読むときの順序"
+        },
+        {
+          "anchor": "出典と適用範囲",
+          "heading": "出典と適用範囲"
+        },
+        {
+          "anchor": "assessment-heading",
+          "heading": "集合と論理条件：かつ・または・否定を読み解く：理解度チェック"
+        },
+        {
+          "anchor": "assessment-confirm-title",
+          "heading": "解答を提出しますか？"
+        },
+        {
+          "anchor": "print-practice-heading",
+          "heading": "集合と論理条件：かつ・または・否定を読み解く：理解度チェック"
+        },
+        {
+          "anchor": "print-solutions-heading",
+          "heading": "解答・解説"
+        },
+        {
+          "anchor": "lesson-terms-panel-title",
+          "heading": "固定した用語"
+        }
+      ],
+      "figures": [
+        {
+          "anchor": "ip-logic-decisions-condition-gate",
+          "format": "relationship"
+        },
+        {
+          "anchor": "ip-logic-decisions-set-picture",
+          "format": "spatial"
+        },
+        {
+          "anchor": "ip-logic-decisions-state-0",
+          "format": "spatial"
+        },
+        {
+          "anchor": "ip-logic-decisions-state-1",
+          "format": "spatial"
+        },
+        {
+          "anchor": "ip-logic-decisions-state-2",
+          "format": "spatial"
+        }
+      ],
+      "visualPurposes": [
+        "ANDの二条件が必要になる関係",
+        "同じ8要素で選ばれる集合の変化"
+      ],
+      "activity": {
+        "anchor": "ip-logic-decisions-visual-lab",
+        "input": "radio",
+        "changes": "Select a condition to change the corresponding subject representation/trace/artifact and explicit explanation",
+        "saved": false,
+        "staticEquivalent": ".ip-lab-static; all comparison states also print"
+      },
+      "formalQuestionIDs": [
+        "ip-logic-decisions-upgrade-1",
+        "ip-logic-decisions-upgrade-2",
+        "ip-logic-decisions-upgrade-3",
+        "ip-logic-decisions-upgrade-4",
+        "ip-logic-decisions-upgrade-5",
+        "ip-logic-decisions-upgrade-6",
+        "ip-logic-decisions-upgrade-7"
+      ],
+      "review": "Author textbook/first-use logic review; independent full7-body/74-item review; all33 numerical keys independently recomputed. Root corrected all3 language findings, glossary namespaces, the exact sampled curve, and seconds-axis labels before final browser/PDF proof."
+    },
+    {
+      "id": "ip-information-coding",
+      "unit": 13,
+      "officialItems": [
+        35
+      ],
+      "prerequisite": "2進数の位取りと、1バイト＝8ビットを確認してから進みます。",
+      "outcomes": [
+        "符号化・標本化・量子化の役割を区別する",
+        "仮定と単位をそろえて画像や音声の容量を求める",
+        "圧縮や誤り検出で保証できる範囲を説明する"
+      ],
+      "teachingAnchors": [
+        "coding-sampling",
+        "coding-compression"
+      ],
+      "workedAndPracticeHeadings": [
+        {
+          "anchor": "コンピュータは決めた対応関係で情報を表します",
+          "heading": "コンピュータは、決めた対応関係で情報を表します"
+        },
+        {
+          "anchor": "文字数とバイト数が同じになるとは限りません",
+          "heading": "文字数とバイト数が同じになるとは限りません"
+        },
+        {
+          "anchor": "基本例保存する内容から必要な量を求める",
+          "heading": "基本例：保存する内容から、必要な量を求める"
+        },
+        {
+          "anchor": "音は時点を選び値を段階に当てはめます",
+          "heading": "音は、時点を選び、値を段階に当てはめます"
+        },
+        {
+          "anchor": "標準例音声容量を1回1秒全体へ組み立てる",
+          "heading": "標準例：音声容量を、1回・1秒・全体へ組み立てる"
+        },
+        {
+          "anchor": "画像は画素の個数と一画素の情報量を掛けます",
+          "heading": "画像は、画素の個数と、一画素の情報量を掛けます"
+        },
+        {
+          "anchor": "応用例縦横を2倍にすると容量は何倍になるか",
+          "heading": "応用例：縦横を2倍にすると、容量は何倍になるか"
+        },
+        {
+          "anchor": "圧縮は復元できる範囲と縮む条件を確認します",
+          "heading": "圧縮は、復元できる範囲と、縮む条件を確認します"
+        },
+        {
+          "anchor": "誤りを検出できても誤りをすべて直せるとは限りません",
+          "heading": "誤りを検出できても、誤りをすべて直せるとは限りません"
+        },
+        {
+          "anchor": "自力で容量と条件を点検する",
+          "heading": "自力で容量と条件を点検する"
+        },
+        {
+          "anchor": "データ量は表し方と仮定から求めます",
+          "heading": "データ量は、表し方と仮定から求めます"
+        },
+        {
+          "anchor": "出典と適用範囲",
+          "heading": "出典と適用範囲"
+        },
+        {
+          "anchor": "assessment-heading",
+          "heading": "情報の符号化とデータ量：文字・画像・音声をビットで考える：理解度チェック"
+        },
+        {
+          "anchor": "assessment-confirm-title",
+          "heading": "解答を提出しますか？"
+        },
+        {
+          "anchor": "print-practice-heading",
+          "heading": "情報の符号化とデータ量：文字・画像・音声をビットで考える：理解度チェック"
+        },
+        {
+          "anchor": "print-solutions-heading",
+          "heading": "解答・解説"
+        },
+        {
+          "anchor": "lesson-terms-panel-title",
+          "heading": "固定した用語"
+        }
+      ],
+      "figures": [
+        {
+          "anchor": "ip-information-coding-utf8-bytes",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-information-coding-sampling-plot",
+          "format": "graph"
+        },
+        {
+          "anchor": "ip-information-coding-state-0",
+          "format": "graph"
+        },
+        {
+          "anchor": "ip-information-coding-state-1",
+          "format": "graph"
+        },
+        {
+          "anchor": "ip-information-coding-state-2",
+          "format": "graph"
+        }
+      ],
+      "visualPurposes": [
+        "UTF-8の文字とバイトの対応",
+        "同じ関数に沿う標本点と量子化の段階"
+      ],
+      "activity": {
+        "anchor": "ip-information-coding-visual-lab",
+        "input": "select",
+        "changes": "Select a condition to change the corresponding subject representation/trace/artifact and explicit explanation",
+        "saved": false,
+        "staticEquivalent": ".ip-lab-static; all comparison states also print"
+      },
+      "formalQuestionIDs": [
+        "ip-information-coding-upgrade-1",
+        "ip-information-coding-upgrade-2",
+        "ip-information-coding-upgrade-3",
+        "ip-information-coding-upgrade-4",
+        "ip-information-coding-upgrade-5",
+        "ip-information-coding-upgrade-6",
+        "ip-information-coding-upgrade-7",
+        "ip-information-coding-upgrade-8"
+      ],
+      "review": "Author textbook/first-use logic review; independent full7-body/74-item review; all33 numerical keys independently recomputed. Root corrected all3 language findings, glossary namespaces, the exact sampled curve, and seconds-axis labels before final browser/PDF proof."
+    },
+    {
+      "id": "ip-model-evaluation",
+      "unit": 13,
+      "officialItems": [
+        34,
+        35
+      ],
+      "prerequisite": "「確率・統計」と「情報理論・AI」で、割合、機械学習、学習と推論の違いを確認してください。",
+      "outcomes": [
+        "学習用と評価用データを分ける理由を説明する",
+        "予測と実際の対応から見逃しと誤警報を読む",
+        "用途とデータの偏りを考慮して評価結果を判断する"
+      ],
+      "teachingAnchors": [
+        "model-data-split",
+        "model-error-matrix"
+      ],
+      "workedAndPracticeHeadings": [
+        {
+          "anchor": "評価で知りたいのはまだ見ていない対象に役立つかどうかです",
+          "heading": "評価で知りたいのは、まだ見ていない対象に役立つかどうかです"
+        },
+        {
+          "anchor": "学習調整最終評価の役割を分けます",
+          "heading": "学習・調整・最終評価の役割を分けます"
+        },
+        {
+          "anchor": "基本例学習成績の高いaをそのまま選んでよいか",
+          "heading": "基本例：学習成績の高いAを、そのまま選んでよいか"
+        },
+        {
+          "anchor": "評価に入ってはいけない情報が紛れ込むことがあります",
+          "heading": "評価に入ってはいけない情報が紛れ込むことがあります"
+        },
+        {
+          "anchor": "標準例同じ機器の記録を無作為に分けた場合",
+          "heading": "標準例：同じ機器の記録を無作為に分けた場合"
+        },
+        {
+          "anchor": "予測と実際を二つの軸で照合します",
+          "heading": "予測と実際を、二つの軸で照合します"
+        },
+        {
+          "anchor": "応用例正解率98でも役割は大きく違います",
+          "heading": "応用例：正解率98%でも、役割は大きく違います"
+        },
+        {
+          "anchor": "運用先の集団と時間の変化も確かめます",
+          "heading": "運用先の集団と時間の変化も確かめます"
+        },
+        {
+          "anchor": "自力で評価の根拠を点検する",
+          "heading": "自力で評価の根拠を点検する"
+        },
+        {
+          "anchor": "評価の数字とその数字が表す対象をセットで読みます",
+          "heading": "評価の数字と、その数字が表す対象をセットで読みます"
+        },
+        {
+          "anchor": "出典と適用範囲",
+          "heading": "出典と適用範囲"
+        },
+        {
+          "anchor": "assessment-heading",
+          "heading": "AIモデルの評価：正解率・見逃し・学習データの偏り：理解度チェック"
+        },
+        {
+          "anchor": "assessment-confirm-title",
+          "heading": "解答を提出しますか？"
+        },
+        {
+          "anchor": "print-practice-heading",
+          "heading": "AIモデルの評価：正解率・見逃し・学習データの偏り：理解度チェック"
+        },
+        {
+          "anchor": "print-solutions-heading",
+          "heading": "解答・解説"
+        },
+        {
+          "anchor": "lesson-terms-panel-title",
+          "heading": "固定した用語"
+        }
+      ],
+      "figures": [
+        {
+          "anchor": "ip-model-evaluation-score-graph",
+          "format": "graph"
+        },
+        {
+          "anchor": "ip-model-evaluation-inspection-record",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-model-evaluation-state-0",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-model-evaluation-state-1",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-model-evaluation-state-2",
+          "format": "artifact"
+        }
+      ],
+      "visualPurposes": [
+        "同一尺度の学習・評価成績",
+        "予測と実際を照合する検査記録"
+      ],
+      "activity": {
+        "anchor": "ip-model-evaluation-visual-lab",
+        "input": "radio",
+        "changes": "Select a condition to change the corresponding subject representation/trace/artifact and explicit explanation",
+        "saved": false,
+        "staticEquivalent": ".ip-lab-static; all comparison states also print"
+      },
+      "formalQuestionIDs": [
+        "ip-model-evaluation-upgrade-1",
+        "ip-model-evaluation-upgrade-2",
+        "ip-model-evaluation-upgrade-3",
+        "ip-model-evaluation-upgrade-4",
+        "ip-model-evaluation-upgrade-5",
+        "ip-model-evaluation-upgrade-6",
+        "ip-model-evaluation-upgrade-7",
+        "ip-model-evaluation-upgrade-8"
+      ],
+      "review": "Author textbook/first-use logic review; independent full7-body/74-item review; all33 numerical keys independently recomputed. Root corrected all3 language findings, glossary namespaces, the exact sampled curve, and seconds-axis labels before final browser/PDF proof."
+    },
+    {
+      "id": "ip-search-sort",
+      "unit": 14,
+      "officialItems": [
+        36,
+        37
+      ],
+      "prerequisite": "「データ構造とアルゴリズム」で配列、添字、条件分岐、繰返しを学んでから進みます。",
+      "outcomes": [
+        "線形探索と二分探索の前提と途中状態を説明する",
+        "見つからない場合と境界の動きを追う",
+        "整列の比較・交換と確定済み部分を区別する"
+      ],
+      "teachingAnchors": [
+        "search-linear",
+        "search-binary",
+        "search-selection-sort"
+      ],
+      "workedAndPracticeHeadings": [
+        {
+          "anchor": "探す処理と並べ替える処理は目的が異なります",
+          "heading": "探す処理と並べ替える処理は、目的が異なります"
+        },
+        {
+          "anchor": "線形探索は調べ終わった場所を一つずつ増やします",
+          "heading": "線形探索は、調べ終わった場所を一つずつ増やします"
+        },
+        {
+          "anchor": "基本例未整列の配列から9を探す",
+          "heading": "基本例：未整列の配列から9を探す"
+        },
+        {
+          "anchor": "二分探索は整列済みだから半分を候補から外せます",
+          "heading": "二分探索は、整列済みだから半分を候補から外せます"
+        },
+        {
+          "anchor": "標準例昇順の9件から31を探す",
+          "heading": "標準例：昇順の9件から31を探す"
+        },
+        {
+          "anchor": "変形例見つからない32の終了まで追う",
+          "heading": "変形例：見つからない32の終了まで追う"
+        },
+        {
+          "anchor": "比較回数と準備の手間を分けて選びます",
+          "heading": "比較回数と、準備の手間を分けて選びます"
+        },
+        {
+          "anchor": "選択ソートは未整列部分の最小値を確定位置へ置きます",
+          "heading": "選択ソートは、未整列部分の最小値を確定位置へ置きます"
+        },
+        {
+          "anchor": "応用例7492を昇順へ並べる",
+          "heading": "応用例：7・4・9・2を昇順へ並べる"
+        },
+        {
+          "anchor": "隣同士を比べる方法とは確定までの動きが違います",
+          "heading": "隣同士を比べる方法とは、確定までの動きが違います"
+        },
+        {
+          "anchor": "自力で途中の状態を求める",
+          "heading": "自力で途中の状態を求める"
+        },
+        {
+          "anchor": "追跡では位置値範囲を別々に記録します",
+          "heading": "追跡では、位置・値・範囲を別々に記録します"
+        },
+        {
+          "anchor": "出典と適用範囲",
+          "heading": "出典と適用範囲"
+        },
+        {
+          "anchor": "assessment-heading",
+          "heading": "探索と整列：配列を追って方法と終了条件を判断する：理解度チェック"
+        },
+        {
+          "anchor": "assessment-confirm-title",
+          "heading": "解答を提出しますか？"
+        },
+        {
+          "anchor": "print-practice-heading",
+          "heading": "探索と整列：配列を追って方法と終了条件を判断する：理解度チェック"
+        },
+        {
+          "anchor": "print-solutions-heading",
+          "heading": "解答・解説"
+        },
+        {
+          "anchor": "lesson-terms-panel-title",
+          "heading": "固定した用語"
+        }
+      ],
+      "figures": [
+        {
+          "anchor": "ip-search-sort-array-record",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-search-sort-binary-trace",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-search-sort-state-0",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-search-sort-state-1",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-search-sort-state-2",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-search-sort-sort-state",
+          "format": "spatial"
+        }
+      ],
+      "visualPurposes": [
+        "添字と値が異なる配列の状態",
+        "候補範囲を更新する実行記録"
+      ],
+      "activity": {
+        "anchor": "ip-search-sort-visual-lab",
+        "input": "select",
+        "changes": "Select a condition to change the corresponding subject representation/trace/artifact and explicit explanation",
+        "saved": false,
+        "staticEquivalent": ".ip-lab-static; all comparison states also print"
+      },
+      "formalQuestionIDs": [
+        "ip-search-sort-upgrade-1",
+        "ip-search-sort-upgrade-2",
+        "ip-search-sort-upgrade-3",
+        "ip-search-sort-upgrade-4",
+        "ip-search-sort-upgrade-5",
+        "ip-search-sort-upgrade-6",
+        "ip-search-sort-upgrade-7",
+        "ip-search-sort-upgrade-8",
+        "ip-search-sort-upgrade-9"
+      ],
+      "review": "Author textbook/first-use logic review; independent full7-body/74-item review; all33 numerical keys independently recomputed. Root corrected all3 language findings, glossary namespaces, the exact sampled curve, and seconds-axis labels before final browser/PDF proof."
+    },
+    {
+      "id": "ip-processing-performance",
+      "unit": 15,
+      "officialItems": [
+        40,
+        41,
+        42
+      ],
+      "prerequisite": "CPU・主記憶・補助記憶の役割と、ビット・バイトを確認して進みます。",
+      "outcomes": [
+        "周波数と処理時間の関係を条件付きで説明する",
+        "転送量と速度の単位をそろえる",
+        "全体の待ち時間を分解して改善対象を選ぶ"
+      ],
+      "teachingAnchors": [
+        "performance-clock",
+        "performance-transfer",
+        "performance-bottleneck"
+      ],
+      "workedAndPracticeHeadings": [
+        {
+          "anchor": "処理時間は仕事の量と処理できる速さから考えます",
+          "heading": "処理時間は、仕事の量と処理できる速さから考えます"
+        },
+        {
+          "anchor": "ghzは一秒に何回の繰返しがあるかを表します",
+          "heading": "GHzは、一秒に何回の繰返しがあるかを表します"
+        },
+        {
+          "anchor": "基本例6億サイクルの処理に必要な時間",
+          "heading": "基本例：6億サイクルの処理に必要な時間"
+        },
+        {
+          "anchor": "標準例周波数が高い方が必ず短時間とは限りません",
+          "heading": "標準例：周波数が高い方が、必ず短時間とは限りません"
+        },
+        {
+          "anchor": "記憶装置が速いかどのデータを使うかも時間へ影響します",
+          "heading": "記憶装置が速いか、どのデータを使うかも時間へ影響します"
+        },
+        {
+          "anchor": "転送量と転送速度は同じ単位に直してから割ります",
+          "heading": "転送量と転送速度は、同じ単位に直してから割ります"
+        },
+        {
+          "anchor": "応用例80mbを100mbpsで送る時間",
+          "heading": "応用例：80MBを100Mbpsで送る時間"
+        },
+        {
+          "anchor": "最も長い部分を調べて改善の効果を見積もります",
+          "heading": "最も長い部分を調べて、改善の効果を見積もります"
+        },
+        {
+          "anchor": "自力で単位と改善の意味を確かめる",
+          "heading": "自力で単位と改善の意味を確かめる"
+        },
+        {
+          "anchor": "数字を比較する前に何を測る値かを確かめます",
+          "heading": "数字を比較する前に、何を測る値かを確かめます"
+        },
+        {
+          "anchor": "出典と適用範囲",
+          "heading": "出典と適用範囲"
+        },
+        {
+          "anchor": "assessment-heading",
+          "heading": "CPUの処理時間と転送速度：単位とボトルネックを読む：理解度チェック"
+        },
+        {
+          "anchor": "assessment-confirm-title",
+          "heading": "解答を提出しますか？"
+        },
+        {
+          "anchor": "print-practice-heading",
+          "heading": "CPUの処理時間と転送速度：単位とボトルネックを読む：理解度チェック"
+        },
+        {
+          "anchor": "print-solutions-heading",
+          "heading": "解答・解説"
+        },
+        {
+          "anchor": "lesson-terms-panel-title",
+          "heading": "固定した用語"
+        }
+      ],
+      "figures": [
+        {
+          "anchor": "ip-processing-performance-clock-picture",
+          "format": "graph"
+        },
+        {
+          "anchor": "ip-processing-performance-state-0",
+          "format": "graph"
+        },
+        {
+          "anchor": "ip-processing-performance-state-1",
+          "format": "graph"
+        },
+        {
+          "anchor": "ip-processing-performance-state-2",
+          "format": "graph"
+        },
+        {
+          "anchor": "ip-processing-performance-measurement-record",
+          "format": "artifact"
+        }
+      ],
+      "visualPurposes": [
+        "同じ時間内のクロック回数",
+        "同一尺度の処理時間と測定記録"
+      ],
+      "activity": {
+        "anchor": "ip-processing-performance-visual-lab",
+        "input": "range",
+        "changes": "Select a condition to change the corresponding subject representation/trace/artifact and explicit explanation",
+        "saved": false,
+        "staticEquivalent": ".ip-lab-static; all comparison states also print"
+      },
+      "formalQuestionIDs": [
+        "ip-processing-performance-upgrade-1",
+        "ip-processing-performance-upgrade-2",
+        "ip-processing-performance-upgrade-3",
+        "ip-processing-performance-upgrade-4",
+        "ip-processing-performance-upgrade-5",
+        "ip-processing-performance-upgrade-6",
+        "ip-processing-performance-upgrade-7",
+        "ip-processing-performance-upgrade-8"
+      ],
+      "review": "Author textbook/first-use logic review; independent full7-body/74-item review; all33 numerical keys independently recomputed. Root corrected all3 language findings, glossary namespaces, the exact sampled curve, and seconds-axis labels before final browser/PDF proof."
+    },
+    {
+      "id": "ip-virtualization-cloud",
+      "unit": 16,
+      "officialItems": [
+        43,
+        44
+      ],
+      "prerequisite": "CPU・メモリ・OSの役割と、システム構成・信頼性の基礎を確認してから進みます。",
+      "outcomes": [
+        "仮想マシンと物理装置の関係を説明する",
+        "IaaS・PaaS・SaaSの管理範囲を判断する",
+        "拡張方法と資源・費用・障害の条件を照合する"
+      ],
+      "teachingAnchors": [
+        "cloud-resource-allocation",
+        "cloud-service-responsibility"
+      ],
+      "workedAndPracticeHeadings": [
+        {
+          "anchor": "仮想的に分けても物理資源との関係は残ります",
+          "heading": "仮想的に分けても、物理資源との関係は残ります"
+        },
+        {
+          "anchor": "資源の割当ては管理用の量も含めて見積もります",
+          "heading": "資源の割当ては、管理用の量も含めて見積もります"
+        },
+        {
+          "anchor": "基本例16gbの物理メモリへ二つの環境を置く",
+          "heading": "基本例：16GBの物理メモリへ二つの環境を置く"
+        },
+        {
+          "anchor": "仮想マシンとコンテナは隔離する層が違います",
+          "heading": "仮想マシンとコンテナは、隔離する層が違います"
+        },
+        {
+          "anchor": "iaaspaassaasは提供される範囲で見分けます",
+          "heading": "IaaS・PaaS・SaaSは、提供される範囲で見分けます"
+        },
+        {
+          "anchor": "標準例同じ顧客管理でも担当する仕事が変わります",
+          "heading": "標準例：同じ「顧客管理」でも、担当する仕事が変わります"
+        },
+        {
+          "anchor": "台数を増やす方法と一台を強くする方法を区別します",
+          "heading": "台数を増やす方法と、一台を強くする方法を区別します"
+        },
+        {
+          "anchor": "応用例業務サーバを増やす計画を点検する",
+          "heading": "応用例：業務サーバを増やす計画を点検する"
+        },
+        {
+          "anchor": "利用形態と費用は実際の条件をそろえます",
+          "heading": "利用形態と費用は、実際の条件をそろえます"
+        },
+        {
+          "anchor": "自力で計画の前提を確認する",
+          "heading": "自力で計画の前提を確認する"
+        },
+        {
+          "anchor": "提供される機能と自分たちが管理する範囲を対応させます",
+          "heading": "提供される機能と、自分たちが管理する範囲を対応させます"
+        },
+        {
+          "anchor": "出典と適用範囲",
+          "heading": "出典と適用範囲"
+        },
+        {
+          "anchor": "assessment-heading",
+          "heading": "仮想化とクラウド：共有する資源と管理責任を見分ける：理解度チェック"
+        },
+        {
+          "anchor": "assessment-confirm-title",
+          "heading": "解答を提出しますか？"
+        },
+        {
+          "anchor": "print-practice-heading",
+          "heading": "仮想化とクラウド：共有する資源と管理責任を見分ける：理解度チェック"
+        },
+        {
+          "anchor": "print-solutions-heading",
+          "heading": "解答・解説"
+        },
+        {
+          "anchor": "lesson-terms-panel-title",
+          "heading": "固定した用語"
+        }
+      ],
+      "figures": [
+        {
+          "anchor": "ip-virtualization-cloud-virtual-host",
+          "format": "cutaway"
+        },
+        {
+          "anchor": "ip-virtualization-cloud-memory-plan",
+          "format": "graph"
+        },
+        {
+          "anchor": "ip-virtualization-cloud-state-0",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-virtualization-cloud-state-1",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-virtualization-cloud-state-2",
+          "format": "artifact"
+        }
+      ],
+      "visualPurposes": [
+        "物理ホスト内の仮想マシンと共有部分",
+        "比例したメモリ量と管理責任の確認票"
+      ],
+      "activity": {
+        "anchor": "ip-virtualization-cloud-visual-lab",
+        "input": "select",
+        "changes": "Select a condition to change the corresponding subject representation/trace/artifact and explicit explanation",
+        "saved": false,
+        "staticEquivalent": ".ip-lab-static; all comparison states also print"
+      },
+      "formalQuestionIDs": [
+        "ip-virtualization-cloud-upgrade-1",
+        "ip-virtualization-cloud-upgrade-2",
+        "ip-virtualization-cloud-upgrade-3",
+        "ip-virtualization-cloud-upgrade-4",
+        "ip-virtualization-cloud-upgrade-5",
+        "ip-virtualization-cloud-upgrade-6",
+        "ip-virtualization-cloud-upgrade-7",
+        "ip-virtualization-cloud-upgrade-8"
+      ],
+      "review": "Author textbook/first-use logic review; independent full7-body/74-item review; all33 numerical keys independently recomputed. Root corrected all3 language findings, glossary namespaces, the exact sampled curve, and seconds-axis labels before final browser/PDF proof."
+    },
+    {
+      "id": "ip-spreadsheet-aggregation",
+      "unit": 17,
+      "officialItems": [
+        47
+      ],
+      "prerequisite": "相対参照・絶対参照と、表計算の基本操作を確認してから進みます。",
+      "outcomes": [
+        "条件列と集計列の行を対応させる",
+        "合計・件数・平均の目的と分母を区別する",
+        "分類を変えて明細と集計を照合する"
+      ],
+      "teachingAnchors": [
+        "aggregation-range",
+        "aggregation-multiple",
+        "aggregation-data-quality"
+      ],
+      "workedAndPracticeHeadings": [
+        {
+          "anchor": "一覧の各行を条件に合うものだけ集めます",
+          "heading": "一覧の各行を、条件に合うものだけ集めます"
+        },
+        {
+          "anchor": "条件範囲と合計範囲は同じ行の相手を見ます",
+          "heading": "条件範囲と合計範囲は、同じ行の相手を見ます"
+        },
+        {
+          "anchor": "基本例北支店の売上を求める",
+          "heading": "基本例：北支店の売上を求める"
+        },
+        {
+          "anchor": "件数と金額を別の検算に使います",
+          "heading": "件数と金額を、別の検算に使います"
+        },
+        {
+          "anchor": "複数条件ではかつかまたはかを先に決めます",
+          "heading": "複数条件では「かつ」か「または」かを先に決めます"
+        },
+        {
+          "anchor": "標準例and条件の集計とor条件の二重計上",
+          "heading": "標準例：AND条件の集計と、OR条件の二重計上"
+        },
+        {
+          "anchor": "平均では足した対象と分母をそろえます",
+          "heading": "平均では、足した対象と分母をそろえます"
+        },
+        {
+          "anchor": "応用例異なる件数の平均から全体を求める",
+          "heading": "応用例：異なる件数の平均から、全体を求める"
+        },
+        {
+          "anchor": "空欄ゼロ文字列の数字を区別します",
+          "heading": "空欄・ゼロ・文字列の数字を区別します"
+        },
+        {
+          "anchor": "ピボットテーブルは明細を複数の切り口で集めます",
+          "heading": "ピボットテーブルは、明細を複数の切り口で集めます"
+        },
+        {
+          "anchor": "自力で集計方法と結果を確認する",
+          "heading": "自力で集計方法と結果を確認する"
+        },
+        {
+          "anchor": "集計した数字から元の行へ戻れるようにします",
+          "heading": "集計した数字から、元の行へ戻れるようにします"
+        },
+        {
+          "anchor": "出典と適用範囲",
+          "heading": "出典と適用範囲"
+        },
+        {
+          "anchor": "assessment-heading",
+          "heading": "表計算の条件付き集計：合計・件数・平均を検算する：理解度チェック"
+        },
+        {
+          "anchor": "assessment-confirm-title",
+          "heading": "解答を提出しますか？"
+        },
+        {
+          "anchor": "print-practice-heading",
+          "heading": "表計算の条件付き集計：合計・件数・平均を検算する：理解度チェック"
+        },
+        {
+          "anchor": "print-solutions-heading",
+          "heading": "解答・解説"
+        },
+        {
+          "anchor": "lesson-terms-panel-title",
+          "heading": "固定した用語"
+        }
+      ],
+      "figures": [
+        {
+          "anchor": "ip-spreadsheet-aggregation-sales-sheet",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-spreadsheet-aggregation-branch-graph",
+          "format": "graph"
+        },
+        {
+          "anchor": "ip-spreadsheet-aggregation-state-0",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-spreadsheet-aggregation-state-1",
+          "format": "artifact"
+        },
+        {
+          "anchor": "ip-spreadsheet-aggregation-state-2",
+          "format": "artifact"
+        }
+      ],
+      "visualPurposes": [
+        "条件に合う明細の金額を強調した表",
+        "同じ尺度で比較する支店別合計"
+      ],
+      "activity": {
+        "anchor": "ip-spreadsheet-aggregation-visual-lab",
+        "input": "select",
+        "changes": "Select a condition to change the corresponding subject representation/trace/artifact and explicit explanation",
+        "saved": false,
+        "staticEquivalent": ".ip-lab-static; all comparison states also print"
+      },
+      "formalQuestionIDs": [
+        "ip-spreadsheet-aggregation-upgrade-1",
+        "ip-spreadsheet-aggregation-upgrade-2",
+        "ip-spreadsheet-aggregation-upgrade-3",
+        "ip-spreadsheet-aggregation-upgrade-4",
+        "ip-spreadsheet-aggregation-upgrade-5",
+        "ip-spreadsheet-aggregation-upgrade-6",
+        "ip-spreadsheet-aggregation-upgrade-7",
+        "ip-spreadsheet-aggregation-upgrade-8"
+      ],
+      "review": "Author textbook/first-use logic review; independent full7-body/74-item review; all33 numerical keys independently recomputed. Root corrected all3 language findings, glossary namespaces, the exact sampled curve, and seconds-axis labels before final browser/PDF proof."
+    }
+  ],
+  "independentReview": "foundations-independent-review.md",
+  "integratedProof": "release-checks.json"
+}

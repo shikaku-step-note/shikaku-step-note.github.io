@@ -1,33 +1,75 @@
 ---
 {
-  'stableId': 'ip-security-risk',
-  'qualification': 'it-passport',
-  'title': '情報セキュリティとリスク管理',
-  'description': '機密性・完全性・可用性を説明する。リスク対応と事故対応を考える。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 44,
-  'minutes': 73,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 23,
-  'syllabus': [61, 62],
-  'objectives': ['機密性・完全性・可用性を説明する', 'リスク対応と事故対応を考える'],
-  'prerequisite': '直前の「TCP/IP・名前解決とインターネット」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['機密性', '完全性', '可用性', '脆弱性'],
-  'glossary':
-    [
-      { 'term': '機密性', 'definition': '情報へアクセスできる者を認められた範囲に制限する性質。' },
-      { 'term': '完全性', 'definition': '情報の正確さや、許可なく改ざんされていないことを保つ性質。' },
-      { 'term': '可用性', 'definition': '必要なときに情報やサービスを利用できる性質。' },
-      { 'term': '脆弱性', 'definition': '脅威によって悪用され得るシステムや運用などの弱点。' },
-    ],
-  "inlineGlossary": [
-    {"id": "confidentiality", "term": "機密性"},
-    {"id": "integrity", "term": "完全性"},
-    {"id": "availability", "term": "可用性"},
-    {"id": "vulnerability", "term": "脆弱性"},
-    {"id": "isms", "term": "ISMS", "definition": "情報セキュリティマネジメントシステムです。組織が情報のリスクを管理し、対策が機能しているかを点検して改善する仕組みです。"},
-    {"id": "csirt", "term": "CSIRT", "definition": "情報セキュリティの事故に備え、起きたときの情報収集や対応を調整する組織内外のチームです。"}
+  "stableId": "ip-security-risk",
+  "qualification": "it-passport",
+  "title": "情報セキュリティとリスク管理",
+  "description": "機密性・完全性・可用性を説明する。リスク対応と事故対応を考える。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 68,
+  "minutes": 73,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 23,
+  "syllabus": [
+    61,
+    62
   ],
+  "objectives": [
+    "機密性・完全性・可用性を説明する",
+    "リスク対応と事故対応を考える"
+  ],
+  "prerequisite": "特別なセキュリティ経験は不要です。守る情報と業務の目的から考えます。",
+  "keywords": [
+    "機密性",
+    "完全性",
+    "可用性",
+    "脆弱性"
+  ],
+  "glossary": [
+    {
+      "term": "機密性",
+      "definition": "情報へアクセスできる者を認められた範囲に制限する性質。"
+    },
+    {
+      "term": "完全性",
+      "definition": "情報の正確さや、許可なく改ざんされていないことを保つ性質。"
+    },
+    {
+      "term": "可用性",
+      "definition": "必要なときに情報やサービスを利用できる性質。"
+    },
+    {
+      "term": "脆弱性",
+      "definition": "脅威によって悪用され得るシステムや運用などの弱点。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "confidentiality",
+      "term": "機密性"
+    },
+    {
+      "id": "integrity",
+      "term": "完全性"
+    },
+    {
+      "id": "availability",
+      "term": "可用性"
+    },
+    {
+      "id": "vulnerability",
+      "term": "脆弱性"
+    },
+    {
+      "id": "isms",
+      "term": "ISMS",
+      "definition": "情報セキュリティマネジメントシステムです。組織が情報のリスクを管理し、対策が機能しているかを点検して改善する仕組みです。"
+    },
+    {
+      "id": "csirt",
+      "term": "CSIRT",
+      "definition": "情報セキュリティの事故に備え、起きたときの情報収集や対応を調整する組織内外のチームです。"
+    }
+  ]
 }
 ---
 
@@ -48,6 +90,38 @@
 ## 例：誤送信に気付いたら
 
 自己判断で証拠を消すのではなく、決められた窓口へ速やかに報告し、拡大防止、影響調査、必要な連絡、復旧、再発防止を進めます。法令上の報告や本人通知が必要かは事実と適用条件を確認します。人の注意力だけに頼らず、宛先確認、権限制限、教育などを組み合わせます。
+
+
+<span id="ip-security-risk-upgrade-teaching"></span>
+
+## 脅威の名称からではなく、業務への影響から対策を選ぶ
+
+リスクを検討するときは、まず何のためにどの情報を使うかを明らかにします。資産は情報そのものだけでなく、それを処理する端末、ネットワーク、担当者の仕事などにも関わります。対象を決めずに製品の名前だけを選んでも、実際の業務のどの問題が小さくなるかを説明できません。
+
+基本例は、予約情報を一台だけへ保存する運用です。端末の故障が脅威、別の場所に複製がないことが弱点、故障で予約の確認が止まることが影響です。複製を別の保管先へ置き、復元を試す対策なら、故障そのものをなくさなくても影響を減らせます。ただし一日前の複製しかなければ、その後の更新が失われる可能性が残ります。
+
+条件を変えて、連絡先の収集自体をやめられる業務なら、その連絡先を保管するリスクを避けられます。一方、必要な連絡先を保管し続けるなら、必要最小限の収集、権限の制限、廃棄などを組み合わせます。保険で金銭的損失の一部を分担しても、事故を説明する役割や業務を立て直す作業が自動でなくなるわけではありません。
+
+応用では、対策後のリスクを誰がどの条件で認めるかを記録します。リスクを受容することは、気付かず放置することとは異なります。対象と影響を認識し、判断する権限を持つ人が、監視や見直しの条件を定めます。高い機密性が必要な情報と、数分の停止も避けたい業務では、同じ対策費でも優先する内容が変わります。
+
+<figure id="ip-security-risk-asset-boundary" data-ip-visual-type="spatial"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="端末、情報、利用経路の境界を分けます。何を守るかを決めてから、漏えい・改変・停止の影響を検討します。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="25" y="30" width="90" height="57" rx="4" fill="var(--blue)" stroke="currentColor"/><rect x="32" y="36" width="76" height="41" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M17 91h106l-9 9H26z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="235" y="35" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="54" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="235" y="67" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="86" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="235" y="99" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="118" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><path d="M166 17v189" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="75" y="163" font-size="20" text-anchor="middle" fill="currentColor">貸出端末</text><text x="273" y="163" font-size="20" text-anchor="middle" fill="currentColor">顧客情報</text><text x="180" y="225" font-size="19" text-anchor="middle" fill="currentColor">誰が、どこから、何を使うか</text><path d="M116 74L233 74l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/></svg><figcaption>端末、情報、利用経路の境界を分けます。何を守るかを決めてから、漏えい・改変・停止の影響を検討します。</figcaption></figure>
+
+<section class="ip-visual-lab" data-ip-lab id="ip-security-risk-visual-lab"><h3>事故記録から、損なわれた性質を区別する</h3><p>何が起きたかという証拠と、まだ確認していない影響を分けて読んでください。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-security-risk-case-0"><input id="ip-security-risk-case-0" type="radio" name="ip-security-risk-case" value="0" data-ip-lab-choice checked>情報が外へ見えた</label><label for="ip-security-risk-case-1"><input id="ip-security-risk-case-1" type="radio" name="ip-security-risk-case" value="1" data-ip-lab-choice>値が勝手に変わった</label><label for="ip-security-risk-case-2"><input id="ip-security-risk-case-2" type="radio" name="ip-security-risk-case" value="2" data-ip-lab-choice>営業中に取り出せない</label></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="許可しない相手へ情報を見せた点が機密性の問題です。一つの性質に関する証拠から、他の性質まで必ず損なわれたとは決めません。"><figure id="ip-security-risk-cia-0" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-security-risk-cia-0-caption"><table><caption id="ip-security-risk-cia-0-caption">事故記録：予約一覧の誤公開</caption><thead><tr><th scope="col">観察した事実</th><th scope="col">影響</th></tr></thead><tbody><tr><td>許可していない人が連絡先を閲覧</td><td>機密性</td></tr><tr><td>データの値と利用時間は正常</td><td>完全性・可用性の被害はこの記録だけでは未確認</td></tr></tbody></table></div><figcaption>閲覧先の制限が破られた事故です。</figcaption></figure><p>許可しない相手へ情報を見せた点が機密性の問題です。一つの性質に関する証拠から、他の性質まで必ず損なわれたとは決めません。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="改変の事実は完全性に関わります。変更記録や権限の点検を行い、元へ戻す根拠も保全します。" hidden><figure id="ip-security-risk-cia-1" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-security-risk-cia-1-caption"><table><caption id="ip-security-risk-cia-1-caption">事故記録：予約日の無断変更</caption><thead><tr><th scope="col">観察した事実</th><th scope="col">影響</th></tr></thead><tbody><tr><td>予約日が許可なく変更</td><td>完全性</td></tr><tr><td>誰が閲覧したかは未調査</td><td>機密性は別途確認</td></tr></tbody></table></div><figcaption>値の正しさが保てなくなった事故です。</figcaption></figure><p>改変の事実は完全性に関わります。変更記録や権限の点検を行い、元へ戻す根拠も保全します。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="保存された値が正しくても、必要なとき使えなければ可用性の問題です。停止の原因、代替手順、復旧を分けて考えます。" hidden><figure id="ip-security-risk-cia-2" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-security-risk-cia-2-caption"><table><caption id="ip-security-risk-cia-2-caption">事故記録：予約情報の利用停止</caption><thead><tr><th scope="col">観察した事実</th><th scope="col">影響</th></tr></thead><tbody><tr><td>必要な時に一覧が開かない</td><td>可用性</td></tr><tr><td>保存値が消えたとは限らない</td><td>原因を分けて調査</td></tr></tbody></table></div><figcaption>必要な時に使えないことを確認した記録です。</figcaption></figure><p>保存された値が正しくても、必要なとき使えなければ可用性の問題です。停止の原因、代替手順、復旧を分けて考えます。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>全ての条件の考え方を読む</summary><dl><dt>情報が外へ見えた</dt><dd>許可しない相手へ情報を見せた点が機密性の問題です。一つの性質に関する証拠から、他の性質まで必ず損なわれたとは決めません。</dd><dt>値が勝手に変わった</dt><dd>改変の事実は完全性に関わります。変更記録や権限の点検を行い、元へ戻す根拠も保全します。</dd><dt>営業中に取り出せない</dt><dd>保存された値が正しくても、必要なとき使えなければ可用性の問題です。停止の原因、代替手順、復旧を分けて考えます。</dd></dl></details><p>図の条件変更は練習用です。この操作は学習記録の得点には含みません。</p></section>
+
+<figure id="ip-security-risk-risk-register" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-security-risk-risk-register-caption"><table><caption id="ip-security-risk-risk-register-caption">学習用リスク台帳の一行</caption><thead><tr><th scope="col">項目</th><th scope="col">記録した内容</th></tr></thead><tbody><tr><td>資産と目的</td><td>日々の予約情報を営業中に参照する</td></tr><tr><td>脅威と弱点</td><td>端末故障、複製が同じ端末だけ</td></tr><tr><td>対策と残る影響</td><td>別保管と復元試験。当日更新の損失は残る</td></tr><tr><td>責任者と見直し</td><td>運用責任者。構成変更時と訓練後に点検</td></tr></tbody></table></div><figcaption>脅威の名前だけで台帳を埋めず、業務の影響と対策後に残るものまで結び付けます。</figcaption></figure>
+
+
+<span id="ip-security-risk-other-properties"></span>
+
+## 本人や操作の確かさも、守る性質に含めて考える
+
+機密性・完全性・可用性に加え、業務によっては真正性、責任追跡性、否認防止、信頼性などの性質も確認します。真正性は、利用者や情報の出所などが、本当に主張されているとおりかという観点です。取引先を名乗る変更依頼なら、その相手が正規の担当者かを既知の連絡先などで確かめます。名前が同じという外見だけでは十分ではありません。
+
+責任追跡性は、どの行為を誰が行ったかを追えることに関わります。複数人で同じアカウントを共有すると、記録に一つの名前が残っても個人へ結び付けにくくなります。個別の識別と操作記録、記録を適切に保管する運用を組み合わせます。ログの存在だけで、記録が正しく改変されていないことまで自動で証明されるわけではありません。
+
+否認防止は、後から自分の行為ではないと否定されることに備える観点です。電子署名などは証拠となる情報を確かめるために用いますが、鍵の管理や対象の確認などの前提があります。信頼性は、意図した動作や結果を一貫して得られるかという観点です。こうした性質を一つの製品名へまとめず、守る業務と必要な証拠へ対応させます。
+
+**適用例**　予約の変更履歴に担当者ごとの識別情報を残す案は、誰が操作したかを追う助けになります。一方、変更後の予約情報を必要なとき開けるようにする案は可用性に関わります。同じ記録を扱っていても、確認したい性質が違うため、対策と点検方法を分けて説明します。
 
 ## まとめ
 

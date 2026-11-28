@@ -11,7 +11,7 @@
     2
   ],
   "sample": false,
-  "updated": "2026-11-20",
+  "updated": "2026-11-28",
   "prerequisite": "「業務分析とデータの可視化」で、調査の目的から集めるデータや図表を選ぶ考え方を学びます。この章では割合を「該当件数÷対象件数」で計算します。",
   "keywords": [
     "標本抽出",
@@ -124,6 +124,70 @@
 たとえば、規模の違う支店を同じ確率で選び、どの支店でも20人ずつ調べる設計では、小さな支店の一人のほうが、大きな支店の一人より選ばれやすくなります。「店舗の選び方が無作為」と「一人ずつの抽出確率が同じ」は別の条件です。店舗ごとの平均を知りたいのか、全来店者の平均を知りたいのかを先に決めると、その違いが問題になる場面を見分けられます。
 
 <span id="ip-source-bias-decision-objective-2"></span>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-source-bias-decision-upgrade-foundations"></span>
+
+## 母集団から回答者まで、誰が抜けたかを追う
+
+調査の母集団は、結果を知りたい対象全体です。標本は、実際に調べるために選んだ一部を表します。この二つの間に、対象を選ぶための名簿や、回答した人の集団が入ります。どの段階で誰が外れたかを確かめると、人数が多い調査でも偏りが生じる理由を説明できます。
+
+無作為抽出は、対象を確率的な方法で選ぶ考え方です。ただし、選ぶ元の名簿に特定の集団が含まれていなければ、その名簿の中で無作為に選んでも、欠けた集団の意見は集まりません。また、選ばれた人のうち誰が回答したかによって、回答者の構成が変わることもあります。
+
+割合を比較するときは、各集団の率と、全体での構成比を分けます。集団ごとの率が変わらなくても、構成比が変われば全体の率は変わります。全体の一つの数字から、各集団の行動が変わったと推測する前に、元の件数へ戻って計算します。
+
+<figure id="ip-source-bias-decision-upgrade-frame" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Webで回答する人と窓口を使う来館者" viewBox="0 0 480 330" width="480" height="330" style="max-width:100%;height:auto;color:var(--ink)"><rect x="30" y="30" width="150" height="230" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="50" y="60" width="110" height="130" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><text x="105" y="105" font-size="26" text-anchor="middle" fill="currentColor">Web</text><text x="105" y="145" font-size="26" text-anchor="middle" fill="currentColor">回答</text><text x="105" y="295" font-size="26" text-anchor="middle" fill="currentColor">予約者</text><rect x="260" y="160" width="190" height="65" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><circle cx="350" cy="40" r="17" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="326" y="63" width="48" height="48" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><line x1="338" y1="111" x2="338" y2="145" stroke="currentColor" stroke-width="2"/><line x1="362" y1="111" x2="362" y2="145" stroke="currentColor" stroke-width="2"/><text x="350" y="180" font-size="26" text-anchor="middle" fill="currentColor">窓口利用者</text><text x="350" y="290" font-size="26" text-anchor="middle" fill="currentColor">名簿に不在</text></svg><figcaption id="ip-source-bias-decision-upgrade-frame-caption">Web予約者だけから集める調査では、窓口等の利用者が選ばれない可能性があります。人数を増やすだけでは名簿の欠けを補えません。</figcaption></figure>
+
+<span id="ip-source-bias-decision-upgrade-case-1"></span>
+
+### 基本例：調査の名簿から抜けた人を見つける
+
+来館者全体の満足度を知りたいのに、Web予約者のメールアドレスだけを使って調査した場合です。窓口や電話で予約する人は最初から選ばれません。回答数を増やすだけでは、この選ばれる機会の違いを解消できないため、来館者全体を捉える名簿や別の収集方法を検討します。
+
+<figure id="ip-source-bias-decision-upgrade-response" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="回答した人の内訳" viewBox="0 0 480 215" width="480" height="215" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">若年層</text><rect x="175" y="42" width="144.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="324.0" y="67" font-size="26" text-anchor="start" fill="currentColor">80人</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">高年層</text><rect x="175" y="117" width="36.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="216.0" y="142" font-size="26" text-anchor="start" fill="currentColor">20人</text><text x="175" y="175" font-size="26" text-anchor="start" fill="currentColor">棒の上限 100人</text></svg><figcaption id="ip-source-bias-decision-upgrade-response-caption">各100人へ依頼しても、回答率が違えば回答者の構成は半々になりません。</figcaption></figure>
+
+<span id="ip-source-bias-decision-upgrade-case-2"></span>
+
+### 標準例：回答率の差を人数へ戻す
+
+若年層と高年層へ各100人依頼し、若年層80人、高年層20人が回答したとします。回答者100人の80％は若年層です。依頼時は半々でも回答時の構成が違うので、回答者全体の満足率をそのまま母集団全体へ広げる前に、層別の結果と未回答の状況を確かめます。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-source-bias-decision-visual-lab" aria-labelledby="ip-source-bias-decision-visual-lab-title"><h3 id="ip-source-bias-decision-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-source-bias-decision-lab-choice">比較する条件</label><select id="ip-source-bias-decision-lab-choice" data-ip-lab-choice><option value="0">A群100人・B群100人</option><option value="1">A群180人・B群20人</option><option value="2">A群20人・B群180人</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-label="A群100人・B群100人" data-ip-lab-summary="各群の満足率は90％と50％のままです。満足者は100×0.9＋100×0.5＝140人、全体では70％です。構成の違いだけで全体の率が変わります。"><h4>A群100人・B群100人</h4><div class="ip-worked-artifact"><p><strong>満足率90％のA群、50％のB群</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-source-bias-decision-strategy-doc-state0-caption"><table><caption id="ip-source-bias-decision-strategy-doc-state0-caption">満足率90％のA群、50％のB群</caption><thead><tr><th scope="col">項目</th><th scope="col">人数</th></tr></thead><tbody><tr><th scope="row">A群</th><td>100</td></tr><tr><th scope="row">B群</th><td>100</td></tr><tr><th scope="row">満足者合計</th><td>140</td></tr><tr><th scope="row">全体の満足率</th><td>70％</td></tr></tbody></table></div></div><p>各群の満足率は90％と50％のままです。満足者は100×0.9＋100×0.5＝140人、全体では70％です。構成の違いだけで全体の率が変わります。</p></div><div data-ip-lab-state="1" data-ip-lab-label="A群180人・B群20人" data-ip-lab-summary="各群の満足率は90％と50％のままです。満足者は180×0.9＋20×0.5＝172人、全体では86％です。構成の違いだけで全体の率が変わります。" hidden><h4>A群180人・B群20人</h4><div class="ip-worked-artifact"><p><strong>満足率90％のA群、50％のB群</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-source-bias-decision-strategy-doc-state1-caption"><table><caption id="ip-source-bias-decision-strategy-doc-state1-caption">満足率90％のA群、50％のB群</caption><thead><tr><th scope="col">項目</th><th scope="col">人数</th></tr></thead><tbody><tr><th scope="row">A群</th><td>180</td></tr><tr><th scope="row">B群</th><td>20</td></tr><tr><th scope="row">満足者合計</th><td>172</td></tr><tr><th scope="row">全体の満足率</th><td>86％</td></tr></tbody></table></div></div><p>各群の満足率は90％と50％のままです。満足者は180×0.9＋20×0.5＝172人、全体では86％です。構成の違いだけで全体の率が変わります。</p></div><div data-ip-lab-state="2" data-ip-lab-label="A群20人・B群180人" data-ip-lab-summary="各群の満足率は90％と50％のままです。満足者は20×0.9＋180×0.5＝108人、全体では54％です。構成の違いだけで全体の率が変わります。" hidden><h4>A群20人・B群180人</h4><div class="ip-worked-artifact"><p><strong>満足率90％のA群、50％のB群</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-source-bias-decision-strategy-doc-state2-caption"><table><caption id="ip-source-bias-decision-strategy-doc-state2-caption">満足率90％のA群、50％のB群</caption><thead><tr><th scope="col">項目</th><th scope="col">人数</th></tr></thead><tbody><tr><th scope="row">A群</th><td>20</td></tr><tr><th scope="row">B群</th><td>180</td></tr><tr><th scope="row">満足者合計</th><td>108</td></tr><tr><th scope="row">全体の満足率</th><td>54％</td></tr></tbody></table></div></div><p>各群の満足率は90％と50％のままです。満足者は20×0.9＋180×0.5＝108人、全体では54％です。構成の違いだけで全体の率が変わります。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>A群100人・B群100人</dt><dd>各群の満足率は90％と50％のままです。満足者は100×0.9＋100×0.5＝140人、全体では70％です。構成の違いだけで全体の率が変わります。</dd><dt>A群180人・B群20人</dt><dd>各群の満足率は90％と50％のままです。満足者は180×0.9＋20×0.5＝172人、全体では86％です。構成の違いだけで全体の率が変わります。</dd><dt>A群20人・B群180人</dt><dd>各群の満足率は90％と50％のままです。満足者は20×0.9＋180×0.5＝108人、全体では54％です。構成の違いだけで全体の率が変わります。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-source-bias-decision-upgrade-case-3"></span>
+
+### 条件変更例：構成の変化が全体の率を動かす
+
+A群の満足率90％、B群50％が変わらないとします。各100人なら満足は90＋50＝140人で全体70％です。A群180人、B群20人へ構成が変われば、満足は162＋10＝172人で86％となります。各群の改善がなくても全体の率は上がるため、施策の成果と即断しません。
+
+<span id="ip-source-bias-decision-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+A群の不満率10％、B群30％です。A群80人、B群120人なら全体の不満率は何％ですか。率を単純平均する場合との違いも説明してください。
+
+<details><summary>解答と考え方を読む</summary><p>不満者は8＋36＝44人、全体200人なので22％です。単純平均20％は両群の人数が同じ重さになる計算で、今回の人数構成を反映しません。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## 回収率の差と測り方の差を別々に調べる
 

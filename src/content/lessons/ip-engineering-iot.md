@@ -1,49 +1,167 @@
 ---
 {
-  'stableId': 'ip-engineering-iot',
-  'qualification': 'it-passport',
-  'title': '生産・設計とIoTシステム',
-  'description': '設計と生産を支えるシステムを区別する。IoTの計測・通信・制御を説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 13,
-  'minutes': 105,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 5,
-  'syllabus': [15, 17],
-  'objectives': ['設計と生産を支えるシステムを区別する', 'IoTの計測・通信・制御を説明する'],
-  'prerequisite': '直前の「技術戦略とビジネスシステム」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['CAD', 'MRP', 'センサ', 'エッジコンピューティング'],
-  'glossary':
-    [
-      { 'term': 'CAD', 'definition': 'コンピュータを用いて設計作業を支援する仕組み。' },
-      { 'term': 'MRP', 'definition': '生産計画や在庫から必要な資材の量と時期を求める計画方法。' },
-      { 'term': 'センサ', 'definition': '温度や位置などの物理的な状態を検出する装置。' },
-      {
-        'term': 'エッジコンピューティング',
-        'definition': 'データが発生する機器の近くで処理し遅延や通信量などを抑える構成。',
-      },
-    ],
-  "inlineGlossary": [
-    {"id": "cad", "term": "CAD"},
-    {"id": "mrp", "term": "MRP"},
-    {"id": "sensor", "term": "センサ"},
-    {"id": "edge-computing", "term": "エッジコンピューティング"},
-    {"id": "bom", "term": "BOM", "definition": "部品表（Bill of Materials）です。製品を構成する部品と、それぞれに必要な数量を示します。"},
-    {"id": "actuator", "term": "アクチュエータ", "definition": "制御信号を受け、モーターを回す、弁を開くといった物理的な動きに変える機器です。"},
-    {"id": "digital-twin", "term": "デジタルツイン", "definition": "現実の設備などに対応するデジタルモデルを作り、観測データを反映して監視や検証に用いる考え方です。"}
+  "stableId": "ip-engineering-iot",
+  "qualification": "it-passport",
+  "title": "生産・設計とIoTシステム",
+  "description": "設計と生産を支えるシステムを区別する。IoTの計測・通信・制御を説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 18,
+  "minutes": 105,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 5,
+  "syllabus": [
+    15,
+    17
   ],
+  "objectives": [
+    "設計と生産を支えるシステムを区別する",
+    "IoTの計測・通信・制御を説明する"
+  ],
+  "prerequisite": "直前の「技術戦略とビジネスシステム」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "CAD",
+    "MRP",
+    "センサ",
+    "エッジコンピューティング"
+  ],
+  "glossary": [
+    {
+      "term": "CAD",
+      "definition": "コンピュータを用いて設計作業を支援する仕組み。"
+    },
+    {
+      "term": "MRP",
+      "definition": "生産計画や在庫から必要な資材の量と時期を求める計画方法。"
+    },
+    {
+      "term": "センサ",
+      "definition": "温度や位置などの物理的な状態を検出する装置。"
+    },
+    {
+      "term": "エッジコンピューティング",
+      "definition": "データが発生する機器の近くで処理し遅延や通信量などを抑える構成。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "cad",
+      "term": "CAD"
+    },
+    {
+      "id": "mrp",
+      "term": "MRP"
+    },
+    {
+      "id": "sensor",
+      "term": "センサ"
+    },
+    {
+      "id": "edge-computing",
+      "term": "エッジコンピューティング"
+    },
+    {
+      "id": "bom",
+      "term": "BOM",
+      "definition": "部品表（Bill of Materials）です。製品を構成する部品と、それぞれに必要な数量を示します。"
+    },
+    {
+      "id": "actuator",
+      "term": "アクチュエータ",
+      "definition": "制御信号を受け、モーターを回す、弁を開くといった物理的な動きに変える機器です。"
+    },
+    {
+      "id": "digital-twin",
+      "term": "デジタルツイン",
+      "definition": "現実の設備などに対応するデジタルモデルを作り、観測データを反映して監視や検証に用いる考え方です。"
+    }
+  ]
 }
 ---
 
 ## 設計から製造までをつなぐ
 
+<span id="ip-scope-15-1"></span>
+
 製品を作るときは、形を決め、設計どおりに機能するかを確かめ、製造の方法へ落とし込みます。この一連の作業をコンピュータで支える仕組みが、エンジニアリングシステムです。<a class="lesson-term" data-lesson-term href="#lesson-term-cad">CAD</a>は図面や立体モデルなどの設計を支援します。CAEはその設計について強度、熱、流れなどを解析・シミュレーションし、CAMは製造用の加工データなどを作る側に関わります。同じ製品に使われても、支援する段階が異なります。
 
 設計した製品を実際に作るには、どの部品を何個ずつ使うかという構成も必要です。この一覧が<a class="lesson-term" data-lesson-term href="#lesson-term-bom">BOM</a>です。製品一台にねじを4本使うなら、100台には400本が必要と分かります。ただし、400本すべてを追加注文するとは限りません。手元の在庫や、すでに注文した分を確認するからです。
 
+<span id="ip-scope-15-2"></span>
+
 生産計画と部品の構成、在庫、調達にかかる時間を組み合わせ、資材を必要な量・時期にそろえる計画が<a class="lesson-term" data-lesson-term href="#lesson-term-mrp">MRP</a>です。JITは、必要な物を必要な時に必要な量だけ供給する考え方です。在庫を減らすほど、入荷が遅れた場合の影響を受けやすくなるので、数量だけでなく供給の時期と途絶時の対応も考えます。
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-engineering-iot-upgrade-foundations"></span>
+
+
+<figure id="ip-engineering-iot-original-illustration" class="ip-generated-illustration" data-ip-visual-type="illustration"><img src="/images/it-passport/greenhouse-iot-1200.webp" srcset="/images/it-passport/greenhouse-iot-600.webp 600w, /images/it-passport/greenhouse-iot-1200.webp 1200w" sizes="(max-width: 760px) calc(100vw - 40px), 760px" width="1200" height="800" loading="lazy" decoding="async" alt="温室のセンサ、換気装置、給水の弁、制御用の機器とタブレットを使う担当者"><figcaption>温湿度を測る機器と、換気・給水を動かす装置は別の役割です。図は実物の位置関係を学ぶ模式画で、実際の制御の順序や設定値は本文のルールと照合します。（当サイトのオリジナル解説画）</figcaption></figure>
+
+## 測定する値、判断する処理、物を動かす出力を分ける
+
+<span id="ip-scope-17-1"></span>
+
+IoTは、物に関する情報をネットワーク等で収集し、活用する仕組みです。温度などの物理量を検知するセンサー、得られた値を処理する部分、必要な通信、結果を受けて物を動かすアクチュエーターなどを区別します。センサーが測定することと、装置を動かすことは別の役割です。
+
+装置に近い場所で処理するエッジコンピューティングは、通信の待ちや接続できない状況を考える際に役立ちます。クラウド側では複数装置の情報を集約して分析するなどの役割を担えます。すべてをどちらかへ置くという二択ではなく、必要な応答時間や通信、管理の条件で分担を考えます。
+
+設計や生産の情報システムにも役割の違いがあります。CADは設計の支援、CAEは解析や評価の支援、CAMは製造の支援に関わります。設計データが製造へ渡るときは、対象の部品、版、単位をそろえます。画面上で同じ形が見えるだけでは、正しい版の製造条件を使っている証拠にはなりません。
+
+<figure id="ip-engineering-iot-upgrade-greenhouse" data-ip-visual-type="cutaway"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="温室の温度センサーと植物、換気装置" viewBox="0 0 480 320" width="480" height="320" style="max-width:100%;height:auto;color:var(--ink)"><polygon points="50,100 240,30 430,100 430,250 50,250" fill="var(--paper)" stroke="currentColor" stroke-width="3"/><line x1="240" y1="30" x2="240" y2="250" stroke="var(--muted)" stroke-width="2"/><line x1="50" y1="100" x2="430" y2="100" stroke="var(--muted)" stroke-width="2"/><rect x="120" y="210" width="50" height="35" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="145" y1="210" x2="145" y2="150" stroke="var(--teal)" stroke-width="3"/><ellipse cx="130" cy="175" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><ellipse cx="160" cy="160" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><rect x="210" y="210" width="50" height="35" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="235" y1="210" x2="235" y2="150" stroke="var(--teal)" stroke-width="3"/><ellipse cx="220" cy="175" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><ellipse cx="250" cy="160" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><rect x="300" y="210" width="50" height="35" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="325" y1="210" x2="325" y2="150" stroke="var(--teal)" stroke-width="3"/><ellipse cx="310" cy="175" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><ellipse cx="340" cy="160" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><rect x="75" y="113" width="110" height="65" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><text x="130" y="155" font-size="28" text-anchor="middle" fill="currentColor">32℃</text><circle cx="365" cy="145" r="26" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="346" y1="130" x2="384" y2="160" stroke="var(--teal)" stroke-width="3"/><line x1="346" y1="160" x2="384" y2="130" stroke="var(--teal)" stroke-width="3"/><text x="240" y="290" font-size="26" text-anchor="middle" fill="currentColor">換気を開始</text></svg><figcaption id="ip-engineering-iot-upgrade-greenhouse-caption">温度を測るセンサーと、判断を受けて動く出力を分けます。模式図は温室の構造基準を示すものではありません。</figcaption></figure>
+
+<span id="ip-engineering-iot-upgrade-case-1"></span>
+
+### 基本例：温度を測り、換気を動かす
+
+温室で温度センサーが32℃を測定し、30℃を超えたら換気扇を動かす条件です。32＞30なので換気を行います。センサーは測定、制御部は条件の判定、換気扇等は出力を担います。値を測れたことだけで、実際に換気が行われたとは限らないため、出力や稼働の確認も必要です。
+
+<figure id="ip-engineering-iot-upgrade-control" data-ip-visual-type="artifact"><div class="ip-worked-artifact"><p><strong>温室制御の確認票</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-engineering-iot-strategy-doc-control-caption"><table><caption id="ip-engineering-iot-strategy-doc-control-caption">温室制御の確認票</caption><thead><tr><th scope="col">段階</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">入力</th><td>温度32℃</td></tr><tr><th scope="row">条件</th><td>30℃を超えたら開始</td></tr><tr><th scope="row">判定</th><td>32＞30で真</td></tr><tr><th scope="row">出力</th><td>換気開始</td></tr><tr><th scope="row">確認</th><td>実際の稼働を照合</td></tr></tbody></table></div></div><figcaption id="ip-engineering-iot-upgrade-control-caption">測定、判定、出力と確認を分けて追います。</figcaption></figure>
+
+<span id="ip-engineering-iot-upgrade-case-2"></span>
+
+### 標準例：境界値が判断を変える
+
+同じ「30℃を超えたら」という条件で30℃ちょうどなら、超えていないので換気の開始条件を満たしません。「30℃以上」へ要件を変えれば開始します。単位と不等号を確認し、測定値、判定、動作の対応を一つずつ追います。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-engineering-iot-visual-lab" aria-labelledby="ip-engineering-iot-visual-lab-title"><h3 id="ip-engineering-iot-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-engineering-iot-lab-choice">比較する条件</label><select id="ip-engineering-iot-lab-choice" data-ip-lab-choice><option value="0">32℃を測定</option><option value="1">30℃ちょうど</option><option value="2">値を取得できない</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-label="32℃を測定" data-ip-lab-summary="32＞30なので、30℃を超えたらという開始条件を満たします。センサーの値と装置の実際の稼働は別々に確認します。"><h4>32℃を測定</h4><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="温室の温度センサーと植物、換気装置" viewBox="0 0 480 320" width="480" height="320" style="max-width:100%;height:auto;color:var(--ink)"><polygon points="50,100 240,30 430,100 430,250 50,250" fill="var(--paper)" stroke="currentColor" stroke-width="3"/><line x1="240" y1="30" x2="240" y2="250" stroke="var(--muted)" stroke-width="2"/><line x1="50" y1="100" x2="430" y2="100" stroke="var(--muted)" stroke-width="2"/><rect x="120" y="210" width="50" height="35" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="145" y1="210" x2="145" y2="150" stroke="var(--teal)" stroke-width="3"/><ellipse cx="130" cy="175" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><ellipse cx="160" cy="160" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><rect x="210" y="210" width="50" height="35" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="235" y1="210" x2="235" y2="150" stroke="var(--teal)" stroke-width="3"/><ellipse cx="220" cy="175" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><ellipse cx="250" cy="160" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><rect x="300" y="210" width="50" height="35" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="325" y1="210" x2="325" y2="150" stroke="var(--teal)" stroke-width="3"/><ellipse cx="310" cy="175" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><ellipse cx="340" cy="160" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><rect x="75" y="113" width="110" height="65" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><text x="130" y="155" font-size="28" text-anchor="middle" fill="currentColor">32℃</text><circle cx="365" cy="145" r="26" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="346" y1="130" x2="384" y2="160" stroke="var(--teal)" stroke-width="3"/><line x1="346" y1="160" x2="384" y2="130" stroke="var(--teal)" stroke-width="3"/><text x="240" y="290" font-size="26" text-anchor="middle" fill="currentColor">換気を開始</text></svg><p>32＞30なので、30℃を超えたらという開始条件を満たします。センサーの値と装置の実際の稼働は別々に確認します。</p></div><div data-ip-lab-state="1" data-ip-lab-label="30℃ちょうど" data-ip-lab-summary="30℃は30℃を超えていません。「超える」の条件では開始しません。「以上」へ変えるなら境界を含むので判断が変わります。" hidden><h4>30℃ちょうど</h4><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="温室の温度センサーと植物、換気装置" viewBox="0 0 480 320" width="480" height="320" style="max-width:100%;height:auto;color:var(--ink)"><polygon points="50,100 240,30 430,100 430,250 50,250" fill="var(--paper)" stroke="currentColor" stroke-width="3"/><line x1="240" y1="30" x2="240" y2="250" stroke="var(--muted)" stroke-width="2"/><line x1="50" y1="100" x2="430" y2="100" stroke="var(--muted)" stroke-width="2"/><rect x="120" y="210" width="50" height="35" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="145" y1="210" x2="145" y2="150" stroke="var(--teal)" stroke-width="3"/><ellipse cx="130" cy="175" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><ellipse cx="160" cy="160" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><rect x="210" y="210" width="50" height="35" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="235" y1="210" x2="235" y2="150" stroke="var(--teal)" stroke-width="3"/><ellipse cx="220" cy="175" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><ellipse cx="250" cy="160" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><rect x="300" y="210" width="50" height="35" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="325" y1="210" x2="325" y2="150" stroke="var(--teal)" stroke-width="3"/><ellipse cx="310" cy="175" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><ellipse cx="340" cy="160" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><rect x="75" y="113" width="110" height="65" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><text x="130" y="155" font-size="28" text-anchor="middle" fill="currentColor">30℃</text><circle cx="365" cy="145" r="26" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="346" y1="130" x2="384" y2="160" stroke="var(--teal)" stroke-width="3"/><line x1="346" y1="160" x2="384" y2="130" stroke="var(--teal)" stroke-width="3"/><text x="240" y="290" font-size="26" text-anchor="middle" fill="currentColor">開始条件に未達</text></svg><p>30℃は30℃を超えていません。「超える」の条件では開始しません。「以上」へ変えるなら境界を含むので判断が変わります。</p></div><div data-ip-lab-state="2" data-ip-lab-label="値を取得できない" data-ip-lab-summary="未取得は温度0℃という意味ではありません。古い値や未取得を正常な測定として扱わず、仕様で定めた異常時の動作や報告へ進みます。" hidden><h4>値を取得できない</h4><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="温室の温度センサーと植物、換気装置" viewBox="0 0 480 320" width="480" height="320" style="max-width:100%;height:auto;color:var(--ink)"><polygon points="50,100 240,30 430,100 430,250 50,250" fill="var(--paper)" stroke="currentColor" stroke-width="3"/><line x1="240" y1="30" x2="240" y2="250" stroke="var(--muted)" stroke-width="2"/><line x1="50" y1="100" x2="430" y2="100" stroke="var(--muted)" stroke-width="2"/><rect x="120" y="210" width="50" height="35" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="145" y1="210" x2="145" y2="150" stroke="var(--teal)" stroke-width="3"/><ellipse cx="130" cy="175" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><ellipse cx="160" cy="160" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><rect x="210" y="210" width="50" height="35" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="235" y1="210" x2="235" y2="150" stroke="var(--teal)" stroke-width="3"/><ellipse cx="220" cy="175" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><ellipse cx="250" cy="160" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><rect x="300" y="210" width="50" height="35" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="325" y1="210" x2="325" y2="150" stroke="var(--teal)" stroke-width="3"/><ellipse cx="310" cy="175" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><ellipse cx="340" cy="160" rx="20" ry="10" fill="var(--mint)" stroke="currentColor"/><rect x="75" y="113" width="110" height="65" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><text x="130" y="155" font-size="28" text-anchor="middle" fill="currentColor">未取得</text><circle cx="365" cy="145" r="26" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="346" y1="130" x2="384" y2="160" stroke="var(--teal)" stroke-width="3"/><line x1="346" y1="160" x2="384" y2="130" stroke="var(--teal)" stroke-width="3"/><text x="240" y="290" font-size="26" text-anchor="middle" fill="currentColor">異常を確認</text></svg><p>未取得は温度0℃という意味ではありません。古い値や未取得を正常な測定として扱わず、仕様で定めた異常時の動作や報告へ進みます。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>32℃を測定</dt><dd>32＞30なので、30℃を超えたらという開始条件を満たします。センサーの値と装置の実際の稼働は別々に確認します。</dd><dt>30℃ちょうど</dt><dd>30℃は30℃を超えていません。「超える」の条件では開始しません。「以上」へ変えるなら境界を含むので判断が変わります。</dd><dt>値を取得できない</dt><dd>未取得は温度0℃という意味ではありません。古い値や未取得を正常な測定として扱わず、仕様で定めた異常時の動作や報告へ進みます。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-engineering-iot-upgrade-case-3"></span>
+
+### 条件変更例：通信が止まったときの制御を考える
+
+測定値をクラウドへ送れないときに制御が必要なら、装置側でどの判断を続け、異常を誰へ知らせるかを定めます。通信停止を温度0℃の正常な測定として扱うと、誤った制御につながります。未取得、異常値、古い値と、実際の測定値を区別します。
+
+<span id="ip-engineering-iot-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+28℃以上なら冷却を開始する装置で、測定値28℃、通信結果は正常です。開始しますか。また、センサー値が未取得の場合に28℃とみなしてよいでしょうか。
+
+<details><summary>解答と考え方を読む</summary><p>28℃は「以上」の境界を含むので開始条件を満たします。未取得は温度の値が分からない状態であり、勝手に28℃として処理してはいけません。異常時の手順や安全側の動作を仕様で定めます。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
+
 ## IoTは物と情報を結ぶ
+
+<span id="ip-scope-17-2"></span>
 
 IoTでは<a class="lesson-term" data-lesson-term href="#lesson-term-sensor">センサ</a>が温度や位置などを計測し、通信でデータを運び、処理結果を<a class="lesson-term" data-lesson-term href="#lesson-term-actuator">アクチュエータ</a>などの動作に結び付けます。組込みシステムは製品や機器の機能を実現するシステムです。締切までに処理する必要があるリアルタイム性や、電力・メモリの制約を考えます。すべての処理をクラウドへ送るのではなく、<a class="lesson-term" data-lesson-term href="#lesson-term-edge-computing">エッジ</a>で処理すれば遅延や送信量を抑えられる場合があります。
 

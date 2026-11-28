@@ -1,37 +1,80 @@
 ---
 {
-  'stableId': 'ip-ai-data',
-  'qualification': 'it-passport',
-  'title': '情報理論・AIと生成AIの活用',
-  'description': 'データとAIの学習・評価を区別する。生成AIの限界と安全な利用を説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 27,
-  'minutes': 83,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 13,
-  'syllabus': [35],
-  'objectives': ['データとAIの学習・評価を区別する', '生成AIの限界と安全な利用を説明する', '文の条件を論理式で表し、規則の反例と未確認を区別する'],
-  'prerequisite': '「確率・統計とデータの読み方」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['教師あり学習', '過学習', 'ハルシネーション', 'RAG'],
-  'glossary':
-    [
-      { 'term': '教師あり学習', 'definition': '正解付きのデータから入力と出力の関係を学習する方法。' },
-      { 'term': '過学習', 'definition': '訓練データへ合わせ過ぎて未知のデータへの性能が低下すること。' },
-      {
-        'term': 'ハルシネーション',
-        'definition': '生成AIがもっともらしく事実と異なる内容などを生成する現象。',
-      },
-      { 'term': 'RAG', 'definition': '外部資料の検索結果を生成処理と組み合わせる手法。' },
-    ],
-  "inlineGlossary": [
-    {"id": "supervised-learning", "term": "教師あり学習"},
-    {"id": "overfitting", "term": "過学習"},
-    {"id": "hallucination", "term": "ハルシネーション"},
-    {"id": "rag", "term": "RAG"},
-    {"id": "unsupervised-learning", "term": "教師なし学習", "definition": "正解ラベルを与えず、データに含まれる共通点や構造を見つける学習です。"},
-    {"id": "precision", "term": "適合率", "definition": "モデルが陽性と判定したもののうち、実際に陽性だったものの割合です。"},
-    {"id": "recall", "term": "再現率", "definition": "実際に陽性だったもののうち、モデルが陽性と判定できたものの割合です。見逃しが増えると下がります。"}
+  "stableId": "ip-ai-data",
+  "qualification": "it-passport",
+  "title": "情報理論・AIと生成AIの活用",
+  "description": "データとAIの学習・評価を区別する。生成AIの限界と安全な利用を説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 42,
+  "minutes": 108,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 13,
+  "syllabus": [
+    35
   ],
+  "objectives": [
+    "データとAIの学習・評価を区別する",
+    "生成AIの限界と安全な利用を説明する",
+    "文の条件を論理式で表し、規則の反例と未確認を区別する"
+  ],
+  "prerequisite": "「確率・統計とデータの読み方」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "教師あり学習",
+    "過学習",
+    "ハルシネーション",
+    "RAG"
+  ],
+  "glossary": [
+    {
+      "term": "教師あり学習",
+      "definition": "正解付きのデータから入力と出力の関係を学習する方法。"
+    },
+    {
+      "term": "過学習",
+      "definition": "訓練データへ合わせ過ぎて未知のデータへの性能が低下すること。"
+    },
+    {
+      "term": "ハルシネーション",
+      "definition": "生成AIがもっともらしく事実と異なる内容などを生成する現象。"
+    },
+    {
+      "term": "RAG",
+      "definition": "外部資料の検索結果を生成処理と組み合わせる手法。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "supervised-learning",
+      "term": "教師あり学習"
+    },
+    {
+      "id": "overfitting",
+      "term": "過学習"
+    },
+    {
+      "id": "hallucination",
+      "term": "ハルシネーション"
+    },
+    {
+      "id": "rag",
+      "term": "RAG"
+    },
+    {
+      "id": "unsupervised-learning",
+      "term": "教師なし学習",
+      "definition": "正解ラベルを与えず、データに含まれる共通点や構造を見つける学習です。"
+    },
+    {
+      "id": "precision",
+      "term": "適合率",
+      "definition": "モデルが陽性と判定したもののうち、実際に陽性だったものの割合です。"
+    },
+    {
+      "id": "recall",
+      "term": "再現率",
+      "definition": "実際に陽性だったもののうち、モデルが陽性と判定できたものの割合です。見逃しが増えると下がります。"
+    }
+  ]
 }
 ---
 
@@ -40,6 +83,27 @@
 コンピュータで文字や音を扱うには、元の情報を数値へ対応付け、ビット列として保存します。文字なら「どの文字にどの番号を対応させるか」という文字コードの取り決めが必要です。Unicodeは多くの文字へ番号を割り当てる標準で、UTF-8はその番号をバイト列で表す方法の一つです。文字の種類と保存の表し方を区別します。
 
 音や画像のように連続して変わる情報は、測る位置や時刻を選び、値を段階に区切ってから符号にします。伝送したビットの変化を確かめるには、パリティなどの検査情報を付ける方法があります。検出できる誤りは方式によって異なり、元の内容の意味が正しいかまで判断するものではありません。
+
+
+<span id="ip-ai-data-upgrade-foundations"></span>
+
+## AIへ渡す情報と、得たい答えを対応させる
+
+AIの学習では、過去のデータから関係を捉え、新しい入力へ結果を出すためのモデルを作ります。モデルは、学習で得た関係を使う仕組みです。たとえば画像の傷を判定するなら、画素などの入力を、どの結果へ対応させたいかを先に決めます。入力から判断に使う性質を取り出したものを特徴量と呼びます。
+
+教師あり学習では、入力と正解の組を使います。「この画像には傷がある」という人の検査結果は、正解ラベルです。教師なし学習では、そのような正解を渡さず、似た特徴のまとまりや関係を調べます。まとまりができても、それが良品・不良品という業務上の区分と一致するかは別に確かめます。強化学習では、行動の結果に与えられる報酬などを手掛かりに、行動の選び方を改善します。
+
+### 例題　良い記録を集めても、目的が違えば足りない
+
+昼の明るい場所で撮った箱の画像だけで傷の判定を学習し、夜の倉庫へ使う計画を立てました。画像の枚数が多くても、照明や背景が利用時と違えば、学習した関係が同じように働くとは限りません。実際の条件に近い画像を別に評価し、どの条件で誤るかを確認する必要があります。
+
+正解ラベルが作業者によって違う場合も、件数を増やすだけでは解決しません。傷とみなす基準をそろえ、判断しにくい画像をどう扱うか決めます。学習用の同じ画像で成績を確かめれば、覚えた記録へ合うことと、新しい画像へ使えることを混同するおそれがあります。評価用の記録を分ける理由はここにあります。
+
+生成AIは、学習した関係などを使って新しい文章や画像等を生成します。自然な文章が出ることと、その内容が事実と一致することは別なので、出典や適用条件を確認します。機密情報や個人情報を渡す際も、利用条件と管理のルールを先に確かめます。以下の本文で情報表現と学習の基礎を学んだ後、独立した「モデル評価」の章で誤りの種類と利用判断をさらに練習します。
+
+<figure id="ip-ai-data-labelled-inspection" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 242" width="480" height="363" role="img" aria-label="正常な箱と表面に傷がある箱の模式画。人が付けた検査結果のラベルがある。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="23" text-anchor="middle" font-size="16">検査用画像の模式例</text><path d="M30 80l50-25 55 25-55 29Z" fill="var(--mint)" stroke="currentColor"/><path d="M30 80v75l50 28v-74Z" fill="var(--blue)" stroke="currentColor"/><path d="M80 109l55-29v75l-55 28Z" fill="var(--paper)" stroke="currentColor"/><text x="83" y="218" text-anchor="middle" font-size="16">正常</text><path d="M185 80l50-25 55 25-55 29Z" fill="var(--mint)" stroke="currentColor"/><path d="M185 80v75l50 28v-74Z" fill="var(--blue)" stroke="currentColor"/><path d="M235 109l55-29v75l-55 28Z" fill="var(--paper)" stroke="currentColor"/><path d="M203 98l9 16-10 9 13 18-6 17" fill="none" stroke="currentColor" stroke-width="3"/><text x="238" y="218" text-anchor="middle" font-size="16">傷あり</text></g></svg><figcaption>傷を見分ける対象と、学習時に与える正解を分けます。この模式画は学習済みAIの性能を示す証拠ではありません。</figcaption></figure><figure id="ip-ai-data-learning-record" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-label="モデルを使う前後の記録"><table><caption>モデルを使う前後の記録</caption><thead><tr><th scope="col">段階</th><th scope="col">扱う記録</th><th scope="col">確かめること</th></tr></thead><tbody><tr><th scope="row">学習</th><td>画像と正解の対応</td><td>何を学ぶ材料にしたか</td></tr><tr><th scope="row">評価</th><td>学習に使わない記録</td><td>未知の対象でどう働くか</td></tr><tr><th scope="row">利用</th><td>新しく届いた画像</td><td>結果と影響を監視する</td></tr></tbody></table></div><figcaption>モデルを使う前後の記録</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-ai-data-visual-lab" data-ip-lab aria-labelledby="ip-ai-data-visual-title"><h3 id="ip-ai-data-visual-title">学ぶ材料を変え、学習の目的を見分ける</h3><p>同じAIという呼び名でも、与える記録と求める結果が違います。画像の正解ラベルや、行動後の報酬があるかを見てください。ここで実際のモデルを学習・送信することはありません。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-ai-data-choice">変える条件</label><select id="ip-ai-data-choice" data-ip-lab-choice><option value="0">人が確認した正解がある</option><option value="1">正解なしで特徴を調べる</option><option value="2">行動後の報酬がある</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="画像と、人が確認した「正常・傷あり」の対応から関係を学ぶ教師あり学習の例です。ラベルが誤っていれば、その誤りも学習へ影響します。"><figure id="ip-ai-data-case-0" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 242" width="480" height="363" role="img" aria-label="正常な箱と表面に傷がある箱の模式画。人が付けた検査結果のラベルがある。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="23" text-anchor="middle" font-size="16">検査用画像の模式例</text><path d="M30 80l50-25 55 25-55 29Z" fill="var(--mint)" stroke="currentColor"/><path d="M30 80v75l50 28v-74Z" fill="var(--blue)" stroke="currentColor"/><path d="M80 109l55-29v75l-55 28Z" fill="var(--paper)" stroke="currentColor"/><text x="83" y="218" text-anchor="middle" font-size="16">正常</text><path d="M185 80l50-25 55 25-55 29Z" fill="var(--mint)" stroke="currentColor"/><path d="M185 80v75l50 28v-74Z" fill="var(--blue)" stroke="currentColor"/><path d="M235 109l55-29v75l-55 28Z" fill="var(--paper)" stroke="currentColor"/><path d="M203 98l9 16-10 9 13 18-6 17" fill="none" stroke="currentColor" stroke-width="3"/><text x="238" y="218" text-anchor="middle" font-size="16">傷あり</text></g></svg><figcaption>正解が付いた画像</figcaption></figure><p>画像と、人が確認した「正常・傷あり」の対応から関係を学ぶ教師あり学習の例です。ラベルが誤っていれば、その誤りも学習へ影響します。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="正解の区分を渡さず、似た特徴のまとまりなどを調べる教師なし学習の例です。まとまりの意味は別途解釈し、業務の合否と自動的に同一視しません。" hidden><figure id="ip-ai-data-case-1" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 242" width="480" height="363" role="img" aria-label="正常な箱と表面に傷がある箱の模式画。正解のラベルはない。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="23" text-anchor="middle" font-size="16">検査用画像の模式例</text><path d="M30 80l50-25 55 25-55 29Z" fill="var(--mint)" stroke="currentColor"/><path d="M30 80v75l50 28v-74Z" fill="var(--blue)" stroke="currentColor"/><path d="M80 109l55-29v75l-55 28Z" fill="var(--paper)" stroke="currentColor"/><text x="83" y="218" text-anchor="middle" font-size="16">正解なし</text><path d="M185 80l50-25 55 25-55 29Z" fill="var(--mint)" stroke="currentColor"/><path d="M185 80v75l50 28v-74Z" fill="var(--blue)" stroke="currentColor"/><path d="M235 109l55-29v75l-55 28Z" fill="var(--paper)" stroke="currentColor"/><path d="M203 98l9 16-10 9 13 18-6 17" fill="none" stroke="currentColor" stroke-width="3"/><text x="238" y="218" text-anchor="middle" font-size="16">正解なし</text></g></svg><figcaption>正解がない画像</figcaption></figure><p>正解の区分を渡さず、似た特徴のまとまりなどを調べる教師なし学習の例です。まとまりの意味は別途解釈し、業務の合否と自動的に同一視しません。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="行動とその結果の報酬を使い、長期的に報酬が大きくなるよう学ぶ強化学習の例です。通常の分類ラベルを一件ずつ渡す仕組みとは学ぶ材料が異なります。" hidden><figure id="ip-ai-data-case-2" data-ip-visual-type="timeline"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="480" height="375" role="img" aria-label="試行する搬送車と、行動の後に与えられる報酬の模式図。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><rect x="35" y="80" width="80" height="48" fill="var(--blue)" stroke="currentColor" /><circle cx="53" cy="136" r="10" fill="var(--paper)" stroke="currentColor"/><circle cx="98" cy="136" r="10" fill="var(--paper)" stroke="currentColor"/><line x1="130" y1="105" x2="250" y2="105" stroke="currentColor" stroke-width="3"/><text x="75" y="60" text-anchor="middle" font-size="16">搬送車</text><text x="239" y="91" text-anchor="middle" font-size="16">到着</text><text x="160" y="190" text-anchor="middle" font-size="16">行動の後に報酬を記録</text><text x="160" y="223" text-anchor="middle" font-size="15">長期の報酬を増やすよう学ぶ</text></g></svg><figcaption>行動の結果から学ぶ</figcaption></figure><p>行動とその結果の報酬を使い、長期的に報酬が大きくなるよう学ぶ強化学習の例です。通常の分類ラベルを一件ずつ渡す仕組みとは学ぶ材料が異なります。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>人が確認した正解がある</dt><dd>画像と、人が確認した「正常・傷あり」の対応から関係を学ぶ教師あり学習の例です。ラベルが誤っていれば、その誤りも学習へ影響します。</dd><dt>正解なしで特徴を調べる</dt><dd>正解の区分を渡さず、似た特徴のまとまりなどを調べる教師なし学習の例です。まとまりの意味は別途解釈し、業務の合否と自動的に同一視しません。</dd><dt>行動後の報酬がある</dt><dd>行動とその結果の報酬を使い、長期的に報酬が大きくなるよう学ぶ強化学習の例です。通常の分類ラベルを一件ずつ渡す仕組みとは学ぶ材料が異なります。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## データからモデルを作る
 

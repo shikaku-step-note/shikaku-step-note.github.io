@@ -1,36 +1,75 @@
 ---
 {
-  'stableId': 'ip-languages',
-  'qualification': 'it-passport',
-  'title': 'プログラム言語・Webとデータ表現',
-  'description': '言語の役割を区別する。HTML・CSS・JSON等の用途を説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 30,
-  'minutes': 68,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 14,
-  'syllabus': [38, 39],
-  'objectives': ['言語の役割を区別する', 'HTML・CSS・JSON等の用途を説明する'],
-  'prerequisite': '直前の「データ構造とアルゴリズム」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['コンパイル', 'カプセル化', 'HTML', 'JSON'],
-  'glossary':
-    [
-      { 'term': 'コンパイル', 'definition': 'ソースコードを別の実行可能な形式等へ変換する処理。' },
-      {
-        'term': 'カプセル化',
-        'definition': 'データと処理をまとめ内部の実装を隠し、定めた接点を通じて利用する設計。',
-      },
-      { 'term': 'HTML', 'definition': '見出しや段落などWeb文書の構造を表現するマークアップ言語。' },
-      { 'term': 'JSON', 'definition': 'キーと値や配列などで構造化データを表す形式。' },
-    ],
-  "inlineGlossary": [
-    {"id": "compilation", "term": "コンパイル"},
-    {"id": "encapsulation", "term": "カプセル化"},
-    {"id": "html", "term": "HTML"},
-    {"id": "json", "term": "JSON"},
-    {"id": "interpreter", "term": "インタプリタ", "definition": "プログラムを解釈しながら実行する仕組みです。実際の処理系は事前の変換や、実行途中のコンパイルを組み合わせることもあります。"},
-    {"id": "instance", "term": "インスタンス", "definition": "クラスの定義をもとに作られた具体的なオブジェクトです。同じクラスから異なる値を持つものを作れます。"}
+  "stableId": "ip-languages",
+  "qualification": "it-passport",
+  "title": "プログラム言語・Webとデータ表現",
+  "description": "言語の役割を区別する。HTML・CSS・JSON等の用途を説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 47,
+  "minutes": 93,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 14,
+  "syllabus": [
+    38,
+    39
   ],
+  "objectives": [
+    "言語の役割を区別する",
+    "HTML・CSS・JSON等の用途を説明する"
+  ],
+  "prerequisite": "直前の「データ構造とアルゴリズム」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "コンパイル",
+    "カプセル化",
+    "HTML",
+    "JSON"
+  ],
+  "glossary": [
+    {
+      "term": "コンパイル",
+      "definition": "ソースコードを別の実行可能な形式等へ変換する処理。"
+    },
+    {
+      "term": "カプセル化",
+      "definition": "データと処理をまとめ内部の実装を隠し、定めた接点を通じて利用する設計。"
+    },
+    {
+      "term": "HTML",
+      "definition": "見出しや段落などWeb文書の構造を表現するマークアップ言語。"
+    },
+    {
+      "term": "JSON",
+      "definition": "キーと値や配列などで構造化データを表す形式。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "compilation",
+      "term": "コンパイル"
+    },
+    {
+      "id": "encapsulation",
+      "term": "カプセル化"
+    },
+    {
+      "id": "html",
+      "term": "HTML"
+    },
+    {
+      "id": "json",
+      "term": "JSON"
+    },
+    {
+      "id": "interpreter",
+      "term": "インタプリタ",
+      "definition": "プログラムを解釈しながら実行する仕組みです。実際の処理系は事前の変換や、実行途中のコンパイルを組み合わせることもあります。"
+    },
+    {
+      "id": "instance",
+      "term": "インスタンス",
+      "definition": "クラスの定義をもとに作られた具体的なオブジェクトです。同じクラスから異なる値を持つものを作れます。"
+    }
+  ]
 }
 ---
 
@@ -41,6 +80,29 @@
 言語を選ぶときは、どこで実行するか、どのライブラリを使うかも調べます。ライブラリは、ほかの処理から利用できるように用意された機能の集まりです。変換の成功、実行環境、入力に対する正しい答えをそれぞれ確認します。
 
 CPUが直接実行する命令の表現が機械語です。命令を人が読みやすい記号で表すものにはアセンブリ言語があり、用途の処理をより抽象的に書けるものが高水準言語です。PythonやJavaなどでも、実行に必要な処理系や環境を確認します。
+
+
+<span id="ip-languages-upgrade-foundations"></span>
+
+## 内容・見た目・動作を、別々の役割として読む
+
+Webの画面を作る技術は、役割を分けて理解すると見通しがよくなります。HTMLは文書の構造や意味を表し、見出し、段落、表などを区別します。CSSは色、余白、配置などの見た目を指定します。JavaScriptなどのプログラムは、入力に応じた計算や画面更新といった動作を実現します。
+
+見出しを濃い色にしたいときと、見出しを別の言葉へ変えたいときでは、直したい対象が違います。さらに、数量を変えたら合計額も変わるようにするには、数量と単価を使う処理が必要です。同じ画面に見えても、一つの役割の修正で別の役割まで正しくなったと考えないようにします。
+
+### 例題　表示できることと、計算が正しいことを分ける
+
+数量2、単価1,000円の画面が表示できました。正しい計算結果は2,000円ですが、単に固定の文字列「2,000円」を書いただけなら、数量を3へ変えても結果は追随しません。入力値を取り出し、数値として計算し、その結果を表示する動作を結び付ける必要があります。
+
+また「2」という文字と数値2は、扱いが異なる場合があります。文字を連結する演算なら「2」と「3」が「23」になる一方、数値の加算なら5です。どちらの処理かは言語や型の規則によるため、入力の型と変換の指定を読みます。具体的な実装構文の暗記より、目的の結果へ値をどう扱うかを押さえましょう。
+
+データを交換するJSONやXMLは、値や構造を表す形式として使われます。読める形式であることと、中に書いた金額や日付が業務の条件に合うことも別です。ソースの構文、実行環境、データの意味、期待結果を順に確認すると、変換が成功しただけで正しいと結論する誤りを避けられます。以下の本文では、処理系、オブジェクト、データ表現の具体例へ進みます。
+
+<figure id="ip-languages-rendered-page" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 265" width="480" height="397.5" role="img" aria-label="ブラウザーの画面例。見出し予約料金、数量2、単価1000円、計算結果2,000円" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><rect x="18" y="22" width="284" height="224" fill="var(--paper)" stroke="currentColor" /><rect x="18" y="22" width="284" height="28" fill="var(--blue)" stroke="currentColor" /><text x="30" y="43" text-anchor="start" font-size="15">学習用の画面例</text><text x="160" y="86" text-anchor="middle" font-size="22">予約料金</text><rect x="40" y="107" width="240" height="41" fill="var(--mint)" stroke="currentColor" /><text x="52" y="134" text-anchor="start" font-size="16">数量 2　単価1,000円</text><rect x="100" y="163" width="120" height="36" fill="var(--blue)" stroke="currentColor" /><text x="160" y="188" text-anchor="middle" font-size="16">計算結果</text><text x="160" y="225" text-anchor="middle" font-size="22">2,000円</text></g></svg><figcaption>利用者が見る画面には、文章と意味、見た目、入力に応じた処理という異なる役割があります。</figcaption></figure><figure id="ip-languages-role-source" data-ip-visual-type="artifact"><pre tabindex="0" role="region" aria-label="役割を切り分けた学習用の短い記述"><code>HTML: &lt;h2&gt;予約料金&lt;/h2&gt;
+CSS:  見出しの色と余白を指定
+処理: 結果 ← 数量 × 単価</code></pre><figcaption>役割を切り分けた学習用の短い記述</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-languages-visual-lab" data-ip-lab aria-labelledby="ip-languages-visual-title"><h3 id="ip-languages-visual-title">文書・装飾・計算で、変わる場所を見分ける</h3><p>同じ料金画面を三つの面から比べます。これは実行コードではなく、どの役割を変えると何が変わるかを示す画面図です。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-languages-choice">変える条件</label><select id="ip-languages-choice" data-ip-lab-choice><option value="0">見出しの文言</option><option value="1">数量欄の装飾</option><option value="2">数量を使う計算</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="見出しという文書の内容を変えています。見出しの意味や文章を変える仕事と、同じ文章の色を変える仕事を分けます。"><figure id="ip-languages-case-0" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 265" width="480" height="397.5" role="img" aria-label="ブラウザーの画面例。見出し利用料金、数量2、単価1000円、計算結果2,000円" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><rect x="18" y="22" width="284" height="224" fill="var(--paper)" stroke="currentColor" /><rect x="18" y="22" width="284" height="28" fill="var(--blue)" stroke="currentColor" /><text x="30" y="43" text-anchor="start" font-size="15">学習用の画面例</text><text x="160" y="86" text-anchor="middle" font-size="22">利用料金</text><rect x="40" y="107" width="240" height="41" fill="var(--mint)" stroke="currentColor" /><text x="52" y="134" text-anchor="start" font-size="16">数量 2　単価1,000円</text><rect x="100" y="163" width="120" height="36" fill="var(--blue)" stroke="currentColor" /><text x="160" y="188" text-anchor="middle" font-size="16">計算結果</text><text x="160" y="225" text-anchor="middle" font-size="22">2,000円</text></g></svg><figcaption>HTMLの見出しを変更</figcaption></figure><p>見出しという文書の内容を変えています。見出しの意味や文章を変える仕事と、同じ文章の色を変える仕事を分けます。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="数量欄の見た目だけが変わり、数量と計算結果は同じです。装飾で値の計算方法が自動的に変わるわけではありません。" hidden><figure id="ip-languages-case-1" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 265" width="480" height="397.5" role="img" aria-label="ブラウザーの画面例。見出し予約料金、数量2、単価1000円、計算結果2,000円" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><rect x="18" y="22" width="284" height="224" fill="var(--paper)" stroke="currentColor" /><rect x="18" y="22" width="284" height="28" fill="var(--blue)" stroke="currentColor" /><text x="30" y="43" text-anchor="start" font-size="15">学習用の画面例</text><text x="160" y="86" text-anchor="middle" font-size="22">予約料金</text><rect x="40" y="107" width="240" height="41" fill="var(--blue)" stroke="currentColor" /><text x="52" y="134" text-anchor="start" font-size="16">数量 2　単価1,000円</text><rect x="100" y="163" width="120" height="36" fill="var(--blue)" stroke="currentColor" /><text x="160" y="188" text-anchor="middle" font-size="16">計算結果</text><text x="160" y="225" text-anchor="middle" font-size="22">2,000円</text></g></svg><figcaption>CSSの見た目を変更</figcaption></figure><p>数量欄の見た目だけが変わり、数量と計算結果は同じです。装飾で値の計算方法が自動的に変わるわけではありません。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="入力数量を3として計算すると、3×1,000＝3,000円です。文書の構造と装飾に加え、入力を使って結果を更新する処理が必要になります。" hidden><figure id="ip-languages-case-2" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 265" width="480" height="397.5" role="img" aria-label="ブラウザーの画面例。見出し予約料金、数量3、単価1000円、計算結果3,000円" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><rect x="18" y="22" width="284" height="224" fill="var(--paper)" stroke="currentColor" /><rect x="18" y="22" width="284" height="28" fill="var(--blue)" stroke="currentColor" /><text x="30" y="43" text-anchor="start" font-size="15">学習用の画面例</text><text x="160" y="86" text-anchor="middle" font-size="22">予約料金</text><rect x="40" y="107" width="240" height="41" fill="var(--mint)" stroke="currentColor" /><text x="52" y="134" text-anchor="start" font-size="16">数量 3　単価1,000円</text><rect x="100" y="163" width="120" height="36" fill="var(--blue)" stroke="currentColor" /><text x="160" y="188" text-anchor="middle" font-size="16">計算結果</text><text x="160" y="225" text-anchor="middle" font-size="22">3,000円</text></g></svg><figcaption>処理の入力数量を変更</figcaption></figure><p>入力数量を3として計算すると、3×1,000＝3,000円です。文書の構造と装飾に加え、入力を使って結果を更新する処理が必要になります。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>見出しの文言</dt><dd>見出しという文書の内容を変えています。見出しの意味や文章を変える仕事と、同じ文章の色を変える仕事を分けます。</dd><dt>数量欄の装飾</dt><dd>数量欄の見た目だけが変わり、数量と計算結果は同じです。装飾で値の計算方法が自動的に変わるわけではありません。</dd><dt>数量を使う計算</dt><dd>入力数量を3として計算すると、3×1,000＝3,000円です。文書の構造と装飾に加え、入力を使って結果を更新する処理が必要になります。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## オブジェクト指向と再利用
 

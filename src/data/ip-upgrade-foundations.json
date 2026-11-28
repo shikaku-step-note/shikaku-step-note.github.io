@@ -1,0 +1,1066 @@
+{
+  "lessons": {
+    "ip-logic-decisions": [
+      {
+        "id": "ip-logic-decisions-upgrade-1",
+        "lesson": "ip-logic-decisions",
+        "field": "technology",
+        "prompt": "Aが真、Bが真のとき、ORとXORの結果はどうなりますか。",
+        "options": [
+          "ORもXORも真",
+          "ORは真、XORは偽",
+          "ORは偽、XORは真",
+          "ORもXORも偽"
+        ],
+        "answer": 1,
+        "explanation": "ORは少なくとも一方が真なら真で、両方の成立も含みます。XORは片方だけなので、両方が真なら偽です。"
+      },
+      {
+        "id": "ip-logic-decisions-upgrade-2",
+        "lesson": "ip-logic-decisions",
+        "field": "technology",
+        "prompt": "「金額が5,000円以上」の否定として正しいものはどれですか。",
+        "options": [
+          "金額が5,000円以下",
+          "金額が5,000円未満",
+          "金額が5,000円より大きい",
+          "金額が5,000円と等しい"
+        ],
+        "answer": 1,
+        "explanation": "5,000円ちょうどは元の条件で真です。否定側には含まれないので5,000円未満になります。"
+      },
+      {
+        "id": "ip-logic-decisions-upgrade-3",
+        "lesson": "ip-logic-decisions",
+        "field": "technology",
+        "prompt": "「AかつB」の全体を否定した条件はどれですか。",
+        "options": [
+          "Aではない、かつBではない",
+          "Aではない、またはBではない",
+          "AまたはB",
+          "Aではない、かつB"
+        ],
+        "answer": 1,
+        "explanation": "両方そろわない状態を選ぶので、どちらか一方でも不足すれば当てはまります。両方不足に限定しません。"
+      },
+      {
+        "id": "ip-logic-decisions-upgrade-4",
+        "lesson": "ip-logic-decisions",
+        "field": "technology",
+        "prompt": "全体50件、Aに該当24件、Bに該当19件、両方8件です。少なくとも一方に該当する件数を入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "35"
+        ],
+        "explanation": "24＋19＝43では両方の8件を二回数えています。43−8＝35件です。どちらでもないのは50−35＝15件になります。"
+      },
+      {
+        "id": "ip-logic-decisions-upgrade-5",
+        "lesson": "ip-logic-decisions",
+        "field": "technology",
+        "prompt": "全体60人、Aが28人、Bが21人、両方9人です。どちらにも入らない人数を入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "20"
+        ],
+        "explanation": "和集合は28＋21−9＝40人。全体60人から40人を引くので20人です。"
+      },
+      {
+        "id": "ip-logic-decisions-upgrade-6",
+        "lesson": "ip-logic-decisions",
+        "field": "technology",
+        "prompt": "ORを「片方だけ」と誤解すると、どの入力で誤った結果になりますか。",
+        "options": [
+          "両方が偽",
+          "Aだけ真",
+          "Bだけ真",
+          "両方が真"
+        ],
+        "answer": 3,
+        "explanation": "ORと片方だけのXORが異なるのは両方が真の行です。真理値表の四行を比較して検証できます。"
+      },
+      {
+        "id": "ip-logic-decisions-upgrade-7",
+        "lesson": "ip-logic-decisions",
+        "field": "technology",
+        "prompt": "修了条件が「点数70以上かつ課題提出済み」のとき、不修了になるのはどの条件ですか。",
+        "options": [
+          "点数70未満かつ未提出",
+          "点数70以下または未提出",
+          "点数70未満または未提出",
+          "点数70超または提出済み"
+        ],
+        "answer": 2,
+        "explanation": "点数不足と課題不足の少なくとも一方があれば修了しません。70点は点数条件を満たすので、否定は70未満です。"
+      }
+    ],
+    "ip-information-coding": [
+      {
+        "id": "ip-information-coding-upgrade-1",
+        "lesson": "ip-information-coding",
+        "field": "technology",
+        "prompt": "標本化と量子化の説明として正しいものはどれですか。",
+        "options": [
+          "標本化は値の段階、量子化は測定時点を決める",
+          "標本化は測定時点、量子化は値の段階に関わる",
+          "両方とも文字コードの種類を決める",
+          "量子化は必ず元の信号を完全再現する"
+        ],
+        "answer": 1,
+        "explanation": "時間方向に値を取り出すのが標本化、有限の段階へ当てはめるのが量子化です。どちらの細かさもデータ量へ影響しますが、役割が違います。"
+      },
+      {
+        "id": "ip-information-coding-upgrade-2",
+        "lesson": "ip-information-coding",
+        "field": "technology",
+        "prompt": "横400画素、縦300画素、一画素24ビットの非圧縮画像です。付加情報を除く本体量をバイトで入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "360000"
+        ],
+        "explanation": "400×300×24÷8＝360,000バイト。1画素3バイトとして120,000×3でも確認できます。"
+      },
+      {
+        "id": "ip-information-coding-upgrade-3",
+        "lesson": "ip-information-coding",
+        "field": "technology",
+        "prompt": "8kHz・8ビット・モノラルで5秒記録します。非圧縮、付加情報なしのバイト数を入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "40000"
+        ],
+        "explanation": "8,000×8×1×5÷8＝40,000バイト。8ビットは1バイトなので1秒8,000バイト×5でも同じです。"
+      },
+      {
+        "id": "ip-information-coding-upgrade-4",
+        "lesson": "ip-information-coding",
+        "field": "technology",
+        "prompt": "縦横をそれぞれ2倍にし、一画素の情報量を固定すると、非圧縮画像本体の容量は何倍ですか。",
+        "options": [
+          "2倍",
+          "3倍",
+          "4倍",
+          "8倍"
+        ],
+        "answer": 2,
+        "explanation": "横と縦の両方向が2倍になるので、画素数は2×2＝4倍です。"
+      },
+      {
+        "id": "ip-information-coding-upgrade-5",
+        "lesson": "ip-information-coding",
+        "field": "technology",
+        "prompt": "UTF-8で「ABC」と「あいう」を保存した場合の説明で正しいものはどれですか。",
+        "options": [
+          "どちらも3文字なので必ず同じバイト数",
+          "ABCは3バイト、あいうは9バイト",
+          "どちらも必ず6バイト",
+          "文字数が決まれば形式なしでもバイト数が決まる"
+        ],
+        "answer": 1,
+        "explanation": "この例のASCII範囲の英字は各1バイト、ひらがなは各3バイトで符号化されます。UTF-8にはほかの長さの文字もあります。"
+      },
+      {
+        "id": "ip-information-coding-upgrade-6",
+        "lesson": "ip-information-coding",
+        "field": "technology",
+        "prompt": "単純な偶数パリティについて正しい説明はどれですか。",
+        "options": [
+          "誤った場所を必ず特定して訂正する",
+          "2ビット反転も必ず検出する",
+          "1ビット反転は検出できるが、2ビット反転は見逃す場合がある",
+          "暗号化と同じ目的で内容を秘匿する"
+        ],
+        "answer": 2,
+        "explanation": "1ビット反転では1の個数の偶奇が変わります。2ビットでは偶奇が変わらず、検査を通る場合があります。"
+      },
+      {
+        "id": "ip-information-coding-upgrade-7",
+        "lesson": "ip-information-coding",
+        "field": "technology",
+        "prompt": "圧縮前80kB、圧縮後60kBです。削減できた割合を%の数値で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "25"
+        ],
+        "explanation": "削減量は20kB。20÷80×100＝25%です。圧縮後÷前は75%で、問われている削減率とは区別します。"
+      },
+      {
+        "id": "ip-information-coding-upgrade-8",
+        "lesson": "ip-information-coding",
+        "field": "technology",
+        "prompt": "可逆圧縮を選ぶ理由として最も適切なものはどれですか。",
+        "options": [
+          "あらゆる入力で必ず小さくするため",
+          "元のデータを完全に復元する必要があるため",
+          "内容を第三者から必ず秘匿するため",
+          "保存装置の故障を防止するため"
+        ],
+        "answer": 1,
+        "explanation": "可逆は復元時に元データへ戻せる性質です。どんな入力も必ず縮む、機密性や媒体故障を保証する、といった意味ではありません。"
+      }
+    ],
+    "ip-model-evaluation": [
+      {
+        "id": "ip-model-evaluation-upgrade-1",
+        "lesson": "ip-model-evaluation",
+        "field": "technology",
+        "prompt": "モデルを何度も調整する際に最終評価用データを繰り返し参照した場合、最も注意すべきことはどれですか。",
+        "options": [
+          "必ず評価成績が悪くなる",
+          "選択が評価用データにも適合し、未学習対象への成績を過大評価し得る",
+          "評価データが自動的に増える",
+          "学習用を一切使えなくなる"
+        ],
+        "answer": 1,
+        "explanation": "最終評価も調整の手掛かりになると、その対象へ合わせた選択になります。役割を分離し、運用で新しくなる対象に対応した評価を設計します。"
+      },
+      {
+        "id": "ip-model-evaluation-upgrade-2",
+        "lesson": "ip-model-evaluation",
+        "field": "technology",
+        "prompt": "学習正解率99%、未学習データ70%という差を見た際の適切な判断はどれですか。",
+        "options": [
+          "99%なので必ず実運用でも優秀",
+          "過学習などを疑い、分割・対象・条件も点検する",
+          "差だけで原因は必ず過学習と断定する",
+          "評価側の誤答を学習側から除いて隠す"
+        ],
+        "answer": 1,
+        "explanation": "過学習を疑う手掛かりですが、評価対象の違いなどもあり得ます。数字だけで原因を断定せず、評価の条件を点検します。"
+      },
+      {
+        "id": "ip-model-evaluation-upgrade-3",
+        "lesson": "ip-model-evaluation",
+        "field": "technology",
+        "prompt": "200件で発見24件、見逃し6件、誤警報16件、正しい除外154件です。正解率を%の数値で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "89"
+        ],
+        "explanation": "正解は発見24＋正しい除外154＝178件。178÷200×100＝89%です。"
+      },
+      {
+        "id": "ip-model-evaluation-upgrade-4",
+        "lesson": "ip-model-evaluation",
+        "field": "technology",
+        "prompt": "不良を実際に30件含む記録から24件を発見しました。再現率を%の数値で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "80"
+        ],
+        "explanation": "実際に存在する不良30件が分母です。24÷30×100＝80%で、残る6件が見逃しです。"
+      },
+      {
+        "id": "ip-model-evaluation-upgrade-5",
+        "lesson": "ip-model-evaluation",
+        "field": "technology",
+        "prompt": "不良と予測した40件のうち、実際に不良だったのは24件でした。適合率を%の数値で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "60"
+        ],
+        "explanation": "不良と予測した40件の中で当たった割合なので24÷40×100＝60%です。"
+      },
+      {
+        "id": "ip-model-evaluation-upgrade-6",
+        "lesson": "ip-model-evaluation",
+        "field": "technology",
+        "prompt": "実際の不良が1%の集団で全件良品と答えるとき、正しい説明はどれですか。",
+        "options": [
+          "正解率99%で不良も99%発見できる",
+          "正解率99%だが不良は発見できない",
+          "正解率1%で不良をすべて発見する",
+          "正解率を求めることは不可能"
+        ],
+        "answer": 1,
+        "explanation": "多数派の良品を答えるだけで正解率は高くなります。不良の見逃しを別に読む必要があります。"
+      },
+      {
+        "id": "ip-model-evaluation-upgrade-7",
+        "lesson": "ip-model-evaluation",
+        "field": "technology",
+        "prompt": "予測時には存在しない「結果確定後の状態」を特徴として使っていた場合、何を疑いますか。",
+        "options": [
+          "適切な独立評価",
+          "データリーケージ",
+          "必ず優れた汎化",
+          "入力の匿名化だけで解決する問題"
+        ],
+        "answer": 1,
+        "explanation": "結果に由来する情報が入力へ入ると、実際の予測では使えない手掛かりで成績を上げている可能性があります。"
+      },
+      {
+        "id": "ip-model-evaluation-upgrade-8",
+        "lesson": "ip-model-evaluation",
+        "field": "technology",
+        "prompt": "評価対象の機器を学習対象と別に分ける理由として適切なものはどれですか。",
+        "options": [
+          "同じ機器の特徴への当てはまりを、新しい機器への対応と取り違えないため",
+          "どの用途でも必ず同じ分割が正しいため",
+          "ラベルなしで必ず学習できるため",
+          "評価件数を必ず増やすため"
+        ],
+        "answer": 0,
+        "explanation": "何が新しい対象になるかを評価設計にも反映します。目的が将来の時期への対応なら、時系列の分け方も検討します。"
+      }
+    ],
+    "ip-search-sort": [
+      {
+        "id": "ip-search-sort-upgrade-1",
+        "lesson": "ip-search-sort",
+        "field": "technology",
+        "prompt": "二分探索を直接適用する前提として最も重要なのはどれですか。",
+        "options": [
+          "値が一定の規則で整列されている",
+          "要素数が必ず偶数",
+          "値がすべて連続する整数",
+          "最初の値が必ず目的の値"
+        ],
+        "answer": 0,
+        "explanation": "中央との大小から片側を候補外にできるのは、整列の規則があるためです。要素数の偶奇や値の連続性は必須ではありません。"
+      },
+      {
+        "id": "ip-search-sort-upgrade-2",
+        "lesson": "ip-search-sort",
+        "field": "technology",
+        "prompt": "8・1・6・3を先頭から線形探索し、3を探します。値の比較回数を入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "4"
+        ],
+        "explanation": "先頭から8、1、6、3の順に比較し、4回目で一致します。"
+      },
+      {
+        "id": "ip-search-sort-upgrade-3",
+        "lesson": "ip-search-sort",
+        "field": "technology",
+        "prompt": "添字1～8を含む範囲で中央を(left＋right)÷2の切捨てとします。最初の中央添字を入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "4"
+        ],
+        "explanation": "(1＋8)÷2＝4.5の小数部分を切り捨てるので4です。値そのものではなく位置を計算します。"
+      },
+      {
+        "id": "ip-search-sort-upgrade-4",
+        "lesson": "ip-search-sort",
+        "field": "technology",
+        "prompt": "両端を含む二分探索で中央より目的の値が大きいとき、左端を何へ変えますか。",
+        "options": [
+          "中央−1",
+          "中央のまま",
+          "中央＋1",
+          "右端＋1"
+        ],
+        "answer": 2,
+        "explanation": "中央は比較して一致しなかったので、次の候補から外します。中央＋1を新しい左端とします。"
+      },
+      {
+        "id": "ip-search-sort-upgrade-5",
+        "lesson": "ip-search-sort",
+        "field": "technology",
+        "prompt": "選択ソートで6・2・8・1を昇順へ並べる最初の一巡後はどれですか。",
+        "options": [
+          "1・2・8・6",
+          "2・6・1・8",
+          "1・2・6・8",
+          "6・1・8・2"
+        ],
+        "answer": 0,
+        "explanation": "未整列部分全体の最小値1と先頭6を交換します。この時点では8と6の順はまだ直していません。"
+      },
+      {
+        "id": "ip-search-sort-upgrade-6",
+        "lesson": "ip-search-sort",
+        "field": "technology",
+        "prompt": "同じ配列6・2・8・1を左から右へバブルソートで一巡した後はどれですか。",
+        "options": [
+          "1・2・8・6",
+          "2・6・1・8",
+          "1・2・6・8",
+          "6・2・1・8"
+        ],
+        "answer": 1,
+        "explanation": "隣り合う6と2を交換、6と8は保持、8と1を交換します。結果は2・6・1・8で、最大値8が右端に来ます。"
+      },
+      {
+        "id": "ip-search-sort-upgrade-7",
+        "lesson": "ip-search-sort",
+        "field": "technology",
+        "prompt": "この章の二分探索で、左端が右端を超えた場合の意味はどれですか。",
+        "options": [
+          "目的の値を必ず発見した",
+          "候補範囲が空になり未発見で終了する",
+          "最後の右端を正解として返す",
+          "比較をせず最初へ戻る"
+        ],
+        "answer": 1,
+        "explanation": "両端を含む候補範囲に要素が残らなくなったことを意味します。最後に見た値を発見結果にしてはいけません。"
+      },
+      {
+        "id": "ip-search-sort-upgrade-8",
+        "lesson": "ip-search-sort",
+        "field": "technology",
+        "prompt": "4要素の選択ソートで、未整列部分の最小値を探す値の比較を、順に3回・2回・1回行いました。合計比較回数を入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "6"
+        ],
+        "explanation": "3＋2＋1＝6回です。交換の回数とは別に数えます。"
+      },
+      {
+        "id": "ip-search-sort-upgrade-9",
+        "lesson": "ip-search-sort",
+        "field": "technology",
+        "prompt": "重複値を含む整列済み配列に、この章の通常の二分探索を使うとき、保証できる結果はどれですか。",
+        "options": [
+          "常に最初の一致位置",
+          "常に最後の一致位置",
+          "一致する位置の一つ。最初や最後とは限らない",
+          "重複があれば必ず未発見"
+        ],
+        "answer": 2,
+        "explanation": "最初の一致で終了するので、最左や最右を保証しません。それらが必要なら別の処理や条件が必要です。"
+      }
+    ],
+    "ip-processing-performance": [
+      {
+        "id": "ip-processing-performance-upgrade-1",
+        "lesson": "ip-processing-performance",
+        "field": "technology",
+        "prompt": "6億サイクルを2GHzで実行します。入出力等を除く単純化した時間を秒で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "0.3"
+        ],
+        "explanation": "2GHz＝毎秒20億サイクル。6億÷20億＝0.3秒です。"
+      },
+      {
+        "id": "ip-processing-performance-upgrade-2",
+        "lesson": "ip-processing-performance",
+        "field": "technology",
+        "prompt": "4億命令、平均3サイクル／命令、2GHzです。指定された仮定の計算時間を秒で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "0.6"
+        ],
+        "explanation": "必要量は4億×3＝12億サイクル。毎秒20億で割り、0.6秒です。"
+      },
+      {
+        "id": "ip-processing-performance-upgrade-3",
+        "lesson": "ip-processing-performance",
+        "field": "technology",
+        "prompt": "異なるCPUをクロック周波数だけで比較する説明の問題点はどれですか。",
+        "options": [
+          "周波数は時間と関係がない",
+          "同じ仕事でも必要命令数・サイクル数や待ち時間が違う可能性を落としている",
+          "周波数が高いと必ず遅くなる",
+          "周波数が同じなら記憶装置も同一になる"
+        ],
+        "answer": 1,
+        "explanation": "周波数は処理時間を決める要素の一つです。仕事量や内部の効率、データの待ちなどもそろえて比較する必要があります。"
+      },
+      {
+        "id": "ip-processing-performance-upgrade-4",
+        "lesson": "ip-processing-performance",
+        "field": "technology",
+        "prompt": "50MBを20Mbpsで転送します。1MB＝1,000,000バイト、付加情報なし、速度一定なら何秒ですか。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "20"
+        ],
+        "explanation": "50MB＝400メガビット。400÷20＝20秒です。"
+      },
+      {
+        "id": "ip-processing-performance-upgrade-5",
+        "lesson": "ip-processing-performance",
+        "field": "technology",
+        "prompt": "100Mbpsの回線の実効速度が80%です。80MBを送る時間を秒で入力してください。MBは10の6乗バイト、付加情報の影響は実効速度に含めます。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "8"
+        ],
+        "explanation": "実効は80Mbps。80MB＝640メガビットなので640÷80＝8秒です。時間へ0.8を掛けないようにします。"
+      },
+      {
+        "id": "ip-processing-performance-upgrade-6",
+        "lesson": "ip-processing-performance",
+        "field": "technology",
+        "prompt": "一件の処理時間とスループットの関係として正しい説明はどれですか。",
+        "options": [
+          "常に同じ指標",
+          "並行処理で一件の時間を変えずに単位時間の完了件数が増える場合がある",
+          "件数を増やすと必ず一件の時間が短くなる",
+          "応答時間は通信を含むことがない"
+        ],
+        "answer": 1,
+        "explanation": "スループットは一定時間の量です。一件の応答時間と別なので、測る対象と並行関係を確認します。"
+      },
+      {
+        "id": "ip-processing-performance-upgrade-7",
+        "lesson": "ip-processing-performance",
+        "field": "technology",
+        "prompt": "順次処理の読込み1秒、計算3秒、送信6秒です。計算だけ3倍の速さにすると全体何秒ですか。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "8"
+        ],
+        "explanation": "計算は3÷3＝1秒。残りを変えないので1＋1＋6＝8秒です。"
+      },
+      {
+        "id": "ip-processing-performance-upgrade-8",
+        "lesson": "ip-processing-performance",
+        "field": "technology",
+        "prompt": "キャッシュのヒット時間2ns、ミス時の総時間50ns、ヒット率90%です。平均所要時間をnsの数値で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "6.8"
+        ],
+        "explanation": "2×0.9＋50×0.1＝6.8nsです。50nsはミス時の総時間と指定されているので、さらに2nsを足しません。"
+      }
+    ],
+    "ip-virtualization-cloud": [
+      {
+        "id": "ip-virtualization-cloud-upgrade-1",
+        "lesson": "ip-virtualization-cloud",
+        "field": "technology",
+        "prompt": "一台の物理ホスト上で仮想マシンを二つ作る場合、正しい説明はどれですか。",
+        "options": [
+          "物理故障の影響は必ず互いに独立する",
+          "物理資源を共有するため、共通の故障や不足の影響を確認する",
+          "CPUとメモリは無限になる",
+          "各環境にOSを置くことはできない"
+        ],
+        "answer": 1,
+        "explanation": "利用側を仮想的に分けても、共有する物理資源は残ります。同じホストの故障など共通要因を検討します。"
+      },
+      {
+        "id": "ip-virtualization-cloud-upgrade-2",
+        "lesson": "ip-virtualization-cloud",
+        "field": "technology",
+        "prompt": "物理メモリ24GB、管理用3GB、仮想マシン三台へ各6GBを保証します。未割当ての余裕をGBで入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "3"
+        ],
+        "explanation": "24−3−6×3＝3GBです。仮想マシン分だけの18GBではなく、管理用も含めます。"
+      },
+      {
+        "id": "ip-virtualization-cloud-upgrade-3",
+        "lesson": "ip-virtualization-cloud",
+        "field": "technology",
+        "prompt": "仮想サーバなどの基盤を使い、利用側がゲストOSやアプリを用意する形に最も近いものはどれですか。",
+        "options": [
+          "SaaS",
+          "IaaS",
+          "完成済み業務アプリの購読だけ",
+          "単なる表計算ファイル"
+        ],
+        "answer": 1,
+        "explanation": "IaaSは基盤を利用する形です。OSやアプリの運用範囲は仕様・契約で確認し、物理装置を保守しないことと混同しません。"
+      },
+      {
+        "id": "ip-virtualization-cloud-upgrade-4",
+        "lesson": "ip-virtualization-cloud",
+        "field": "technology",
+        "prompt": "SaaSを使う場合でも、利用側で引き続き重要な作業はどれですか。",
+        "options": [
+          "必ずサービスの物理電源を交換する",
+          "必ず提供者のOSを直接更新する",
+          "アカウントと共有範囲、入力する情報の管理",
+          "利用者の権限確認をすべて不要にする"
+        ],
+        "answer": 2,
+        "explanation": "完成済みアプリの運用を委ねても、利用者の管理やデータの扱いは残ります。具体的な範囲は契約・仕様も確認します。"
+      },
+      {
+        "id": "ip-virtualization-cloud-upgrade-5",
+        "lesson": "ip-virtualization-cloud",
+        "field": "technology",
+        "prompt": "サーバの台数を増やして処理を分担させる拡張はどれですか。",
+        "options": [
+          "スケールアウト",
+          "スケールアップ",
+          "バックアップの削除",
+          "文字コードの変換"
+        ],
+        "answer": 0,
+        "explanation": "台数で分散するのがスケールアウトです。一台の能力を増やすスケールアップとは区別します。"
+      },
+      {
+        "id": "ip-virtualization-cloud-upgrade-6",
+        "lesson": "ip-virtualization-cloud",
+        "field": "technology",
+        "prompt": "一台一時間10円という架空の料金で、二台を30日・一日24時間動かします。この部分だけの料金を円で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "14400"
+        ],
+        "explanation": "2台×30日×24時間×10円＝14,400円です。ほかの料金がある場合は別に加える必要があります。"
+      },
+      {
+        "id": "ip-virtualization-cloud-upgrade-7",
+        "lesson": "ip-virtualization-cloud",
+        "field": "technology",
+        "prompt": "二台のアプリの合計能力120件／秒に対し、全要求が通る共通部分は90件／秒です。適切な判断はどれですか。",
+        "options": [
+          "必ず全体120件／秒になる",
+          "アプリ台数だけ増やせば共通部分も必ず倍になる",
+          "共通部分が制限になるので、全体120件とは単純に見積もれない",
+          "共有している限り一件も処理できない"
+        ],
+        "answer": 2,
+        "explanation": "各部分の能力を足すだけでは全体の能力になりません。共有部分の制限と実際の待ちを確認します。"
+      },
+      {
+        "id": "ip-virtualization-cloud-upgrade-8",
+        "lesson": "ip-virtualization-cloud",
+        "field": "technology",
+        "prompt": "コンテナと仮想マシンを比較した説明として適切なものはどれですか。",
+        "options": [
+          "コンテナは一般にホストのOSカーネルを共有してプロセス等を分離する",
+          "コンテナなら権限や更新は一切不要",
+          "すべてのコンテナが独立した物理CPUを必ず持つ",
+          "仮想マシンはゲストOSを一切利用しない"
+        ],
+        "answer": 0,
+        "explanation": "コンテナは共有するカーネルの上で分離して動く構成です。軽量であることは完全な隔離や対策不要を意味しません。"
+      }
+    ],
+    "ip-spreadsheet-aggregation": [
+      {
+        "id": "ip-spreadsheet-aggregation-upgrade-1",
+        "lesson": "ip-spreadsheet-aggregation",
+        "field": "technology",
+        "prompt": "本章の明細で、支店が北かつ商品区分が文具の合計を円で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "1800"
+        ],
+        "explanation": "北かつ文具は1,200円と600円の2行。合計1,800円です。北または文具とは異なります。"
+      },
+      {
+        "id": "ip-spreadsheet-aggregation-upgrade-2",
+        "lesson": "ip-spreadsheet-aggregation",
+        "field": "technology",
+        "prompt": "本章の明細で、支店が北または商品区分が文具の合計を円で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "4600"
+        ],
+        "explanation": "北3,800＋文具2,600−共通部分1,800＝4,600円。直接1,200＋800＋2,000＋600でも確認できます。"
+      },
+      {
+        "id": "ip-spreadsheet-aggregation-upgrade-3",
+        "lesson": "ip-spreadsheet-aggregation",
+        "field": "technology",
+        "prompt": "本章の明細で、支店が南または商品区分が書籍の合計を円で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "4300"
+        ],
+        "explanation": "南2,300＋書籍3,500−南かつ書籍1,500＝4,300円です。"
+      },
+      {
+        "id": "ip-spreadsheet-aggregation-upgrade-4",
+        "lesson": "ip-spreadsheet-aggregation",
+        "field": "technology",
+        "prompt": "条件範囲A2:A6と合計範囲C3:C7を対応させる場合の問題はどれですか。",
+        "options": [
+          "行の対応がずれ、別取引の金額を足し得る",
+          "必ず正しい集計になる",
+          "数値が返ればずれはあり得ない",
+          "どの表計算でも自動的に修復される"
+        ],
+        "answer": 0,
+        "explanation": "条件と足す値は同じ行の取引へ対応させます。範囲がずれても数値として計算される場合があるので、エラーの有無だけでは確認できません。"
+      },
+      {
+        "id": "ip-spreadsheet-aggregation-upgrade-5",
+        "lesson": "ip-spreadsheet-aggregation",
+        "field": "technology",
+        "prompt": "4件で平均500円の群と、6件で平均1,000円の群があります。全10件の平均を円で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "800"
+        ],
+        "explanation": "各群の合計2,000円と6,000円を足し、10件で割って800円です。"
+      },
+      {
+        "id": "ip-spreadsheet-aggregation-upgrade-6",
+        "lesson": "ip-spreadsheet-aggregation",
+        "field": "technology",
+        "prompt": "空欄と数値0の扱いとして適切なものはどれですか。",
+        "options": [
+          "どんな目的でも同じ値として扱う",
+          "空欄が未報告を意味する場合など、意味と関数の処理を確認する",
+          "空欄は必ず売上0を証明する",
+          "0は必ず文字列"
+        ],
+        "answer": 1,
+        "explanation": "0は数値として記録された値、空欄は未記録の可能性があります。平均の分母などへどう入れるかも確認します。"
+      },
+      {
+        "id": "ip-spreadsheet-aggregation-upgrade-7",
+        "lesson": "ip-spreadsheet-aggregation",
+        "field": "technology",
+        "prompt": "同じコードが複数行に現れる明細の総額を求める際、最初の一致行だけの表引きでは不足する理由はどれですか。",
+        "options": [
+          "すべての該当行を集める処理ではないから",
+          "表引きは数値を返せないから",
+          "同じコードの金額は必ず全部同じだから",
+          "表計算では重複行を保存できないから"
+        ],
+        "answer": 0,
+        "explanation": "表引きは対応する項目を取り出します。総額には条件に合う複数行の集計が必要です。"
+      },
+      {
+        "id": "ip-spreadsheet-aggregation-upgrade-8",
+        "lesson": "ip-spreadsheet-aggregation",
+        "field": "technology",
+        "prompt": "集計表へ最新明細が含まれているか確認する方法として適切なものはどれですか。",
+        "options": [
+          "見た目の色が整っているかだけ見る",
+          "計算エラーがないことだけで十分",
+          "参照範囲・元件数・総額・追加行の含有を照合する",
+          "合計が小さい方の結果だけ採用する"
+        ],
+        "answer": 2,
+        "explanation": "範囲外の行が落ちても数値は返り得ます。元の対象と集計結果を照合して確認します。"
+      }
+    ]
+  },
+  "unitReviews": {
+    "13": [
+      {
+        "id": "ip-unit-13-upgrade-foundation-review-1",
+        "lesson": "ip-logic-decisions",
+        "field": "technology",
+        "prompt": "ある調査の全120人のうちAは65人、Bは48人、両方は23人でした。どちらも選ばなかった人数を入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "30"
+        ],
+        "explanation": "AまたはBは65＋48−23＝90人。全体120人から引くと30人です。共通部分の二重計上を除きます。"
+      },
+      {
+        "id": "ip-unit-13-upgrade-foundation-review-2",
+        "lesson": "ip-logic-decisions",
+        "field": "technology",
+        "prompt": "「費用が2万円以下かつ納期が5日未満」の全体を否定するとどれですか。",
+        "options": [
+          "費用が2万円超または納期が5日以上",
+          "費用が2万円以上または納期が5日超",
+          "費用が2万円超かつ納期が5日以上",
+          "費用が2万円以下または納期が5日未満"
+        ],
+        "answer": 0,
+        "explanation": "元の条件のどちらか一方でも満たさなければ、全体は成立しません。以下の否定は超、未満の否定は以上です。"
+      },
+      {
+        "id": "ip-unit-13-upgrade-foundation-review-3",
+        "lesson": "ip-information-coding",
+        "field": "technology",
+        "prompt": "一画素16ビットの横640・縦480画素画像を、非圧縮・付加情報なしで保存します。本体量をバイトで入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "614400"
+        ],
+        "explanation": "640×480＝307,200画素。一画素16ビット＝2バイトなので614,400バイトです。"
+      },
+      {
+        "id": "ip-unit-13-upgrade-foundation-review-4",
+        "lesson": "ip-information-coding",
+        "field": "technology",
+        "prompt": "非圧縮音声を毎秒6,000回、各8ビット、2経路で15秒記録します。付加情報なしの本体量をバイトで入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "180000"
+        ],
+        "explanation": "6,000×8×2×15÷8＝180,000バイトです。1経路だけなら半分なので経路数も確認します。"
+      },
+      {
+        "id": "ip-unit-13-upgrade-foundation-review-5",
+        "lesson": "ip-model-evaluation",
+        "field": "technology",
+        "prompt": "評価300件で、発見36、見逃し9、誤警報24、正しい除外231でした。正解率を%の数値で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "89"
+        ],
+        "explanation": "正解は36＋231＝267。267÷300×100＝89%です。実際の対象45件に対する再現率80%とは分母が違います。"
+      },
+      {
+        "id": "ip-unit-13-upgrade-foundation-review-6",
+        "lesson": "ip-model-evaluation",
+        "field": "technology",
+        "prompt": "来年の新規利用者への対応を評価したいとき、同じ利用者の酷似した記録を学習と評価の両方へ無作為に入れる設計で注意する点はどれですか。",
+        "options": [
+          "記録が違えば必ず独立した新規利用者の評価になる",
+          "既知の利用者の特徴への当てはまりを、新しい利用者への汎化と取り違え得る",
+          "必ず予測できなくなる",
+          "正解率だけを隠せば解決する"
+        ],
+        "answer": 1,
+        "explanation": "何を新しい対象とするかを分割へ反映します。同じ人の似た記録を両側に入れると、目的に対して楽な評価になる可能性があります。"
+      }
+    ],
+    "14": [
+      {
+        "id": "ip-unit-14-upgrade-foundation-review-1",
+        "lesson": "ip-search-sort",
+        "field": "technology",
+        "prompt": "未整列配列9・2・7・4から7を一度探します。並べ替えの処理も含めて方法を選ぶ際、正しい説明はどれですか。",
+        "options": [
+          "二分探索をそのまま適用できる",
+          "未整列でも直接使える線形探索が選択肢で、二分探索には整列の準備が必要",
+          "二分探索なら並び順は無関係",
+          "線形探索は必ず最初に全体を整列する"
+        ],
+        "answer": 1,
+        "explanation": "線形探索は未整列でも使えます。二分探索の少ない比較回数だけを見ず、整列が必要か、何回探すかを含めて比較します。"
+      },
+      {
+        "id": "ip-unit-14-upgrade-foundation-review-2",
+        "lesson": "ip-search-sort",
+        "field": "technology",
+        "prompt": "昇順選択ソートで5・8・1・3の最初の一巡後はどれですか。",
+        "options": [
+          "1・8・5・3",
+          "5・1・3・8",
+          "1・3・5・8",
+          "3・8・1・5"
+        ],
+        "answer": 0,
+        "explanation": "最小値1と先頭5を交換するので1・8・5・3です。先頭以外はまだ確定していません。"
+      },
+      {
+        "id": "ip-unit-14-upgrade-foundation-review-3",
+        "lesson": "ip-search-sort",
+        "field": "technology",
+        "prompt": "添字1～11の昇順配列で二分探索を始めます。中央を両端の平均の切捨てで求めると、最初の中央添字はいくつですか。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "6"
+        ],
+        "explanation": "(1＋11)÷2＝6です。配列に入った値そのものではなく位置を求めています。"
+      }
+    ],
+    "15": [
+      {
+        "id": "ip-unit-15-upgrade-foundation-review-1",
+        "lesson": "ip-processing-performance",
+        "field": "technology",
+        "prompt": "8億命令、平均2サイクル／命令、4GHzと指定された単純化モデルです。計算時間を秒で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "0.4"
+        ],
+        "explanation": "必要量は16億サイクル、4GHzは毎秒40億サイクル。16億÷40億＝0.4秒です。"
+      },
+      {
+        "id": "ip-unit-15-upgrade-foundation-review-2",
+        "lesson": "ip-processing-performance",
+        "field": "technology",
+        "prompt": "120MBを60Mbpsで送ります。1MB＝10の6乗バイト、速度一定・付加情報なしとすると何秒ですか。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "16"
+        ],
+        "explanation": "120MBは960メガビット。960÷60＝16秒です。MBとMbpsの単位をそろえます。"
+      },
+      {
+        "id": "ip-unit-15-upgrade-foundation-review-3",
+        "lesson": "ip-processing-performance",
+        "field": "technology",
+        "prompt": "CPU計算1秒、ディスク待ち5秒の順次処理で、CPUだけ2倍に速くしました。適切な説明はどれですか。",
+        "options": [
+          "全体が3秒になる",
+          "全体は0.5＋5＝5.5秒で、待ち時間は残る",
+          "ディスク待ちも自動的に2.5秒になる",
+          "全体が12秒になる"
+        ],
+        "answer": 1,
+        "explanation": "計算部分だけが半分になり、待ち時間は変わりません。一部分の倍率を全体へそのまま使わないようにします。"
+      }
+    ],
+    "16": [
+      {
+        "id": "ip-unit-16-upgrade-foundation-review-1",
+        "lesson": "ip-virtualization-cloud",
+        "field": "technology",
+        "prompt": "物理メモリ32GB、管理用4GB、仮想マシン三台へ各8GBを保証します。残る余裕をGBで入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "4"
+        ],
+        "explanation": "4＋8×3＝28GBを使い、32−28＝4GBが残ります。管理用も必要量へ含めます。"
+      },
+      {
+        "id": "ip-unit-16-upgrade-foundation-review-2",
+        "lesson": "ip-virtualization-cloud",
+        "field": "technology",
+        "prompt": "同じ物理ホスト上の仮想マシン二台で冗長化しました。残る問題として適切なものはどれですか。",
+        "options": [
+          "仮想化なので共通故障は存在しない",
+          "物理ホストや電源などの共通要因で、両方へ影響する可能性が残る",
+          "CPUは一切使わない",
+          "データの管理が不要になる"
+        ],
+        "answer": 1,
+        "explanation": "論理的な分離だけでは物理的な共通故障を除けません。可用性の目的に対し、故障範囲を確認します。"
+      },
+      {
+        "id": "ip-unit-16-upgrade-foundation-review-3",
+        "lesson": "ip-virtualization-cloud",
+        "field": "technology",
+        "prompt": "完成済みSaaSで顧客資料を扱う際、利用側に残る作業はどれですか。",
+        "options": [
+          "共有先やアカウント、入力する情報の確認",
+          "サービス提供者の施設への無断入室",
+          "提供側のすべてのOS設定を自動的に変更すること",
+          "必ず責任がなくなるので何もしない"
+        ],
+        "answer": 0,
+        "explanation": "提供範囲が広くても、利用者・共有設定・データの扱いは重要です。実際の範囲は契約や仕様で確認します。"
+      }
+    ],
+    "17": [
+      {
+        "id": "ip-unit-17-upgrade-foundation-review-1",
+        "lesson": "ip-spreadsheet-aggregation",
+        "field": "technology",
+        "prompt": "売上明細は北Aが700円、南Aが900円、北Bが1,100円、南Bが1,300円です。「北またはA」の合計を円で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "2700"
+        ],
+        "explanation": "北1,800＋A1,600−共通の北A700＝2,700円。3行700・900・1,100を直接足しても一致します。"
+      },
+      {
+        "id": "ip-unit-17-upgrade-foundation-review-2",
+        "lesson": "ip-spreadsheet-aggregation",
+        "field": "technology",
+        "prompt": "ある集団は3件で平均600円、別の集団は7件で平均1,200円です。全10件の平均を円で入力してください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "1020"
+        ],
+        "explanation": "合計は3×600＋7×1,200＝10,200円。10で割って1,020円です。単純平均900円は件数の違いを反映しません。"
+      },
+      {
+        "id": "ip-unit-17-upgrade-foundation-review-3",
+        "lesson": "ip-spreadsheet-aggregation",
+        "field": "technology",
+        "prompt": "明細の支店列だけを並べ替え、金額列は動かしませんでした。集計式が数値を返しても点検が必要な理由はどれですか。",
+        "options": [
+          "行ごとの対応が壊れて別取引の金額を集計し得る",
+          "必ず関数が自動修復する",
+          "金額列が数値なら元の支店との対応は無関係",
+          "並べ替えで必ず総額が増える"
+        ],
+        "answer": 0,
+        "explanation": "行全体の対応を保つ必要があります。総額が同じでも支店別の内訳が誤る可能性があるので、元明細へ戻って照合します。"
+      }
+    ]
+  }
+}

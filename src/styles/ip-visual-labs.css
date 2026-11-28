@@ -1,0 +1,29 @@
+.ip-visual-lab { margin-block:2rem; padding:clamp(.8rem,3vw,1.4rem); border-block:2px solid var(--teal); background:var(--background); container:ip-lab/inline-size; }
+.ip-visual-lab h3 { margin-block:0 .8rem; }
+.ip-visual-lab [hidden] { display:none !important; }
+.ip-visual-lab [data-ip-lab-controls] { display:flex; flex-wrap:wrap; gap:.7rem 1rem; margin-block:1rem; padding:.8rem; background:var(--paper); border:1px solid var(--line); border-radius:.5rem; min-inline-size:0; }
+.ip-visual-lab legend { padding-inline:.25rem; }
+.ip-visual-lab label { display:block; max-inline-size:100%; }
+.ip-visual-lab select { inline-size:100%; min-inline-size:0; max-inline-size:100%; padding:.6rem; background:var(--paper); color:var(--ink); border:1px solid var(--muted); border-radius:.35rem; }
+.ip-visual-lab input[type=range] { inline-size:min(100%,24rem); min-block-size:2.75rem; accent-color:var(--teal); }
+.ip-visual-lab input[type=radio] { accent-color:var(--teal); margin-inline-end:.45rem; }
+.ip-visual-lab label:has(input[type=radio]) { padding:.6rem; min-block-size:2.75rem; }
+.ip-visual-lab [data-ip-lab-status]:empty { display:none; }
+.ip-visual-lab [data-ip-lab-status] { color:var(--teal); margin-block:1rem 0; }
+.ip-visual-lab .ip-lab-static { margin-block:1.3rem .5rem; }
+.ip-visual-lab .ip-lab-static summary { padding:.6rem 0; }
+.ip-visual-lab .ip-lab-static dd { margin-inline-start:1rem; margin-block-end:1rem; }
+.lesson-content figure[data-ip-visual-type] { margin-block:1.5rem; }
+.lesson-content figure[data-ip-visual-type] svg { display:block; max-inline-size:100%; block-size:auto; margin-inline:auto; }
+.lesson-content figure[data-ip-visual-type] figcaption { margin-block:.7rem; color:var(--muted); }
+.ip-worked-artifact { padding:1rem; border:1px solid var(--muted); background:var(--paper); min-inline-size:0; }
+.ip-generated-illustration img { inline-size:100%; block-size:auto; border-radius:.5rem; }
+.ip-worked-artifact mark { color:var(--ink); background:var(--mint); padding:.1rem .25rem; }
+.ip-visual-lab .ip-compare-grid { display:grid; grid-template-columns:minmax(0,1fr); gap:1rem; }
+@container ip-lab (inline-size > 34rem) { .ip-visual-lab .ip-compare-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media print {
+  .ip-visual-lab { background:none; border:1px solid var(--line); padding:.8rem; container-type:normal; }
+  .ip-visual-lab [data-ip-lab-controls], .ip-visual-lab [data-ip-lab-status], .ip-visual-lab .ip-lab-note { display:none !important; }
+  .ip-visual-lab [data-ip-lab-state], .ip-visual-lab [data-ip-lab-state][hidden] { display:block !important; break-inside:avoid; }
+  .ip-generated-illustration { break-inside:avoid; }
+}

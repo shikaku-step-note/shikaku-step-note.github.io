@@ -1,33 +1,74 @@
 ---
 {
-  'stableId': 'ip-network',
-  'qualification': 'it-passport',
-  'title': 'LAN・無線とネットワーク構成',
-  'description': '通信機器と接続範囲を区別する。帯域と転送時間を計算する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 42,
-  'minutes': 73,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 22,
-  'syllabus': [58],
-  'objectives': ['通信機器と接続範囲を区別する', '帯域と転送時間を計算する'],
-  'prerequisite': '直前の「SQLとトランザクション」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['ルータ', 'bps', 'SSID', 'VPN'],
-  'glossary':
-    [
-      { 'term': 'ルータ', 'definition': '異なるネットワーク間でパケットを転送する装置。' },
-      { 'term': 'bps', 'definition': '1秒当たりに転送するビット数を表す通信速度の単位。' },
-      { 'term': 'SSID', 'definition': '無線LANのネットワークを識別するための名前。' },
-      { 'term': 'VPN', 'definition': '共有ネットワーク等で仮想的な専用接続を構成する技術。' },
-    ],
-  "inlineGlossary": [
-    {"id": "router", "term": "ルータ"},
-    {"id": "bps", "term": "bps"},
-    {"id": "ssid", "term": "SSID"},
-    {"id": "vpn", "term": "VPN"},
-    {"id": "mac-address", "term": "MACアドレス", "definition": "主に同じネットワーク区間で、フレームを届ける相手を識別するためのアドレスです。"},
-    {"id": "access-point", "term": "アクセスポイント", "definition": "無線LANの端末をネットワークにつなぐ機器です。端末はこれを介して通信します。"}
+  "stableId": "ip-network",
+  "qualification": "it-passport",
+  "title": "LAN・無線とネットワーク構成",
+  "description": "通信機器と接続範囲を区別する。帯域と転送時間を計算する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 64,
+  "minutes": 73,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 22,
+  "syllabus": [
+    58
   ],
+  "objectives": [
+    "通信機器と接続範囲を区別する",
+    "帯域と転送時間を計算する"
+  ],
+  "prerequisite": "端末と入出力機器の役割を確認してから進みます。通信の用語は本文で説明します。",
+  "keywords": [
+    "ルータ",
+    "bps",
+    "SSID",
+    "VPN"
+  ],
+  "glossary": [
+    {
+      "term": "ルータ",
+      "definition": "異なるネットワーク間でパケットを転送する装置。"
+    },
+    {
+      "term": "bps",
+      "definition": "1秒当たりに転送するビット数を表す通信速度の単位。"
+    },
+    {
+      "term": "SSID",
+      "definition": "無線LANのネットワークを識別するための名前。"
+    },
+    {
+      "term": "VPN",
+      "definition": "共有ネットワーク等で仮想的な専用接続を構成する技術。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "router",
+      "term": "ルータ"
+    },
+    {
+      "id": "bps",
+      "term": "bps"
+    },
+    {
+      "id": "ssid",
+      "term": "SSID"
+    },
+    {
+      "id": "vpn",
+      "term": "VPN"
+    },
+    {
+      "id": "mac-address",
+      "term": "MACアドレス",
+      "definition": "主に同じネットワーク区間で、フレームを届ける相手を識別するためのアドレスです。"
+    },
+    {
+      "id": "access-point",
+      "term": "アクセスポイント",
+      "definition": "無線LANの端末をネットワークにつなぐ機器です。端末はこれを介して通信します。"
+    }
+  ]
 }
 ---
 
@@ -48,6 +89,28 @@
 ## 運用と分離
 
 パケット交換では情報を小さな単位に分けて転送します。VLANは論理的にLANを分ける仕組み、<a class="lesson-term" data-lesson-term href="#lesson-term-vpn">VPN</a>は共有ネットワーク等で仮想的な専用接続を構成する技術です。VPNを使っても端末のマルウェア等の危険が消えるわけではありません。監視、接続機器の管理、冗長化、帯域の見積りも必要です。
+
+
+<span id="ip-network-upgrade-teaching"></span>
+
+## つながらない場所を、経路の区間に分けて調べる
+
+ネットワークの接続は、端末から相手までの複数の区間で成り立ちます。スイッチは同じLAN内の機器をつなぐ役割、ルーターは異なるネットワークの間でパケットを転送する役割を持ちます。無線アクセスポイントは無線端末の接続口です。家庭用の一台の機器にこれらの機能がまとまっていても、役割まで一つになるわけではありません。
+
+基本例では、端末Aから同じLANのプリンタへ印刷できますが、インターネットへ接続できません。プリンタへの通信が成功した事実は、少なくともその区間の通信が成立した手掛かりです。外部へ出る経路、ゲートウェイの設定、外部の回線などを次の候補として調べます。ただしWebの名前解決だけが失敗している場合もあるため、一つの症状から原因を断定しません。
+
+次は、有線接続なら使えるのに、会議室の無線接続では使えない例です。同じ相手、同じ時刻帯、同じ業務を比べると、違いは無線区間や無線の認証条件へ絞られます。壁や距離、周囲の電波、利用者の増加などを確認し、アクセスポイントへ近づけば改善するかも記録します。通信規格の最大速度は、壁や混雑を含む現場の実効速度ではありません。
+
+IoTの選定では、速さ以外に距離と消費電力を条件へ入れます。遠くの水位を低頻度で送るセンサと、室内で映像を連続送信する装置では、必要な通信量が違います。大きい数字の規格を選ぶ前に、一回の情報量、送信の間隔、電池交換の可否を確認することが大切です。
+
+<figure id="ip-network-network-segments" data-ip-visual-type="spatial"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="端末、ルーター、サーバの実際の接続対象を分け、問題が起こる区間を確認します。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="20" y="80" width="90" height="57" rx="4" fill="var(--blue)" stroke="currentColor"/><rect x="27" y="86" width="76" height="41" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M12 141h106l-9 9H21z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="235" y="65" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="84" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="235" y="97" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="116" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="235" y="129" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="148" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="140" y="98" width="54" height="32" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M145 98l-8 -24m52 24l8 -24" fill="none" stroke="currentColor" stroke-width="2"/><text x="65" y="183" font-size="18" text-anchor="middle" fill="currentColor">端末</text><text x="167" y="162" font-size="18" text-anchor="middle" fill="currentColor">ルーター</text><text x="274" y="183" font-size="18" text-anchor="middle" fill="currentColor">サーバ</text><path d="M110 113L139 113l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/><path d="M195 113L235 113l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="180" y="224" font-size="20" text-anchor="middle" fill="currentColor">端末 → 中継 → 接続先</text></svg><figcaption>端末、ルーター、サーバの実際の接続対象を分け、問題が起こる区間を確認します。</figcaption></figure>
+
+<section class="ip-visual-lab" data-ip-lab id="ip-network-visual-lab"><h3>接続できる区間を変えて原因候補を絞る</h3><p>成功と失敗の記録を対応させ、まだ確かめていない区間を探します。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-network-case">比べる条件</label><select id="ip-network-case" data-ip-lab-choice><option value="0">同じLANの共有先へは届く</option><option value="1">有線は使え、無線だけ届かない</option><option value="2">どちらも正常</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="同じLANの共有先へ接続でき、外部だけ使えないなら、端末の電源だけでなくゲートウェイ、外部回線、名前解決などを切り分けます。外部が使えない事実だけで無線機器の故障とは断定できません。"><figure id="ip-network-net-0" data-ip-visual-type="spatial"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="端末、ルーター、サーバの実際の接続対象を分け、問題が起こる区間を確認します。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="20" y="80" width="90" height="57" rx="4" fill="var(--blue)" stroke="currentColor"/><rect x="27" y="86" width="76" height="41" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M12 141h106l-9 9H21z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="235" y="65" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="84" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="235" y="97" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="116" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="235" y="129" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="148" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="140" y="98" width="54" height="32" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M145 98l-8 -24m52 24l8 -24" fill="none" stroke="currentColor" stroke-width="2"/><text x="65" y="183" font-size="18" text-anchor="middle" fill="currentColor">端末</text><text x="167" y="162" font-size="18" text-anchor="middle" fill="currentColor">ルーター</text><text x="274" y="183" font-size="18" text-anchor="middle" fill="currentColor">サーバ</text><path d="M110 113L139 113l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/><path d="M195 113L235 113l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/><path d="M204 99l19 27m0 -27l-19 27" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="180" y="224" font-size="20" text-anchor="middle" fill="currentColor">LANの外の経路を点検</text></svg><figcaption>端末、ルーター、サーバの実際の接続対象を分け、問題が起こる区間を確認します。</figcaption></figure><p>同じLANの共有先へ接続でき、外部だけ使えないなら、端末の電源だけでなくゲートウェイ、外部回線、名前解決などを切り分けます。外部が使えない事実だけで無線機器の故障とは断定できません。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="有線と同じ宛先へ接続できる条件をそろえて比較します。無線の設定、認証、電波の届き方、混雑など、経路が違う区間を調べる手掛かりになります。" hidden><figure id="ip-network-net-1" data-ip-visual-type="spatial"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="端末、ルーター、サーバの実際の接続対象を分け、問題が起こる区間を確認します。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="20" y="80" width="90" height="57" rx="4" fill="var(--blue)" stroke="currentColor"/><rect x="27" y="86" width="76" height="41" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M12 141h106l-9 9H21z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="235" y="65" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="84" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="235" y="97" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="116" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="235" y="129" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="148" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="140" y="98" width="54" height="32" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M145 98l-8 -24m52 24l8 -24" fill="none" stroke="currentColor" stroke-width="2"/><text x="65" y="183" font-size="18" text-anchor="middle" fill="currentColor">端末</text><text x="167" y="162" font-size="18" text-anchor="middle" fill="currentColor">ルーター</text><text x="274" y="183" font-size="18" text-anchor="middle" fill="currentColor">サーバ</text><path d="M110 113L139 113l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/><path d="M195 113L235 113l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/><path d="M114 99l18 27m0 -27l-18 27" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="180" y="224" font-size="20" text-anchor="middle" fill="currentColor">無線区間を点検</text></svg><figcaption>端末、ルーター、サーバの実際の接続対象を分け、問題が起こる区間を確認します。</figcaption></figure><p>有線と同じ宛先へ接続できる条件をそろえて比較します。無線の設定、認証、電波の届き方、混雑など、経路が違う区間を調べる手掛かりになります。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="接続が正常なときの設定と測定値も記録します。障害時に違いを比べる資料になりますが、ある時刻に成功したことは将来の無停止を保証しません。" hidden><figure id="ip-network-net-2" data-ip-visual-type="spatial"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="端末、ルーター、サーバの実際の接続対象を分け、問題が起こる区間を確認します。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="20" y="80" width="90" height="57" rx="4" fill="var(--blue)" stroke="currentColor"/><rect x="27" y="86" width="76" height="41" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M12 141h106l-9 9H21z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="235" y="65" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="84" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="235" y="97" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="116" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="235" y="129" width="78" height="27" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="243" y="148" font-size="14" text-anchor="start" fill="currentColor">●  ●</text><rect x="140" y="98" width="54" height="32" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M145 98l-8 -24m52 24l8 -24" fill="none" stroke="currentColor" stroke-width="2"/><text x="65" y="183" font-size="18" text-anchor="middle" fill="currentColor">端末</text><text x="167" y="162" font-size="18" text-anchor="middle" fill="currentColor">ルーター</text><text x="274" y="183" font-size="18" text-anchor="middle" fill="currentColor">サーバ</text><path d="M110 113L139 113l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/><path d="M195 113L235 113l-7 -5m7 5l-7 5" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="180" y="224" font-size="20" text-anchor="middle" fill="currentColor">端末 → 中継 → 接続先</text></svg><figcaption>端末、ルーター、サーバの実際の接続対象を分け、問題が起こる区間を確認します。</figcaption></figure><p>接続が正常なときの設定と測定値も記録します。障害時に違いを比べる資料になりますが、ある時刻に成功したことは将来の無停止を保証しません。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>全ての条件の考え方を読む</summary><dl><dt>同じLANの共有先へは届く</dt><dd>同じLANの共有先へ接続でき、外部だけ使えないなら、端末の電源だけでなくゲートウェイ、外部回線、名前解決などを切り分けます。外部が使えない事実だけで無線機器の故障とは断定できません。</dd><dt>有線は使え、無線だけ届かない</dt><dd>有線と同じ宛先へ接続できる条件をそろえて比較します。無線の設定、認証、電波の届き方、混雑など、経路が違う区間を調べる手掛かりになります。</dd><dt>どちらも正常</dt><dd>接続が正常なときの設定と測定値も記録します。障害時に違いを比べる資料になりますが、ある時刻に成功したことは将来の無停止を保証しません。</dd></dl></details><p>図の条件変更は練習用です。この操作は学習記録の得点には含みません。</p></section>
+
+<figure id="ip-network-wifi-space" data-ip-visual-type="spatial"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="無線が届くかは端末とアクセスポイントの位置関係にも左右されます。実際の到達範囲を保証する縮尺図ではありません。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="19" y="20" width="322" height="178" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M180 25v159" fill="none" stroke="currentColor" stroke-width="2"/><rect x="153" y="79" width="52" height="29" rx="4" fill="var(--mint)" stroke="currentColor"/><path d="M160 78l-8 -22m44 22l8 -22" fill="none" stroke="currentColor" stroke-width="2"/><rect x="38" y="109" width="90" height="57" rx="4" fill="var(--blue)" stroke="currentColor"/><rect x="45" y="115" width="76" height="41" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M30 170h106l-9 9H39z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="223" y="109" width="90" height="57" rx="4" fill="var(--blue)" stroke="currentColor"/><rect x="230" y="115" width="76" height="41" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M215 170h106l-9 9H224z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><path d="M104 94Q178 13 258 94" fill="none" stroke="var(--teal)" stroke-width="2"/><text x="180" y="233" font-size="18" text-anchor="middle" fill="currentColor">壁・距離・混雑を分けて点検</text></svg><figcaption>無線が届くかは端末とアクセスポイントの位置関係にも左右されます。実際の到達範囲を保証する縮尺図ではありません。</figcaption></figure>
+
+<figure id="ip-network-transfer-graph" data-ip-visual-type="graph"><svg viewBox="0 0 360 240" width="720" height="480" role="img" aria-label="20Mbitの転送に往復待ち0.2秒を加える。実効10Mbit毎秒なら2.2秒、20Mbit毎秒なら1.2秒。待ちは同じ0.2秒である。" style="max-width:100%;height:auto;color:var(--ink)"><path d="M55 20v160h270" stroke="currentColor" fill="none"/><rect x="95" y="48" width="60" height="120" fill="var(--mint)" stroke="currentColor"/><rect x="95" y="36" width="60" height="12" fill="var(--blue)" stroke="currentColor"/><rect x="240" y="108" width="60" height="60" fill="var(--mint)" stroke="currentColor"/><rect x="240" y="96" width="60" height="12" fill="var(--blue)" stroke="currentColor"/><g fill="currentColor" text-anchor="middle" font-size="18"><text x="125" y="25">2.2秒</text><text x="270" y="84">1.2秒</text><text x="125" y="201">10Mbit/s</text><text x="270" y="201">20Mbit/s</text><text x="180" y="232">上の小部分は同じ待ち0.2秒</text></g></svg><figcaption>棒の高さは秒数に比例します。20Mbitの転送時間は2秒から1秒へ半減しますが、待ち0.2秒は変わらないので合計は半分になりません。付加情報や再送はない学習例です。</figcaption></figure>
+
 
 ## まとめ
 

@@ -1,36 +1,74 @@
 ---
 {
-  'stableId': 'ip-statistics',
-  'qualification': 'it-passport',
-  'title': '確率・統計とデータの読み方',
-  'description': '代表値と散らばりを説明する。確率・期待値を計算する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 25,
-  'minutes': 83,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 13,
-  'syllabus': [34],
-  'objectives': ['代表値と散らばりを説明する', '確率・期待値を計算する'],
-  'prerequisite': '直前の「2進数・集合と論理演算」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['中央値', '標準偏差', '期待値', '標本'],
-  'glossary':
-    [
-      {
-        'term': '中央値',
-        'definition': 'データを大きさ順に並べたときの中央の値。偶数件では通常中央二つの平均。',
-      },
-      { 'term': '標準偏差', 'definition': 'データの散らばりを元のデータと同じ単位で表す指標。' },
-      { 'term': '期待値', 'definition': '各結果の値にその確率を掛けて合計した値。' },
-      { 'term': '標本', 'definition': '調べたい集団から観測のために取り出した一部の対象。' },
-    ],
-  "inlineGlossary": [
-    {"id": "median", "term": "中央値"},
-    {"id": "standard-deviation", "term": "標準偏差"},
-    {"id": "expected-value", "term": "期待値"},
-    {"id": "sample", "term": "標本"},
-    {"id": "variance", "term": "分散", "definition": "各データから平均を引いた差を二乗して、散らばりを数値で表したものです。使う式に応じて分母を確認します。"},
-    {"id": "quartile", "term": "四分位数", "definition": "小さい順に並べたデータを四つの部分に分ける境目の値です。箱ひげ図では中央付近の広がりを読む手掛かりになります。"}
+  "stableId": "ip-statistics",
+  "qualification": "it-passport",
+  "title": "確率・統計とデータの読み方",
+  "description": "代表値と散らばりを説明する。確率・期待値を計算する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 40,
+  "minutes": 108,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 13,
+  "syllabus": [
+    34
   ],
+  "objectives": [
+    "代表値と散らばりを説明する",
+    "確率・期待値を計算する"
+  ],
+  "prerequisite": "直前の「2進数・集合と論理演算」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "中央値",
+    "標準偏差",
+    "期待値",
+    "標本"
+  ],
+  "glossary": [
+    {
+      "term": "中央値",
+      "definition": "データを大きさ順に並べたときの中央の値。偶数件では通常中央二つの平均。"
+    },
+    {
+      "term": "標準偏差",
+      "definition": "データの散らばりを元のデータと同じ単位で表す指標。"
+    },
+    {
+      "term": "期待値",
+      "definition": "各結果の値にその確率を掛けて合計した値。"
+    },
+    {
+      "term": "標本",
+      "definition": "調べたい集団から観測のために取り出した一部の対象。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "median",
+      "term": "中央値"
+    },
+    {
+      "id": "standard-deviation",
+      "term": "標準偏差"
+    },
+    {
+      "id": "expected-value",
+      "term": "期待値"
+    },
+    {
+      "id": "sample",
+      "term": "標本"
+    },
+    {
+      "id": "variance",
+      "term": "分散",
+      "definition": "各データから平均を引いた差を二乗して、散らばりを数値で表したものです。使う式に応じて分母を確認します。"
+    },
+    {
+      "id": "quartile",
+      "term": "四分位数",
+      "definition": "小さい順に並べたデータを四つの部分に分ける境目の値です。箱ひげ図では中央付近の広がりを読む手掛かりになります。"
+    }
+  ]
 }
 ---
 
@@ -41,6 +79,27 @@
 どの代表値を使うかは、知りたいことと分布によって決まります。一部に大きな値があると平均も動きますが、中央の位置は変わらないことがあります。散らばりは<a class="lesson-term" data-lesson-term href="#lesson-term-variance">分散</a>や<a class="lesson-term" data-lesson-term href="#lesson-term-standard-deviation">標準偏差</a>で調べます。計算では、調べた全体を扱うのか、一部を取り出した<a class="lesson-term" data-lesson-term href="#lesson-term-sample">標本</a>から全体を推定するのかという条件も確認します。
 
 分散の式は、調べた全件の散らばりを表す場合と、標本から母集団の分散を推定する場合で分母が異なります。問題に示された式と対象を確認してから計算します。
+
+
+<span id="ip-statistics-upgrade-foundations"></span>
+
+## 平均からのずれを、消えない形でまとめる
+
+平均だけでは、値がその周りへどの程度広がるか分かりません。ばらつきを調べるには、一件ずつ平均との差を求めます。ただし差をそのまま足すと、平均より小さい側のマイナスと大きい側のプラスが相殺します。そのため、差を二乗した値を使って大きさをまとめる方法があります。
+
+分散は、この二乗した差を平均した量です。ここでは調べた全件を記述するため、件数nで割る式を使います。元の単位が分なら分散の単位は分の二乗になります。分散の平方根を取った標準偏差は元と同じ分で読めるので、データの散らばりを元の尺度で捉えやすくなります。標本から母集団を推定する際の別の分母と、途中で混ぜないようにします。
+
+### 例題　同じ平均を持つ二つの窓口を比較する
+
+窓口甲の対応時間が2・2・2・2分、乙が0・0・4・4分でした。どちらも合計8を4件で割るため平均2分です。甲は平均との差がすべて0で分散0、乙は差−2・−2・2・2を二乗するとすべて4なので分散4、標準偏差2分です。「平均が同じだから待ち方も同じ」という結論にはなりません。
+
+長い待ちが問題なら、平均に加えて分布、最大、一定割合が終わる時間などを目的に応じて読みます。どの指標を報告するかは、知りたいことから決めます。データを都合よく削って指標を改善する前に、値が異常な記録なのか、実際に起きた長い待ちなのかを確認します。
+
+この計算で分かるのは、提示された四件の違いです。別の日や全利用者にも同じ差があるかを判断するには、標本の選び方や調査条件が必要になります。以下の本文では、確率、期待値、調査や回帰の考え方へ進み、数字から言える範囲を確かめます。
+
+<figure id="ip-statistics-same-mean" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 266" width="480" height="399" role="img" aria-label="平均2でも、全件2とは限らない。値は0,0,4,4" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">平均2でも、全件2とは限らない</text><line x1="30" y1="176" x2="290" y2="176" stroke="currentColor" /><text x="30" y="206" text-anchor="middle" font-size="15">0</text><text x="70" y="206" text-anchor="middle" font-size="15">1</text><text x="110" y="206" text-anchor="middle" font-size="15">2</text><text x="150" y="206" text-anchor="middle" font-size="15">3</text><text x="190" y="206" text-anchor="middle" font-size="15">4</text><text x="230" y="206" text-anchor="middle" font-size="15">5</text><text x="270" y="206" text-anchor="middle" font-size="15">6</text><circle cx="30" cy="159" r="10" fill="var(--mint)" stroke="currentColor"/><circle cx="30" cy="132" r="10" fill="var(--mint)" stroke="currentColor"/><circle cx="190" cy="159" r="10" fill="var(--mint)" stroke="currentColor"/><circle cx="190" cy="132" r="10" fill="var(--mint)" stroke="currentColor"/><text x="160" y="244" text-anchor="middle" font-size="15">一つの丸が一件</text></g></svg><figcaption>横軸は対応時間の分、丸は一件の記録です。0分と4分の中間に平均2があっても、実際に2分の記録があるとは限りません。</figcaption></figure><figure id="ip-statistics-deviation-sheet" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-label="ばらつきの計算票：平均との差を二乗する"><table><caption>ばらつきの計算票：平均との差を二乗する</caption><thead><tr><th scope="col">値</th><th scope="col">平均2との差</th><th scope="col">差の二乗</th></tr></thead><tbody><tr><th scope="row">0</th><td>−2</td><td>4</td></tr><tr><th scope="row">0</th><td>−2</td><td>4</td></tr><tr><th scope="row">4</th><td>2</td><td>4</td></tr><tr><th scope="row">4</th><td>2</td><td>4</td></tr><tr><th scope="row">平均</th><td>差の合計0</td><td>二乗の平均4</td></tr></tbody></table></div><figcaption>ばらつきの計算票：平均との差を二乗する</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-statistics-visual-lab" data-ip-lab aria-labelledby="ip-statistics-visual-title"><h3 id="ip-statistics-visual-title">平均を固定し、分布の形だけを変える</h3><p>四件全体の記述統計として、分散の分母は4とします。平均はいずれも2分です。点の位置が変わると、中央値とばらつきがどう変わるかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-statistics-choice">変える条件</label><select id="ip-statistics-choice" data-ip-lab-choice><option value="0">全件が同じ2分</option><option value="1">0分が二件・4分が二件</option><option value="2">1分が三件・5分が一件</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="平均は2、各値の平均との差は0なので、全件を記述する分散も0です。平均が2という情報に、ばらつきがないことを追加できます。"><figure id="ip-statistics-case-0" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 266" width="480" height="399" role="img" aria-label="全件2分。値は2,2,2,2" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">全件2分</text><line x1="30" y1="176" x2="290" y2="176" stroke="currentColor" /><text x="30" y="206" text-anchor="middle" font-size="15">0</text><text x="70" y="206" text-anchor="middle" font-size="15">1</text><text x="110" y="206" text-anchor="middle" font-size="15">2</text><text x="150" y="206" text-anchor="middle" font-size="15">3</text><text x="190" y="206" text-anchor="middle" font-size="15">4</text><text x="230" y="206" text-anchor="middle" font-size="15">5</text><text x="270" y="206" text-anchor="middle" font-size="15">6</text><circle cx="110" cy="159" r="10" fill="var(--mint)" stroke="currentColor"/><circle cx="110" cy="132" r="10" fill="var(--mint)" stroke="currentColor"/><circle cx="110" cy="105" r="10" fill="var(--mint)" stroke="currentColor"/><circle cx="110" cy="78" r="10" fill="var(--mint)" stroke="currentColor"/><text x="160" y="244" text-anchor="middle" font-size="15">一つの丸が一件</text></g></svg><figcaption>全件2分</figcaption></figure><p>平均は2、各値の平均との差は0なので、全件を記述する分散も0です。平均が2という情報に、ばらつきがないことを追加できます。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="平均は同じ2です。平均との差は−2、−2、2、2。二乗を平均すると4で、標準偏差は2分です。" hidden><figure id="ip-statistics-case-1" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 266" width="480" height="399" role="img" aria-label="0分と4分。値は0,0,4,4" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">0分と4分</text><line x1="30" y1="176" x2="290" y2="176" stroke="currentColor" /><text x="30" y="206" text-anchor="middle" font-size="15">0</text><text x="70" y="206" text-anchor="middle" font-size="15">1</text><text x="110" y="206" text-anchor="middle" font-size="15">2</text><text x="150" y="206" text-anchor="middle" font-size="15">3</text><text x="190" y="206" text-anchor="middle" font-size="15">4</text><text x="230" y="206" text-anchor="middle" font-size="15">5</text><text x="270" y="206" text-anchor="middle" font-size="15">6</text><circle cx="30" cy="159" r="10" fill="var(--mint)" stroke="currentColor"/><circle cx="30" cy="132" r="10" fill="var(--mint)" stroke="currentColor"/><circle cx="190" cy="159" r="10" fill="var(--mint)" stroke="currentColor"/><circle cx="190" cy="132" r="10" fill="var(--mint)" stroke="currentColor"/><text x="160" y="244" text-anchor="middle" font-size="15">一つの丸が一件</text></g></svg><figcaption>0分と4分</figcaption></figure><p>平均は同じ2です。平均との差は−2、−2、2、2。二乗を平均すると4で、標準偏差は2分です。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="平均は2ですが、中央値は1です。分散は(1＋1＋1＋9)÷4＝3で、長い一件の影響が分かります。" hidden><figure id="ip-statistics-case-2" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 266" width="480" height="399" role="img" aria-label="一件だけ長い。値は1,1,1,5" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">一件だけ長い</text><line x1="30" y1="176" x2="290" y2="176" stroke="currentColor" /><text x="30" y="206" text-anchor="middle" font-size="15">0</text><text x="70" y="206" text-anchor="middle" font-size="15">1</text><text x="110" y="206" text-anchor="middle" font-size="15">2</text><text x="150" y="206" text-anchor="middle" font-size="15">3</text><text x="190" y="206" text-anchor="middle" font-size="15">4</text><text x="230" y="206" text-anchor="middle" font-size="15">5</text><text x="270" y="206" text-anchor="middle" font-size="15">6</text><circle cx="70" cy="159" r="10" fill="var(--mint)" stroke="currentColor"/><circle cx="70" cy="132" r="10" fill="var(--mint)" stroke="currentColor"/><circle cx="70" cy="105" r="10" fill="var(--mint)" stroke="currentColor"/><circle cx="230" cy="159" r="10" fill="var(--mint)" stroke="currentColor"/><text x="160" y="244" text-anchor="middle" font-size="15">一つの丸が一件</text></g></svg><figcaption>一件だけ長い</figcaption></figure><p>平均は2ですが、中央値は1です。分散は(1＋1＋1＋9)÷4＝3で、長い一件の影響が分かります。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>全件が同じ2分</dt><dd>平均は2、各値の平均との差は0なので、全件を記述する分散も0です。平均が2という情報に、ばらつきがないことを追加できます。</dd><dt>0分が二件・4分が二件</dt><dd>平均は同じ2です。平均との差は−2、−2、2、2。二乗を平均すると4で、標準偏差は2分です。</dd><dt>1分が三件・5分が一件</dt><dd>平均は2ですが、中央値は1です。分散は(1＋1＋1＋9)÷4＝3で、長い一件の影響が分かります。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## 例：対応時間を要約する
 

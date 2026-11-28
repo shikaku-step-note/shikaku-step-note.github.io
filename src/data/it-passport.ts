@@ -15,11 +15,29 @@ import strategyDepth from './ip-depth-strategy.json';
 import managementDepth from './ip-depth-management.json';
 import technologyDepth from './ip-depth-technology.json';
 import applications from './ip-application-practice.json';
+import strategyUpgrade from './ip-upgrade-strategy.json';
+import managementUpgrade from './ip-upgrade-management.json';
+import foundationsUpgrade from './ip-upgrade-foundations.json';
+import foundationRetainedUpgrade from './ip-upgrade-foundation-retained.json';
+import technologyAppliedUpgrade from './ip-upgrade-technology-applied.json';
+import upgradeManifest from './ip-upgrade-manifest.json';
 import type { Assessment, Field, Question } from '../lib/assessment';
 export const ipVersion = '2026-10-v1';
-export const ipReviewed = '2026-11-20';
+export const ipReviewed = '2026-11-28';
+export const ipUpgradeVersion = '2026-11-28-course-v1';
+export function ipLearningStage(id: string): string {
+  if (id === 'ip-release-decision') return '総合演習';
+  if (upgradeManifest.newLessonIds.includes(id) || /reading-|decisions|planning|residuals|function-trace|lookups/.test(id))
+    return id === 'ip-logic-decisions' || id === 'ip-information-coding' ? '基礎' : '標準・応用';
+  return '基礎から標準';
+}
+const upgrades = [strategyUpgrade, managementUpgrade, foundationsUpgrade, foundationRetainedUpgrade, technologyAppliedUpgrade];
+export const ipUpgradeLessons = Object.assign({}, ...upgrades.map((bank) => bank.lessons)) as Record<string, Question[]>;
+export const ipUpgradeReviews = Object.fromEntries(Array.from({ length: 23 }, (_, i) => [i + 1,
+  upgrades.flatMap((bank) => (bank.unitReviews as Record<string, Question[]>)[String(i + 1)] ?? []),
+])) as Record<string, Question[]>;
 export const ipUnitReviewVersion = '2026-11-unit-review-v2';
-export const ipMockVersions = ['2026-11-mock-01-v4', '2026-11-mock-02-v4'] as const;
+export const ipMockVersions = ['2026-11-mock-01-v5', '2026-11-mock-02-v5'] as const;
 export const ipApplicationVersion = '2026-11-application-v1';
 const applicationLessons = applications.lesson as Record<string, Question[]>;
 const applicationReviews = applications.unitReview as Record<string, Question[]>;
@@ -339,5 +357,28 @@ export function ipAssessments(lessons: LessonLike[]): Assessment[] {
     { ...make('ip-mock-01', 'ITパスポート：120分・100問の模擬試験', 'mock', mockQuestions, undefined, 120), version: ipMockVersions[0] },
     { ...make('ip-mock-02', 'ITパスポート：120分・100問の模擬試験 第2回', 'mock', mock02 as Question[], undefined, 120), version: ipMockVersions[1] },
   );
+  // Changed question banks get a new assessment version; old attempts stay historical.
+  // Formal mocks retain their separately verified original versions and question banks.
+  for (const assessment of result) {
+    if (assessment.kind === 'lesson') {
+      const extra = ipUpgradeLessons[assessment.id.slice(0, -'-check'.length)] ?? [];
+      if (extra.length) {
+        assessment.questions = [...assessment.questions, ...extra];
+        assessment.version = ipUpgradeVersion;
+      }
+    } else if (assessment.kind === 'glossary' && (assessment.id === 'ip-glossary-all'
+      || (assessment.unit && upgradeManifest.changedGlossaryUnits.includes(assessment.unit)))) {
+      assessment.version = ipUpgradeVersion;
+    } else if (assessment.kind === 'review' && assessment.unit) {
+      const extra = ipUpgradeReviews[assessment.unit] ?? [];
+      if (extra.length) {
+        assessment.questions = [...assessment.questions, ...extra];
+        assessment.version = ipUpgradeVersion;
+      }
+    } else if (assessment.id === 'ip-review-all') {
+      assessment.questions = [...assessment.questions, ...Object.values(ipUpgradeReviews).flat()];
+      assessment.version = ipUpgradeVersion;
+    }
+  }
   return result;
 }

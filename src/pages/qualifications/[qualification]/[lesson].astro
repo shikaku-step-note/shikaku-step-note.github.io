@@ -7,6 +7,7 @@ import Assessment from '../../../components/Assessment.astro';
 import LessonPrintPractice from '../../../components/LessonPrintPractice.astro';
 import '../../../styles/lesson-print.css';
 import '../../../styles/takken-visual-labs.css';
+import '../../../styles/ip-visual-labs.css';
 import LessonTermHelp from '../../../components/LessonTermHelp.astro';
 import IpWorkbench from '../../../components/IpWorkbench.astro';
 import IpControlChart from '../../../components/IpControlChart.astro';
@@ -471,6 +472,9 @@ const reviewId = deepUnit?.assessments.find((a) => a.kind === 'review')?.id ?? `
 
 <script>
   import '../../../scripts/guided-lesson';
+  if (document.querySelector('[data-ip-lab]')) {
+    import('../../../scripts/ip-visual-labs');
+  }
   if (document.querySelector('[data-tk-lab], [data-tk-area-simulator]')) {
     import('../../../scripts/takken-visual-labs');
   }

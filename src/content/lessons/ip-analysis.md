@@ -1,37 +1,97 @@
 ---
 {
-  'stableId': 'ip-analysis',
-  'qualification': 'it-passport',
-  'title': '業務分析とデータの可視化',
-  'description': '業務分析とは、仕事の流れや記録から改善すべき点を見つけることです。問い合わせ対応を例に、パレート図・散布図・特性要因図の使い分けと相関・因果の違いを学びます。',
-  'order': 2,
-  'minutes': 115,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 1,
-  'syllabus': [2],
-  'objectives': ['分析の目的に合う図を選ぶ', '相関と因果を区別する'],
-  'prerequisite': '直前の「企業活動と組織・PDCA」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['業務分析', '業務分析とは', '業務フロー', 'パレート図', '散布図', '特性要因図', '相関'],
-  'glossary':
-    [
-      { 'term': 'パレート図', 'definition': '項目を大きい順に並べた棒と累積比率により重点対象を探す図。' },
-      { 'term': '散布図', 'definition': '二つの数量を座標上の点として示し関係を調べる図。' },
-      { 'term': '特性要因図', 'definition': '結果に影響し得る原因の候補を枝分かれで整理する図。' },
-      { 'term': '相関', 'definition': '二つの量が一緒に変化する統計的な関係。因果とは区別する。' },
-    ],
-  "inlineGlossary": [
-    {"id": "dfd", "term": "DFD", "definition": "データフロー図（Data Flow Diagram）です。データがどこから入り、どの処理や保存先に渡るかを表します。"},
-    {"id": "pareto-chart", "term": "パレート図"},
-    {"id": "scatter-plot", "term": "散布図"},
-    {"id": "cause-effect-diagram", "term": "特性要因図"},
-    {"id": "abc-analysis", "term": "ABC分析", "definition": "商品や問題を、売上高や件数への寄与が大きい順に並べ、重点的に見るグループを決める方法です。"},
-    {"id": "correlation", "term": "相関"},
-    {"id": "correlation-coefficient", "term": "相関係数", "definition": "二つの量が直線的にどの向きへ、どの程度一緒に変わるかを示す値です。値の範囲は−1から＋1です。"},
-    {"id": "regression", "term": "回帰分析", "definition": "観測したデータから、ある量がほかの量とどのように関係するかを式で表す方法です。"},
-    {"id": "entity-resolution", "term": "名寄せ", "definition": "表記の異なる記録を照合し、同じ人や店舗などを指すものを結び付ける作業です。"},
-    {"id": "metadata", "term": "メタデータ", "definition": "データを読むための付帯情報です。集計した期間、対象、単位、欠損の扱いなどが当たります。"}
+  "stableId": "ip-analysis",
+  "qualification": "it-passport",
+  "title": "業務分析とデータの可視化",
+  "description": "業務分析とは、仕事の流れや記録から改善すべき点を見つけることです。問い合わせ対応を例に、パレート図・散布図・特性要因図の使い分けと相関・因果の違いを学びます。",
+  "order": 2,
+  "minutes": 115,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 1,
+  "syllabus": [
+    2
   ],
+  "objectives": [
+    "分析の目的に合う図を選ぶ",
+    "相関と因果を区別する"
+  ],
+  "prerequisite": "直前の「企業活動と組織・PDCA」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "業務分析",
+    "業務分析とは",
+    "業務フロー",
+    "パレート図",
+    "散布図",
+    "特性要因図",
+    "相関"
+  ],
+  "glossary": [
+    {
+      "term": "パレート図",
+      "definition": "項目を大きい順に並べた棒と累積比率により重点対象を探す図。"
+    },
+    {
+      "term": "散布図",
+      "definition": "二つの数量を座標上の点として示し関係を調べる図。"
+    },
+    {
+      "term": "特性要因図",
+      "definition": "結果に影響し得る原因の候補を枝分かれで整理する図。"
+    },
+    {
+      "term": "相関",
+      "definition": "二つの量が一緒に変化する統計的な関係。因果とは区別する。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "dfd",
+      "term": "DFD",
+      "definition": "データフロー図（Data Flow Diagram）です。データがどこから入り、どの処理や保存先に渡るかを表します。"
+    },
+    {
+      "id": "pareto-chart",
+      "term": "パレート図"
+    },
+    {
+      "id": "scatter-plot",
+      "term": "散布図"
+    },
+    {
+      "id": "cause-effect-diagram",
+      "term": "特性要因図"
+    },
+    {
+      "id": "abc-analysis",
+      "term": "ABC分析",
+      "definition": "商品や問題を、売上高や件数への寄与が大きい順に並べ、重点的に見るグループを決める方法です。"
+    },
+    {
+      "id": "correlation",
+      "term": "相関"
+    },
+    {
+      "id": "correlation-coefficient",
+      "term": "相関係数",
+      "definition": "二つの量が直線的にどの向きへ、どの程度一緒に変わるかを示す値です。値の範囲は−1から＋1です。"
+    },
+    {
+      "id": "regression",
+      "term": "回帰分析",
+      "definition": "観測したデータから、ある量がほかの量とどのように関係するかを式で表す方法です。"
+    },
+    {
+      "id": "entity-resolution",
+      "term": "名寄せ",
+      "definition": "表記の異なる記録を照合し、同じ人や店舗などを指すものを結び付ける作業です。"
+    },
+    {
+      "id": "metadata",
+      "term": "メタデータ",
+      "definition": "データを読むための付帯情報です。集計した期間、対象、単位、欠損の扱いなどが当たります。"
+    }
+  ]
 }
 ---
 
@@ -39,9 +99,77 @@
 
 **業務分析**とは、仕事の流れや実績を調べ、どこで問題が起きているかを見つけることです。たとえば問い合わせ対応が遅いときは、受付から返信までの手順を追い、どの工程で待ち時間が長いかを作業記録で確かめます。改善後も同じ条件で測れば、待ち時間が短くなったか判断できます。
 
+<span id="ip-scope-2-1"></span>
+
 分析は「何を改善したいか」を明確にすることから始まります。インタビューは理由を深く聞く方法、アンケートは同じ問いを広く集める方法です。標本の偏りや質問の誘導があれば、数が多くても結論は不確かです。業務フローは作業と分岐、<a class="lesson-term" data-lesson-term href="#lesson-term-dfd">DFD</a>はデータの流れに着目します。
 
 調査でどの人を選ぶか、測り方の違いをどう見抜くかは、次の[調査設計の章](/qualifications/it-passport/ip-source-bias-decision/)で扱います。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-analysis-upgrade-foundations"></span>
+
+## 集計する前に、比較する問いと測定の単位を定める
+
+業務分析は、仕事の記録から問題や改善の手掛かりを探す活動です。「苦情を減らしたい」という目的があるなら、まず苦情を一件として数える条件を決めます。同じ問い合わせの再連絡を一件ずつ数えるのか、最初の案件へまとめるのかによって、件数の意味が変わるからです。
+
+<span id="ip-scope-2-2"></span>
+
+パレート図は、分類した件数や金額などを大きい順の棒にし、累積した割合を折れ線で表します。多くを占める分類を把握できますが、件数が多い原因が最も重大な損失を生むとは限りません。件数、損失額、対応時間など、何を改善したいかに合う尺度を選びます。
+
+散布図は二つの量の関係を見る図です。右上がりの点の並びが見えても、一方の増加がもう一方の原因だとは、その図だけでは言えません。第三の要因、対象の選び方、時期などを確かめ、必要に応じて比較の条件を整えます。
+
+<figure id="ip-analysis-upgrade-pareto" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="百件の問い合わせの分類" viewBox="0 0 480 290" width="480" height="290" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">配送</text><rect x="175" y="42" width="90.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="270.0" y="67" font-size="26" text-anchor="start" fill="currentColor">50件</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">請求</text><rect x="175" y="117" width="54.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="234.0" y="142" font-size="26" text-anchor="start" fill="currentColor">30件</text><text x="10" y="216" font-size="26" text-anchor="start" fill="currentColor">操作</text><rect x="175" y="192" width="36.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="216.0" y="217" font-size="26" text-anchor="start" fill="currentColor">20件</text><text x="175" y="250" font-size="26" text-anchor="start" fill="currentColor">棒の上限 100件</text></svg><figcaption id="ip-analysis-upgrade-pareto-caption">配送50件と請求30件を合わせると100件の80％です。どの分類を先に扱うかは、改善の目的も含めて考えます。</figcaption></figure>
+
+<span id="ip-analysis-upgrade-case-1"></span>
+
+### 基本例：同じ100件を分類して読む
+
+問い合わせ100件を、配送50件、請求30件、操作20件へ分類しました。件数では配送が半数を占めます。パレート図で大きい順に並べると、配送だけで50％、配送と請求までで80％と読めます。この値は分類した100件についての構成であり、問い合わせをしなかった顧客まで含む不満率ではありません。
+
+<figure id="ip-analysis-upgrade-memo" data-ip-visual-type="artifact"><div class="ip-worked-artifact"><p><strong>原因別の損失分析票</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-analysis-strategy-doc-memo-caption"><table><caption id="ip-analysis-strategy-doc-memo-caption">原因別の損失分析票</caption><thead><tr><th scope="col">分類</th><th scope="col">件数</th><th scope="col">一件損失</th><th scope="col">合計</th></tr></thead><tbody><tr><th scope="row">配送</th><td>50</td><td>200円</td><td>10,000円</td></tr><tr><th scope="row">請求</th><td>30</td><td>1,000円</td><td>30,000円</td></tr><tr><th scope="row">操作</th><td>20</td><td>100円</td><td>2,000円</td></tr></tbody></table></div></div><figcaption id="ip-analysis-upgrade-memo-caption">件数が大きい分類と、損失額が大きい分類が一致しない例です。</figcaption></figure>
+
+<span id="ip-analysis-upgrade-case-2"></span>
+
+### 標準例：改善する物差しを変える
+
+一件当たりの平均損失を配送200円、請求1,000円、操作100円とする条件では、損失総額は10,000円、30,000円、2,000円です。件数は配送が最大でも、損失額は請求が最大です。改善の目的が金額の損失を減らすことなら、件数だけの順位から結論を出さず、損失額を計算して比較します。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-analysis-visual-lab" aria-labelledby="ip-analysis-visual-lab-title"><h3 id="ip-analysis-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-analysis-lab-choice">比較する条件</label><select id="ip-analysis-lab-choice" data-ip-lab-choice><option value="0">件数を比較</option><option value="1">損失額を比較</option><option value="2">配送量の変化も比較</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-label="件数を比較" data-ip-lab-summary="問い合わせの件数では配送が最大です。窓口の処理負荷を見る材料になりますが、損失額まで同じ順位とは言えません。"><h4>件数を比較</h4><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="件数の比較" viewBox="0 0 480 290" width="480" height="290" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">配送</text><rect x="175" y="42" width="90.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="270.0" y="67" font-size="26" text-anchor="start" fill="currentColor">50件</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">請求</text><rect x="175" y="117" width="54.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="234.0" y="142" font-size="26" text-anchor="start" fill="currentColor">30件</text><text x="10" y="216" font-size="26" text-anchor="start" fill="currentColor">操作</text><rect x="175" y="192" width="36.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="216.0" y="217" font-size="26" text-anchor="start" fill="currentColor">20件</text><text x="175" y="250" font-size="26" text-anchor="start" fill="currentColor">棒の上限 100件</text></svg><p>問い合わせの件数では配送が最大です。窓口の処理負荷を見る材料になりますが、損失額まで同じ順位とは言えません。</p></div><div data-ip-lab-state="1" data-ip-lab-label="損失額を比較" data-ip-lab-summary="一件当たり損失を掛けると、請求の損失が30,000円で最大です。改善する尺度によって優先候補が変わります。" hidden><h4>損失額を比較</h4><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="損失額の比較" viewBox="0 0 480 290" width="480" height="290" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">配送</text><rect x="175" y="42" width="45.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="225.0" y="67" font-size="26" text-anchor="start" fill="currentColor">10000円</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">請求</text><rect x="175" y="117" width="135.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="315.0" y="142" font-size="26" text-anchor="start" fill="currentColor">30000円</text><text x="10" y="216" font-size="26" text-anchor="start" fill="currentColor">操作</text><rect x="175" y="192" width="9.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="189.0" y="217" font-size="26" text-anchor="start" fill="currentColor">2000円</text><text x="175" y="250" font-size="26" text-anchor="start" fill="currentColor">棒の上限 40000円</text></svg><p>一件当たり損失を掛けると、請求の損失が30,000円で最大です。改善する尺度によって優先候補が変わります。</p></div><div data-ip-lab-state="2" data-ip-lab-label="配送量の変化も比較" data-ip-lab-summary="問い合わせは50→60件へ増えても、配送件数に対する割合は5→4％へ低下しています。件数と割合を別の事実として読みます。" hidden><h4>配送量の変化も比較</h4><div class="ip-worked-artifact"><p><strong>配送の問い合わせ割合</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-analysis-strategy-doc-state2-caption"><table><caption id="ip-analysis-strategy-doc-state2-caption">配送の問い合わせ割合</caption><thead><tr><th scope="col">期間</th><th scope="col">配送件数</th><th scope="col">問合せ</th><th scope="col">割合</th></tr></thead><tbody><tr><th scope="row">前月</th><td>1,000</td><td>50</td><td>5％</td></tr><tr><th scope="row">当月</th><td>1,500</td><td>60</td><td>4％</td></tr></tbody></table></div></div><p>問い合わせは50→60件へ増えても、配送件数に対する割合は5→4％へ低下しています。件数と割合を別の事実として読みます。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>件数を比較</dt><dd>問い合わせの件数では配送が最大です。窓口の処理負荷を見る材料になりますが、損失額まで同じ順位とは言えません。</dd><dt>損失額を比較</dt><dd>一件当たり損失を掛けると、請求の損失が30,000円で最大です。改善する尺度によって優先候補が変わります。</dd><dt>配送量の変化も比較</dt><dd>問い合わせは50→60件へ増えても、配送件数に対する割合は5→4％へ低下しています。件数と割合を別の事実として読みます。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-analysis-upgrade-case-3"></span>
+
+### 条件変更例：件数の増加を、取扱量へ戻す
+
+翌月に配送の問い合わせが50件から60件へ増えました。しかし配送件数も1,000件から1,500件へ増えていれば、問い合わせ割合は5％から4％へ下がっています。件数だけでは増加、割合では低下という二つの事実を区別し、業務量と対応負荷の両方から状況を判断します。
+
+<span id="ip-analysis-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+返品の苦情はA店15件、B店24件。販売件数はA店300件、B店800件でした。苦情割合が高い店はどちらですか。件数と割合は何を示しますか。
+
+<details><summary>解答と考え方を読む</summary><p>Aは15÷300＝5％、Bは24÷800＝3％なので割合はAが高い一方、対応する件数はBが多くなります。品質改善の比較と、窓口の処理負荷の比較で、見る尺度を使い分けます。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## 図は目的に合わせて選ぶ
 
@@ -254,6 +382,40 @@
 A窓口は受付100件中5件の苦情、B窓口は受付200件中6件の苦情でした。Bの受付件数に取下げになった70件が含まれ、Aの受付件数では同じ扱いの件を初めから除いています。どちらの数字を直し、何を比較すべきでしょうか。
 
 <details><summary>考え方と答えを確認する</summary><p>両窓口の分母を取下げを除いた対象に合わせます。取下げ案件の苦情が分子に含まれないと確認できれば、Bの率は6÷130≒4.62％、Aは5％です。苦情が取下げ案件にもあるなら、分子を先に照合してから計算します。集計対象が違うままの6÷200は揃えた比較に使えません。</p></details>
+
+
+
+
+
+
+
+
+
+
+<!-- ip-strategy-scope-bridge-start -->
+
+<span id="ip-analysis-scope-bridge"></span>
+
+## 集めた値を、そのまま分析へ入れる前に整える
+
+<span id="ip-scope-2-3"></span>
+
+データの前処理は、分析へ使えるように表記や構造、欠けや異常などを整理する作業です。たとえば同じ顧客が氏名の表記違いで二件登録されていれば、人数を数えたときに重複します。名寄せでは、どの情報から同じ対象だと判断するかを決め、別人を誤って一人へまとめないように確認します。
+
+基本例では、店舗の販売数が「0」と記録された日と、集計できず空欄となった日を分けます。0は販売がなかったという測定結果ですが、空欄は分からない状態かもしれません。どちらも0として平均すると、未集計の日を販売なしとみなし、平均を低くすることがあります。欠損の意味と処理方法を確認し、処理した内容を残します。
+
+機械判読可能なデータは、コンピュータで項目や値を読み取りやすい形のデータです。標準例として、同じ表の金額欄へ数値、円の文字、注記が混在している場合と、金額・単位・注記を別項目へ分けた場合を比べます。人の見た目だけを整えるより、項目の意味と形式をそろえる方が、集計や交換の誤りを見つけやすくなります。
+
+量的データは、数量や測定値などの量を表します。質的データは、商品区分や回答の種類などを表します。番号のように数字で書かれていても、商品コードを足した平均には通常意味がありません。見た目が数字かどうかでなく、その値が量なのか分類や識別なのかを確かめてから、使う分析方法を選びます。
+
+条件変更の例として、周囲の値から大きく離れた観測がある場合を考えます。入力ミスかもしれませんが、実際に起きた重要な事象かもしれません。外れ値だから自動的に削除するのではなく、発生現場や単位、記録方法を確認し、何を知りたい分析かに合わせて扱います。
+
+<span id="ip-scope-2-5"></span>
+
+問題の案を出す段階では、ブレーンストーミングのように判断を急がず意見を出す方法があります。出た意見を意味の近いまとまりへ整理する親和図法なども利用できます。ただし、案が多いことと、原因が証明されたことは違います。新しい練習として、顧客の年齢が一件だけ300歳だったらどうしますか。まず入力元や単位、記録の誤りを確認し、修正や除外の根拠を残します。都合のよい結果を作るために値を変えてはいけません。
+
+<!-- ip-strategy-scope-bridge-end -->
+
 
 ## まとめ
 

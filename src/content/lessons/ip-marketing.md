@@ -1,46 +1,157 @@
 ---
 {
-  'stableId': 'ip-marketing',
-  'qualification': 'it-passport',
-  'title': 'マーケティングと経営管理システム',
-  'description': 'STPと4Pを使って施策を整理する。ERP・SCM・CRMの役割を区別する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 11,
-  'minutes': 105,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 3,
-  'syllabus': [10, 12],
-  'objectives': ['STPと4Pを使って施策を整理する', 'ERP・SCM・CRMの役割を区別する'],
-  'prerequisite': '直前の「経営戦略と目標・評価」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['STP', 'CRM', 'SCM', 'ERP'],
-  'glossary':
-    [
-      { 'term': 'STP', 'definition': '市場の細分化、対象市場の選定、位置付けを考える枠組み。' },
-      {
-        'term': 'CRM',
-        'definition': '顧客との関係を管理し、顧客価値や継続的な関係の向上を図る考え方・仕組み。',
-      },
-      { 'term': 'SCM', 'definition': '調達、生産、配送などの供給網を全体で管理する考え方・仕組み。' },
-      { 'term': 'ERP', 'definition': '会計や販売、生産などの基幹業務の情報を統合的に管理する仕組み。' },
-    ],
-  "inlineGlossary": [
-    {"id": "stp", "term": "STP"},
-    {"id": "crm", "term": "CRM"},
-    {"id": "scm", "term": "SCM"},
-    {"id": "erp", "term": "ERP"},
-    {"id": "rfm", "term": "RFM分析", "definition": "最終購入からの経過、購入頻度、購入金額の三つを使って顧客を分析する方法です。"},
-    {"id": "ltv", "term": "LTV", "definition": "顧客生涯価値（Lifetime Value）です。顧客との取引関係が続く間に得られる価値を見積もる指標です。"}
+  "stableId": "ip-marketing",
+  "qualification": "it-passport",
+  "title": "マーケティングと経営管理システム",
+  "description": "STPと4Pを使って施策を整理する。ERP・SCM・CRMの役割を区別する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 15,
+  "minutes": 105,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 3,
+  "syllabus": [
+    10,
+    12
   ],
+  "objectives": [
+    "STPと4Pを使って施策を整理する",
+    "ERP・SCM・CRMの役割を区別する"
+  ],
+  "prerequisite": "直前の「経営戦略と目標・評価」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "STP",
+    "CRM",
+    "SCM",
+    "ERP"
+  ],
+  "glossary": [
+    {
+      "term": "STP",
+      "definition": "市場の細分化、対象市場の選定、位置付けを考える枠組み。"
+    },
+    {
+      "term": "CRM",
+      "definition": "顧客との関係を管理し、顧客価値や継続的な関係の向上を図る考え方・仕組み。"
+    },
+    {
+      "term": "SCM",
+      "definition": "調達、生産、配送などの供給網を全体で管理する考え方・仕組み。"
+    },
+    {
+      "term": "ERP",
+      "definition": "会計や販売、生産などの基幹業務の情報を統合的に管理する仕組み。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "stp",
+      "term": "STP"
+    },
+    {
+      "id": "crm",
+      "term": "CRM"
+    },
+    {
+      "id": "scm",
+      "term": "SCM"
+    },
+    {
+      "id": "erp",
+      "term": "ERP"
+    },
+    {
+      "id": "rfm",
+      "term": "RFM分析",
+      "definition": "最終購入からの経過、購入頻度、購入金額の三つを使って顧客を分析する方法です。"
+    },
+    {
+      "id": "ltv",
+      "term": "LTV",
+      "definition": "顧客生涯価値（Lifetime Value）です。顧客との取引関係が続く間に得られる価値を見積もる指標です。"
+    }
+  ]
 }
 ---
 
 ## 顧客を理解し、届け方を決める
 
+<span id="ip-scope-10-1"></span>
+
 **マーケティング**は、顧客が必要とする価値を見つけ、それを商品やサービスとして届ける活動です。広告を出す前に、誰にどんな理由で選んでもらうかを考えます。使う場面や求める価値が違えば、適した製品や届け方も変わるからです。
 
 <a class="lesson-term" data-lesson-term href="#lesson-term-stp">STP</a>は、その対象と位置付けを整理するための手順です。市場を、必要性や利用場面などで分けるのがセグメンテーションです。分けた集団から自社が力を注ぐ対象を選ぶのがターゲティング、選んだ相手に競合と比べてどんな価値として認識してもらうかを決めるのがポジショニングです。年齢層を選んだだけでは、選ばれる理由まで決まったことにはなりません。
 
+<span id="ip-scope-10-2"></span>
+
+<span id="ip-scope-10-4"></span>
+
 その価値を実現する施策を点検するときに使うのが**4P**です。製品（Product）、価格（Price）、流通（Place）、販売促進（Promotion）を組み合わせます。すぐ受け取れることを売りにする商品なら、広告だけでなく受取場所や在庫も整える必要があります。STPで選んだ価値を4Pで実行できる形にし、その後、購入や継続利用の記録から効果を確かめます。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-marketing-upgrade-foundations"></span>
+
+## 顧客へ届ける価値と、効果を測る分母を対応させる
+
+マーケティングでは、顧客がどんな場面で何を必要とするかを捉え、選ばれる価値を作って届けます。広告はその一部です。商品、価格、流通、販促を組み合わせて、対象とする顧客が実際に価値を受け取れるようにします。
+
+<span id="ip-scope-10-3"></span>
+
+成果の測定では、広告を見た回数、クリック数、購入数、継続数の段階を分けます。クリック率は表示に対するクリック、購入への転換率は定義した訪問等に対する購入を表します。どの段階を分母とするかで値の意味が変わるため、指標名だけでなく式と対象を確認します。
+
+顧客との長期的な関係を考えるときは、最初の購入件数だけでなく、継続利用、解約、対応負担なども見ます。短期の値引きで購入が増えても、利益や継続が低下する場合があるので、目的に合う複数の指標で確かめます。
+
+<figure id="ip-marketing-upgrade-shop" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="予約した商品を店舗で受け取る顧客" viewBox="0 0 480 330" width="480" height="330" style="max-width:100%;height:auto;color:var(--ink)"><rect x="100" y="80" width="280" height="160" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="120" y="100" width="110" height="110" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="260" y="100" width="95" height="110" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><polygon points="85,80 120,35 360,35 395,80" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><text x="240" y="66" font-size="26" text-anchor="middle" fill="currentColor">受取店舗</text><circle cx="48" cy="120" r="17" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="24" y="143" width="48" height="48" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><line x1="36" y1="191" x2="36" y2="225" stroke="currentColor" stroke-width="2"/><line x1="60" y1="191" x2="60" y2="225" stroke="currentColor" stroke-width="2"/><text x="48" y="260" font-size="26" text-anchor="middle" fill="currentColor">顧客</text><line x1="75" y1="170" x2="108" y2="170" stroke="var(--teal)" stroke-width="3"/><text x="240" y="285" font-size="26" text-anchor="middle" fill="currentColor">予約→受取の価値を届ける</text></svg><figcaption id="ip-marketing-upgrade-shop-caption">短い待ち時間で受け取れるという価値なら、広告だけでなく予約・在庫・窓口の運用も対応させます。</figcaption></figure>
+
+<span id="ip-marketing-upgrade-case-1"></span>
+
+### 基本例：表示から購入までを順に読む
+
+広告表示10,000回、クリック400回、購入20件です。クリック率は4％、クリック後の購入率は5％です。購入20を表示10,000で割った0.2％は別の段階の割合です。どの段階の改善を考えているかに合わせて分母を選びます。
+
+<figure id="ip-marketing-upgrade-conversion" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="クリック四百件を分母に見る" viewBox="0 0 480 215" width="480" height="215" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">クリック</text><rect x="175" y="42" width="180.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="360.0" y="67" font-size="26" text-anchor="start" fill="currentColor">400件</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">購入</text><rect x="175" y="117" width="9.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="189.0" y="142" font-size="26" text-anchor="start" fill="currentColor">20件</text><text x="175" y="175" font-size="26" text-anchor="start" fill="currentColor">棒の上限 400件</text></svg><figcaption id="ip-marketing-upgrade-conversion-caption">購入20÷クリック400＝5％です。広告表示10,000回を分母にした率とは別です。</figcaption></figure>
+
+<span id="ip-marketing-upgrade-case-2"></span>
+
+### 標準例：広告費を、追加の利益と比べる
+
+広告費30,000円、購入20件、一件当たり限界利益2,000円なら、限界利益40,000円から広告費を引いた増分は10,000円です。ただしすべてが追加購入という設例です。既存の購入が広告経由へ移っただけの分があれば、追加効果を同じようには数えません。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-marketing-visual-lab" aria-labelledby="ip-marketing-visual-lab-title"><h3 id="ip-marketing-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-marketing-lab-choice">条件の段階（0〜2）</label><input id="ip-marketing-lab-choice" type="range" data-ip-lab-choice min="0" max="2" step="1" value="0"><output data-ip-lab-value>元の広告</output></fieldset><div data-ip-lab-state="0" data-ip-lab-label="元の広告" data-ip-lab-summary="購入率は20÷400×100＝5％。すべてが追加購入、一件の限界利益2,000円なら、利益増分は20×2,000−30,000＝10,000円です。"><h4>元の広告</h4><div class="ip-worked-artifact"><p><strong>表示10,000回、広告費30,000円</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-marketing-strategy-doc-state0-caption"><table><caption id="ip-marketing-strategy-doc-state0-caption">表示10,000回、広告費30,000円</caption><thead><tr><th scope="col">項目</th><th scope="col">結果</th></tr></thead><tbody><tr><th scope="row">クリック</th><td>400</td></tr><tr><th scope="row">購入</th><td>20</td></tr><tr><th scope="row">クリック率</th><td>4％</td></tr><tr><th scope="row">クリック後購入率</th><td>5％</td></tr><tr><th scope="row">利益増分</th><td>10,000円</td></tr></tbody></table></div></div><p>購入率は20÷400×100＝5％。すべてが追加購入、一件の限界利益2,000円なら、利益増分は20×2,000−30,000＝10,000円です。</p></div><div data-ip-lab-state="1" data-ip-lab-label="クリック増・購入減" data-ip-lab-summary="購入率は16÷800×100＝2％。すべてが追加購入、一件の限界利益2,000円なら、利益増分は16×2,000−30,000＝2,000円です。" hidden><h4>クリック増・購入減</h4><div class="ip-worked-artifact"><p><strong>表示10,000回、広告費30,000円</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-marketing-strategy-doc-state1-caption"><table><caption id="ip-marketing-strategy-doc-state1-caption">表示10,000回、広告費30,000円</caption><thead><tr><th scope="col">項目</th><th scope="col">結果</th></tr></thead><tbody><tr><th scope="row">クリック</th><td>800</td></tr><tr><th scope="row">購入</th><td>16</td></tr><tr><th scope="row">クリック率</th><td>8％</td></tr><tr><th scope="row">クリック後購入率</th><td>2％</td></tr><tr><th scope="row">利益増分</th><td>2,000円</td></tr></tbody></table></div></div><p>購入率は16÷800×100＝2％。すべてが追加購入、一件の限界利益2,000円なら、利益増分は16×2,000−30,000＝2,000円です。</p></div><div data-ip-lab-state="2" data-ip-lab-label="購入が30件へ増加" data-ip-lab-summary="購入率は30÷600×100＝5％。すべてが追加購入、一件の限界利益2,000円なら、利益増分は30×2,000−30,000＝30,000円です。" hidden><h4>購入が30件へ増加</h4><div class="ip-worked-artifact"><p><strong>表示10,000回、広告費30,000円</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-marketing-strategy-doc-state2-caption"><table><caption id="ip-marketing-strategy-doc-state2-caption">表示10,000回、広告費30,000円</caption><thead><tr><th scope="col">項目</th><th scope="col">結果</th></tr></thead><tbody><tr><th scope="row">クリック</th><td>600</td></tr><tr><th scope="row">購入</th><td>30</td></tr><tr><th scope="row">クリック率</th><td>6％</td></tr><tr><th scope="row">クリック後購入率</th><td>5％</td></tr><tr><th scope="row">利益増分</th><td>30,000円</td></tr></tbody></table></div></div><p>購入率は30÷600×100＝5％。すべてが追加購入、一件の限界利益2,000円なら、利益増分は30×2,000−30,000＝30,000円です。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>元の広告</dt><dd>購入率は20÷400×100＝5％。すべてが追加購入、一件の限界利益2,000円なら、利益増分は20×2,000−30,000＝10,000円です。</dd><dt>クリック増・購入減</dt><dd>購入率は16÷800×100＝2％。すべてが追加購入、一件の限界利益2,000円なら、利益増分は16×2,000−30,000＝2,000円です。</dd><dt>購入が30件へ増加</dt><dd>購入率は30÷600×100＝5％。すべてが追加購入、一件の限界利益2,000円なら、利益増分は30×2,000−30,000＝30,000円です。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-marketing-upgrade-case-3"></span>
+
+### 条件変更例：クリック率が高くても利益が低い
+
+別の広告はクリック800回、購入16件、費用30,000円です。一件当たり限界利益が同じなら32,000−30,000＝2,000円です。クリック数は増えていますが、今回の条件では利益増分は小さくなります。途中の反応と最終的な成果を対応させます。
+
+<span id="ip-marketing-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+表示8,000回、クリック240回、購入12件なら、クリック率とクリック後の購入率は何％ですか。費用18,000円、一件当たり限界利益2,000円の場合の増分も求めてください。
+
+<details><summary>解答と考え方を読む</summary><p>クリック率3％、クリック後の購入率5％です。すべてが追加購入とするなら12×2,000−18,000＝6,000円です。率と金額を別々に計算し、何の改善かを確認します。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## データで関係を継続する
 

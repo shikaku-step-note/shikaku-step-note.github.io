@@ -1,36 +1,75 @@
 ---
 {
-  'stableId': 'ip-os-files',
-  'qualification': 'it-passport',
-  'title': 'OSとファイルシステム',
-  'description': 'OSの資源管理を説明する。ファイルの経路と権限を扱う。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 33,
-  'minutes': 68,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 17,
-  'syllabus': [45, 46],
-  'objectives': ['OSの資源管理を説明する', 'ファイルの経路と権限を扱う'],
-  'prerequisite': '直前の「システム構成と信頼性・性能」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['OS', 'プロセス', '絶対パス', 'デバイスドライバ'],
-  'glossary':
-    [
-      {
-        'term': 'OS',
-        'definition': 'ハードウェア資源を管理しアプリケーション等の実行環境を提供する基本ソフトウェア。',
-      },
-      { 'term': 'プロセス', 'definition': '実行中のプログラムを管理する単位。' },
-      { 'term': '絶対パス', 'definition': '基点となるディレクトリなどから対象までの経路を示す指定。' },
-      { 'term': 'デバイスドライバ', 'definition': 'OS等から周辺機器を制御するためのソフトウェア。' },
-    ],
-  "inlineGlossary": [
-    {"id": "os", "term": "OS"},
-    {"id": "process", "term": "プロセス"},
-    {"id": "absolute-path", "term": "絶対パス"},
-    {"id": "device-driver", "term": "デバイスドライバ"},
-    {"id": "thread", "term": "スレッド", "definition": "一つのプロセスの中で実行される処理の流れです。同じプロセス内のスレッドは、メモリなどの資源を共有します。"},
-    {"id": "virtual-memory", "term": "仮想記憶", "definition": "プログラムが使うアドレス空間と実際の主記憶の配置を分けて扱う仕組みです。必要に応じて補助記憶を使う方式もあります。"}
+  "stableId": "ip-os-files",
+  "qualification": "it-passport",
+  "title": "OSとファイルシステム",
+  "description": "OSの資源管理を説明する。ファイルの経路と権限を扱う。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 52,
+  "minutes": 93,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 17,
+  "syllabus": [
+    45,
+    46
   ],
+  "objectives": [
+    "OSの資源管理を説明する",
+    "ファイルの経路と権限を扱う"
+  ],
+  "prerequisite": "直前の「システム構成と信頼性・性能」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "OS",
+    "プロセス",
+    "絶対パス",
+    "デバイスドライバ"
+  ],
+  "glossary": [
+    {
+      "term": "OS",
+      "definition": "ハードウェア資源を管理しアプリケーション等の実行環境を提供する基本ソフトウェア。"
+    },
+    {
+      "term": "プロセス",
+      "definition": "実行中のプログラムを管理する単位。"
+    },
+    {
+      "term": "絶対パス",
+      "definition": "基点となるディレクトリなどから対象までの経路を示す指定。"
+    },
+    {
+      "term": "デバイスドライバ",
+      "definition": "OS等から周辺機器を制御するためのソフトウェア。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "os",
+      "term": "OS"
+    },
+    {
+      "id": "process",
+      "term": "プロセス"
+    },
+    {
+      "id": "absolute-path",
+      "term": "絶対パス"
+    },
+    {
+      "id": "device-driver",
+      "term": "デバイスドライバ"
+    },
+    {
+      "id": "thread",
+      "term": "スレッド",
+      "definition": "一つのプロセスの中で実行される処理の流れです。同じプロセス内のスレッドは、メモリなどの資源を共有します。"
+    },
+    {
+      "id": "virtual-memory",
+      "term": "仮想記憶",
+      "definition": "プログラムが使うアドレス空間と実際の主記憶の配置を分けて扱う仕組みです。必要に応じて補助記憶を使う方式もあります。"
+    }
+  ]
 }
 ---
 
@@ -39,6 +78,27 @@
 アプリケーションが印刷や保存を行うとき、そのつど機器の細部を直接制御する代わりに、<a class="lesson-term" data-lesson-term href="#lesson-term-os">OS</a>の機能を使います。OSはCPU、主記憶、保存装置、入出力などを管理し、複数のアプリケーションが資源を使う順序や範囲を調整する基本ソフトウェアです。
 
 実行中のプログラムを管理する単位が<a class="lesson-term" data-lesson-term href="#lesson-term-process">プロセス</a>、その中で動く処理の流れの単位が<a class="lesson-term" data-lesson-term href="#lesson-term-thread">スレッド</a>です。一つのCPUでも、実行する処理を短い時間で切り替えれば、複数の仕事を進められます。処理を並行して進めるのがマルチタスクで、どの処理にいつCPUを使わせるかを決める作業をスケジューリングと呼びます。
+
+
+<span id="ip-os-files-upgrade-foundations"></span>
+
+## 実行するプログラムと、保存したファイルを区別する
+
+OSは、CPUや記憶、ファイル、入出力などの資源を管理し、複数のプログラムが使えるようにする基本ソフトウェアです。保存されているプログラムと、そのプログラムを実行している状態を区別し、実行中の単位をプロセスと呼びます。同じプログラムを複数回使えば、別々の実行状態が存在する場合があります。
+
+資源には上限があるため、OSは処理の実行や待ちを管理します。画面に見えている一つの作業でも、CPUを使うときと、ファイルや通信の完了を待つときがあります。止まったように見える原因が、必ずCPUの不足とは限りません。記憶の不足、入出力の待ち、アクセス権など、対象を分けて調べます。
+
+ファイルは名前を付けて保存するデータなどの単位、ディレクトリはファイルや別のディレクトリをまとめる場所です。パスは、その階層のどこに対象があるかを示す指定です。同じintro.txtという名前でも、違うディレクトリなら別のファイルになります。拡張子は種類を推測する手掛かりにはなりますが、名前だけで実際の内容や安全性まで保証するものではありません。
+
+### 例題　同じ相対パスでも、開始地点を変えると対象が変わる
+
+現在地が/studyならnotes/intro.txtは/study/notes/intro.txtです。現在地が/study/imagesへ移った後に同じnotes/intro.txtを使うと、この記法ではimagesの下のnotesを探します。元の目的地へ進むには、../でstudyへ戻ってからnotesへ進みます。先に現在の場所を確認することが、相対パスを読む第一歩です。
+
+ファイルが開けないときは、場所の指定が正しいかと、その利用者へ必要な操作が許されるかを別々に確認します。別の場所を探しているのに権限を広げても、目的のファイルを正しく指定したことにはなりません。以下では、OSの役割、記憶の管理、パスと権限の例をさらに読み進めます。
+
+<figure id="ip-os-files-directory-map" data-ip-visual-type="spatial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 330" width="480" height="495" role="img" aria-label="studyの下にnotesとimages。notesの中にintro.txt。現在はstudy" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">同じファイルへ、どこから進むか</text><path d="M28 57h20l8 7h27v29H28Z" fill="var(--mint)" stroke="currentColor"/><text x="92" y="81" text-anchor="start" font-size="16">study</text><circle cx="55" cy="75" r="28" fill="none" stroke="currentColor" stroke-width="3"/><path d="M105 132h20l8 7h27v29H105Z" fill="var(--mint)" stroke="currentColor"/><text x="169" y="156" text-anchor="start" font-size="16">notes</text><path d="M105 242h20l8 7h27v29H105Z" fill="var(--mint)" stroke="currentColor"/><text x="169" y="266" text-anchor="start" font-size="16">images</text><path d="M55 91v168h49M55 158h49M132 168v37h56" fill="none" stroke="currentColor"/><rect x="190" y="183" width="28" height="36" fill="var(--paper)" stroke="currentColor" /><text x="222" y="208" text-anchor="start" font-size="15">intro.txt</text><text x="160" y="307" text-anchor="middle" font-size="15">丸は現在のディレクトリ</text></g></svg><figcaption>ディレクトリはファイル等を階層的にまとめる場所です。相対パスは現在地からの道順なので、目的地が同じでも現在地で書き方が変わります。</figcaption></figure><figure id="ip-os-files-access-record" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-label="アクセス確認票：対象の場所と権限を分ける"><table><caption>アクセス確認票：対象の場所と権限を分ける</caption><thead><tr><th scope="col">確認対象</th><th scope="col">確認すること</th></tr></thead><tbody><tr><th scope="row">パス</th><td>同名の別フォルダーではないか</td></tr><tr><th scope="row">利用者</th><td>どのアカウントで実行したか</td></tr><tr><th scope="row">権限</th><td>読む・書く等の操作が許可されるか</td></tr><tr><th scope="row">状態</th><td>別の処理による使用や設定の条件はどうか</td></tr></tbody></table></div><figcaption>アクセス確認票：対象の場所と権限を分ける</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-os-files-visual-lab" data-ip-lab aria-labelledby="ip-os-files-visual-title"><h3 id="ip-os-files-visual-title">現在の場所を変え、同じファイルを指定する</h3><p>この例は/を根とし、/で階層を区切り、../で親へ戻る記法です。目的地は/study/notes/intro.txtで固定します。現在地の丸と相対パスを対応させます。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-os-files-choice">変える条件</label><select id="ip-os-files-choice" data-ip-lab-choice><option value="0">現在は/study</option><option value="1">現在は/study/notes</option><option value="2">現在は/study/images</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="現在はstudyです。その下のnotesへ進み、intro.txtを選びます。 絶対パスはどの場合も/study/notes/intro.txtで同じです。"><figure id="ip-os-files-case-0" data-ip-visual-type="spatial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 330" width="480" height="495" role="img" aria-label="studyの下にnotesとimages。notesの中にintro.txt。現在はstudy" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">同じファイルへ、どこから進むか</text><path d="M28 57h20l8 7h27v29H28Z" fill="var(--mint)" stroke="currentColor"/><text x="92" y="81" text-anchor="start" font-size="16">study</text><circle cx="55" cy="75" r="28" fill="none" stroke="currentColor" stroke-width="3"/><path d="M105 132h20l8 7h27v29H105Z" fill="var(--mint)" stroke="currentColor"/><text x="169" y="156" text-anchor="start" font-size="16">notes</text><path d="M105 242h20l8 7h27v29H105Z" fill="var(--mint)" stroke="currentColor"/><text x="169" y="266" text-anchor="start" font-size="16">images</text><path d="M55 91v168h49M55 158h49M132 168v37h56" fill="none" stroke="currentColor"/><rect x="190" y="183" width="28" height="36" fill="var(--paper)" stroke="currentColor" /><text x="222" y="208" text-anchor="start" font-size="15">intro.txt</text><text x="160" y="307" text-anchor="middle" font-size="15">丸は現在のディレクトリ</text></g></svg><figcaption>相対パス：notes/intro.txt</figcaption></figure><p>現在はstudyです。その下のnotesへ進み、intro.txtを選びます。 絶対パスはどの場合も/study/notes/intro.txtで同じです。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="現在のnotesには対象ファイルがあるため、ファイル名だけで指定できます。 絶対パスはどの場合も/study/notes/intro.txtで同じです。" hidden><figure id="ip-os-files-case-1" data-ip-visual-type="spatial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 330" width="480" height="495" role="img" aria-label="studyの下にnotesとimages。notesの中にintro.txt。現在はnotes" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">同じファイルへ、どこから進むか</text><path d="M28 57h20l8 7h27v29H28Z" fill="var(--mint)" stroke="currentColor"/><text x="92" y="81" text-anchor="start" font-size="16">study</text><path d="M105 132h20l8 7h27v29H105Z" fill="var(--mint)" stroke="currentColor"/><text x="169" y="156" text-anchor="start" font-size="16">notes</text><circle cx="132" cy="150" r="28" fill="none" stroke="currentColor" stroke-width="3"/><path d="M105 242h20l8 7h27v29H105Z" fill="var(--mint)" stroke="currentColor"/><text x="169" y="266" text-anchor="start" font-size="16">images</text><path d="M55 91v168h49M55 158h49M132 168v37h56" fill="none" stroke="currentColor"/><rect x="190" y="183" width="28" height="36" fill="var(--paper)" stroke="currentColor" /><text x="222" y="208" text-anchor="start" font-size="15">intro.txt</text><text x="160" y="307" text-anchor="middle" font-size="15">丸は現在のディレクトリ</text></g></svg><figcaption>相対パス：intro.txt</figcaption></figure><p>現在のnotesには対象ファイルがあるため、ファイル名だけで指定できます。 絶対パスはどの場合も/study/notes/intro.txtで同じです。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="imagesから一つ親のstudyへ戻り、同じ階層のnotesへ進みます。../は親を表します。 絶対パスはどの場合も/study/notes/intro.txtで同じです。" hidden><figure id="ip-os-files-case-2" data-ip-visual-type="spatial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 330" width="480" height="495" role="img" aria-label="studyの下にnotesとimages。notesの中にintro.txt。現在はimages" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">同じファイルへ、どこから進むか</text><path d="M28 57h20l8 7h27v29H28Z" fill="var(--mint)" stroke="currentColor"/><text x="92" y="81" text-anchor="start" font-size="16">study</text><path d="M105 132h20l8 7h27v29H105Z" fill="var(--mint)" stroke="currentColor"/><text x="169" y="156" text-anchor="start" font-size="16">notes</text><path d="M105 242h20l8 7h27v29H105Z" fill="var(--mint)" stroke="currentColor"/><text x="169" y="266" text-anchor="start" font-size="16">images</text><circle cx="132" cy="260" r="28" fill="none" stroke="currentColor" stroke-width="3"/><path d="M55 91v168h49M55 158h49M132 168v37h56" fill="none" stroke="currentColor"/><rect x="190" y="183" width="28" height="36" fill="var(--paper)" stroke="currentColor" /><text x="222" y="208" text-anchor="start" font-size="15">intro.txt</text><text x="160" y="307" text-anchor="middle" font-size="15">丸は現在のディレクトリ</text></g></svg><figcaption>相対パス：../notes/intro.txt</figcaption></figure><p>imagesから一つ親のstudyへ戻り、同じ階層のnotesへ進みます。../は親を表します。 絶対パスはどの場合も/study/notes/intro.txtで同じです。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>現在は/study</dt><dd>現在はstudyです。その下のnotesへ進み、intro.txtを選びます。 絶対パスはどの場合も/study/notes/intro.txtで同じです。</dd><dt>現在は/study/notes</dt><dd>現在のnotesには対象ファイルがあるため、ファイル名だけで指定できます。 絶対パスはどの場合も/study/notes/intro.txtで同じです。</dd><dt>現在は/study/images</dt><dd>imagesから一つ親のstudyへ戻り、同じ階層のnotesへ進みます。../は親を表します。 絶対パスはどの場合も/study/notes/intro.txtで同じです。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## 主記憶を使う仕組み
 

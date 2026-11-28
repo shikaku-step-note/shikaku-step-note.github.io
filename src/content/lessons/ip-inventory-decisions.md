@@ -5,7 +5,7 @@
   "title": "在庫管理と発注方式：欠品を防ぐ数量を決める",
   "description": "定量発注と定期発注の違いを、入荷までの日数と在庫の表から学びます。需要が変わる場合の発注量や、デシジョンツリーを使った費用の比較も練習します。",
   "unit": 1,
-  "order": 6,
+  "order": 8,
   "minutes": 85,
   "syllabus": [
     2
@@ -44,7 +44,7 @@
     }
   ],
   "sample": false,
-  "updated": "2026-11-20",
+  "updated": "2026-11-28",
   "inlineGlossary": [
     {
       "id": "inventory-reservation",
@@ -73,6 +73,8 @@
 <span id="ip-inventory-decisions-inputs"></span>
 
 ## 在庫表を読むときに区別する三つの数量
+
+<span id="ip-scope-2-4"></span>
 
 在庫とは、まだ使ったり販売したりしていない、手元にある品物です。発注とは、仕入先に品物を注文することをいいます。発注してもその場で品物が増えるわけではありません。注文を出してから、届いた品物を使えるまでの時間を<a class="lesson-term" data-lesson-term href="#lesson-term-procurement-lead-time">調達期間</a>といいます。発注のリードタイムとも呼ばれます。消費が続く間に次の入荷が間に合わなければ、注文を受けても渡せない、あるいは作業に必要な材料が足りないという**欠品**が起きます。
 
@@ -111,6 +113,70 @@
 もし30個が1営業日早く、5日目の始業時に届くなら、同じ発注残でも欠品は起きません。在庫ポジションはどちらも58個です。追加注文の重複を避ける資料と、欠品しそうな日を調べる資料では、見る情報が違います。前者では数量を、後者では日ごとの使用と入荷の順番を調べます。
 
 <span id="ip-inventory-decisions-fixed"></span>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-inventory-decisions-upgrade-foundations"></span>
+
+## 実在庫、引当済み、入荷予定を同じ時点へそろえる
+
+在庫管理では、現場にある数量だけでなく、その数量をどの注文へ使えるかを確認します。引当は、特定の注文へ在庫を確保することです。棚にある商品でも、すでに他の注文へ引き当てていれば、新しい注文に自由に使える数量ではありません。
+
+発注から入荷までには時間がかかります。この時間が調達リードタイムです。在庫が0になってから発注すると、その間の需要に応えられないため、消費量と入荷までの日数を考えて発注時点を決めます。安全在庫は、需要や納期の変動に備えるために余裕として持つ数量です。
+
+定量発注方式は、発注点などの条件へ達したときに一定量を発注します。定期発注方式は、一定の時点ごとに在庫や予定を調べ、次の入荷までに必要な数量を計算して発注します。「いつ頼むか」と「何個頼むか」のどちらを固定しているかを区別します。
+
+<figure id="ip-inventory-decisions-upgrade-shelf" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一ます十個として数量を表す在庫棚" viewBox="0 0 480 320" width="480" height="320" style="max-width:100%;height:auto;color:var(--ink)"><rect x="25" y="65" width="430" height="185" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="240" y="42" font-size="26" text-anchor="middle" fill="currentColor">保管棚：一ます10個</text><line x1="35" y1="145" x2="445" y2="145" stroke="currentColor" stroke-width="3"/><rect x="45" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="110" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="175" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="240" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="305" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="370" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><line x1="35" y1="230" x2="445" y2="230" stroke="currentColor" stroke-width="3"/><rect x="45" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="110" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="175" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="240" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="305" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="370" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="240" y="290" font-size="26" text-anchor="middle" fill="currentColor">0日後の在庫 60個</text></svg><figcaption id="ip-inventory-decisions-upgrade-shelf-caption">一ます10個として、発注した時点の60個を表します。引当や入荷予定とは区別します。</figcaption></figure>
+
+<span id="ip-inventory-decisions-upgrade-case-1"></span>
+
+### 基本例：今日使える数量を出す
+
+実在庫90個のうち、既存注文へ60個を確保しています。今日新しく使えるのは30個です。新規注文40個に対しては10個不足します。翌日の入荷予定を足した数量は、今日の出荷能力と同じではありません。
+
+<figure id="ip-inventory-decisions-upgrade-trend" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="在庫六十個から一日十個ずつ減る折れ線" viewBox="0 0 480 310" width="480" height="310" style="max-width:100%;height:auto;color:var(--ink)"><line x1="45" y1="260" x2="435" y2="260" stroke="currentColor" stroke-width="3"/><line x1="45" y1="260" x2="45" y2="50" stroke="currentColor" stroke-width="3"/><polyline points="45,104.0 105,130.0 165,156.0 225,182.0 285,208.0 345,234.0 405,260.0" fill="none" stroke="var(--teal)" stroke-width="4"/><circle cx="45" cy="104.0" r="5" fill="var(--teal)"/><text x="45" y="92.0" font-size="26" text-anchor="middle" fill="currentColor">60個</text><text x="45" y="275" font-size="26" text-anchor="middle" fill="currentColor">0日</text><circle cx="285" cy="208.0" r="5" fill="var(--teal)"/><text x="285" y="196.0" font-size="26" text-anchor="middle" fill="currentColor">20個</text><text x="285" y="275" font-size="26" text-anchor="middle" fill="currentColor">4日</text><circle cx="405" cy="260.0" r="5" fill="var(--teal)"/><text x="405" y="248.0" font-size="26" text-anchor="middle" fill="currentColor">0個</text><text x="405" y="275" font-size="26" text-anchor="middle" fill="currentColor">6日</text><line x1="285" y1="50" x2="285" y2="260" stroke="var(--muted)" stroke-width="2"/><text x="240" y="32" font-size="26" text-anchor="middle" fill="currentColor">入荷前の在庫の推移</text></svg><figcaption id="ip-inventory-decisions-upgrade-trend-caption">一日10個消費する仮定です。4日後は20個、6日後は0個になります。</figcaption></figure>
+
+<span id="ip-inventory-decisions-upgrade-case-2"></span>
+
+### 標準例：発注点を、入荷を待つ間の需要から読む
+
+一日10個使い、発注から入荷まで4日、安全在庫20個という単純化した条件です。リードタイム中の需要は40個なので、発注点は40＋20＝60個です。60個の時点で発注すれば、予定どおりに使った場合、入荷までに20個残る計算になります。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-inventory-decisions-visual-lab" aria-labelledby="ip-inventory-decisions-visual-lab-title"><h3 id="ip-inventory-decisions-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-inventory-decisions-lab-choice">条件の段階（0〜2）</label><input id="ip-inventory-decisions-lab-choice" type="range" data-ip-lab-choice min="0" max="2" step="1" value="0"><output data-ip-lab-value>0日後の在庫</output></fieldset><div data-ip-lab-state="0" data-ip-lab-label="0日後の在庫" data-ip-lab-summary="初めの60個から0日×10個を引き、在庫は60個です。予定の入荷時点や遅れと照合し、今ある数量だけで欠品しないと決めません。"><h4>0日後の在庫</h4><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一ます十個として数量を表す在庫棚" viewBox="0 0 480 320" width="480" height="320" style="max-width:100%;height:auto;color:var(--ink)"><rect x="25" y="65" width="430" height="185" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="240" y="42" font-size="26" text-anchor="middle" fill="currentColor">保管棚：一ます10個</text><line x1="35" y1="145" x2="445" y2="145" stroke="currentColor" stroke-width="3"/><rect x="45" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="110" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="175" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="240" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="305" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="370" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><line x1="35" y1="230" x2="445" y2="230" stroke="currentColor" stroke-width="3"/><rect x="45" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="110" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="175" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="240" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="305" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="370" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="240" y="290" font-size="26" text-anchor="middle" fill="currentColor">0日後の在庫 60個</text></svg><p>初めの60個から0日×10個を引き、在庫は60個です。予定の入荷時点や遅れと照合し、今ある数量だけで欠品しないと決めません。</p></div><div data-ip-lab-state="1" data-ip-lab-label="4日後の在庫" data-ip-lab-summary="初めの60個から4日×10個を引き、在庫は20個です。予定の入荷時点や遅れと照合し、今ある数量だけで欠品しないと決めません。" hidden><h4>4日後の在庫</h4><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一ます十個として数量を表す在庫棚" viewBox="0 0 480 320" width="480" height="320" style="max-width:100%;height:auto;color:var(--ink)"><rect x="25" y="65" width="430" height="185" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="240" y="42" font-size="26" text-anchor="middle" fill="currentColor">保管棚：一ます10個</text><line x1="35" y1="145" x2="445" y2="145" stroke="currentColor" stroke-width="3"/><rect x="45" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="110" y="88" width="45" height="50" rx="3" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="175" y="88" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="240" y="88" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="305" y="88" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="370" y="88" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><line x1="35" y1="230" x2="445" y2="230" stroke="currentColor" stroke-width="3"/><rect x="45" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="110" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="175" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="240" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="305" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="370" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="240" y="290" font-size="26" text-anchor="middle" fill="currentColor">4日後の在庫 20個</text></svg><p>初めの60個から4日×10個を引き、在庫は20個です。予定の入荷時点や遅れと照合し、今ある数量だけで欠品しないと決めません。</p></div><div data-ip-lab-state="2" data-ip-lab-label="6日後の在庫" data-ip-lab-summary="初めの60個から6日×10個を引き、在庫は0個です。予定の入荷時点や遅れと照合し、今ある数量だけで欠品しないと決めません。" hidden><h4>6日後の在庫</h4><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一ます十個として数量を表す在庫棚" viewBox="0 0 480 320" width="480" height="320" style="max-width:100%;height:auto;color:var(--ink)"><rect x="25" y="65" width="430" height="185" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="240" y="42" font-size="26" text-anchor="middle" fill="currentColor">保管棚：一ます10個</text><line x1="35" y1="145" x2="445" y2="145" stroke="currentColor" stroke-width="3"/><rect x="45" y="88" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="110" y="88" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="175" y="88" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="240" y="88" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="305" y="88" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="370" y="88" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><line x1="35" y1="230" x2="445" y2="230" stroke="currentColor" stroke-width="3"/><rect x="45" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="110" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="175" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="240" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="305" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="370" y="173" width="45" height="50" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="240" y="290" font-size="26" text-anchor="middle" fill="currentColor">6日後の在庫 0個</text></svg><p>初めの60個から6日×10個を引き、在庫は0個です。予定の入荷時点や遅れと照合し、今ある数量だけで欠品しないと決めません。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>0日後の在庫</dt><dd>初めの60個から0日×10個を引き、在庫は60個です。予定の入荷時点や遅れと照合し、今ある数量だけで欠品しないと決めません。</dd><dt>4日後の在庫</dt><dd>初めの60個から4日×10個を引き、在庫は20個です。予定の入荷時点や遅れと照合し、今ある数量だけで欠品しないと決めません。</dd><dt>6日後の在庫</dt><dd>初めの60個から6日×10個を引き、在庫は0個です。予定の入荷時点や遅れと照合し、今ある数量だけで欠品しないと決めません。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-inventory-decisions-upgrade-case-3"></span>
+
+### 条件変更例：入荷が遅れたときの残りを追う
+
+同じ60個の時点で発注しても、実際の入荷が6日後なら、需要は10×6＝60個です。在庫は0個まで減り、さらに遅れれば欠品となります。安全在庫20個は2日分の追加需要を吸収したと読めますが、どんな遅れでも防げる数量ではありません。
+
+<span id="ip-inventory-decisions-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+一日12個、リードタイム5日、安全在庫18個なら、単純化した発注点は何個ですか。7日後に入荷した場合、その時点までの需要と比べてどうなりますか。
+
+<details><summary>解答と考え方を読む</summary><p>発注点は12×5＋18＝78個です。7日分の需要は84個なので、他の入荷がなければ6個分不足します。予定と実際の時点を分けて計算します。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## 定量発注方式　決まった量を、必要になった時点で頼む
 

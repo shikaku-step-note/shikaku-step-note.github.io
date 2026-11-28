@@ -1,9 +1,10 @@
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
 import { parse } from 'yaml';
-import { units, syllabusItems, ipAssessments, ipSources, ipReviewed, fieldNames } from '../src/data/it-passport.ts';
+import { units, syllabusItems, ipAssessments, ipSources, ipReviewed, fieldNames, ipLearningStage } from '../src/data/it-passport.ts';
 const lessons = readdirSync('src/content/lessons')
   .filter((n) => n.startsWith('ip-') && n.endsWith('.md'))
   .map((n) => ({ data: parse(readFileSync(`src/content/lessons/${n}`, 'utf8').split('---')[1]) }))
+  .filter((lesson) => lesson.data.unit && !lesson.data.sample && !lesson.data.archived)
   .sort((a, b) => a.data.order - b.data.order);
 const tests = ipAssessments(lessons);
 const total = lessons.reduce((n, l) => n + l.data.minutes, 0);
@@ -29,12 +30,18 @@ for (const field of ['strategy', 'management', 'technology']) {
       const d = l.data;
       lines.push(
         `│  │  ├─ STEP ${d.order} ${d.title} [${d.stableId}] 約${d.minutes}分`,
+        `│  │  │  学習段階：${ipLearningStage(d.stableId)}（当サイト独自の区分）`,
         `│  │  │  目標：${d.objectives.join('／')}`,
         `│  │  │  前提：${d.prerequisite}`,
         `│  │  │  公式対応：${d.syllabus.map((n) => `${n}.${syllabusItems[n - 1]}`).join('／')}`,
         `│  │  │  理解度チェック：${tests.find((test) => test.id === d.stableId + '-check').questions.length}問 [${d.stableId}-check]`,
         `│  │  │  次：${lessons.find((x) => x.data.order === d.order + 1)?.data.title ?? '入力式総復習→資料付きケース演習→模試'}`,
       );
+      const source = readFileSync(`src/content/lessons/${d.stableId}.md`, 'utf8');
+      const activity = source.match(/<section[^>]*id="([^"]+)"[^>]*data-ip-lab/)
+        ?? source.match(/<section[^>]*data-ip-lab[^>]*id="([^"]+)"/);
+      if (!activity) throw new Error(`Missing visual teaching activity for ${d.stableId}`);
+      lines.push(`│  │  │  図で確かめる練習：${activity[1]}（一時的な操作・得点には加算しない）`);
     }
     for (const a of tests.filter((a) => a.unit === unit.id && a.kind !== 'lesson'))
       lines.push(`│  │  └─ ${a.title} ${a.questions.length}問 [${a.id}] 時間制限なし`);

@@ -5,7 +5,7 @@
   "title": "経営データの読解演習：改善案を数字で選ぶ",
   "description": "母数の異なるデータを比較し、利益と費用の資料を照合して、改善案を選ぶ手順を練習します。",
   "unit": 1,
-  "order": 5,
+  "order": 7,
   "minutes": 55,
   "syllabus": [
     2,
@@ -24,14 +24,34 @@
   ],
   "glossary": [],
   "sample": false,
-  "updated": "2026-11-20",
+  "updated": "2026-11-28",
   "inlineGlossary": [
-    {"id": "comparison-unit", "term": "比較の単位", "definition": "何を一つの観測として数えるかを決めたものです。この例では注文を一件ずつ数えます。"},
-    {"id": "denominator", "term": "分母", "definition": "割合を求めるときに割る側の数です。この章の取違い率では、対象となる注文の総数を使います。"},
-    {"id": "percentage-point", "term": "パーセントポイント", "definition": "二つの百分率を引いたときの差の単位です。5％から2％への変化は3ポイントの低下です。"},
-    {"id": "rate-of-decrease", "term": "減少率", "definition": "どれだけ減ったかを、もとの量に対する割合で示した値です。10件から4件への変化なら、6÷10＝60％です。"},
-    {"id": "variable-cost", "term": "変動費", "definition": "仕事の量に応じて変わる費用です。この章では、取違いが減ると不要になる再配送費などを指します。"}
-  ],
+    {
+      "id": "comparison-unit",
+      "term": "比較の単位",
+      "definition": "何を一つの観測として数えるかを決めたものです。この例では注文を一件ずつ数えます。"
+    },
+    {
+      "id": "denominator",
+      "term": "分母",
+      "definition": "割合を求めるときに割る側の数です。この章の取違い率では、対象となる注文の総数を使います。"
+    },
+    {
+      "id": "percentage-point",
+      "term": "パーセントポイント",
+      "definition": "二つの百分率を引いたときの差の単位です。5％から2％への変化は3ポイントの低下です。"
+    },
+    {
+      "id": "rate-of-decrease",
+      "term": "減少率",
+      "definition": "どれだけ減ったかを、もとの量に対する割合で示した値です。10件から4件への変化なら、6÷10＝60％です。"
+    },
+    {
+      "id": "variable-cost",
+      "term": "変動費",
+      "definition": "仕事の量に応じて変わる費用です。この章では、取違いが減ると不要になる再配送費などを指します。"
+    }
+  ]
 }
 ---
 
@@ -52,6 +72,68 @@
 <figure id="ip-reading-business-data-existing-visual"><svg viewBox="0 0 340 145" width="340" height="145" role="img" aria-label="取違い率の横棒図。東3％、西5％、南2％。同じ尺度で西の棒が最も長い。" style="max-width:100%;height:auto"><g fill="currentColor" font-size="14"><text x="12" y="35">東</text><text x="12" y="74">西</text><text x="12" y="113">南</text><rect x="42" y="18" width="138" height="21" rx="3" opacity=".45"/><rect x="42" y="57" width="230" height="21" rx="3" opacity=".75"/><rect x="42" y="96" width="92" height="21" rx="3" opacity=".45"/><text x="190" y="35">3％</text><text x="282" y="74">5％</text><text x="144" y="113">2％</text></g><path d="M42 12v110" stroke="currentColor"/></svg><figcaption>注文1件当たりの率を同じ尺度で比べます。表の件数順位と図の率順位が異なる点に注目してください。</figcaption></figure>
 
 全店の取違い率は、3％・5％・2％の平均ではありません。全店で36件、注文は1,200件なので、36÷1,200＝3％です。店ごとの率を平均すると各店を同じ重みで扱います。注文ごとの率を求めるときは各注文を同じ重みで扱うため、件数から計算します。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-reading-business-data-upgrade-foundations"></span>
+
+## 率を比べる前に、分子が分母の中に含まれるかを見る
+
+業務資料の率は、「何件のうち、条件を満たすのが何件か」という関係を表します。分子の件数が別の期間や別の店舗を対象にしていれば、その割算の値を同じ意味の率として比較できません。数字を式へ代入する前に、対象、期間、状態をそろえる必要があります。
+
+全体の率は、各集団の分子を合計し、対応する分母を合計して求めます。集団ごとの率を単純平均すると、それぞれの集団を同じ重さとして扱います。集団の人数や試行数が違う場合、その平均と全体の率が一致するとは限りません。
+
+<figure id="ip-reading-business-data-upgrade-rates" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="率の分母になる来店数" viewBox="0 0 480 215" width="480" height="215" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">A店</text><rect x="175" y="42" width="45.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="225.0" y="67" font-size="26" text-anchor="start" fill="currentColor">100件</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">B店</text><rect x="175" y="117" width="135.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="315.0" y="142" font-size="26" text-anchor="start" fill="currentColor">300件</text><text x="175" y="175" font-size="26" text-anchor="start" fill="currentColor">棒の上限 400件</text></svg><figcaption id="ip-reading-business-data-upgrade-rates-caption">購入20件と30件は、それぞれ100件と300件を分母にします。</figcaption></figure>
+
+<span id="ip-reading-business-data-upgrade-case-1"></span>
+
+### 基本例：店舗ごとの規模を反映する
+
+A店は購入20件／来店100件で20％、B店は購入30件／来店300件で10％です。全体は50÷400＝12.5％です。二つの率を単純平均した15％とは異なり、来店の多いB店の状況がより大きく反映されています。
+
+<figure id="ip-reading-business-data-upgrade-source" data-ip-visual-type="artifact"><div class="ip-worked-artifact"><p><strong>同じ期間の来店・購入集計</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-reading-business-data-strategy-doc-source-caption"><table><caption id="ip-reading-business-data-strategy-doc-source-caption">同じ期間の来店・購入集計</caption><thead><tr><th scope="col">店舗</th><th scope="col">来店</th><th scope="col">購入</th><th scope="col">率</th></tr></thead><tbody><tr><th scope="row">A</th><td>100</td><td>20</td><td>20％</td></tr><tr><th scope="row">B</th><td>300</td><td>30</td><td>10％</td></tr><tr><th scope="row">合計</th><td>400</td><td>50</td><td>12.5％</td></tr></tbody></table></div></div><figcaption id="ip-reading-business-data-upgrade-source-caption">合計の率は件数の合計から求めます。20％と10％の単純平均ではありません。</figcaption></figure>
+
+<span id="ip-reading-business-data-upgrade-case-2"></span>
+
+### 標準例：施策の効果を利益までつなぐ
+
+施策により追加購入が40件、一件当たり売上3,000円、単位変動費1,800円、施策費30,000円とします。追加の限界利益は40×1,200＝48,000円なので、施策費を引いた利益増分は18,000円です。購入件数が増えたという事実から、費用を引いた成果へ進みます。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-reading-business-data-visual-lab" aria-labelledby="ip-reading-business-data-visual-lab-title"><h3 id="ip-reading-business-data-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-reading-business-data-lab-choice">比較する条件</label><select id="ip-reading-business-data-lab-choice" data-ip-lab-choice><option value="0">元の来店構成</option><option value="1">A店が多い構成</option><option value="2">同じ人数で比較</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-label="元の来店構成" data-ip-lab-summary="購入は100×0.2＋300×0.1＝50件、来店は400件で、全体は12.5％です。各店の率が同じでも、構成が変わると全体率が変わります。"><h4>元の来店構成</h4><div class="ip-worked-artifact"><p><strong>店舗別率はA20％、B10％のまま</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-reading-business-data-strategy-doc-state0-caption"><table><caption id="ip-reading-business-data-strategy-doc-state0-caption">店舗別率はA20％、B10％のまま</caption><thead><tr><th scope="col">項目</th><th scope="col">件数</th></tr></thead><tbody><tr><th scope="row">A来店</th><td>100</td></tr><tr><th scope="row">B来店</th><td>300</td></tr><tr><th scope="row">購入合計</th><td>50</td></tr><tr><th scope="row">全体率</th><td>12.5％</td></tr></tbody></table></div></div><p>購入は100×0.2＋300×0.1＝50件、来店は400件で、全体は12.5％です。各店の率が同じでも、構成が変わると全体率が変わります。</p></div><div data-ip-lab-state="1" data-ip-lab-label="A店が多い構成" data-ip-lab-summary="購入は300×0.2＋100×0.1＝70件、来店は400件で、全体は17.5％です。各店の率が同じでも、構成が変わると全体率が変わります。" hidden><h4>A店が多い構成</h4><div class="ip-worked-artifact"><p><strong>店舗別率はA20％、B10％のまま</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-reading-business-data-strategy-doc-state1-caption"><table><caption id="ip-reading-business-data-strategy-doc-state1-caption">店舗別率はA20％、B10％のまま</caption><thead><tr><th scope="col">項目</th><th scope="col">件数</th></tr></thead><tbody><tr><th scope="row">A来店</th><td>300</td></tr><tr><th scope="row">B来店</th><td>100</td></tr><tr><th scope="row">購入合計</th><td>70</td></tr><tr><th scope="row">全体率</th><td>17.5％</td></tr></tbody></table></div></div><p>購入は300×0.2＋100×0.1＝70件、来店は400件で、全体は17.5％です。各店の率が同じでも、構成が変わると全体率が変わります。</p></div><div data-ip-lab-state="2" data-ip-lab-label="同じ人数で比較" data-ip-lab-summary="購入は200×0.2＋200×0.1＝60件、来店は400件で、全体は15％です。各店の率が同じでも、構成が変わると全体率が変わります。" hidden><h4>同じ人数で比較</h4><div class="ip-worked-artifact"><p><strong>店舗別率はA20％、B10％のまま</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-reading-business-data-strategy-doc-state2-caption"><table><caption id="ip-reading-business-data-strategy-doc-state2-caption">店舗別率はA20％、B10％のまま</caption><thead><tr><th scope="col">項目</th><th scope="col">件数</th></tr></thead><tbody><tr><th scope="row">A来店</th><td>200</td></tr><tr><th scope="row">B来店</th><td>200</td></tr><tr><th scope="row">購入合計</th><td>60</td></tr><tr><th scope="row">全体率</th><td>15％</td></tr></tbody></table></div></div><p>購入は200×0.2＋200×0.1＝60件、来店は400件で、全体は15％です。各店の率が同じでも、構成が変わると全体率が変わります。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>元の来店構成</dt><dd>購入は100×0.2＋300×0.1＝50件、来店は400件で、全体は12.5％です。各店の率が同じでも、構成が変わると全体率が変わります。</dd><dt>A店が多い構成</dt><dd>購入は300×0.2＋100×0.1＝70件、来店は400件で、全体は17.5％です。各店の率が同じでも、構成が変わると全体率が変わります。</dd><dt>同じ人数で比較</dt><dd>購入は200×0.2＋200×0.1＝60件、来店は400件で、全体は15％です。各店の率が同じでも、構成が変わると全体率が変わります。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-reading-business-data-upgrade-case-3"></span>
+
+### 条件変更例：評価する対象が変わる
+
+施策費は同じでも、追加購入が20件なら限界利益24,000円で、利益増分は−6,000円です。広告の反応が増えたとしても、購入へつながる数や費用によって結論が変わります。予測件数と確定した実績も区別し、検証した結果で再計算します。
+
+<span id="ip-reading-business-data-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+A窓口は成功45件／試行50件、B窓口は成功70件／試行100件です。全体の成功率を小数第1位まで求めてください。
+
+<details><summary>解答と考え方を読む</summary><p>成功は115件、試行は150件なので約76.7％です。90％と70％の単純平均80％は、二つの窓口を同じ試行数として重み付けする計算です。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## 改善したときの利益を求める
 

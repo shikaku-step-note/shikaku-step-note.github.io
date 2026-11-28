@@ -1,43 +1,155 @@
 ---
 {
-  'stableId': 'ip-strategy',
-  'qualification': 'it-passport',
-  'title': '経営戦略と目標・評価',
-  'description': '戦略分析の軸を使い分ける。KGIとKPIを結び付ける。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 10,
-  'minutes': 115,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 3,
-  'syllabus': [9, 11],
-  'objectives': ['戦略分析の軸を使い分ける', 'KGIとKPIを結び付ける'],
-  'prerequisite': '直前の「標準化と互換性」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['SWOT分析', 'KGI', 'KPI', 'PPM'],
-  'glossary':
-    [
-      { 'term': 'SWOT分析', 'definition': '内部の強み・弱みと外部の機会・脅威を整理する分析。' },
-      { 'term': 'KGI', 'definition': '最終的な目標がどれだけ達成されたかを示す指標。' },
-      { 'term': 'KPI', 'definition': '最終目標に至る過程で重要な活動や状態を測る指標。' },
-      { 'term': 'PPM', 'definition': '市場成長率と相対的市場占有率で事業への資源配分を考える方法。' },
-    ],
-  "inlineGlossary": [
-    {"id": "swot", "term": "SWOT分析"},
-    {"id": "kgi", "term": "KGI"},
-    {"id": "kpi", "term": "KPI"},
-    {"id": "ppm", "term": "PPM"},
-    {"id": "csf", "term": "CSF", "definition": "重要成功要因（Critical Success Factor）です。目標達成のために外せない条件を指し、その達成状況を測る指標がKPIです。"},
-    {"id": "bsc", "term": "BSC", "definition": "バランススコアカード（Balanced Scorecard）です。財務・顧客・内部プロセス・学習と成長などの視点から戦略の進捗を捉えます。"}
+  "stableId": "ip-strategy",
+  "qualification": "it-passport",
+  "title": "経営戦略と目標・評価",
+  "description": "戦略分析の軸を使い分ける。KGIとKPIを結び付ける。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 14,
+  "minutes": 115,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 3,
+  "syllabus": [
+    9,
+    11
   ],
+  "objectives": [
+    "戦略分析の軸を使い分ける",
+    "KGIとKPIを結び付ける"
+  ],
+  "prerequisite": "直前の「標準化と互換性」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "SWOT分析",
+    "KGI",
+    "KPI",
+    "PPM"
+  ],
+  "glossary": [
+    {
+      "term": "SWOT分析",
+      "definition": "内部の強み・弱みと外部の機会・脅威を整理する分析。"
+    },
+    {
+      "term": "KGI",
+      "definition": "最終的な目標がどれだけ達成されたかを示す指標。"
+    },
+    {
+      "term": "KPI",
+      "definition": "最終目標に至る過程で重要な活動や状態を測る指標。"
+    },
+    {
+      "term": "PPM",
+      "definition": "市場成長率と相対的市場占有率で事業への資源配分を考える方法。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "swot",
+      "term": "SWOT分析"
+    },
+    {
+      "id": "kgi",
+      "term": "KGI"
+    },
+    {
+      "id": "kpi",
+      "term": "KPI"
+    },
+    {
+      "id": "ppm",
+      "term": "PPM"
+    },
+    {
+      "id": "csf",
+      "term": "CSF",
+      "definition": "重要成功要因（Critical Success Factor）です。目標達成のために外せない条件を指し、その達成状況を測る指標がKPIです。"
+    },
+    {
+      "id": "bsc",
+      "term": "BSC",
+      "definition": "バランススコアカード（Balanced Scorecard）です。財務・顧客・内部プロセス・学習と成長などの視点から戦略の進捗を捉えます。"
+    }
+  ]
 }
 ---
 
 ## 環境と自社を分けて分析する
+
+<span id="ip-scope-9-1"></span>
 
 経営戦略を考えるときは、自社が持つ資源と、自社の外で起きている変化を整理します。<a class="lesson-term" data-lesson-term href="#lesson-term-swot">SWOT分析</a>は、内部の強み（Strength）と弱み（Weakness）、外部の機会（Opportunity）と脅威（Threat）に分ける方法です。強みと機会はどちらも好ましい材料に見えますが、前者は自社の特徴、後者は外部の状況です。取り組む施策を選ぶために、どちらから生じた条件かを区別します。
 
 たとえば、自社に熟練した修理担当者が多いことは内部の強みです。修理して長く使う顧客が市場で増えていることは外部の機会です。二つを組み合わせると、修理サービスへ力を入れるという案ができます。市場の需要が増えていても、その仕事を受ける人員が不足していれば、先に育成や提携が必要になります。
 
 **PEST分析**は政治・経済・社会・技術という四つの観点で外部環境を見る方法、**3C分析**は顧客・競合・自社を見る方法です。整理した表の名称だけで結論は出ません。次に比較する案の違いが何で、その案を実行するための資源があるかを確かめます。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-strategy-upgrade-foundations"></span>
+
+## 分析の軸を決めてから、選ぶ施策の条件を比べる
+
+経営戦略は、目標を実現するために、どの市場で、どの強みを使い、経営資源をどう配分するかを考えるものです。分析手法は判断の材料を整理する道具であり、表の一つの欄へ分類しただけで施策が自動的に決まるわけではありません。
+
+SWOT分析は、自社内部の強みと弱み、外部環境の機会と脅威を区別します。同じ変化でも自社に有利か不利かは事業の状況に依存します。3Cでは顧客・競合・自社を整理し、PPMでは市場成長率と相対的市場占有率などの軸で事業を考えます。軸が違う手法を同じ表として読み替えないようにします。
+
+<span id="ip-scope-11-1"></span>
+
+目標を管理するときは、最終的な成果を示すKGI、その達成へ向かう過程を測るKPI、重要成功要因を表すCSFなどを対応させます。指標を多く置くことより、どの指標の変化が何の成果を示すかを説明できることが大切です。
+
+<figure id="ip-strategy-upgrade-axes" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="相対的占有率と市場成長率の二軸の模式図" viewBox="0 0 480 320" width="480" height="320" style="max-width:100%;height:auto;color:var(--ink)"><line x1="70" y1="240" x2="430" y2="240" stroke="currentColor" stroke-width="3"/><line x1="70" y1="240" x2="70" y2="30" stroke="currentColor" stroke-width="3"/><line x1="250" y1="30" x2="250" y2="240" stroke="var(--muted)" stroke-width="1"/><line x1="70" y1="135" x2="430" y2="135" stroke="var(--muted)" stroke-width="1"/><circle cx="190" cy="75" r="20" fill="var(--teal)"/><text x="190" y="67" font-size="26" text-anchor="middle" fill="var(--paper)">A</text><circle cx="310" cy="180" r="20" fill="var(--blue)" stroke="currentColor"/><text x="310" y="188" font-size="26" text-anchor="middle" fill="currentColor">B</text><text x="250" y="285" font-size="26" text-anchor="middle" fill="currentColor">相対的な占有率</text><text x="80" y="25" font-size="26" text-anchor="start" fill="currentColor">成長率</text><text x="90" y="268" font-size="26" text-anchor="start" fill="currentColor">低</text><text x="410" y="268" font-size="26" text-anchor="start" fill="currentColor">高</text></svg><figcaption id="ip-strategy-upgrade-axes-caption">模式図のAは成長率が高く相対的な位置が低い側、Bはその逆です。投資判断には収益や資源等も確認します。</figcaption></figure>
+
+<span id="ip-strategy-upgrade-case-1"></span>
+
+### 基本例：自社の事実と市場の事実を分ける
+
+自社の短納期の配送体制は内部の強み、競合の新規参入は外部の変化です。どちらも有利・不利へ影響しますが、改善する相手や制御できる範囲が違います。競合の参入を自社の弱みと呼ぶと、どの事実を変える施策なのかが曖昧になります。
+
+<figure id="ip-strategy-upgrade-evidence" data-ip-visual-type="artifact"><div class="ip-worked-artifact"><p><strong>市場占有率の比較資料</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-strategy-strategy-doc-evidence-caption"><table><caption id="ip-strategy-strategy-doc-evidence-caption">市場占有率の比較資料</caption><thead><tr><th scope="col">事業</th><th scope="col">自社</th><th scope="col">最大競合</th><th scope="col">相対値</th></tr></thead><tbody><tr><th scope="row">A</th><td>20％</td><td>40％</td><td>0.5</td></tr><tr><th scope="row">B</th><td>30％</td><td>25％</td><td>1.2</td></tr></tbody></table></div></div><figcaption id="ip-strategy-upgrade-evidence-caption">相対値は自社÷最大競合です。市場成長率と同じ値ではありません。</figcaption></figure>
+
+<span id="ip-strategy-upgrade-case-2"></span>
+
+### 標準例：相対的な市場占有率を求める
+
+<span id="ip-scope-9-2"></span>
+
+自社の占有率24％、最大の競合が30％なら、競合を基準とする相対的市場占有率は24÷30＝0.8です。市場成長率が高いという別の事実があっても、相対的な位置が高いことにはなりません。事業の成長と、自社の競争上の位置を別の軸で読みます。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-strategy-visual-lab" aria-labelledby="ip-strategy-visual-lab-title"><h3 id="ip-strategy-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-strategy-lab-choice">比較する条件</label><select id="ip-strategy-lab-choice" data-ip-lab-choice><option value="0">内部の強み</option><option value="1">外部の機会</option><option value="2">外部の脅威</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-label="内部の強み" data-ip-lab-summary="自社の資源や能力に関する事実なので内部へ分類します。外部環境の変化とは制御できる範囲が違います。"><h4>内部の強み</h4><div class="ip-worked-artifact"><p><strong>SWOTへ対応させる事実</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-strategy-strategy-doc-state0-caption"><table><caption id="ip-strategy-strategy-doc-state0-caption">SWOTへ対応させる事実</caption><thead><tr><th scope="col">事実</th><th scope="col">位置</th></tr></thead><tbody><tr><th scope="row">自社の短納期配送体制</th><td>内部・強み</td></tr></tbody></table></div></div><p>自社の資源や能力に関する事実なので内部へ分類します。外部環境の変化とは制御できる範囲が違います。</p></div><div data-ip-lab-state="1" data-ip-lab-label="外部の機会" data-ip-lab-summary="自社の外にある需要の変化です。事業に有利な機会となるかを、自社の能力や競争状況と併せて判断します。" hidden><h4>外部の機会</h4><div class="ip-worked-artifact"><p><strong>SWOTへ対応させる事実</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-strategy-strategy-doc-state1-caption"><table><caption id="ip-strategy-strategy-doc-state1-caption">SWOTへ対応させる事実</caption><thead><tr><th scope="col">事実</th><th scope="col">位置</th></tr></thead><tbody><tr><th scope="row">対象市場の需要拡大</th><td>外部・機会となる可能性</td></tr></tbody></table></div></div><p>自社の外にある需要の変化です。事業に有利な機会となるかを、自社の能力や競争状況と併せて判断します。</p></div><div data-ip-lab-state="2" data-ip-lab-label="外部の脅威" data-ip-lab-summary="競合の動きは外部環境の事実です。自社の弱みと混同せず、何の影響に対応する施策かを考えます。" hidden><h4>外部の脅威</h4><div class="ip-worked-artifact"><p><strong>SWOTへ対応させる事実</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-strategy-strategy-doc-state2-caption"><table><caption id="ip-strategy-strategy-doc-state2-caption">SWOTへ対応させる事実</caption><thead><tr><th scope="col">事実</th><th scope="col">位置</th></tr></thead><tbody><tr><th scope="row">競合が同分野へ新規参入</th><td>外部・脅威となる可能性</td></tr></tbody></table></div></div><p>競合の動きは外部環境の事実です。自社の弱みと混同せず、何の影響に対応する施策かを考えます。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>内部の強み</dt><dd>自社の資源や能力に関する事実なので内部へ分類します。外部環境の変化とは制御できる範囲が違います。</dd><dt>外部の機会</dt><dd>自社の外にある需要の変化です。事業に有利な機会となるかを、自社の能力や競争状況と併せて判断します。</dd><dt>外部の脅威</dt><dd>競合の動きは外部環境の事実です。自社の弱みと混同せず、何の影響に対応する施策かを考えます。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-strategy-upgrade-case-3"></span>
+
+### 条件変更例：活動量だけの達成を成果へつなぐ
+
+営業訪問100件というKPIを達成しても、受注率や利益率が低下すれば、目標利益へ届かない場合があります。訪問件数、成約率、一件当たり利益をつなぎ、どの段階が変わったかを確認します。成果を示す指標と活動の記録を混同しません。
+
+<span id="ip-strategy-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+市場成長率は同じ二事業で、自社占有率がA20％、B30％、最大競合がA40％、B25％です。相対的市場占有率を求め、比較できることを説明してください。
+
+<details><summary>解答と考え方を読む</summary><p>Aは0.5、Bは1.2です。競合に対する相対的な占有率はBが高いと読めます。ただし必要投資、収益、資源等も考える必要があり、この一指標だけで投資案が自動確定するわけではありません。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## 事業の成長と資源配分
 

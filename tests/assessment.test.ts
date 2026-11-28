@@ -4,7 +4,8 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { parse } from 'yaml';
 import { newAttempt, gradeAttempt, remainingSeconds, compatibleAttempt } from '../src/lib/assessment';
 import { emptyData, validateData, mergeData, StudyStorage } from '../src/lib/storage';
-import { ipAssessments, questionBank, units, syllabusItems, mockQuestions, ipTextbookVersion } from '../src/data/it-passport';
+import { ipAssessments, questionBank, units, syllabusItems, mockQuestions, ipTextbookVersion, ipUpgradeVersion, ipUpgradeLessons } from '../src/data/it-passport';
+import upgradeManifest from '../src/data/ip-upgrade-manifest.json';
 import { indexedDB } from 'fake-indexeddb';
 const lessons = readdirSync('src/content/lessons')
   .filter((n) => n.startsWith('ip-') && n.endsWith('.md'))
@@ -22,7 +23,8 @@ test('mismatched question records cannot be reinterpreted or scored', () => {
   assert.throws(() => gradeAttempt(mock, b));
 });
 test('current curriculum covers all 63 official items and all 23 units, with valid original banks', () => {
-  assert.equal(lessons.length, 47);
+  assert.equal(lessons.length, upgradeManifest.afterLessons);
+  assert.ok(lessons.length >= 74);
   assert.equal(syllabusItems.length, 63);
   assert.equal(new Set(lessons.map((l) => l.data.unit)).size, 23);
   assert.deepEqual(
@@ -33,7 +35,7 @@ test('current curriculum covers all 63 official items and all 23 units, with val
     assert.equal(l.data.sample, false);
     const original = questionBank[l.data.stableId];
     if (original) {
-      assert.equal(l.data.glossary.length, 4);
+      assert.ok(l.data.glossary.length >= 4);
       assert.equal(original.lesson.length, 3);
       assert.equal(original.review.length, 2);
     }
@@ -47,7 +49,7 @@ test('current curriculum covers all 63 official items and all 23 units, with val
     assert.equal(new Set(a.questions.map((q) => q.id)).size, a.questions.length);
     for (const q of a.questions) {
       if (q.input === 'number' || q.input === 'text') {
-        assert.ok(a.kind === 'lesson' || a.id === 'ip-applied-review' || (a.kind === 'review' && a.unit !== undefined));
+        assert.ok(a.kind === 'lesson' || a.id === 'ip-applied-review' || a.id === 'ip-review-all' || (a.kind === 'review' && a.unit !== undefined));
         assert.ok(q.accepted?.length && q.explanation.length > 8 && ids.has(q.lesson));
         continue;
       }
@@ -205,10 +207,11 @@ test('the three reading chapters are integrated into the main study sequence', (
   ];
   for (const { id, after, answers } of definitions) {
     const lesson = lessons.find((entry) => entry.data.stableId === id)!;
-    assert.equal(lesson.data.order, lessons.find((entry) => entry.data.stableId === after)!.data.order + 1);
+    assert.ok(lesson.data.order > lessons.find((entry) => entry.data.stableId === after)!.data.order);
     const practice = assessments.find((assessment) => assessment.id === id + '-check')!;
-    assert.equal(practice.version, ipTextbookVersion);
-    const numeric = practice.questions.filter((question) => question.input === 'number');
+    assert.equal(practice.version, ipUpgradeLessons[id]?.length ? ipUpgradeVersion : ipTextbookVersion);
+    const addedIDs = new Set((ipUpgradeLessons[id] ?? []).map((question) => question.id));
+    const numeric = practice.questions.filter((question) => question.input === 'number' && !addedIDs.has(question.id));
     assert.deepEqual(numeric.map((question) => Number(question.accepted![0])), answers);
   }
 });

@@ -1,39 +1,74 @@
 ---
 {
-  'stableId': 'ip-agile',
-  'qualification': 'it-passport',
-  'title': '開発プロセス・アジャイルとDevOps',
-  'description': 'ウォーターフォールとアジャイルの選び方を、不確実な条件と確認する証拠から学びます。スクラムの役割、レビューと振返り、CI・DevOpsの範囲を例題で整理します。',
-  'order': 18,
-  'minutes': 65,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 9,
-  'syllabus': [26],
-  'objectives': ['ウォーターフォールと反復開発を比較する', 'アジャイルの役割と継続的な改善を説明する'],
-  'prerequisite': '直前の「システム開発とテスト・移行」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['アジャイル', 'プロダクトバックログ', 'DevOps', 'CI'],
-  'glossary':
-    [
-      {
-        'term': 'アジャイル',
-        'definition': '短い周期で成果とフィードバックを重ね、変化に対応する開発の考え方。',
-      },
-      {
-        'term': 'プロダクトバックログ',
-        'definition': 'プロダクトに必要な改善や機能などを優先順位付きで管理する一覧。',
-      },
-      { 'term': 'DevOps', 'definition': '開発と運用の連携を強め継続的な価値提供を図る文化・実践。' },
-      { 'term': 'CI', 'definition': '変更を頻繁に統合し自動ビルドやテスト等で確認する取組。' },
-    ],
-  "inlineGlossary": [
-    {"id": "agile", "term": "アジャイル"},
-    {"id": "product-backlog", "term": "プロダクトバックログ"},
-    {"id": "devops", "term": "DevOps"},
-    {"id": "ci", "term": "CI"},
-    {"id": "sprint", "term": "スプリント", "definition": "スクラムで、決めた目標に向けて作業する一定の期間です。"},
-    {"id": "retrospective", "term": "レトロスペクティブ", "definition": "スクラムで、チームが進め方を振り返り、次のスプリントで試す改善を考える場です。"}
+  "stableId": "ip-agile",
+  "qualification": "it-passport",
+  "title": "開発プロセス・アジャイルとDevOps",
+  "description": "ウォーターフォールとアジャイルの選び方を、不確実な条件と確認する証拠から学びます。スクラムの役割、レビューと振返り、CI・DevOpsの範囲を例題で整理します。",
+  "order": 28,
+  "minutes": 90,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 9,
+  "syllabus": [
+    26
   ],
+  "objectives": [
+    "ウォーターフォールと反復開発を比較する",
+    "アジャイルの役割と継続的な改善を説明する"
+  ],
+  "prerequisite": "直前の「システム開発とテスト・移行」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "アジャイル",
+    "プロダクトバックログ",
+    "DevOps",
+    "CI"
+  ],
+  "glossary": [
+    {
+      "term": "アジャイル",
+      "definition": "短い周期で成果とフィードバックを重ね、変化に対応する開発の考え方。"
+    },
+    {
+      "term": "プロダクトバックログ",
+      "definition": "プロダクトに必要な改善や機能などを優先順位付きで管理する一覧。"
+    },
+    {
+      "term": "DevOps",
+      "definition": "開発と運用の連携を強め継続的な価値提供を図る文化・実践。"
+    },
+    {
+      "term": "CI",
+      "definition": "変更を頻繁に統合し自動ビルドやテスト等で確認する取組。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "agile",
+      "term": "アジャイル"
+    },
+    {
+      "id": "product-backlog",
+      "term": "プロダクトバックログ"
+    },
+    {
+      "id": "devops",
+      "term": "DevOps"
+    },
+    {
+      "id": "ci",
+      "term": "CI"
+    },
+    {
+      "id": "sprint",
+      "term": "スプリント",
+      "definition": "スクラムで、決めた目標に向けて作業する一定の期間です。"
+    },
+    {
+      "id": "retrospective",
+      "term": "レトロスペクティブ",
+      "definition": "スクラムで、チームが進め方を振り返り、次のスプリントで試す改善を考える場です。"
+    }
+  ]
 }
 ---
 
@@ -46,6 +81,29 @@
 プロトタイピングでは、画面や処理の試作品を使い、利用者が求めていることや技術上の疑問を早く確かめます。試す目的が画面の使いやすさなら、試作品が好評でも、同時接続への強さまでは分かりません。何を検証したかを明確にして、得られた結果を設計へ反映します。
 
 <a class="lesson-term" data-lesson-term href="#lesson-term-agile">アジャイル</a>は、短い周期で使える成果を作り、評価を受けながら次に取り組む内容を見直す開発の考え方です。確認した結果に応じて優先順位を変えられるように、目標や完成の条件を共有します。
+
+
+<span id="ip-agile-upgrade-foundations"></span>
+
+## 短い反復でも、完成の意味と責任を明確にする
+
+アジャイルで短くするのは、学んだことを次の判断へ返すまでの間隔です。計画や品質確認をなくすわけではありません。短い期間に何を確かめるかを決め、使える成果とその記録を作り、結果から次の優先順位や進め方を見直します。要求が変わるからこそ、いま何を完成と認めるかを共有する必要があります。
+
+スクラムでは、プロダクトオーナーは価値と優先順位の判断、スクラムマスターはスクラムを理解して実践できるようにする支援、開発者は成果を作る仕事と品質に関わります。これを「上司がすべての作業を割り振る組織図」とだけ考えると、自律的に計画し学ぶ意図が伝わりません。役割と、個々の作業を行う人を区別して読みましょう。
+
+スプリントは決めた長さの反復期間です。プロダクトバックログには必要な仕事を優先順位とともに整理し、その中からスプリントの目標に向けた仕事を選びます。途中で新しい情報が出たときも、目標を無視して仕事を無制限に足すのではなく、影響を話し合います。終わらなかった仕事を名前だけ完成へ変えると、次の計画の前提も壊れます。
+
+### 例題　レビューと振返りの問いを分ける
+
+空室検索の試作品を利用者へ見せたところ、日付を選ぶ順番で迷うことが分かりました。これは、作ったものが利用者の目的に合うかを検討する材料です。改善候補を一覧へ戻して、次に価値のある変更を選びます。スプリントレビューは、完成した成果と環境の変化を関係者と確認し、今後へつなげる場です。
+
+一方、試作品の確認依頼が一人へ集中し、作業が毎回三日待つことも分かりました。こちらはチームの進め方の問題なので、レトロスペクティブで待ちの原因や対策を考えます。確認の時間を決める、前提を依頼時にそろえるなどの案を試し、次の反復で待ち時間が減ったかを測ります。成果物をどう変えるかと、作り方をどう改善するかは、関連していても同じ問いではありません。
+
+自動ビルドやテストが通ることも、利用者の目的を満たしたことと同じではありません。CIで技術的な不整合を早く発見し、利用者の観察で要求の理解を深め、運用の記録で安定性を確かめる、と異なる証拠を組み合わせます。以下では、開発モデルの選択から反復と改善へつながる例を詳しく読みます。
+
+<figure id="ip-agile-backlog-record" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-label="学習用の改善一覧：大きな要望を確かめられる単位へ"><table><caption>学習用の改善一覧：大きな要望を確かめられる単位へ</caption><thead><tr><th scope="col">項目</th><th scope="col">今回の完了条件</th><th scope="col">後で学ぶこと</th></tr></thead><tbody><tr><th scope="row">空室検索</th><td>日付を変えて空室を探せる</td><td>検索条件の選びやすさ</td></tr><tr><th scope="row">予約確定</th><td>重複予約を防いで番号を返す</td><td>入力時に困る箇所</td></tr><tr><th scope="row">取消し</th><td>期限内の予約を取り消せる</td><td>案内文が伝わるか</td></tr></tbody></table></div><figcaption>学習用の改善一覧：大きな要望を確かめられる単位へ</figcaption></figure><figure id="ip-agile-work-left" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 325" width="480" height="487.5" role="img" aria-label="残っている作業の推移。開始12件,2日9件,4日9件,6日4件,終了0件" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="12" y="23" text-anchor="start" font-size="16">残っている作業の推移</text><text x="12" y="69" text-anchor="start" font-size="16">開始</text><rect x="76" y="52" width="208.0" height="24" fill="var(--mint)" stroke="currentColor" /><text x="284.0" y="95" text-anchor="end" font-size="14">12件</text><text x="12" y="121" text-anchor="start" font-size="16">2日</text><rect x="76" y="104" width="156.0" height="24" fill="var(--blue)" stroke="currentColor" /><text x="232.0" y="147" text-anchor="end" font-size="14">9件</text><text x="12" y="173" text-anchor="start" font-size="16">4日</text><rect x="76" y="156" width="156.0" height="24" fill="var(--mint)" stroke="currentColor" /><text x="232.0" y="199" text-anchor="end" font-size="14">9件</text><text x="12" y="225" text-anchor="start" font-size="16">6日</text><rect x="76" y="208" width="69.33333333333333" height="24" fill="var(--blue)" stroke="currentColor" /><text x="145.33333333333331" y="251" text-anchor="end" font-size="14">4件</text><text x="12" y="277" text-anchor="start" font-size="16">終了</text><rect x="76" y="260" width="0.0" height="24" fill="var(--mint)" stroke="currentColor" /><text x="76.0" y="303" text-anchor="end" font-size="14">0件</text></g></svg><figcaption>同じ単位の作業を数えた学習例です。途中で作業を追加した場合や大きさが違う場合には、件数の減少だけで生産性を断定しません。</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-agile-visual-lab" data-ip-lab aria-labelledby="ip-agile-visual-title"><h3 id="ip-agile-visual-title">観察した事実に合わせて、次の確認を選ぶ</h3><p>利用者の要求、実装の正しさ、チームの進め方では、必要な証拠が異なります。記録を変えて、何を確認する反復なのかを読みます。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label><input type="radio" name="ip-agile-case" data-ip-lab-choice value="0" checked> 利用者が操作できない</label><label><input type="radio" name="ip-agile-case" data-ip-lab-choice value="1"> 計算が仕様と違う</label><label><input type="radio" name="ip-agile-case" data-ip-lab-choice value="2"> 確認待ちが長い</label></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="利用者が目的を達成できるかを学ぶための変更です。機能の優先順位と実際の操作を結び付けます。"><figure id="ip-agile-case-0" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="反復のふり返り資料。観察：利用者が途中で停止。候補：文言と順序を変更。確認：試作品で操作を観察" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">反復のふり返り資料</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">観察：利用者が途中で停止</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">候補：文言と順序を変更</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">確認：試作品で操作を観察</text></g></svg><figcaption>操作が分からない</figcaption></figure><p>利用者が目的を達成できるかを学ぶための変更です。機能の優先順位と実際の操作を結び付けます。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="正しい計算の仕様が分かっているため、不具合の修正と試験が必要です。利用者の好みだけを聞いても正しさは確認できません。" hidden><figure id="ip-agile-case-1" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="反復のふり返り資料。観察：料金が仕様と不一致。候補：計算処理を修正。確認：境界と回帰の試験" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">反復のふり返り資料</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">観察：料金が仕様と不一致</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">候補：計算処理を修正</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">確認：境界と回帰の試験</text></g></svg><figcaption>集計の計算が誤る</figcaption></figure><p>正しい計算の仕様が分かっているため、不具合の修正と試験が必要です。利用者の好みだけを聞いても正しさは確認できません。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="成果物の好みではなく、仕事の進め方を改善する課題です。振返りで対策を選び、次の反復で効果を確かめます。" hidden><figure id="ip-agile-case-2" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="反復のふり返り資料。観察：レビュー待ちが3日。候補：確認時間を決める。確認：次の反復で待ちを測る" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">反復のふり返り資料</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">観察：レビュー待ちが3日</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">候補：確認時間を決める</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">確認：次の反復で待ちを測る</text></g></svg><figcaption>チームの受渡しが滞る</figcaption></figure><p>成果物の好みではなく、仕事の進め方を改善する課題です。振返りで対策を選び、次の反復で効果を確かめます。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>利用者が操作できない</dt><dd>利用者が目的を達成できるかを学ぶための変更です。機能の優先順位と実際の操作を結び付けます。</dd><dt>計算が仕様と違う</dt><dd>正しい計算の仕様が分かっているため、不具合の修正と試験が必要です。利用者の好みだけを聞いても正しさは確認できません。</dd><dt>確認待ちが長い</dt><dd>成果物の好みではなく、仕事の進め方を改善する課題です。振返りで対策を選び、次の反復で効果を確かめます。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## スクラムの基本
 

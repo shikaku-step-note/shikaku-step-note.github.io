@@ -1,33 +1,74 @@
 ---
 {
-  'stableId': 'ip-ecommerce',
-  'qualification': 'it-passport',
-  'title': 'eビジネスとデジタルサービス',
-  'description': '取引の組合せと事業モデルを区別する。電子商取引の指標を計算する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 14,
-  'minutes': 95,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 5,
-  'syllabus': [16],
-  'objectives': ['取引の組合せと事業モデルを区別する', '電子商取引の指標を計算する'],
-  'prerequisite': '直前の「生産・設計とIoTシステム」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['BtoC', 'サブスクリプション', 'CVR', 'CPA'],
-  'glossary':
-    [
-      { 'term': 'BtoC', 'definition': '企業と一般消費者の間で行われる取引。' },
-      { 'term': 'サブスクリプション', 'definition': '継続的な利用などに対して定期的に料金を支払う方式。' },
-      { 'term': 'CVR', 'definition': '訪問など定義した母数に対し、購入等の成果に至った割合。' },
-      { 'term': 'CPA', 'definition': '広告費を成果件数で割って求める、成果1件当たりの獲得費用。' },
-    ],
-  "inlineGlossary": [
-    {"id": "btoc", "term": "BtoC"},
-    {"id": "subscription", "term": "サブスクリプション"},
-    {"id": "cvr", "term": "CVR"},
-    {"id": "cpa", "term": "CPA"},
-    {"id": "ctr", "term": "CTR", "definition": "クリック率（Click-Through Rate）です。広告などが表示された回数のうち、クリックされた回数の割合を指します。"},
-    {"id": "freemium", "term": "フリーミアム", "definition": "基本機能を無料で提供し、追加の機能や容量などを有料にする仕組みです。"}
+  "stableId": "ip-ecommerce",
+  "qualification": "it-passport",
+  "title": "eビジネスとデジタルサービス",
+  "description": "取引の組合せと事業モデルを区別する。電子商取引の指標を計算する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 19,
+  "minutes": 95,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 5,
+  "syllabus": [
+    16
   ],
+  "objectives": [
+    "取引の組合せと事業モデルを区別する",
+    "電子商取引の指標を計算する"
+  ],
+  "prerequisite": "直前の「生産・設計とIoTシステム」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "BtoC",
+    "サブスクリプション",
+    "CVR",
+    "CPA"
+  ],
+  "glossary": [
+    {
+      "term": "BtoC",
+      "definition": "企業と一般消費者の間で行われる取引。"
+    },
+    {
+      "term": "サブスクリプション",
+      "definition": "継続的な利用などに対して定期的に料金を支払う方式。"
+    },
+    {
+      "term": "CVR",
+      "definition": "訪問など定義した母数に対し、購入等の成果に至った割合。"
+    },
+    {
+      "term": "CPA",
+      "definition": "広告費を成果件数で割って求める、成果1件当たりの獲得費用。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "btoc",
+      "term": "BtoC"
+    },
+    {
+      "id": "subscription",
+      "term": "サブスクリプション"
+    },
+    {
+      "id": "cvr",
+      "term": "CVR"
+    },
+    {
+      "id": "cpa",
+      "term": "CPA"
+    },
+    {
+      "id": "ctr",
+      "term": "CTR",
+      "definition": "クリック率（Click-Through Rate）です。広告などが表示された回数のうち、クリックされた回数の割合を指します。"
+    },
+    {
+      "id": "freemium",
+      "term": "フリーミアム",
+      "definition": "基本機能を無料で提供し、追加の機能や容量などを有料にする仕組みです。"
+    }
+  ]
 }
 ---
 
@@ -35,9 +76,77 @@
 
 **電子商取引（EC）**は、インターネットなどのネットワークを通じて行う商取引です。画面の運営者だけを見ると、実際に商品を売る人や、代金を受け取る人を取り違えることがあります。まず、契約の当事者を確認します。
 
+<span id="ip-scope-16-1"></span>
+
 企業同士の取引がBtoB、企業と消費者の取引が<a class="lesson-term" data-lesson-term href="#lesson-term-btoc">BtoC</a>、消費者同士の取引がCtoCです。「B」はBusiness、「C」はConsumerを表します。たとえば個人が不要品を別の個人へ売る場では、アプリの運営会社が企業であっても、商品の売買の当事者は個人同士です。
 
+<span id="ip-scope-16-2"></span>
+
 次に、注文を受ける人、支払を処理する人、品物を引き渡す人をたどります。注文の記録があるだけでは、代金の決済や発送が済んだとは判断できません。返金を求める窓口と実際に返金処理を行う者が違う場合もあるため、業務の状態と責任を分けて記録する必要があります。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-ecommerce-upgrade-foundations"></span>
+
+## 取引の当事者と、成立している状態を別々に確かめる
+
+電子商取引は、ネットワークを利用して取引する仕組みです。企業同士のBtoB、企業と消費者のBtoC、消費者同士のCtoCなど、誰と誰の取引かで業務上の役割や必要な確認が変わります。画面で注文できることだけでなく、契約、決済、配送、返品などの流れを考えます。
+
+注文の受付、決済の確定、出荷、配達、返金は別の状態です。画面へ注文完了と表示されたことが、実際の入金や配送完了まで示すとは限りません。どの処理の完了を表示しているかを明確にし、対応する記録と照合します。
+
+EDIは、企業間の取引情報を共通の形式や手順で電子的に交換する考え方です。電子メールへ自由形式の文章を送る場合と比べ、注文番号、商品コード、数量等の意味をそろえて処理しやすくなります。形式が共通でも、業務上の状態や単位の合意は必要です。
+
+<figure id="ip-ecommerce-upgrade-order" data-ip-visual-type="artifact"><div class="ip-worked-artifact"><p><strong>取引E025の状態確認</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-ecommerce-strategy-doc-order-caption"><table><caption id="ip-ecommerce-strategy-doc-order-caption">取引E025の状態確認</caption><thead><tr><th scope="col">記録</th><th scope="col">状態</th></tr></thead><tbody><tr><th scope="row">注文</th><td>受付済み</td></tr><tr><th scope="row">決済</th><td>確定済み</td></tr><tr><th scope="row">出荷</th><td>未実施</td></tr><tr><th scope="row">取消</th><td>受付済み</td></tr><tr><th scope="row">返金</th><td>結果未確認</td></tr></tbody></table></div></div><figcaption id="ip-ecommerce-upgrade-order-caption">一つの完了欄でまとめず、各処理の状態を同じ注文へ対応させます。</figcaption></figure>
+
+<span id="ip-ecommerce-upgrade-case-1"></span>
+
+### 基本例：受付と支払を分ける
+
+注文E025を受け付けましたが、決済処理はまだ確定していません。受注記録を作ったことを理由に入金済みと記録すると、後の未収確認ができなくなります。注文番号で決済結果を対応させ、失敗や未確定の扱いを定めます。
+
+<figure id="ip-ecommerce-upgrade-timeline" data-ip-visual-type="timeline"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="注文から決済、出荷、配達へ進む基本的な取引の時間軸" viewBox="0 0 480 320" width="480" height="320" style="max-width:100%;height:auto;color:var(--ink)"><line x1="45" y1="150" x2="435" y2="150" stroke="currentColor" stroke-width="3"/><circle cx="60" cy="150" r="9" fill="var(--teal)"/><text x="60" y="115" font-size="26" text-anchor="middle" fill="currentColor">注文</text><circle cx="180" cy="150" r="9" fill="var(--teal)"/><text x="180" y="115" font-size="26" text-anchor="middle" fill="currentColor">決済</text><circle cx="300" cy="150" r="9" fill="var(--teal)"/><text x="300" y="115" font-size="26" text-anchor="middle" fill="currentColor">出荷</text><circle cx="420" cy="150" r="9" fill="var(--teal)"/><text x="420" y="115" font-size="26" text-anchor="middle" fill="currentColor">配達</text><rect x="260" y="200" width="80" height="50" rx="3" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><line x1="300" y1="200" x2="300" y2="250" stroke="currentColor" stroke-width="2"/><text x="240" y="290" font-size="26" text-anchor="middle" fill="currentColor">記録ごとに完了を確認</text></svg><figcaption id="ip-ecommerce-upgrade-timeline-caption">順序の単純化した例です。実際の決済・出荷の条件は取引により異なるため、合意したルールで読みます。</figcaption></figure>
+
+<span id="ip-ecommerce-upgrade-case-2"></span>
+
+### 標準例：再送された要求を二重注文にしない
+
+通信の応答が届かず、利用者が同じ注文をもう一度送った場面です。同じ取引かどうかを識別できないと、二重の請求や出荷が発生するおそれがあります。注文の識別子と処理済みの状態を照合し、再送と新しい取引を区別できる仕組みが必要です。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-ecommerce-visual-lab" aria-labelledby="ip-ecommerce-visual-lab-title"><h3 id="ip-ecommerce-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-ecommerce-lab-choice">比較する条件</label><select id="ip-ecommerce-lab-choice" data-ip-lab-choice><option value="0">注文受付直後</option><option value="1">決済後の取消</option><option value="2">返金まで確認</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-label="注文受付直後" data-ip-lab-summary="受付の記録があるだけでは、決済が確定したことを示しません。"><h4>注文受付直後</h4><div class="ip-worked-artifact"><p><strong>注文E025・状態票</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-ecommerce-strategy-doc-state0-caption"><table><caption id="ip-ecommerce-strategy-doc-state0-caption">注文E025・状態票</caption><thead><tr><th scope="col">処理</th><th scope="col">状態</th></tr></thead><tbody><tr><th scope="row">決済</th><td>未確定</td></tr><tr><th scope="row">出荷</th><td>未実施</td></tr><tr><th scope="row">取消</th><td>なし</td></tr><tr><th scope="row">返金</th><td>不要</td></tr></tbody></table></div></div><p>受付の記録があるだけでは、決済が確定したことを示しません。</p></div><div data-ip-lab-state="1" data-ip-lab-label="決済後の取消" data-ip-lab-summary="取消と未出荷は確認できますが、返金完了の証拠はありません。返金の依頼と結果を追います。" hidden><h4>決済後の取消</h4><div class="ip-worked-artifact"><p><strong>注文E025・状態票</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-ecommerce-strategy-doc-state1-caption"><table><caption id="ip-ecommerce-strategy-doc-state1-caption">注文E025・状態票</caption><thead><tr><th scope="col">処理</th><th scope="col">状態</th></tr></thead><tbody><tr><th scope="row">決済</th><td>確定済み</td></tr><tr><th scope="row">出荷</th><td>未実施</td></tr><tr><th scope="row">取消</th><td>受付済み</td></tr><tr><th scope="row">返金</th><td>未確認</td></tr></tbody></table></div></div><p>取消と未出荷は確認できますが、返金完了の証拠はありません。返金の依頼と結果を追います。</p></div><div data-ip-lab-state="2" data-ip-lab-label="返金まで確認" data-ip-lab-summary="返金の記録も対応しました。取消、出荷、決済、返金を同じ取引へ結び付けて確認します。" hidden><h4>返金まで確認</h4><div class="ip-worked-artifact"><p><strong>注文E025・状態票</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-ecommerce-strategy-doc-state2-caption"><table><caption id="ip-ecommerce-strategy-doc-state2-caption">注文E025・状態票</caption><thead><tr><th scope="col">処理</th><th scope="col">状態</th></tr></thead><tbody><tr><th scope="row">決済</th><td>確定後に返金</td></tr><tr><th scope="row">出荷</th><td>未実施</td></tr><tr><th scope="row">取消</th><td>受付済み</td></tr><tr><th scope="row">返金</th><td>完了</td></tr></tbody></table></div></div><p>返金の記録も対応しました。取消、出荷、決済、返金を同じ取引へ結び付けて確認します。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>注文受付直後</dt><dd>受付の記録があるだけでは、決済が確定したことを示しません。</dd><dt>決済後の取消</dt><dd>取消と未出荷は確認できますが、返金完了の証拠はありません。返金の依頼と結果を追います。</dd><dt>返金まで確認</dt><dd>返金の記録も対応しました。取消、出荷、決済、返金を同じ取引へ結び付けて確認します。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-ecommerce-upgrade-case-3"></span>
+
+### 条件変更例：取消と返金を別々に記録する
+
+出荷前に注文を取り消しても、決済済みなら返金の処理と結果の確認が残ります。注文の状態を取消へ変えただけで返金済みとは限りません。取消対象、出荷状況、決済と返金の記録を同じ取引へ結び付けます。
+
+<span id="ip-ecommerce-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+注文は取消済み、出荷は未実施、カード決済は確定済みですが返金結果が未確認です。何が終わり、何が残っていますか。
+
+<details><summary>解答と考え方を読む</summary><p>注文取消と未出荷の確認はできますが、返金の完了は確認できません。決済を特定し、返金の依頼と結果を追い、利用者への案内もそろえます。状態を一つの完了欄へまとめないことが要点です。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## 収益の仕組みを比較する
 

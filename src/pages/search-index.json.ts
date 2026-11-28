@@ -49,7 +49,13 @@ export async function GET() {
         subject: l.data.subject,
         unit: l.data.unit,
         url: href(`qualifications/${l.data.qualification}/${l.data.stableId}/`),
-        keywords: [...l.data.keywords, qualifications.find((q) => q.id === l.data.qualification)!.name],
+        keywords: [...new Set([
+          ...l.data.keywords,
+          ...(l.data.qualification === 'it-passport'
+            ? [...l.data.glossary.map((term) => term.term), ...l.data.inlineGlossary.map((term) => term.term)]
+            : []),
+          qualifications.find((q) => q.id === l.data.qualification)!.name,
+        ])],
       })),
       ...zeirishiDeepUnits.map((unit) => ({
         id: unit.id,

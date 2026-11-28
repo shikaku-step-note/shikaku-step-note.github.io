@@ -1,0 +1,16 @@
+{
+  "checked": "2026-11-28",
+  "scope": "Units13–17, all existing13 chapters retained and deepened; new7 independently teachable methods",
+  "existingSequence": ["ip-binary","ip-statistics","ip-regression-residuals","ip-ai-data","ip-algorithms","ip-function-trace","ip-languages","ip-computer","ip-architecture","ip-os-files","ip-office-oss","ip-reading-spreadsheets","ip-spreadsheet-lookups"],
+  "additions": [
+    {"id":"ip-logic-decisions","after":"ip-binary","unit":13,"syllabus":[33],"outcome":"Translate compound conditions into sets, negate correctly and diagnose boundary rows","reason":"Existing binary chapter introduces sets but binary place-value and condition interpretation need independent practice; original instruction retained"},
+    {"id":"ip-information-coding","after":"ip-logic-decisions","unit":13,"syllabus":[35],"outcome":"Interpret coding, sampling, quantization, byte size and compression under explicit assumptions","reason":"AI chapter combines measurement/coding with learning; encoding and data-volume reasoning need their own complete method"},
+    {"id":"ip-model-evaluation","after":"ip-ai-data","unit":13,"syllabus":[34,35],"outcome":"Read classification evidence, distinguish errors and test-data leakage and select evaluation appropriate to use","reason":"Keep full AI foundations and add an independently worked model-evaluation procedure; specialized metrics optional where beyond syllabus"},
+    {"id":"ip-search-sort","after":"ip-algorithms","unit":14,"syllabus":[36,37],"outcome":"Trace search and sorting, maintain bounds and compare prerequisite conditions","reason":"Data structures and control flow remain together in existing foundation; choosing search/sort methods requires a separate unfamiliar trace"},
+    {"id":"ip-processing-performance","after":"ip-computer","unit":15,"syllabus":[40,41,42],"outcome":"Trace CPU and memory roles, diagnose a bottleneck and calculate explicit simple timing/transfer examples","reason":"Device recognition and actual processing/measurement are distinct skills; no CPU microarchitecture expertise claimed"},
+    {"id":"ip-virtualization-cloud","after":"ip-architecture","unit":16,"syllabus":[43,44],"outcome":"Identify shared vs isolated resources, service responsibilities and capacity/performance assumptions","reason":"Existing reliability chapter keeps all availability calculations; cloud/virtualization selection merits its own instruction"},
+    {"id":"ip-spreadsheet-aggregation","after":"ip-spreadsheet-lookups","unit":17,"syllabus":[47],"outcome":"Choose grouping and conditional aggregation, preserve row alignment and verify totals","reason":"Lookup and copied-reference chapters do not fully teach many-row conditional aggregation; retain them intact"}
+  ],
+  "retainedCountEvidence": "Detailed final teaching/example/fresh-practice anchors will be added to foundations-review.json. Retaining a chapter is not evidence of completeness by itself.",
+  "scopeBoundary": "Official IP outcomes determine required difficulty. Detailed programming syntax, advanced statistics, CPU internals and specialized cloud administration are optional explanatory enrichment, not exam coverage claims."
+}

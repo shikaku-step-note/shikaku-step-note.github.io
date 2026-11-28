@@ -1,0 +1,1188 @@
+{
+  "lessons": {
+    "ip-test-design": [
+      {
+        "id": "ip-test-design-upgrade-1",
+        "lesson": "ip-test-design",
+        "field": "management",
+        "prompt": "整数の受付範囲が5以上12以下である。下限と上限の受付可否を挟んで調べる組はどれか。",
+        "options": [
+          "4・5・12・13",
+          "5・6・7・8",
+          "1・2・3・4",
+          "6・7・10・11"
+        ],
+        "answer": 0,
+        "explanation": "4は下限の直前、5は受付できる下限、12は受付できる上限、13は上限の直後です。内側の値だけでは、以上・以下の取り違えを見つけにくくなります。"
+      },
+      {
+        "id": "ip-test-design-upgrade-2",
+        "lesson": "ip-test-design",
+        "field": "management",
+        "prompt": "整数1〜30を受け付ける仕様で、同値分割の基本的な区分として適切なのはどれか。",
+        "options": [
+          "1〜10、11〜20、21〜30だけ",
+          "0以下、1〜30、31以上",
+          "偶数、奇数だけ",
+          "すべてを一つの区分にする"
+        ],
+        "answer": 1,
+        "explanation": "受付可否を判断する仕様なので、有効範囲と上下の無効範囲を分けます。空欄や文字の扱いは別の条件として追加確認します。"
+      },
+      {
+        "id": "ip-test-design-upgrade-3",
+        "lesson": "ip-test-design",
+        "field": "management",
+        "prompt": "判定関数へ値を直接渡すと正しいが、画面から送る項目名の誤りで処理できない。最も直接的な試験対象はどれか。",
+        "options": [
+          "受入文書の字体だけ",
+          "画面と判定部品の受渡し",
+          "同じ関数への直接入力だけ",
+          "運用担当者の人数だけ"
+        ],
+        "answer": 1,
+        "explanation": "関数そのものの入力と出力が正しくても、画面からの受渡しは別の対象です。送信項目と受信項目を含む結合の試験が必要です。"
+      },
+      {
+        "id": "ip-test-design-upgrade-4",
+        "lesson": "ip-test-design",
+        "field": "management",
+        "prompt": "不具合修正後、以前正常だった予約取消しが動くか確かめる主な目的はどれか。",
+        "options": [
+          "回帰の確認",
+          "新規利用者の募集",
+          "初期費用の見積り",
+          "利用者認証の省略"
+        ],
+        "answer": 0,
+        "explanation": "修正した箇所だけでなく、既存機能への意図しない影響を確認する回帰テストです。"
+      },
+      {
+        "id": "ip-test-design-upgrade-5",
+        "lesson": "ip-test-design",
+        "field": "management",
+        "prompt": "仕様変更で上限が40から45へ変わった。期待結果を扱う方法はどれか。",
+        "options": [
+          "旧上限40をすべての正解に使い続ける",
+          "新しい仕様から期待結果を作り、40付近と45付近の扱いを確認する",
+          "実行結果をそのまま正解として保存する",
+          "受け付ける値だけを試す"
+        ],
+        "answer": 1,
+        "explanation": "仕様変更なら、以前と違う結果が正しい場合があります。新しい境界と、旧境界付近も含めた期待結果を先に求めます。"
+      },
+      {
+        "id": "ip-test-design-upgrade-6",
+        "lesson": "ip-test-design",
+        "field": "management",
+        "prompt": "負荷の要件が「500件のうち95％以上を2秒以内」と合意された。2秒以内が476件だった。該当する割合は何％か。小数第1位までで入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "476÷500×100＝95.2％です。平均時間が短いだけでなく、合意した割合を同じ500件から求めます。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "95.2"
+        ]
+      },
+      {
+        "id": "ip-test-design-upgrade-7",
+        "lesson": "ip-test-design",
+        "field": "management",
+        "prompt": "仕様では18以上を受け付けるが、実装は18より大きい値だけを受け付ける。30だけの試験で分からなかった誤りを直接発見する入力はどれか。",
+        "options": [
+          "18",
+          "30",
+          "40",
+          "50"
+        ],
+        "answer": 0,
+        "explanation": "18は正しい仕様では受付、誤った実装では拒否となる境界です。結果が異なる値を選びます。"
+      },
+      {
+        "id": "ip-test-design-upgrade-8",
+        "lesson": "ip-test-design",
+        "field": "management",
+        "prompt": "受入テストの位置付けとして適切なのはどれか。",
+        "options": [
+          "ソースコードの行数だけ数える",
+          "利用者等が合意した受入条件の充足を確かめる",
+          "部品内のすべての分岐を必ず実行することだけを目的にする",
+          "見つかった不具合は必ず運用開始後に直す"
+        ],
+        "answer": 1,
+        "explanation": "受入判断に必要な業務条件や品質条件を確かめます。内部構造に基づく分岐確認とは分類の軸が違います。"
+      }
+    ],
+    "ip-migration-maintenance": [
+      {
+        "id": "ip-migration-maintenance-upgrade-1",
+        "lesson": "ip-migration-maintenance",
+        "field": "management",
+        "prompt": "旧台帳はA80、B120、C50、新台帳はA80、B110、C60である。確認できることはどれか。",
+        "options": [
+          "合計が一致するので各人の残高も一致する",
+          "件数と合計は一致するが、BとCの残高は不一致",
+          "件数が違う",
+          "金額の単位が違うと断定できる"
+        ],
+        "answer": 1,
+        "explanation": "両方3件250ですが、Bは10減りCは10増えています。相殺される誤りは合計だけでは検出できません。"
+      },
+      {
+        "id": "ip-migration-maintenance-upgrade-2",
+        "lesson": "ip-migration-maintenance",
+        "field": "management",
+        "prompt": "旧台帳のC03がなく、新台帳に同額のD04が現れた。直接必要な確認はどれか。",
+        "options": [
+          "画面の色だけ比べる",
+          "件数だけ数える",
+          "識別子の対応表とキー別の内容を確認する",
+          "合計が同じなら承認する"
+        ],
+        "answer": 2,
+        "explanation": "番号変換の仕様どおりなのか、欠落と混入なのかを対応表で確認します。キーの意味と値をそろえる必要があります。"
+      },
+      {
+        "id": "ip-migration-maintenance-upgrade-3",
+        "lesson": "ip-migration-maintenance",
+        "field": "management",
+        "prompt": "旧システムを10時に止め、新側で12件を受け付けた後、旧側へ戻す。適切なのはどれか。",
+        "options": [
+          "10時の複製を起動するだけで12件も復元される",
+          "12件を識別し、重複なく旧側へ反映する手順を用意する",
+          "新側の記録は戻す前にすべて消す",
+          "戻す判断は停止時間の上限を過ぎてから始める"
+        ],
+        "answer": 1,
+        "explanation": "10時以降の取引は旧側にありません。注文や支払状態などを含め、どの更新を戻すか決めます。"
+      },
+      {
+        "id": "ip-migration-maintenance-upgrade-4",
+        "lesson": "ip-migration-maintenance",
+        "field": "management",
+        "prompt": "段階移行を選ぶ前に特に確認すべきことはどれか。",
+        "options": [
+          "利用者の人数だけ",
+          "切替え単位の間で共有するデータや連携",
+          "画面の背景色だけ",
+          "テスト結果を保存しないこと"
+        ],
+        "answer": 1,
+        "explanation": "移行済みと未移行が共存するため、共有データの二重更新や受渡しを扱えるか確認します。"
+      },
+      {
+        "id": "ip-migration-maintenance-upgrade-5",
+        "lesson": "ip-migration-maintenance",
+        "field": "management",
+        "prompt": "並行移行で旧側と新側の結果を比べるときの注意点はどれか。",
+        "options": [
+          "二系統を使う負担と正本を明確にする",
+          "結果が違えば常に新側を正解にする",
+          "二重入力なら照合は不要である",
+          "必ず旧側の更新を先に破棄する"
+        ],
+        "answer": 0,
+        "explanation": "照合のための負担と、不一致時に業務が参照する正本を定めます。両方が自由に異なる更新をすると差が広がります。"
+      },
+      {
+        "id": "ip-migration-maintenance-upgrade-6",
+        "lesson": "ip-migration-maintenance",
+        "field": "management",
+        "prompt": "移行元の残高が円、移行先が千円である。移行元2,400,000円に対応する移行先の数値を入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "1千円は1,000円なので2,400,000÷1,000＝2,400です。単位をそろえず数値だけを比べないようにします。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "2400"
+        ]
+      },
+      {
+        "id": "ip-migration-maintenance-upgrade-7",
+        "lesson": "ip-migration-maintenance",
+        "field": "management",
+        "prompt": "法令の変更へ対応する修正と、見つかったプログラムの誤りを直す修正について適切なのはどれか。",
+        "options": [
+          "両方とも運用開始前の開発で、保守には含まれない",
+          "目的は異なるが、どちらも運用中の保守で扱うことがある",
+          "法令対応なら影響調査は不要である",
+          "不具合修正なら回帰テストはできない"
+        ],
+        "answer": 1,
+        "explanation": "環境の変化への適応と、不具合の修正では目的が違いますが、運用中のシステムを必要な状態に保つ変更として扱えます。"
+      },
+      {
+        "id": "ip-migration-maintenance-upgrade-8",
+        "lesson": "ip-migration-maintenance",
+        "field": "management",
+        "prompt": "本番へ反映するプログラムと試験済みプログラムの版が一致するか確かめる主な管理はどれか。",
+        "options": [
+          "構成管理",
+          "進捗管理",
+          "インシデント管理",
+          "可用性管理"
+        ],
+        "answer": 0,
+        "explanation": "成果物の版と関連を管理して、検証した状態を再現し、別の版を誤配布しないようにします。"
+      }
+    ],
+    "ip-earned-value": [
+      {
+        "id": "ip-earned-value-upgrade-1",
+        "lesson": "ip-earned-value",
+        "field": "management",
+        "prompt": "1作業につき予算8万円。評価日までに6作業の完了を計画し、実際に5作業が完了した。EVは何万円か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "EVは実際に完了した5作業を予算で評価するので5×8＝40万円です。計画した6作業の48万円はPVです。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "40"
+        ]
+      },
+      {
+        "id": "ip-earned-value-upgrade-2",
+        "lesson": "ip-earned-value",
+        "field": "management",
+        "prompt": "PV100万円、EV80万円、AC64万円である。状況はどれか。",
+        "options": [
+          "計画より遅いが、費用効率は良い",
+          "計画より早いが、費用効率は悪い",
+          "進捗も費用も計画どおり",
+          "計画より遅く、費用効率も悪い"
+        ],
+        "answer": 0,
+        "explanation": "SPI＝80÷100＝0.8、CPI＝80÷64＝1.25です。計画した成果には不足し、成果に対する費用は少なく済んでいます。"
+      },
+      {
+        "id": "ip-earned-value-upgrade-3",
+        "lesson": "ip-earned-value",
+        "field": "management",
+        "prompt": "PV200、EV160、AC200である。CPIはいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "CPI＝EV÷AC＝160÷200＝0.8です。PVと比べるSPIと区別します。この例では偶然、同じ0.8になります。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "0.8"
+        ]
+      },
+      {
+        "id": "ip-earned-value-upgrade-4",
+        "lesson": "ip-earned-value",
+        "field": "management",
+        "prompt": "BAC400万円、CPI0.8。残る仕事も同じ費用効率と仮定するEACは何万円か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "400÷0.8＝500万円です。将来も同じ効率という仮定を置いた見積りであり、確定費用ではありません。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "500"
+        ]
+      },
+      {
+        "id": "ip-earned-value-upgrade-5",
+        "lesson": "ip-earned-value",
+        "field": "management",
+        "prompt": "EV90万円、PV120万円のとき、SV＝−30万円をどう読むか。",
+        "options": [
+          "完成日が30日遅れた",
+          "計画した仕事に対し予算30万円分の成果が不足する",
+          "現金を30万円紛失した",
+          "実支出が必ず30万円超過した"
+        ],
+        "answer": 1,
+        "explanation": "SVはEV−PVで金額の差です。日数へそのまま置き換えず、工程表で納期への影響を確認します。"
+      },
+      {
+        "id": "ip-earned-value-upgrade-6",
+        "lesson": "ip-earned-value",
+        "field": "management",
+        "prompt": "既支出AC140万円、BAC300万円、EV100万円。残りは当初予算どおりで実施できると再見積りした。完成時総費用は何万円か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "残作業の予算評価は300−100＝200万円。それを当初条件で実行するので140＋200＝340万円です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "340"
+        ]
+      },
+      {
+        "id": "ip-earned-value-upgrade-7",
+        "lesson": "ip-earned-value",
+        "field": "management",
+        "prompt": "CPIを改善して見せるため、未完了の成果を完了としてEVへ加えた。問題はどれか。",
+        "options": [
+          "ACが少なくなるので問題ない",
+          "完了基準を変えて実態と異なる指標を作っている",
+          "工程表も自動的に正しくなる",
+          "費用の単位を変えただけである"
+        ],
+        "answer": 1,
+        "explanation": "EVは合意した完了基準に対応する成果です。基準を途中で緩めると、指標が実際の状況を表さなくなります。"
+      },
+      {
+        "id": "ip-earned-value-upgrade-8",
+        "lesson": "ip-earned-value",
+        "field": "management",
+        "prompt": "全体のEVが増えたが、クリティカルパスの作業は遅れている。適切な判断はどれか。",
+        "options": [
+          "EVが増えたので納期は必ず守れる",
+          "EVMの集計と工程表の遅れを合わせて判断する",
+          "EVをPVと同額に書き換える",
+          "費用の少ない作業だけを先に実行すればよい"
+        ],
+        "answer": 1,
+        "explanation": "全体の成果評価が増えても、完成を制約する仕事が進まなければ納期は遅れます。異なる側面の情報を結び付けます。"
+      }
+    ],
+    "ip-service-level": [
+      {
+        "id": "ip-service-level-upgrade-1",
+        "lesson": "ip-service-level",
+        "field": "management",
+        "prompt": "提供時間400分、停止時間10分、除外なし。稼働率は何％か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "利用可能390分を対象400分で割り、390÷400×100＝97.5％です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "97.5"
+        ]
+      },
+      {
+        "id": "ip-service-level-upgrade-2",
+        "lesson": "ip-service-level",
+        "field": "management",
+        "prompt": "同じサービスが10:00〜10:30と10:20〜10:50に停止した。重複なく数える停止時間は何分か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "10:00〜10:50まで連続して止まっており50分です。30＋30から重なり10分を除いても求められます。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "50"
+        ]
+      },
+      {
+        "id": "ip-service-level-upgrade-3",
+        "lesson": "ip-service-level",
+        "field": "management",
+        "prompt": "9〜17時のサービスで、16:40〜17:20に停止した。このSLA時間内の停止は何分か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "対象は17時までなので16:40〜17:00の20分です。障害自体の40分と分けます。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "20"
+        ]
+      },
+      {
+        "id": "ip-service-level-upgrade-4",
+        "lesson": "ip-service-level",
+        "field": "management",
+        "prompt": "提供480分から合意済み計画停止60分を除外する。除外と重ならない障害が21分ある。稼働率は何％か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "対象420分、利用可能399分。399÷420×100＝95％です。除外60分をもう一度障害へ加えません。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "95"
+        ]
+      },
+      {
+        "id": "ip-service-level-upgrade-5",
+        "lesson": "ip-service-level",
+        "field": "management",
+        "prompt": "目標は「95％の要求が2秒以内」。資料には平均1.2秒とだけある。適切な判断はどれか。",
+        "options": [
+          "平均が2秒以下なら必ず達成",
+          "要求ごとの記録等から2秒以内の割合を確かめる",
+          "最大時間は必ず2秒である",
+          "対象件数を調べる必要はない"
+        ],
+        "answer": 1,
+        "explanation": "平均と一定割合は異なる指標です。少数の長い応答があっても平均が低い場合があります。"
+      },
+      {
+        "id": "ip-service-level-upgrade-6",
+        "lesson": "ip-service-level",
+        "field": "management",
+        "prompt": "SLAが「各拠点の失敗率3％以下」と定める。全拠点合計が2％なら何がいえるか。",
+        "options": [
+          "全拠点が達成した",
+          "拠点ごとの達成は個別計算しないと分からない",
+          "全拠点が未達である",
+          "失敗率の分母は成功数でよい"
+        ],
+        "answer": 1,
+        "explanation": "規模の違う拠点を合算すると、一部の未達が隠れる場合があります。対象が各拠点なので、その単位で計算します。"
+      },
+      {
+        "id": "ip-service-level-upgrade-7",
+        "lesson": "ip-service-level",
+        "field": "management",
+        "prompt": "サービスレベル管理について適切なのはどれか。",
+        "options": [
+          "合意文書を作れば実績測定は不要",
+          "合意、測定、報告、見直しを継続する",
+          "未達の時間は事後に任意で除外する",
+          "部品の監視が正常なら業務の成功も保証される"
+        ],
+        "answer": 1,
+        "explanation": "合意した条件で実績を確認し、改善と次の合意へつなげます。測定対象を都合よく変えないことが必要です。"
+      },
+      {
+        "id": "ip-service-level-upgrade-8",
+        "lesson": "ip-service-level",
+        "field": "management",
+        "prompt": "障害Aが10:00〜10:20、Bが10:30〜10:55である。停止時間の集計として適切なのはどれか。",
+        "options": [
+          "最初から最後まで55分",
+          "20＋25＝45分",
+          "重なり10分を引いて35分",
+          "Bが後なので25分だけ"
+        ],
+        "answer": 1,
+        "explanation": "10:20〜10:30は利用可能です。離れた二つの停止区間だけを足し、途中の利用可能時間を停止として数えません。"
+      }
+    ],
+    "ip-facility-continuity": [
+      {
+        "id": "ip-facility-continuity-upgrade-1",
+        "lesson": "ip-facility-continuity",
+        "field": "management",
+        "prompt": "UPSが現在の負荷で15分、自家発電の給電切替えが4分である。適切な計画はどれか。",
+        "options": [
+          "UPSがあるので無期限に給電できる",
+          "切替えまでの4分をUPSで支え、必要な機器が給電対象か確認する",
+          "空調の給電は業務と無関係である",
+          "発電装置の点検や燃料は不要である"
+        ],
+        "answer": 1,
+        "explanation": "短い給電の空白をUPSでつなぎ、長い停止には別の供給を用意します。サービスに必要な周辺機器も対象へ含めます。"
+      },
+      {
+        "id": "ip-facility-continuity-upgrade-2",
+        "lesson": "ip-facility-continuity",
+        "field": "management",
+        "prompt": "10:00停止、10:45再開、9:40のデータを復元。RTO60分、RPO10分の判定はどれか。",
+        "options": [
+          "両方達成",
+          "RTO達成・RPO未達",
+          "RTO未達・RPO達成",
+          "両方未達"
+        ],
+        "answer": 1,
+        "explanation": "再開45分は60分以内ですが、戻る時点は20分前で許容10分を超えます。"
+      },
+      {
+        "id": "ip-facility-continuity-upgrade-3",
+        "lesson": "ip-facility-continuity",
+        "field": "management",
+        "prompt": "13:00停止、14:10再開、12:55のデータを復元。RTO60分、RPO10分の判定はどれか。",
+        "options": [
+          "両方達成",
+          "RTO達成・RPO未達",
+          "RTO未達・RPO達成",
+          "両方未達"
+        ],
+        "answer": 2,
+        "explanation": "再開70分はRTO60分超、復元時点は5分前でRPO10分以内です。"
+      },
+      {
+        "id": "ip-facility-continuity-upgrade-4",
+        "lesson": "ip-facility-continuity",
+        "field": "management",
+        "prompt": "平均電力3kWで6時間使う。電力量は何kWhか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "電力3kW×時間6h＝18kWhです。電力の大きさと使った量を区別します。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "18"
+        ]
+      },
+      {
+        "id": "ip-facility-continuity-upgrade-5",
+        "lesson": "ip-facility-continuity",
+        "field": "management",
+        "prompt": "同量の処理で旧4kW×10時間、新3kW×12時間。電力量の削減率は何％か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "旧40kWh、新36kWh。4÷40×100＝10％です。電力の削減率25％とは異なります。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "10"
+        ]
+      },
+      {
+        "id": "ip-facility-continuity-upgrade-6",
+        "lesson": "ip-facility-continuity",
+        "field": "management",
+        "prompt": "別々のサーバーへ冗長化したが、二台とも同じ電源系統から給電される。残るリスクはどれか。",
+        "options": [
+          "一台のソフトウェア更新は不可能になる",
+          "共通の給電停止で二台とも止まる可能性",
+          "二台のデータは必ず矛盾する",
+          "利用者の認証が必ず不要になる"
+        ],
+        "answer": 1,
+        "explanation": "装置を増やす対策でも、共通する電源、通信、場所などの故障原因は残る場合があります。"
+      },
+      {
+        "id": "ip-facility-continuity-upgrade-7",
+        "lesson": "ip-facility-continuity",
+        "field": "management",
+        "prompt": "10分ごとのバックアップ設定だけで、RPO10分達成と断定できない理由はどれか。",
+        "options": [
+          "バックアップは必ず不要だから",
+          "複製の成功、整合性、実際の復元可能時点も確かめる必要があるから",
+          "RPOはサーバーの温度だから",
+          "RTOとRPOは常に同じ値だから"
+        ],
+        "answer": 1,
+        "explanation": "間隔の設定は意図を表すだけで、読める状態の複製が残ることを保証しません。復旧試験の記録で確かめます。"
+      },
+      {
+        "id": "ip-facility-continuity-upgrade-8",
+        "lesson": "ip-facility-continuity",
+        "field": "management",
+        "prompt": "設備室への入室許可がある保守担当者について適切なのはどれか。",
+        "options": [
+          "すべての業務データを読む権限も必ず与える",
+          "入室の許可とシステム操作の権限を必要性に応じて分ける",
+          "入退室記録は絶対に不要",
+          "許可者の操作は点検しない"
+        ],
+        "answer": 1,
+        "explanation": "場所へ入る必要と、情報を操作する必要は別です。必要な範囲の権限と記録を設計します。"
+      }
+    ],
+    "ip-development": [
+      {
+        "id": "ip-development-upgrade-1",
+        "lesson": "ip-development",
+        "field": "management",
+        "prompt": "要件は「利用日の前日まで取消可」、設計は「当日9時まで取消可」で、実装は設計どおり動く。適切なのはどれか。",
+        "options": [
+          "試験が通れば要件にも必ず適合する",
+          "要件と設計の不一致を確認し、必要なら合意から見直す",
+          "実装だけを何度も動かせば不一致は消える",
+          "要件書を記録せず削除する"
+        ],
+        "answer": 1,
+        "explanation": "設計を基準にした試験が通っても、元の要件と異なれば要件への適合を示せません。条件の意味を対応させます。"
+      },
+      {
+        "id": "ip-development-upgrade-2",
+        "lesson": "ip-development",
+        "field": "management",
+        "prompt": "「予約できる」と「同時100人でも95％を2秒以内で受付」の関係はどれか。",
+        "options": [
+          "両方とも測定不要",
+          "機能と、その機能を提供する品質条件として対応させる",
+          "後者があれば前者の試験は不要",
+          "後者は画面の色だけを決める"
+        ],
+        "answer": 1,
+        "explanation": "機能の有無と、負荷や応答時間の品質は別の確認です。対象と測定条件を明確にします。"
+      },
+      {
+        "id": "ip-development-upgrade-3",
+        "lesson": "ip-development",
+        "field": "management",
+        "prompt": "設計を変更した後に必要な対応はどれか。",
+        "options": [
+          "旧テストの期待結果を無条件に維持する",
+          "影響する要件・実装・試験・運用手順を照合する",
+          "変更した担当者だけ知っていればよい",
+          "利用者の受入条件は常に無関係"
+        ],
+        "answer": 1,
+        "explanation": "同じ条件が成果物を通して保たれるように、版と対応関係を確認します。影響があれば合意や期待結果も更新します。"
+      }
+    ],
+    "ip-agile": [
+      {
+        "id": "ip-agile-upgrade-1",
+        "lesson": "ip-agile",
+        "field": "management",
+        "prompt": "利用者が予約画面の日付選択で迷うと分かった。次の反復で最も直接に確かめることはどれか。",
+        "options": [
+          "処理件数だけ数える",
+          "順序を変えた試作品で目的を達成できるか観察する",
+          "運用担当者の給与を集計する",
+          "コードの行数だけ増やす"
+        ],
+        "answer": 1,
+        "explanation": "課題は操作の理解なので、利用者が実際に操作する証拠が必要です。技術的な成功だけでは解消を示せません。"
+      },
+      {
+        "id": "ip-agile-upgrade-2",
+        "lesson": "ip-agile",
+        "field": "management",
+        "prompt": "確認の依頼が一人に集中して毎回待つ。レトロスペクティブで扱う改善はどれか。",
+        "options": [
+          "顧客向け機能の名称だけ変える",
+          "依頼に必要な前提と確認時間を決め、次の反復で待ちを測る",
+          "未完了作業を完了として数える",
+          "品質基準を無条件に廃止する"
+        ],
+        "answer": 1,
+        "explanation": "チームの進め方の改善です。対策を具体化し、次の反復で効果を確かめます。"
+      },
+      {
+        "id": "ip-agile-upgrade-3",
+        "lesson": "ip-agile",
+        "field": "management",
+        "prompt": "CIのテストが通ったときにいえることはどれか。",
+        "options": [
+          "利用者の業務目的が全て満たされた",
+          "その試験範囲では期待結果と一致したが、利用目的や運用の確認は別に必要",
+          "利用者によるレビューが禁止された",
+          "すべての品質条件を自動的に保証する"
+        ],
+        "answer": 1,
+        "explanation": "自動試験は指定した条件についての証拠です。利用価値や本番での安定性まで範囲を広げて解釈しません。"
+      }
+    ],
+    "ip-project": [
+      {
+        "id": "ip-project-upgrade-1",
+        "lesson": "ip-project",
+        "field": "management",
+        "prompt": "WBSを作る主な目的はどれか。",
+        "options": [
+          "すべての日付を自動的に確定する",
+          "必要な仕事を管理できる単位へ分解し、漏れと責任を確認する",
+          "担当者を増やせば必ず期間が半減することを示す",
+          "完成条件を省略する"
+        ],
+        "answer": 1,
+        "explanation": "WBSで仕事の範囲を分け、その各単位へ担当や完了条件、見積りなどを対応させます。日程や資源の制約は別途整理します。"
+      },
+      {
+        "id": "ip-project-upgrade-2",
+        "lesson": "ip-project",
+        "field": "management",
+        "prompt": "A2日後にB5日とC6日を並行し、両方の後にD2日。人員の競合なし。全体は何日か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "A→B→Dは9日、A→C→Dは10日なので、DはCを待ち、10日です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "10"
+        ]
+      },
+      {
+        "id": "ip-project-upgrade-3",
+        "lesson": "ip-project",
+        "field": "management",
+        "prompt": "「1人4日なら2人2日」と断定できない理由はどれか。",
+        "options": [
+          "期間と工数は常に同じ数値だから",
+          "分担できない仕事や連携・確認の時間があり得るから",
+          "担当が多ければ品質は無関係だから",
+          "依存関係は担当を増やせば必ず消えるから"
+        ],
+        "answer": 1,
+        "explanation": "工数と経過期間は別の量です。並行化できる範囲と調整の負担を調べて見積もります。"
+      }
+    ],
+    "ip-reading-project-plans": [
+      {
+        "id": "ip-reading-project-plans-upgrade-1",
+        "lesson": "ip-reading-project-plans",
+        "field": "management",
+        "prompt": "A2日後にB4日とC2日を並行し、両方の後にD2日を行う。Cの開始だけが2日遅れた。全体は何日か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "Cは4日目開始、6日目終了。DはもともとBの終了6日目を待つので、全体8日は変わりません。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "8"
+        ]
+      },
+      {
+        "id": "ip-reading-project-plans-upgrade-2",
+        "lesson": "ip-reading-project-plans",
+        "field": "management",
+        "prompt": "同じ条件でCの開始が3日遅れると全体は何日か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "Cは5日目開始、7日目終了となり、Dは7〜9日目。余裕2日を超えた1日だけ全体が延びます。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "9"
+        ]
+      },
+      {
+        "id": "ip-reading-project-plans-upgrade-3",
+        "lesson": "ip-reading-project-plans",
+        "field": "management",
+        "prompt": "一つの作業から二つへ分岐するとき、前の作業が守るべき最遅終了を後退計算で求める方法はどれか。",
+        "options": [
+          "後続二つの最遅開始の遅い方",
+          "後続二つの最遅開始の早い方",
+          "後続二つの日数を足すだけ",
+          "どちらか一つを任意に選ぶ"
+        ],
+        "answer": 1,
+        "explanation": "両方を遅らせないため、先に始める必要がある方の期限を守ります。前進の合流で最大値を使う場合と区別します。"
+      }
+    ],
+    "ip-resource-planning": [
+      {
+        "id": "ip-resource-planning-upgrade-1",
+        "lesson": "ip-resource-planning",
+        "field": "management",
+        "prompt": "準備1日の後、甲がP4日とQ2日、別担当乙がP後にR3日、QとR後に確認1日。Pを先にすると何日で終わるか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "Pは1〜5日、Qは5〜7日、Rは5〜8日、確認8〜9日です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "9"
+        ]
+      },
+      {
+        "id": "ip-resource-planning-upgrade-2",
+        "lesson": "ip-resource-planning",
+        "field": "management",
+        "prompt": "同じ条件でQを先にすると何日か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "Qは1〜3日、Pは3〜7日、Rは7〜10日、確認10〜11日です。甲の合計時間が同じでも後続の開始が変わります。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "11"
+        ]
+      },
+      {
+        "id": "ip-resource-planning-upgrade-3",
+        "lesson": "ip-resource-planning",
+        "field": "management",
+        "prompt": "Pを先にした9日計画で、Qだけを別担当へ渡し準備後に並行化した。短縮できない理由はどれか。",
+        "options": [
+          "Pの結果を待つRが依然8日目までかかるから",
+          "応援を入れると必ず作業が増えるから",
+          "Qが長い経路を決めているから",
+          "確認は常に省略できるから"
+        ],
+        "answer": 0,
+        "explanation": "Qが早く終わっても、確認はRの完了を待ちます。どの仕事を短くすると合流が動くかを調べます。"
+      }
+    ],
+    "ip-services": [
+      {
+        "id": "ip-services-upgrade-1",
+        "lesson": "ip-services",
+        "field": "management",
+        "prompt": "別の印刷先へ迂回して窓口を再開できた。適切なのはどれか。",
+        "options": [
+          "原因の恒久対策も必ず完了した",
+          "利用者への影響は抑えたが、原因調査が残ることがある",
+          "以後同じ障害を記録してはいけない",
+          "本番設定は無承認で自由に変更できる"
+        ],
+        "answer": 1,
+        "explanation": "回避策による復旧と、再発原因の除去は別の目的です。必要な問題管理や変更管理を続けます。"
+      },
+      {
+        "id": "ip-services-upgrade-2",
+        "lesson": "ip-services",
+        "field": "management",
+        "prompt": "専門担当へエスカレーションするときに適切な記録はどれか。",
+        "options": [
+          "担当者の印象だけ",
+          "発生時刻・影響範囲・確認済み事実・試した対応",
+          "未確認の原因を確定したと書く",
+          "利用者へ最初から全て聞き直す前提で引き継ぐ"
+        ],
+        "answer": 1,
+        "explanation": "専門担当者が調査を進められるよう、対象と時点、事実と仮説を区別して渡します。"
+      },
+      {
+        "id": "ip-services-upgrade-3",
+        "lesson": "ip-services",
+        "field": "management",
+        "prompt": "負荷の増加に備え、将来の利用量と必要な処理能力を調べる管理はどれか。",
+        "options": [
+          "容量・能力の管理",
+          "承認済み変更のリリース管理",
+          "発生したインシデントからの復旧",
+          "運用記録に対する独立した監査"
+        ],
+        "answer": 0,
+        "explanation": "現在の障害から復旧する活動だけでなく、需要と資源の関係を予測してサービス水準を維持する必要があります。"
+      }
+    ],
+    "ip-audit": [
+      {
+        "id": "ip-audit-upgrade-1",
+        "lesson": "ip-audit",
+        "field": "management",
+        "prompt": "規程は事前承認。申請R52は承認14:20、実行14:10だった。適切な評価はどれか。",
+        "options": [
+          "承認欄があるので規程どおり",
+          "時刻条件では事前承認になっていない",
+          "全社員が不正を行ったと断定できる",
+          "規程があるから実行ログは不要"
+        ],
+        "answer": 1,
+        "explanation": "同じ一件で実行が承認より先です。この記録の不適合を示し、全件や動機まで根拠なく広げません。"
+      },
+      {
+        "id": "ip-audit-upgrade-2",
+        "lesson": "ip-audit",
+        "field": "management",
+        "prompt": "規程はあるが実行ログが見つからない。適切なのはどれか。",
+        "options": [
+          "必ず不正実行があった",
+          "規程があるので全件適合",
+          "追加証拠と記録管理を調べ、確認できない範囲を明示する",
+          "監査人が記録を推測で作る"
+        ],
+        "answer": 2,
+        "explanation": "規程は設計を示しても実行の事実を示しません。欠落だけから実行の有無を断定しません。"
+      },
+      {
+        "id": "ip-audit-upgrade-3",
+        "lesson": "ip-audit",
+        "field": "management",
+        "prompt": "監査担当者が運用上の承認と実行を常に代行し、自分で適合を評価する。主な懸念はどれか。",
+        "options": [
+          "自分の運用を自分で評価する関係による独立性への影響",
+          "記録が増えれば独立性は必ず高くなる",
+          "監査と運用は常に同じ責任だから問題ない",
+          "監査証拠を集める必要がなくなる"
+        ],
+        "answer": 0,
+        "explanation": "運用する責任と、独立して評価する役割を整理する必要があります。助言やフォローアップと、運用の全面代行を分けます。"
+      }
+    ]
+  },
+  "unitReviews": {
+    "8": [
+      {
+        "id": "ip-unit-8-upgrade-1",
+        "lesson": "ip-test-design",
+        "field": "management",
+        "prompt": "会員番号の長さは整数で4以上8以下。境界を挟む試験値として適切なのはどれか。",
+        "options": [
+          "3・4・8・9",
+          "4・5・6・7",
+          "1・2・3・4",
+          "5・6・7・8"
+        ],
+        "answer": 0,
+        "explanation": "下限4の直前3と上限8の直後9を含め、受付できる境界4・8を比較します。"
+      },
+      {
+        "id": "ip-unit-8-upgrade-2",
+        "lesson": "ip-migration-maintenance",
+        "field": "management",
+        "prompt": "移行前が顧客X30万円、Y70万円。移行後がX40万円、Y60万円で、2件100万円は同じだった。適切な判定はどれか。",
+        "options": [
+          "合計が同じなので承認",
+          "キーごとの残高は不一致なので原因と対応を確認",
+          "必ず法令改正による正しい変換",
+          "二件とも削除する"
+        ],
+        "answer": 1,
+        "explanation": "Xが10増えYが10減っています。集計では相殺されるため、一件ごとの内容と変換規則を照合します。"
+      },
+      {
+        "id": "ip-unit-8-upgrade-3",
+        "lesson": "ip-development",
+        "field": "management",
+        "prompt": "部品の計算は正しいが、画面から送る日付形式が違って予約できない。次に重点確認する対象はどれか。",
+        "options": [
+          "単体部品への同じ直接入力だけ",
+          "画面と部品の連携・形式",
+          "本番へ直ちに無試験で配布",
+          "要件から日付を削除"
+        ],
+        "answer": 1,
+        "explanation": "受渡しの不具合なので、結合部分を通る試験と送受信の対応を確認します。"
+      },
+      {
+        "id": "ip-unit-8-upgrade-4",
+        "lesson": "ip-migration-maintenance",
+        "field": "management",
+        "prompt": "旧側を9時に止め、新側で17件を受け付けた後に切戻す。旧側へ反映済みが5件なら、未反映の件数は何件か。17件の識別子と状態は全て保存され、重複はないものとする。",
+        "options": [],
+        "answer": 0,
+        "explanation": "17−5＝12件です。実際には件数だけでなく識別子と注文・支払等の状態を照合し、二重登録を避けます。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "12"
+        ]
+      }
+    ],
+    "9": [
+      {
+        "id": "ip-unit-9-upgrade-1",
+        "lesson": "ip-agile",
+        "field": "management",
+        "prompt": "法定の計算条件は確定しているが、利用者が操作しやすい画面は不明である。進め方はどれか。",
+        "options": [
+          "計算条件も無条件に毎回変える",
+          "計算の正しさを試験しつつ、画面は試作品で操作を観察する",
+          "画面の好みを聞けば計算も正しいとする",
+          "試験があるので利用者の確認は禁止する"
+        ],
+        "answer": 1,
+        "explanation": "確定した仕様の正しさと、不確実な使いやすさでは必要な証拠が違います。一つの開発でも組み合わせます。"
+      },
+      {
+        "id": "ip-unit-9-upgrade-2",
+        "lesson": "ip-agile",
+        "field": "management",
+        "prompt": "スプリントで残作業が減らない原因がレビュー依頼の待ちだった。適切な次の行動はどれか。",
+        "options": [
+          "完成基準を下げて件数を減らす",
+          "依頼時に前提をそろえ、確認枠を設けて待ち時間を再測定する",
+          "利用者の要望をすべて削除する",
+          "自動ビルドだけで待ち時間を解決したとする"
+        ],
+        "answer": 1,
+        "explanation": "仕事の流れへの対策を選び、その対策で実際に待ちが減ったかを確かめます。"
+      },
+      {
+        "id": "ip-unit-9-upgrade-3",
+        "lesson": "ip-agile",
+        "field": "management",
+        "prompt": "新しい知見が出たときのプロダクトバックログの扱いとして適切なのはどれか。",
+        "options": [
+          "一度書いた順序を絶対に変えない",
+          "価値と状況を検討して優先順位を見直す",
+          "現在の目標を確認せず全件を今の反復へ追加する",
+          "未完了でも一律に完了とする"
+        ],
+        "answer": 1,
+        "explanation": "学んだことを今後の価値提供へ返すための一覧です。現在の反復の目標と影響も踏まえます。"
+      }
+    ],
+    "10": [
+      {
+        "id": "ip-unit-10-upgrade-1",
+        "lesson": "ip-project",
+        "field": "management",
+        "prompt": "A2日後にB4日とC7日を並行し、両方の後にD3日。人員競合はない。最短工期は何日か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "長い経路A→C→Dが2＋7＋3＝12日です。並行するBとCを足しません。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "12"
+        ]
+      },
+      {
+        "id": "ip-unit-10-upgrade-2",
+        "lesson": "ip-reading-project-plans",
+        "field": "management",
+        "prompt": "上の工程でBだけが2日遅れ、A終了の2日後に始まる。全体工期はどれか。",
+        "options": [
+          "12日",
+          "14日",
+          "16日",
+          "9日"
+        ],
+        "answer": 0,
+        "explanation": "Bは時点4〜8、Cは2〜9で、Dは9から開始できます。Bの遅れはCを待つ範囲に収まっています。"
+      },
+      {
+        "id": "ip-unit-10-upgrade-3",
+        "lesson": "ip-earned-value",
+        "field": "management",
+        "prompt": "PV150万円、EV120万円、AC100万円である。SPIとCPIの組はどれか。",
+        "options": [
+          "SPI0.8・CPI1.2",
+          "SPI1.2・CPI0.8",
+          "SPI1・CPI1",
+          "SPI0.8・CPI0.8"
+        ],
+        "answer": 0,
+        "explanation": "SPIは120÷150＝0.8、CPIは120÷100＝1.2です。進捗は遅れ、成果に対する費用効率は良い状態です。"
+      },
+      {
+        "id": "ip-unit-10-upgrade-4",
+        "lesson": "ip-resource-planning",
+        "field": "management",
+        "prompt": "他案より3日短くできる応援案に追加費用がある。判断のために必要なことはどれか。",
+        "options": [
+          "最短の日程と別案の安い費用を組み合わせる",
+          "同じ案の技能・到着日・引継ぎ・費用と納期の効果を照合する",
+          "応援者は必要な技能を必ず持つとみなす",
+          "品質確認を必ず省く"
+        ],
+        "answer": 1,
+        "explanation": "条件が実際に両立する案として比較しなければなりません。応援の人数だけで実行可能性や短縮効果を決めません。"
+      },
+      {
+        "id": "ip-unit-10-upgrade-5",
+        "lesson": "ip-earned-value",
+        "field": "management",
+        "prompt": "BAC600万円、CPI1.2。残りも同じ費用効率と仮定するEACは何万円か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "600÷1.2＝500万円です。仮定を伴う費用見積りであり、納期短縮を表す値ではありません。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "500"
+        ]
+      }
+    ],
+    "11": [
+      {
+        "id": "ip-unit-11-upgrade-1",
+        "lesson": "ip-service-level",
+        "field": "management",
+        "prompt": "同じサービスの停止が14:00〜14:25、14:15〜14:40だった。停止は何分か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "二つの区間の和は14:00〜14:40なので40分です。重なった10分を二度数えません。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "40"
+        ]
+      },
+      {
+        "id": "ip-unit-11-upgrade-2",
+        "lesson": "ip-services",
+        "field": "management",
+        "prompt": "画面を再起動して利用者は受付できたが、同じ不具合が翌日も起きた。適切なのはどれか。",
+        "options": [
+          "復旧したので原因への対応は不要",
+          "復旧の記録を残し、繰返す原因を問題管理で調べる",
+          "SLAの計算だけ変えて未達を消す",
+          "すべての変更を無審査で即時実行する"
+        ],
+        "answer": 1,
+        "explanation": "目先の影響を抑えることと、再発や影響を防ぐことは別の目的です。"
+      },
+      {
+        "id": "ip-unit-11-upgrade-3",
+        "lesson": "ip-facility-continuity",
+        "field": "management",
+        "prompt": "11:00停止、11:50再開、10:40データを復元。RTO45分、RPO30分の判定はどれか。",
+        "options": [
+          "RTOだけ達成",
+          "RPOだけ達成",
+          "両方達成",
+          "両方未達"
+        ],
+        "answer": 1,
+        "explanation": "再開50分はRTO45分超、データは20分前でRPO30分以内です。"
+      },
+      {
+        "id": "ip-unit-11-upgrade-4",
+        "lesson": "ip-facility-continuity",
+        "field": "management",
+        "prompt": "同量の処理で旧案5kW×8時間、新案4kW×9時間。電力量は何％減るか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "旧40kWh、新36kWhなので4÷40×100＝10％減です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "10"
+        ]
+      },
+      {
+        "id": "ip-unit-11-upgrade-5",
+        "lesson": "ip-service-level",
+        "field": "management",
+        "prompt": "SLAの計画停止除外について適切なのはどれか。",
+        "options": [
+          "事後に任意の停止を除外する",
+          "事前合意や上限など、合意された条件に従って区間を決める",
+          "分母から引いた時間をさらに障害へ加える",
+          "計画と名付ければすべて除外できる"
+        ],
+        "answer": 1,
+        "explanation": "対象時間の定義を守り、同じ時間を重複して引かないようにします。"
+      }
+    ],
+    "12": [
+      {
+        "id": "ip-unit-12-upgrade-1",
+        "lesson": "ip-audit",
+        "field": "management",
+        "prompt": "規程文書には事前承認が必要とあるが、実行記録は未確認である。いえることはどれか。",
+        "options": [
+          "規程の存在は確認できるが、実際の遵守には実行証拠が必要",
+          "全件が遵守している",
+          "全件が不正である",
+          "文書があれば運用の監査は不要"
+        ],
+        "answer": 0,
+        "explanation": "設計と運用の証拠を分けます。記録を見ていない範囲まで結論を広げません。"
+      },
+      {
+        "id": "ip-unit-12-upgrade-2",
+        "lesson": "ip-audit",
+        "field": "management",
+        "prompt": "申請者が同じ申請を自ら承認して実行できる。主に点検すべき統制はどれか。",
+        "options": [
+          "職務分離と補う確認",
+          "表の字体",
+          "商品の宣伝だけ",
+          "通信の圧縮率だけ"
+        ],
+        "answer": 0,
+        "explanation": "一人で重要な処理を完結できる関係では、独立した確認が働かないおそれがあります。必要な権限分離と照合を検討します。"
+      },
+      {
+        "id": "ip-unit-12-upgrade-3",
+        "lesson": "ip-audit",
+        "field": "management",
+        "prompt": "抽出した5件が適合した。監査報告として適切なのはどれか。",
+        "options": [
+          "対象期間の全取引が必ず適合すると保証する",
+          "抽出範囲と方法を示し、証拠が支持する範囲で結論を述べる",
+          "他の証拠は今後一切不要とする",
+          "確認していないログを作成する"
+        ],
+        "answer": 1,
+        "explanation": "一部の確認を無条件に全体へ広げず、対象・期間・方法と残る制約を明らかにします。"
+      },
+      {
+        "id": "ip-unit-12-upgrade-4",
+        "lesson": "ip-audit",
+        "field": "management",
+        "prompt": "指摘した運用の改善を行う主な責任と、監査人の役割の組合せはどれか。",
+        "options": [
+          "運用側が改善を実施し、監査側が独立した評価・助言・フォローアップを行う",
+          "監査人が全運用を代行し、自分で適合認定する",
+          "利用者だけがすべての改善を行う",
+          "誰も対応を確認しない"
+        ],
+        "answer": 0,
+        "explanation": "運用の責任と独立した評価を分け、指摘が実際に改善されたかを追います。"
+      }
+    ]
+  }
+}

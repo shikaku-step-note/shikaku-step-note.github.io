@@ -1,32 +1,69 @@
 ---
 {
-  'stableId': 'ip-binary',
-  'qualification': 'it-passport',
-  'title': '2進数・集合と論理演算',
-  'description': '位取りと情報量を計算する。集合・論理演算を具体例で使う。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 24,
-  'minutes': 78,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 13,
-  'syllabus': [33],
-  'objectives': ['位取りと情報量を計算する', '集合・論理演算を具体例で使う'],
-  'prerequisite': '直前の「システム監査と内部統制」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['ビット', 'バイト', 'AND', 'XOR'],
-  'glossary':
-    [
-      { 'term': 'ビット', 'definition': '0か1の二つの状態を表す情報量の単位。' },
-      { 'term': 'バイト', 'definition': '8ビットからなる情報量の単位。' },
-      { 'term': 'AND', 'definition': '二つの条件がともに真のときだけ真となる論理演算。' },
-      { 'term': 'XOR', 'definition': '二つの条件のうち一方だけが真のとき真となる排他的論理和。' },
-    ],
-  "inlineGlossary": [
-    {"id": "bit", "term": "ビット"},
-    {"id": "byte", "term": "バイト"},
-    {"id": "and", "term": "AND"},
-    {"id": "xor", "term": "XOR"},
-    {"id": "floating-point", "term": "浮動小数点", "definition": "数値を有効桁と指数などで表す方式です。広い範囲の値を扱えますが、表現できる桁数が限られるため丸め誤差が生じます。"}
+  "stableId": "ip-binary",
+  "qualification": "it-passport",
+  "title": "2進数・集合と論理演算",
+  "description": "位取りと情報量を計算する。集合・論理演算を具体例で使う。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 37,
+  "minutes": 103,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 13,
+  "syllabus": [
+    33
   ],
+  "objectives": [
+    "位取りと情報量を計算する",
+    "集合・論理演算を具体例で使う"
+  ],
+  "prerequisite": "直前の「システム監査と内部統制」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "ビット",
+    "バイト",
+    "AND",
+    "XOR"
+  ],
+  "glossary": [
+    {
+      "term": "ビット",
+      "definition": "0か1の二つの状態を表す情報量の単位。"
+    },
+    {
+      "term": "バイト",
+      "definition": "8ビットからなる情報量の単位。"
+    },
+    {
+      "term": "AND",
+      "definition": "二つの条件がともに真のときだけ真となる論理演算。"
+    },
+    {
+      "term": "XOR",
+      "definition": "二つの条件のうち一方だけが真のとき真となる排他的論理和。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "bit",
+      "term": "ビット"
+    },
+    {
+      "id": "byte",
+      "term": "バイト"
+    },
+    {
+      "id": "and",
+      "term": "AND"
+    },
+    {
+      "id": "xor",
+      "term": "XOR"
+    },
+    {
+      "id": "floating-point",
+      "term": "浮動小数点",
+      "definition": "数値を有効桁と指数などで表す方式です。広い範囲の値を扱えますが、表現できる桁数が限られるため丸め誤差が生じます。"
+    }
+  ]
 }
 ---
 
@@ -35,6 +72,27 @@
 数字の一桁は、その位置によって表す大きさが変わります。10進数の12は、10が一つと1が二つです。2進数でも同じ考え方を使いますが、一つ左へ移るごとに桁の重みが2倍になります。右端から1、2、4、8という重みを置き、各桁が1ならその重みを足します。
 
 たとえば1011は8＋2＋1で11です。四つの桁に0か1を置く方法は16通りあり、0から15までを表せます。この四桁を一文字で表せるのが16進数で、10から15にはAからFを使います。位の重み、表せる通り数、最も大きい値を分けて考えると、容量や桁あふれの計算にもつながります。
+
+
+<span id="ip-binary-upgrade-foundations"></span>
+
+## 桁数・通り数・最大値を、同じ意味にしない
+
+2進数で数を読むときは、「何桁あるか」と「その並びが表す値」を分けます。4ビットなら、0と1を置く場所が四つあります。各場所に二通りの選び方があるため、全体では2×2×2×2＝16通りです。この中には0000が表す0も含まれるので、符号なし整数として表す最大値は15です。
+
+10進数から2進数へ直すときも、同じ重みを使えます。13なら、まず8を取り、残り5から4を取ると1が残ります。2は取れず、最後に1を取るので、8・4・2・1の順に1101です。取れなかった2の位置へ0を入れることで、その後の1が表す重みを保ちます。小さな値を直した後は、1のある重みを足して元へ戻るか検算します。
+
+### 例題　格納する幅を決めた後の加算を読む
+
+符号なし4ビットに1110、すなわち14を保存し、3を加えます。数学上の答え17は2進数10001で、5ビットが必要です。4ビットに収まる0〜15の範囲を超えることを、桁あふれと呼びます。下位4ビットだけを残す方式なら0001になりますが、常にその方式で処理するとは限りません。誤りを通知するか、別の幅を使うかなど、問題の指定を確認します。
+
+数の小数部分も固定した桁に割り当てる表現が固定小数点です。浮動小数点は、数の有効な部分と桁の大きさを分けて表すため、広い範囲を扱えます。その代わり、有限個の桁で表せない値は近い値へ丸めます。実数の計算結果と、コンピュータ内の有限精度の結果が完全には一致しない場合がある、と意味を押さえましょう。詳しい形式の符号化はここでの必須計算にはしません。
+
+以下の基本説明と練習では、位取りと単位の考え方をつなぎます。集合や条件を読み替える方法は、続く「論理と条件判断」の章でも独立して練習できます。
+
+<figure id="ip-binary-register" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="480" height="345" role="img" aria-label="ビット列1011。重み8、4、2、1。合計11" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="24" text-anchor="middle" font-size="16">4ビットの各桁と重み</text><rect x="28" y="50" width="55" height="58" fill="var(--mint)" stroke="currentColor" /><text x="55.5" y="87" text-anchor="middle" font-size="24">1</text><text x="55.5" y="137" text-anchor="middle" font-size="16">8</text><text x="55.5" y="164" text-anchor="middle" font-size="15">加える</text><rect x="99" y="50" width="55" height="58" fill="var(--paper)" stroke="currentColor" /><text x="126.5" y="87" text-anchor="middle" font-size="24">0</text><text x="126.5" y="137" text-anchor="middle" font-size="16">4</text><text x="126.5" y="164" text-anchor="middle" font-size="15">加えない</text><rect x="170" y="50" width="55" height="58" fill="var(--mint)" stroke="currentColor" /><text x="197.5" y="87" text-anchor="middle" font-size="24">1</text><text x="197.5" y="137" text-anchor="middle" font-size="16">2</text><text x="197.5" y="164" text-anchor="middle" font-size="15">加える</text><rect x="241" y="50" width="55" height="58" fill="var(--mint)" stroke="currentColor" /><text x="268.5" y="87" text-anchor="middle" font-size="24">1</text><text x="268.5" y="137" text-anchor="middle" font-size="16">1</text><text x="268.5" y="164" text-anchor="middle" font-size="15">加える</text><text x="160" y="208" text-anchor="middle" font-size="22">合計 11</text></g></svg><figcaption>桁ごとに0か1を保存する小さな記録の模型です。1011なら重み8・2・1が有効になり、合計11です。</figcaption></figure><figure id="ip-binary-place-values" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 273" width="480" height="409.5" role="img" aria-label="重みは右から1・2・4・8。左端8,2桁4,3桁2,右端1" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="12" y="23" text-anchor="start" font-size="16">重みは右から1・2・4・8</text><text x="12" y="69" text-anchor="start" font-size="16">左端</text><rect x="76" y="52" width="208.0" height="24" fill="var(--mint)" stroke="currentColor" /><text x="284.0" y="95" text-anchor="end" font-size="14">8</text><text x="12" y="121" text-anchor="start" font-size="16">2桁</text><rect x="76" y="104" width="104.0" height="24" fill="var(--blue)" stroke="currentColor" /><text x="180.0" y="147" text-anchor="end" font-size="14">4</text><text x="12" y="173" text-anchor="start" font-size="16">3桁</text><rect x="76" y="156" width="52.0" height="24" fill="var(--mint)" stroke="currentColor" /><text x="128.0" y="199" text-anchor="end" font-size="14">2</text><text x="12" y="225" text-anchor="start" font-size="16">右端</text><rect x="76" y="208" width="26.0" height="24" fill="var(--blue)" stroke="currentColor" /><text x="102.0" y="251" text-anchor="end" font-size="14">1</text></g></svg><figcaption>棒の長さは桁の重みに比例します。同じ「1」でも、位置が一つ左になると表す大きさは2倍です。</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-binary-visual-lab" data-ip-lab aria-labelledby="ip-binary-visual-title"><h3 id="ip-binary-visual-title">桁の位置を残し、足す重みを選ぶ</h3><p>4ビットの符号なし整数です。1のある桁だけ重みを加えます。左端の0を省略したときにも、残る桁の重みが変わらないかを確かめてください。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label><input type="radio" name="ip-binary-case" data-ip-lab-choice value="0" checked> 0011</label><label><input type="radio" name="ip-binary-case" data-ip-lab-choice value="1"> 1010</label><label><input type="radio" name="ip-binary-case" data-ip-lab-choice value="2"> 1111</label></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="左の0は桁の位置を保ちます。2と1だけを足し、3です。4ビットの最大値が3になるわけではありません。"><figure id="ip-binary-case-0" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="480" height="345" role="img" aria-label="ビット列0011。重み8、4、2、1。合計3" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="24" text-anchor="middle" font-size="16">4ビットの各桁と重み</text><rect x="28" y="50" width="55" height="58" fill="var(--paper)" stroke="currentColor" /><text x="55.5" y="87" text-anchor="middle" font-size="24">0</text><text x="55.5" y="137" text-anchor="middle" font-size="16">8</text><text x="55.5" y="164" text-anchor="middle" font-size="15">加えない</text><rect x="99" y="50" width="55" height="58" fill="var(--paper)" stroke="currentColor" /><text x="126.5" y="87" text-anchor="middle" font-size="24">0</text><text x="126.5" y="137" text-anchor="middle" font-size="16">4</text><text x="126.5" y="164" text-anchor="middle" font-size="15">加えない</text><rect x="170" y="50" width="55" height="58" fill="var(--mint)" stroke="currentColor" /><text x="197.5" y="87" text-anchor="middle" font-size="24">1</text><text x="197.5" y="137" text-anchor="middle" font-size="16">2</text><text x="197.5" y="164" text-anchor="middle" font-size="15">加える</text><rect x="241" y="50" width="55" height="58" fill="var(--mint)" stroke="currentColor" /><text x="268.5" y="87" text-anchor="middle" font-size="24">1</text><text x="268.5" y="137" text-anchor="middle" font-size="16">1</text><text x="268.5" y="164" text-anchor="middle" font-size="15">加える</text><text x="160" y="208" text-anchor="middle" font-size="22">合計 3</text></g></svg><figcaption>0011を読む</figcaption></figure><p>左の0は桁の位置を保ちます。2と1だけを足し、3です。4ビットの最大値が3になるわけではありません。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="8と2を足して10です。同じ4桁でも、1が立つ位置によって値が変わります。" hidden><figure id="ip-binary-case-1" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="480" height="345" role="img" aria-label="ビット列1010。重み8、4、2、1。合計10" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="24" text-anchor="middle" font-size="16">4ビットの各桁と重み</text><rect x="28" y="50" width="55" height="58" fill="var(--mint)" stroke="currentColor" /><text x="55.5" y="87" text-anchor="middle" font-size="24">1</text><text x="55.5" y="137" text-anchor="middle" font-size="16">8</text><text x="55.5" y="164" text-anchor="middle" font-size="15">加える</text><rect x="99" y="50" width="55" height="58" fill="var(--paper)" stroke="currentColor" /><text x="126.5" y="87" text-anchor="middle" font-size="24">0</text><text x="126.5" y="137" text-anchor="middle" font-size="16">4</text><text x="126.5" y="164" text-anchor="middle" font-size="15">加えない</text><rect x="170" y="50" width="55" height="58" fill="var(--mint)" stroke="currentColor" /><text x="197.5" y="87" text-anchor="middle" font-size="24">1</text><text x="197.5" y="137" text-anchor="middle" font-size="16">2</text><text x="197.5" y="164" text-anchor="middle" font-size="15">加える</text><rect x="241" y="50" width="55" height="58" fill="var(--paper)" stroke="currentColor" /><text x="268.5" y="87" text-anchor="middle" font-size="24">0</text><text x="268.5" y="137" text-anchor="middle" font-size="16">1</text><text x="268.5" y="164" text-anchor="middle" font-size="15">加えない</text><text x="160" y="208" text-anchor="middle" font-size="22">合計 10</text></g></svg><figcaption>1010を読む</figcaption></figure><p>8と2を足して10です。同じ4桁でも、1が立つ位置によって値が変わります。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="8＋4＋2＋1＝15です。0も一つの値なので、4ビットの16通りの最大値は15になります。" hidden><figure id="ip-binary-case-2" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="480" height="345" role="img" aria-label="ビット列1111。重み8、4、2、1。合計15" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="24" text-anchor="middle" font-size="16">4ビットの各桁と重み</text><rect x="28" y="50" width="55" height="58" fill="var(--mint)" stroke="currentColor" /><text x="55.5" y="87" text-anchor="middle" font-size="24">1</text><text x="55.5" y="137" text-anchor="middle" font-size="16">8</text><text x="55.5" y="164" text-anchor="middle" font-size="15">加える</text><rect x="99" y="50" width="55" height="58" fill="var(--mint)" stroke="currentColor" /><text x="126.5" y="87" text-anchor="middle" font-size="24">1</text><text x="126.5" y="137" text-anchor="middle" font-size="16">4</text><text x="126.5" y="164" text-anchor="middle" font-size="15">加える</text><rect x="170" y="50" width="55" height="58" fill="var(--mint)" stroke="currentColor" /><text x="197.5" y="87" text-anchor="middle" font-size="24">1</text><text x="197.5" y="137" text-anchor="middle" font-size="16">2</text><text x="197.5" y="164" text-anchor="middle" font-size="15">加える</text><rect x="241" y="50" width="55" height="58" fill="var(--mint)" stroke="currentColor" /><text x="268.5" y="87" text-anchor="middle" font-size="24">1</text><text x="268.5" y="137" text-anchor="middle" font-size="16">1</text><text x="268.5" y="164" text-anchor="middle" font-size="15">加える</text><text x="160" y="208" text-anchor="middle" font-size="22">合計 15</text></g></svg><figcaption>1111を読む</figcaption></figure><p>8＋4＋2＋1＝15です。0も一つの値なので、4ビットの16通りの最大値は15になります。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>0011</dt><dd>左の0は桁の位置を保ちます。2と1だけを足し、3です。4ビットの最大値が3になるわけではありません。</dd><dt>1010</dt><dd>8と2を足して10です。同じ4桁でも、1が立つ位置によって値が変わります。</dd><dt>1111</dt><dd>8＋4＋2＋1＝15です。0も一つの値なので、4ビットの16通りの最大値は15になります。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## ビットとバイト
 

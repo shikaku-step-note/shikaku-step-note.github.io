@@ -1,32 +1,69 @@
 ---
 {
-  'stableId': 'ip-hardware',
-  'qualification': 'it-passport',
-  'title': 'ハードウェアと用途に合う選択',
-  'description': '機器の用途と制約を説明する。接続・保守・環境への配慮を考える。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 37,
-  'minutes': 63,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 18,
-  'syllabus': [49],
-  'objectives': ['機器の用途と制約を説明する', '接続・保守・環境への配慮を考える'],
-  'prerequisite': '直前の「オフィスツールとOSS」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['OCR', 'RFID', 'ウェアラブル端末', 'グリーンIT'],
-  'glossary':
-    [
-      { 'term': 'OCR', 'definition': '画像中の文字を認識して文字データへ変換する技術。' },
-      { 'term': 'RFID', 'definition': '電波を用いてタグなどの識別情報を読み取る技術。' },
-      { 'term': 'ウェアラブル端末', 'definition': '身体に装着して利用する情報機器。' },
-      { 'term': 'グリーンIT', 'definition': 'IT自体やITの活用を通じて環境負荷を低減する取組。' },
-    ],
-  "inlineGlossary": [
-    {"id": "ocr", "term": "OCR"},
-    {"id": "rfid", "term": "RFID"},
-    {"id": "wearable-device", "term": "ウェアラブル端末"},
-    {"id": "green-it", "term": "グリーンIT"},
-    {"id": "real-time", "term": "リアルタイム性", "definition": "決められた時間までに処理を終える性質です。例えば機器の異常を検知したとき、間に合う時間内に停止信号を出す必要があります。"}
+  "stableId": "ip-hardware",
+  "qualification": "it-passport",
+  "title": "ハードウェアと用途に合う選択",
+  "description": "機器の用途と制約を説明する。接続・保守・環境への配慮を考える。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 57,
+  "minutes": 63,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 18,
+  "syllabus": [
+    49
   ],
+  "objectives": [
+    "機器の用途と制約を説明する",
+    "接続・保守・環境への配慮を考える"
+  ],
+  "prerequisite": "コンピュータの入出力と記憶装置の役割を学習済みだと進めやすくなります。用途に関わる語は本文で説明します。",
+  "keywords": [
+    "OCR",
+    "RFID",
+    "ウェアラブル端末",
+    "グリーンIT"
+  ],
+  "glossary": [
+    {
+      "term": "OCR",
+      "definition": "画像中の文字を認識して文字データへ変換する技術。"
+    },
+    {
+      "term": "RFID",
+      "definition": "電波を用いてタグなどの識別情報を読み取る技術。"
+    },
+    {
+      "term": "ウェアラブル端末",
+      "definition": "身体に装着して利用する情報機器。"
+    },
+    {
+      "term": "グリーンIT",
+      "definition": "IT自体やITの活用を通じて環境負荷を低減する取組。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "ocr",
+      "term": "OCR"
+    },
+    {
+      "id": "rfid",
+      "term": "RFID"
+    },
+    {
+      "id": "wearable-device",
+      "term": "ウェアラブル端末"
+    },
+    {
+      "id": "green-it",
+      "term": "グリーンIT"
+    },
+    {
+      "id": "real-time",
+      "term": "リアルタイム性",
+      "definition": "決められた時間までに処理を終える性質です。例えば機器の異常を検知したとき、間に合う時間内に停止信号を出す必要があります。"
+    }
+  ]
 }
 ---
 
@@ -49,6 +86,26 @@
 ## 例：倉庫で使う端末
 
 高性能な据置パソコンより、防塵性、電池の持続時間、手袋での操作、バーコード読取り、無線の届く範囲が重要な場合があります。故障時の予備機や修理期間まで考えると、購入価格だけでは判断できません。
+
+
+<span id="ip-hardware-upgrade-teaching"></span>
+
+## 欲しい結果から、入力装置と確認作業を決める
+
+入力装置は、現実の情報をコンピュータが扱えるデータへ変える入口です。同じ紙を扱う場合でも、紙の姿を残すこと、文字の内容を取り出すこと、決まった位置の印を集計することは別の仕事になります。装置名から先に選ぶと、画像は保存できても検索できない、といった目的とのずれが起こります。
+
+基本例では、契約書を画像として保存します。ページ全体をスキャナで取り込み、欠けや傾きを確認すれば、見た目を残す目的には合います。次に契約番号から文書を探す仕事を加えるなら、OCRで文字へ変換する工程と、誤認識の点検が必要です。例えば英字Oと数字0の取り違えは、画像のきれいさだけでは発見できません。
+
+別の例は、四つの選択欄を塗るアンケートです。ここでは記号の形そのものより、どの位置に印があるかが集計対象になります。OMRで位置を読み、二重回答や未回答を別に扱います。目的をこのように分けると、高価な装置を選ぶことと必要な情報を正確に得ることを混同せずに済みます。
+
+倉庫端末の選定では、移動中に手袋を着けて読む、通信が途切れる場所がある、といった制約も判断材料です。現場で試す項目を仕様の数値と対応させ、未確認の条件は未確認のまま残します。
+
+<figure id="ip-hardware-device-anatomy" data-ip-visual-type="illustration"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="端末の外観と、入力・読取り・運搬の作業を対応させます。防塵・防水や電池の条件は製品仕様で別に確認します。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="24" y="40" width="90" height="57" rx="4" fill="var(--blue)" stroke="currentColor"/><rect x="31" y="46" width="76" height="41" rx="4" fill="var(--paper)" stroke="currentColor"/><path d="M16 101h106l-9 9H25z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="182" y="35" width="92" height="136" rx="4" fill="var(--mint)" stroke="currentColor"/><rect x="192" y="48" width="72" height="45" rx="4" fill="var(--paper)" stroke="currentColor"/><rect x="194" y="110" width="15" height="12" rx="4" fill="var(--paper)" stroke="currentColor"/><rect x="194" y="128" width="15" height="12" rx="4" fill="var(--paper)" stroke="currentColor"/><rect x="215" y="110" width="15" height="12" rx="4" fill="var(--paper)" stroke="currentColor"/><rect x="215" y="128" width="15" height="12" rx="4" fill="var(--paper)" stroke="currentColor"/><rect x="236" y="110" width="15" height="12" rx="4" fill="var(--paper)" stroke="currentColor"/><rect x="236" y="128" width="15" height="12" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="69" y="151" font-size="18" text-anchor="middle" fill="currentColor">事務用PC</text><text x="230" y="204" font-size="18" text-anchor="middle" fill="currentColor">倉庫用端末</text><path d="M282 82l28 15-28 15" fill="var(--blue)" stroke="currentColor" stroke-width="2"/><text x="180" y="239" font-size="18" text-anchor="middle" fill="currentColor">作業と環境に合う形を選ぶ</text></svg><figcaption>端末の外観と、入力・読取り・運搬の作業を対応させます。防塵・防水や電池の条件は製品仕様で別に確認します。</figcaption></figure>
+
+<section class="ip-visual-lab" data-ip-lab id="ip-hardware-visual-lab"><h3>取り出したい情報を変える</h3><p>紙の形は同じでも、何をデータにするかによって選ぶ処理が変わります。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-hardware-case">比べる条件</label><select id="ip-hardware-case" data-ip-lab-choice><option value="0">紙を保存する</option><option value="1">記載番号を検索する</option><option value="2">塗りつぶしを集計する</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="原本の見た目を保存するならスキャナで画像にします。文字列による検索は、画像化しただけでは保証されません。"><figure id="ip-hardware-capture-0" data-ip-visual-type="artifact"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="原本の見た目を保存するならスキャナで画像にします。文字列による検索は、画像化しただけでは保証されません。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="65" y="25" width="205" height="160" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="85" y="58" font-size="21" text-anchor="start" fill="currentColor">申込票</text><text x="85" y="96" font-size="23" text-anchor="start" fill="currentColor">番号  1058</text><rect x="88" y="123" width="23" height="23" rx="4" fill="var(--ink)" stroke="currentColor"/><rect x="131" y="123" width="23" height="23" rx="4" fill="var(--paper)" stroke="currentColor"/><rect x="174" y="123" width="23" height="23" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="180" y="219" font-size="23" text-anchor="middle" fill="currentColor">画像</text></svg><figcaption>原本の見た目を保存するならスキャナで画像にします。文字列による検索は、画像化しただけでは保証されません。</figcaption></figure><p>原本の見た目を保存するならスキャナで画像にします。文字列による検索は、画像化しただけでは保証されません。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="画像から文字列を取り出すOCRを組み合わせます。読み誤りがあり得るため、桁数や原本との照合を含めます。" hidden><figure id="ip-hardware-capture-1" data-ip-visual-type="artifact"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="画像から文字列を取り出すOCRを組み合わせます。読み誤りがあり得るため、桁数や原本との照合を含めます。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="65" y="25" width="205" height="160" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="85" y="58" font-size="21" text-anchor="start" fill="currentColor">申込票</text><text x="85" y="96" font-size="23" text-anchor="start" fill="currentColor">番号  1058</text><rect x="88" y="123" width="23" height="23" rx="4" fill="var(--paper)" stroke="currentColor"/><rect x="131" y="123" width="23" height="23" rx="4" fill="var(--ink)" stroke="currentColor"/><rect x="174" y="123" width="23" height="23" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="180" y="219" font-size="23" text-anchor="middle" fill="currentColor">文字列 1058</text></svg><figcaption>画像から文字列を取り出すOCRを組み合わせます。読み誤りがあり得るため、桁数や原本との照合を含めます。</figcaption></figure><p>画像から文字列を取り出すOCRを組み合わせます。読み誤りがあり得るため、桁数や原本との照合を含めます。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="所定位置の印を読み取るOMRが目的に合います。自由に書かれた文字を読むOCRとは、取り出す情報が違います。" hidden><figure id="ip-hardware-capture-2" data-ip-visual-type="artifact"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="所定位置の印を読み取るOMRが目的に合います。自由に書かれた文字を読むOCRとは、取り出す情報が違います。" style="max-width:100%;height:auto;color:var(--ink)"><rect x="65" y="25" width="205" height="160" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="85" y="58" font-size="21" text-anchor="start" fill="currentColor">申込票</text><text x="85" y="96" font-size="23" text-anchor="start" fill="currentColor">番号  1058</text><rect x="88" y="123" width="23" height="23" rx="4" fill="var(--paper)" stroke="currentColor"/><rect x="131" y="123" width="23" height="23" rx="4" fill="var(--paper)" stroke="currentColor"/><rect x="174" y="123" width="23" height="23" rx="4" fill="var(--ink)" stroke="currentColor"/><text x="180" y="219" font-size="23" text-anchor="middle" fill="currentColor">印の位置 ③</text></svg><figcaption>所定位置の印を読み取るOMRが目的に合います。自由に書かれた文字を読むOCRとは、取り出す情報が違います。</figcaption></figure><p>所定位置の印を読み取るOMRが目的に合います。自由に書かれた文字を読むOCRとは、取り出す情報が違います。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>全ての条件の考え方を読む</summary><dl><dt>紙を保存する</dt><dd>原本の見た目を保存するならスキャナで画像にします。文字列による検索は、画像化しただけでは保証されません。</dd><dt>記載番号を検索する</dt><dd>画像から文字列を取り出すOCRを組み合わせます。読み誤りがあり得るため、桁数や原本との照合を含めます。</dd><dt>塗りつぶしを集計する</dt><dd>所定位置の印を読み取るOMRが目的に合います。自由に書かれた文字を読むOCRとは、取り出す情報が違います。</dd></dl></details><p>図の条件変更は練習用です。この操作は学習記録の得点には含みません。</p></section>
+
+<figure id="ip-hardware-requirement-record" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-hardware-requirement-record-caption"><table><caption id="ip-hardware-requirement-record-caption">機器を選ぶための作業条件</caption><thead><tr><th scope="col">作業</th><th scope="col">必要な機能</th><th scope="col">確認する記録</th></tr></thead><tbody><tr><td>伝票を保管</td><td>画像として取り込む</td><td>スキャナの読取り結果</td></tr><tr><td>伝票の番号を検索</td><td>文字列として取り込む</td><td>OCR結果と原本の照合</td></tr><tr><td>倉庫を歩いて棚卸し</td><td>移動中の読取り</td><td>電池・手袋・通信の試験</td></tr></tbody></table></div><figcaption>同じ伝票でも、画像を残す目的と文字として検索する目的では必要な処理が違います。</figcaption></figure>
+
 
 ## まとめ
 

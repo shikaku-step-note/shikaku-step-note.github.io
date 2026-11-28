@@ -1,36 +1,76 @@
 ---
 {
-  'stableId': 'ip-services',
-  'qualification': 'it-passport',
-  'title': 'ITサービスと設備・障害対応',
-  'description': 'SLAの稼働率を、重なる障害と計画停止の記録から計算します。インシデント管理・問題管理・SLMの違い、サービスデスクと継続策も学びます。',
-  'order': 22,
-  'minutes': 75,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 11,
-  'syllabus': [28, 29, 30],
-  'objectives': ['インシデントと問題を区別する', 'SLAと継続的改善を説明する'],
-  'prerequisite': '直前の「プロジェクト管理とクリティカルパス」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['SLA', 'インシデント管理', '問題管理', 'UPS'],
-  'glossary':
-    [
-      { 'term': 'SLA', 'definition': 'サービスの提供者と利用者が品質水準などを合意したもの。' },
-      {
-        'term': 'インシデント管理',
-        'definition': 'サービスの中断や品質低下からできるだけ早く復旧させる管理。',
-      },
-      { 'term': '問題管理', 'definition': 'インシデントの原因を調べ、再発や影響を防ぐ管理。' },
-      { 'term': 'UPS', 'definition': '停電などの際に一定時間電源を供給する無停電電源装置。' },
-    ],
-  "inlineGlossary": [
-    {"id": "sla", "term": "SLA"},
-    {"id": "incident-management", "term": "インシデント管理"},
-    {"id": "problem-management", "term": "問題管理"},
-    {"id": "ups", "term": "UPS"},
-    {"id": "slm", "term": "SLM", "definition": "サービスレベル管理（Service Level Management）です。合意したサービス水準を測り、報告や改善につなげます。"},
-    {"id": "service-desk", "term": "サービスデスク", "definition": "利用者から問い合わせや依頼を受け、解決や担当者への引継ぎを行う窓口です。"}
+  "stableId": "ip-services",
+  "qualification": "it-passport",
+  "title": "ITサービスと設備・障害対応",
+  "description": "SLAの稼働率を、重なる障害と計画停止の記録から計算します。インシデント管理・問題管理・SLMの違い、サービスデスクと継続策も学びます。",
+  "order": 33,
+  "minutes": 100,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 11,
+  "syllabus": [
+    28,
+    29,
+    30
   ],
+  "objectives": [
+    "インシデントと問題を区別する",
+    "SLAと継続的改善を説明する"
+  ],
+  "prerequisite": "直前の「プロジェクト管理とクリティカルパス」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "SLA",
+    "インシデント管理",
+    "問題管理",
+    "UPS"
+  ],
+  "glossary": [
+    {
+      "term": "SLA",
+      "definition": "サービスの提供者と利用者が品質水準などを合意したもの。"
+    },
+    {
+      "term": "インシデント管理",
+      "definition": "サービスの中断や品質低下からできるだけ早く復旧させる管理。"
+    },
+    {
+      "term": "問題管理",
+      "definition": "インシデントの原因を調べ、再発や影響を防ぐ管理。"
+    },
+    {
+      "term": "UPS",
+      "definition": "停電などの際に一定時間電源を供給する無停電電源装置。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "sla",
+      "term": "SLA"
+    },
+    {
+      "id": "incident-management",
+      "term": "インシデント管理"
+    },
+    {
+      "id": "problem-management",
+      "term": "問題管理"
+    },
+    {
+      "id": "ups",
+      "term": "UPS"
+    },
+    {
+      "id": "slm",
+      "term": "SLM",
+      "definition": "サービスレベル管理（Service Level Management）です。合意したサービス水準を測り、報告や改善につなげます。"
+    },
+    {
+      "id": "service-desk",
+      "term": "サービスデスク",
+      "definition": "利用者から問い合わせや依頼を受け、解決や担当者への引継ぎを行う窓口です。"
+    }
+  ]
 }
 ---
 
@@ -42,6 +82,29 @@ ITサービスは、利用者が必要な仕事を続けられるように、シ
 提供者と利用者が、どこまでをどの水準で提供するかを合意したものが<a class="lesson-term" data-lesson-term href="#lesson-term-sla">SLA</a>です。受付時間、成功率、問い合わせへの対応時間、対象外とする条件などを明確にします。「できるだけ速く」とするだけでは、目標を満たしたかを同じ方法で判断できません。
 
 合意した水準を測定し、結果を報告して改善につなげる活動が<a class="lesson-term" data-lesson-term href="#lesson-term-slm">SLM</a>です。測定する時間帯や失敗の数え方を合意とそろえてから実績を計算します。
+
+
+<span id="ip-services-upgrade-foundations"></span>
+
+## 技術の復旧と、利用者の仕事の再開を結び付ける
+
+サービスの障害を扱うときは、装置の状態だけでなく、利用者がどの仕事をできないかを確かめます。画面が開いても支払を確定できなければ、受付の目的を達成できない場合があります。部品の監視値と、利用者が成功したかという記録を結び付けると、必要な復旧の範囲が分かります。
+
+サービスデスクは、問い合わせや依頼を受ける窓口です。すべてをその場で解決する担当者という意味ではありません。利用者の状況を記録し、既知の対応を案内し、必要な専門担当者へ引き継ぎます。このように上位や専門の担当へ対応を移すことをエスカレーションといいます。同じ説明を何度も利用者へ求めないよう、事実と試したことを一緒に伝えます。
+
+インシデントは、サービスの中断や品質低下など、通常の提供を妨げる出来事です。定型的な新規アカウント発行など、障害でないサービス要求とは分けて扱います。ただし名前だけで判断せず、依頼の目的と、通常のサービスから何が変わったかを読みます。
+
+### 例題　印刷を再開しても、原因調査は終わっていない
+
+二つの窓口で印刷できなくなりました。予約データの登録は動いているので、承認済みの別プリンターへ迂回し、受付票を出せるようにしました。利用者の影響を抑えて仕事を戻すことが、この時点の復旧です。元のプリンターの原因が分かったことまでは示しません。
+
+毎朝同じ停止が起きるなら、記録をまとめて原因を調べます。機器の設定と更新時刻を照合し、再発につながる条件を確かめるのが問題管理の仕事です。原因が分かって設定を直す場合も、本番の変更が別の印刷へ影響しないか、試験と承認、切戻しの方法を確認します。一つの事象へ複数の管理が関わっても、目的を一つにまとめないことが大切です。
+
+サービスの品質を維持するには、将来の利用量と処理能力を比べる容量・能力の管理、使いたいときに使える状態を支える可用性の管理、災害時の継続策なども必要です。復旧を早める対策と、停止そのものや待ちを減らす対策は効果が違います。以下の本文で管理全体を学んだら、次の「SLA」と「設備管理」で、測定と継続策を個別に練習します。
+
+<figure id="ip-services-desk-scene" data-ip-visual-type="illustration"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 245" width="480" height="367.5" role="img" aria-label="利用者の状況を受付票へ記録するサービスデスクの模式画。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><rect x="130" y="40" width="135" height="75" fill="var(--blue)" stroke="currentColor" /><rect x="143" y="51" width="109" height="52" fill="var(--paper)" stroke="currentColor" /><line x1="197" y1="115" x2="197" y2="137" stroke="currentColor" /><line x1="170" y1="137" x2="226" y2="137" stroke="currentColor" /><rect x="92" y="145" width="201" height="15" fill="var(--paper)" stroke="currentColor" /><circle cx="62" cy="70" r="22" fill="var(--mint)" stroke="currentColor"/><path d="M28 145V114Q62 87 96 114V145" fill="var(--mint)" stroke="currentColor"/><text x="160" y="190" text-anchor="middle" font-size="16">利用者の仕事を基準に受付</text><text x="197" y="80" text-anchor="middle" font-size="16">受付票</text><text x="160" y="222" text-anchor="middle" font-size="15">窓口 → 専門担当へ引継ぎ</text></g></svg><figcaption>受付票には症状だけでなく、影響する利用者、時刻、試したこと、連絡先などを整理し、専門担当者へ引き継ぎます。</figcaption></figure><figure id="ip-services-ticket" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-label="サービス受付票：事実と依頼を分ける"><table><caption>サービス受付票：事実と依頼を分ける</caption><thead><tr><th scope="col">記録欄</th><th scope="col">記載例</th></tr></thead><tbody><tr><th scope="row">利用者の影響</th><td>窓口二か所で受付票を印刷できない</td></tr><tr><th scope="row">発生・範囲</th><td>本日9:10から。同じ機種の二台</td></tr><tr><th scope="row">確認済み</th><td>画面の予約確定は動く</td></tr><tr><th scope="row">回避策</th><td>別の承認済みプリンターへ出力</td></tr><tr><th scope="row">次の担当</th><td>機器ログの調査、結果の連絡</td></tr></tbody></table></div><figcaption>サービス受付票：事実と依頼を分ける</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-services-visual-lab" data-ip-lab aria-labelledby="ip-services-visual-title"><h3 id="ip-services-visual-title">対応の目的を変え、残る仕事を確かめる</h3><p>同じ印刷トラブルでも、今の受付を戻す仕事、再発原因を調べる仕事、変更を反映する仕事では目的が違います。一つを完了しただけで残りも終わるか考えてください。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-services-choice">変える条件</label><select id="ip-services-choice" data-ip-lab-choice><option value="0">安全な迂回で受付を再開</option><option value="1">繰り返す原因を調査</option><option value="2">恒久対策を承認して反映</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="利用者が仕事を再開できるようにするインシデント管理の対応です。原因が判明していなくても、合意した安全な回避策で影響を抑える場合があります。"><figure id="ip-services-case-0" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="サービスデスクの対応記録。症状：印刷ができない。実施：別プリンターへ迂回。結果：受付を再開" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">サービスデスクの対応記録</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">症状：印刷ができない</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">実施：別プリンターへ迂回</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">結果：受付を再開</text></g></svg><figcaption>受付を早く戻す</figcaption></figure><p>利用者が仕事を再開できるようにするインシデント管理の対応です。原因が判明していなくても、合意した安全な回避策で影響を抑える場合があります。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="繰り返す障害の原因を調べ、再発や影響を減らす問題管理の活動です。迂回で復旧した後も、原因への対応は残ることがあります。" hidden><figure id="ip-services-case-1" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="サービスデスクの対応記録。症状：毎朝同じ停止。調査：機器とログを照合。結果：設定の不整合を特定" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">サービスデスクの対応記録</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">症状：毎朝同じ停止</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">調査：機器とログを照合</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">結果：設定の不整合を特定</text></g></svg><figcaption>再発の原因を調べる</figcaption></figure><p>繰り返す障害の原因を調べ、再発や影響を減らす問題管理の活動です。迂回で復旧した後も、原因への対応は残ることがあります。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="恒久対策の変更では、影響や戻し方を確認して反映します。原因が分かったことだけで、無審査の本番変更が許されるわけではありません。" hidden><figure id="ip-services-case-2" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="サービスデスクの対応記録。対象：印刷設定の変更。判断：影響・試験・承認。確認：反映後の動作を監視" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">サービスデスクの対応記録</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">対象：印刷設定の変更</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">判断：影響・試験・承認</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">確認：反映後の動作を監視</text></g></svg><figcaption>変更を管理して反映する</figcaption></figure><p>恒久対策の変更では、影響や戻し方を確認して反映します。原因が分かったことだけで、無審査の本番変更が許されるわけではありません。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>安全な迂回で受付を再開</dt><dd>利用者が仕事を再開できるようにするインシデント管理の対応です。原因が判明していなくても、合意した安全な回避策で影響を抑える場合があります。</dd><dt>繰り返す原因を調査</dt><dd>繰り返す障害の原因を調べ、再発や影響を減らす問題管理の活動です。迂回で復旧した後も、原因への対応は残ることがあります。</dd><dt>恒久対策を承認して反映</dt><dd>恒久対策の変更では、影響や戻し方を確認して反映します。原因が分かったことだけで、無審査の本番変更が許されるわけではありません。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## 障害の復旧と原因の除去
 

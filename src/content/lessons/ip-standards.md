@@ -1,44 +1,144 @@
 ---
 {
-  'stableId': 'ip-standards',
-  'qualification': 'it-passport',
-  'title': '標準化と互換性',
-  'description': '公的標準と事実上の標準を区別する。標準化の効果と限界を説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 9,
-  'minutes': 90,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 2,
-  'syllabus': [8],
-  'objectives': ['公的標準と事実上の標準を区別する', '標準化の効果と限界を説明する'],
-  'prerequisite': '直前の「情報・労働・取引の法律と倫理」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['デファクトスタンダード', 'JIS', '相互運用性', 'ベンダーロックイン'],
-  'glossary':
-    [
-      {
-        'term': 'デファクトスタンダード',
-        'definition': '市場で広く使われることで事実上の標準となった仕様など。',
-      },
-      { 'term': 'JIS', 'definition': '日本産業規格。日本の産業標準化に関する規格。' },
-      { 'term': '相互運用性', 'definition': '異なるシステムや製品が情報を交換し連携できる性質。' },
-      {
-        'term': 'ベンダーロックイン',
-        'definition': '特定の提供者の仕様等に依存し、他へ切り替えにくくなる状態。',
-      },
-    ],
-  "inlineGlossary": [
-    {"id": "de-facto-standard", "term": "デファクトスタンダード"},
-    {"id": "jis", "term": "JIS"},
-    {"id": "internationalization", "term": "国際化", "definition": "複数の言語・地域へ対応しやすいよう、文言や日付形式などを切り替えられる設計にすることです。"},
-    {"id": "vendor-lock-in", "term": "ベンダーロックイン"},
-    {"id": "forum-standard", "term": "フォーラム標準", "definition": "特定の技術を広めるため、企業などが参加する団体で合意した標準です。"}
+  "stableId": "ip-standards",
+  "qualification": "it-passport",
+  "title": "標準化と互換性",
+  "description": "公的標準と事実上の標準を区別する。標準化の効果と限界を説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 13,
+  "minutes": 90,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 2,
+  "syllabus": [
+    8
   ],
+  "objectives": [
+    "公的標準と事実上の標準を区別する",
+    "標準化の効果と限界を説明する"
+  ],
+  "prerequisite": "直前の「情報・労働・取引の法律と倫理」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "デファクトスタンダード",
+    "JIS",
+    "相互運用性",
+    "ベンダーロックイン"
+  ],
+  "glossary": [
+    {
+      "term": "デファクトスタンダード",
+      "definition": "市場で広く使われることで事実上の標準となった仕様など。"
+    },
+    {
+      "term": "JIS",
+      "definition": "日本産業規格。日本の産業標準化に関する規格。"
+    },
+    {
+      "term": "相互運用性",
+      "definition": "異なるシステムや製品が情報を交換し連携できる性質。"
+    },
+    {
+      "term": "ベンダーロックイン",
+      "definition": "特定の提供者の仕様等に依存し、他へ切り替えにくくなる状態。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "de-facto-standard",
+      "term": "デファクトスタンダード"
+    },
+    {
+      "id": "jis",
+      "term": "JIS"
+    },
+    {
+      "id": "internationalization",
+      "term": "国際化",
+      "definition": "複数の言語・地域へ対応しやすいよう、文言や日付形式などを切り替えられる設計にすることです。"
+    },
+    {
+      "id": "vendor-lock-in",
+      "term": "ベンダーロックイン"
+    },
+    {
+      "id": "forum-standard",
+      "term": "フォーラム標準",
+      "definition": "特定の技術を広めるため、企業などが参加する団体で合意した標準です。"
+    }
+  ]
 }
 ---
 
 ## 標準が必要な理由
 
+<span id="ip-scope-8-1"></span>
+
 標準化は、仕様や手順に共通の基準を設けることです。異なる会社の製品やシステムが連携しやすくなり、品質の評価や調達条件の比較にも役立ちます。標準への適合は、どの機能や版が対象かまで確認して初めて意味を持ちます。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-standards-upgrade-foundations"></span>
+
+## 形が合うこと、意味が合うこと、規格への適合を分ける
+
+標準化は、関係者が共通して使える仕様や基準を定め、互換性や品質等を確保しやすくする取組です。コネクタが物理的につながること、通信の手順が一致すること、交換するデータの意味が一致することは、別々の確認事項です。一段階で成功しても、他も成功したと推測しないようにします。
+
+公的な標準化機関などの手続で作られるデジュレ標準、市場で事実上広く使われるデファクト標準、複数の企業・団体が合意して作るフォーラム標準を区別します。広く使われる標準でも、法令等によって従う必要があるものか、選択する際の指針なのかは別に確認します。
+
+<span id="ip-scope-8-3"></span>
+
+ISO、IEC、JISなどは、標準化を理解するための基本的な名称です。規格番号が書かれていればすべての性能が同じになるのではなく、どの対象がどの版のどの範囲へ適合しているかを確認します。認証の対象と範囲も、実際の証明や仕様から読みます。
+
+<figure id="ip-standards-upgrade-port" data-ip-visual-type="cutaway"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="接続口と接点を示すコネクタの模式的な断面" viewBox="0 0 480 300" width="480" height="300" style="max-width:100%;height:auto;color:var(--ink)"><rect x="45" y="65" width="390" height="110" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="85" y="92" width="310" height="52" rx="26" fill="var(--blue)" stroke="currentColor" stroke-width="3"/><rect x="130" y="108" width="10" height="20" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><rect x="153" y="108" width="10" height="20" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><rect x="176" y="108" width="10" height="20" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><rect x="199" y="108" width="10" height="20" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><rect x="222" y="108" width="10" height="20" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><rect x="245" y="108" width="10" height="20" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><rect x="268" y="108" width="10" height="20" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><rect x="291" y="108" width="10" height="20" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><rect x="314" y="108" width="10" height="20" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><rect x="337" y="108" width="10" height="20" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><rect x="360" y="108" width="10" height="20" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="240" y="40" font-size="26" text-anchor="middle" fill="currentColor">コネクタの形状</text><text x="240" y="220" font-size="26" text-anchor="middle" fill="currentColor">形状と通信条件は別</text><text x="240" y="262" font-size="26" text-anchor="middle" fill="currentColor">対応規格・ケーブルを確認</text></svg><figcaption id="ip-standards-upgrade-port-caption">模式的な接続口です。必要な通信や給電などの条件は、機器とケーブル等の対応仕様を別に確認します。</figcaption></figure>
+
+<span id="ip-standards-upgrade-case-1"></span>
+
+### 基本例：同じCSVでも単位が違う
+
+A社は数量を一個単位、B社は一箱10個として記録しています。CSVを開けても、数量3の意味は3個と30個で異なります。交換する項目の名前と値だけでなく、単位を合意し、変換する場合は変換後の値も照合します。
+
+<figure id="ip-standards-upgrade-csv" data-ip-visual-type="artifact"><div class="ip-worked-artifact"><p><strong>在庫CSVの交換仕様</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-standards-strategy-doc-csv-caption"><table><caption id="ip-standards-strategy-doc-csv-caption">在庫CSVの交換仕様</caption><thead><tr><th scope="col">項目</th><th scope="col">A社</th><th scope="col">B社</th></tr></thead><tbody><tr><th scope="row">商品コード</th><td>四桁の文字列</td><td>四桁を保持</td></tr><tr><th scope="row">数量</th><td>個</td><td>箱（1箱10個）</td></tr><tr><th scope="row">価格</th><td>円</td><td>千円</td></tr></tbody></table></div></div><figcaption id="ip-standards-upgrade-csv-caption">開ける形式だけでなく、項目の意味・単位・識別子を合意します。</figcaption></figure>
+
+<span id="ip-standards-upgrade-case-2"></span>
+
+### 標準例：文字と識別子の扱いをそろえる
+
+商品コード0012を数値12へ変換すると、先頭の0を含む四桁の識別子として扱う条件を失います。コードは計算の量ではなく識別のための文字列として扱う場合があります。読み込めたかだけでなく、元のコードを同じ意味で保てるかを確かめます。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-standards-visual-lab" aria-labelledby="ip-standards-visual-lab-title"><h3 id="ip-standards-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-standards-lab-choice">比較する条件</label><select id="ip-standards-lab-choice" data-ip-lab-choice><option value="0">単位を変換しない</option><option value="1">コードを数値へ変換</option><option value="2">単位とコードを合意</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-label="単位を変換しない" data-ip-lab-summary="同じ3でも単位が違います。個数と箱数をそのまま交換すると、今回の条件では10倍の数量として扱われます。"><h4>単位を変換しない</h4><div class="ip-worked-artifact"><p><strong>受信した数量3の意味</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-standards-strategy-doc-state0-caption"><table><caption id="ip-standards-strategy-doc-state0-caption">受信した数量3の意味</caption><thead><tr><th scope="col">送信元</th><th scope="col">受信先</th><th scope="col">結果</th></tr></thead><tbody><tr><th scope="row">3個</th><td>3箱として解釈</td><td>30個相当</td></tr></tbody></table></div></div><p>同じ3でも単位が違います。個数と箱数をそのまま交換すると、今回の条件では10倍の数量として扱われます。</p></div><div data-ip-lab-state="1" data-ip-lab-label="コードを数値へ変換" data-ip-lab-summary="先頭0を含めた四桁が識別子なら、数値変換によって同じ表現を保てません。計算する量と識別コードを分けます。" hidden><h4>コードを数値へ変換</h4><div class="ip-worked-artifact"><p><strong>商品識別子の変換</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-standards-strategy-doc-state1-caption"><table><caption id="ip-standards-strategy-doc-state1-caption">商品識別子の変換</caption><thead><tr><th scope="col">元の値</th><th scope="col">変換後</th><th scope="col">確認</th></tr></thead><tbody><tr><th scope="row">0012</th><td>12</td><td>四桁の識別を失う</td></tr></tbody></table></div></div><p>先頭0を含めた四桁が識別子なら、数値変換によって同じ表現を保てません。計算する量と識別コードを分けます。</p></div><div data-ip-lab-state="2" data-ip-lab-label="単位とコードを合意" data-ip-lab-summary="意味、単位、識別子の形式を合意し、変換前後を照合します。読めることと正しい意味で使えることを別々に確かめます。" hidden><h4>単位とコードを合意</h4><div class="ip-worked-artifact"><p><strong>交換仕様に合わせた出力</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-standards-strategy-doc-state2-caption"><table><caption id="ip-standards-strategy-doc-state2-caption">交換仕様に合わせた出力</caption><thead><tr><th scope="col">項目</th><th scope="col">値</th><th scope="col">単位・形式</th></tr></thead><tbody><tr><th scope="row">商品</th><td>0012</td><td>四桁文字列</td></tr><tr><th scope="row">数量</th><td>30</td><td>個</td></tr><tr><th scope="row">価格</th><td>12000</td><td>円</td></tr></tbody></table></div></div><p>意味、単位、識別子の形式を合意し、変換前後を照合します。読めることと正しい意味で使えることを別々に確かめます。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>単位を変換しない</dt><dd>同じ3でも単位が違います。個数と箱数をそのまま交換すると、今回の条件では10倍の数量として扱われます。</dd><dt>コードを数値へ変換</dt><dd>先頭0を含めた四桁が識別子なら、数値変換によって同じ表現を保てません。計算する量と識別コードを分けます。</dd><dt>単位とコードを合意</dt><dd>意味、単位、識別子の形式を合意し、変換前後を照合します。読めることと正しい意味で使えることを別々に確かめます。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-standards-upgrade-case-3"></span>
+
+### 条件変更例：コネクタの形だけで性能を決めない
+
+同じ形のコネクタを持つ二つの機器でも、対応する通信方式や給電条件、転送速度などが違う場合があります。物理的に接続できたという事実を、必要な機能や性能への適合に読み替えず、機器・ケーブル・規格の条件を確認します。
+
+<span id="ip-standards-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+連携元は価格を円、連携先は千円で扱います。元の価格12,000をそのまま渡すと、先で何円として扱われますか。適切な対策も説明してください。
+
+<details><summary>解答と考え方を読む</summary><p>12,000千円＝12,000,000円として扱われます。単位を共通化するか、合意した変換を行い、元の値と変換後の値を照合します。ファイルが読めることだけでは意味の一致を確かめられません。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## 標準の作られ方
 
@@ -49,6 +149,8 @@
 管理の仕組みを定める規格もあります。ISO 9001は品質マネジメント、ISO/IEC 27001は情報セキュリティマネジメントの要求事項に関係します。組織が管理の仕組みを整え、評価・改善するための条件を扱うので、認証の表示だけから、個々の製品が無欠陥であることや事故が起きないことまでは判断できません。適用される組織や業務の範囲も確認します。
 
 ## 識別と交換のルール
+
+<span id="ip-scope-8-2"></span>
 
 文字コード、バーコード、データ形式、通信の手順なども標準化の対象です。JANコードは商品識別、QRコードは二次元コードの一例です。<a class="lesson-term" data-lesson-term href="#lesson-term-internationalization">国際化</a>（I18N）は複数言語等に対応できる設計、地域化（L10N）は特定地域の言語や表記に合わせる作業です。日付、単位、小数点、文字の扱いを決めないと、同じデータでも解釈がずれます。
 

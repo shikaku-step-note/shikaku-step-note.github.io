@@ -1,5 +1,5 @@
 ---
-import { units, fieldNames, ipSource, ipAssessments, ipReviewed } from '../data/it-passport';
+import { units, fieldNames, ipSource, ipAssessments, ipReviewed, ipLearningStage } from '../data/it-passport';
 import type { CollectionEntry } from 'astro:content';
 import { href } from '../lib/site';
 import Icon from './Icon.astro';
@@ -45,6 +45,9 @@ const assessments = ipAssessments(lessons);
         IPAの63項目を、基礎の考え方から順に学びます。例題では、問題文から必要な条件を拾い、途中式や判断の根拠を追います。各分野の読解演習では、初めて見る表や資料で同じ考え方を使えるか確かめます。
         <a href={href('qualifications/it-passport/coverage/')}>対応表・出典・教材の制約</a>
         から、学びたい項目と参考資料を確認できます。
+      </p>
+      <p>
+        仕組みを読む本文に、部品の図、書面や表計算の見本、データのグラフを組み合わせています。条件を変えられる図では、先に結果を予測してから、変化と理由を確かめてください。図の操作は得点へ加算されず、理解度チェックや模試の結果とは別です。
       </p>
       <p>
         <a href={href('qualifications/it-passport/ip-source-bias-decision/')}>調査の偏り</a>と
@@ -125,7 +128,7 @@ const assessments = ipAssessments(lessons);
                             </a>
                           </h4>
                           <p class="lesson-meta">
-                            {l.data.minutes}分の目安・<span data-status-label={l.data.stableId}>未学習</span>
+                            {ipLearningStage(l.data.stableId)}・{l.data.minutes}分の目安・<span data-status-label={l.data.stableId}>未学習</span>
                           </p>
                         </div>
                         <button disabled aria-busy="true"

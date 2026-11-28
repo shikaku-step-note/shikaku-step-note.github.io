@@ -1,0 +1,922 @@
+{
+  "lessons": {
+    "ip-hardware": [
+      {
+        "id": "ip-hardware-upgrade-1",
+        "prompt": "紙の申込票を画像保存した後、氏名を文字列で検索したい。追加して必要になる処理と確認はどれか。",
+        "options": [
+          "OCRと、認識結果の誤りの確認",
+          "印刷解像度の変更だけ",
+          "OMRで自由記述を読む",
+          "保存ファイル名を連番にするだけ"
+        ],
+        "answer": 0,
+        "explanation": "画像保存と文字認識は別の処理です。OCRで取り出した文字には誤認識があり得るため照合します。",
+        "lesson": "ip-hardware",
+        "field": "technology"
+      }
+    ],
+    "ip-design": [
+      {
+        "id": "ip-design-upgrade-1",
+        "prompt": "画面Aは課題を10人中4人、画面Bは10人中9人が完了した。同じ対象者条件で試した記録から直接言えることはどれか。",
+        "options": [
+          "Bはすべての利用者に必ず最適である",
+          "Aはアクセシビリティ基準に必ず違反する",
+          "Bでは誤操作が一度も起きない",
+          "Bの方が今回の完了割合は高い"
+        ],
+        "answer": 3,
+        "explanation": "9/10と4/10という今回の有効さの差は確認できます。全利用者への一般化、規格への適合、誤操作の有無は別の証拠が必要です。",
+        "lesson": "ip-design",
+        "field": "technology"
+      }
+    ],
+    "ip-media": [
+      {
+        "id": "ip-media-upgrade-1",
+        "prompt": "非圧縮、付加情報なし。8,000回/秒、8ビット、1チャネルの音声を10秒保存する。必要なバイト数は幾つか。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "80000"
+        ],
+        "explanation": "8,000×8×1×10＝640,000ビット。8ビット/バイトで割り80,000バイトです。",
+        "lesson": "ip-media",
+        "field": "technology"
+      },
+      {
+        "id": "ip-media-upgrade-2",
+        "prompt": "実際の機械を映した画面へ点検箇所の矢印を重ねる使い方は、代表的には何と説明されるか。",
+        "options": [
+          "VR：仮想空間だけへ置き換える",
+          "AR：現実の景色へ情報を加える",
+          "可逆圧縮：元のデータへ完全に戻す",
+          "量子化：値を段階へ丸める"
+        ],
+        "answer": 1,
+        "explanation": "現実の機械を見たまま、点検のためのデジタル情報を重ねる点がARの手掛かりです。",
+        "lesson": "ip-media",
+        "field": "technology"
+      }
+    ],
+    "ip-database": [
+      {
+        "id": "ip-database-upgrade-1",
+        "prompt": "顧客表の顧客IDは主キー、注文表の顧客IDは外部キーである。一人が複数注文できる業務で正しい説明はどれか。",
+        "options": [
+          "注文表の主キーは必ず顧客IDである",
+          "外部キーの値は全表で一度しか使えない",
+          "注文表で同じ顧客IDが複数行に現れてよい",
+          "顧客表で同じ主キーを別人へ付けてよい"
+        ],
+        "answer": 2,
+        "explanation": "注文表の一行は注文一件です。同じ顧客が二度注文すれば同じ顧客IDを参照します。",
+        "lesson": "ip-database",
+        "field": "technology"
+      }
+    ],
+    "ip-sql-transactions": [
+      {
+        "id": "ip-sql-transactions-upgrade-1",
+        "prompt": "取消を除いた確定明細が東600円・東500円・西800円。店舗別合計が1000円以上の店舗だけ残す。残る店舗の合計金額は何円か。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "1100"
+        ],
+        "explanation": "先に確定行を選び、東600＋500＝1100、西800。合計1000以上は東だけです。",
+        "lesson": "ip-sql-transactions",
+        "field": "technology"
+      }
+    ],
+    "ip-network": [
+      {
+        "id": "ip-network-upgrade-1",
+        "prompt": "同じ端末からLAN内プリンタには接続できるが、外部のWebだけを利用できない。最も適切な調べ方はどれか。",
+        "options": [
+          "データベースの主キーを変更する",
+          "外部への経路や名前解決などを切り分ける",
+          "LAN内通信もすべて不可能と決める",
+          "無線アクセスポイントの故障と断定する"
+        ],
+        "answer": 1,
+        "explanation": "LAN内で成功した区間と、外部へ出る際に追加される処理を分けます。症状だけで原因を一つに確定できません。",
+        "lesson": "ip-network",
+        "field": "technology"
+      }
+    ],
+    "ip-protocols": [
+      {
+        "id": "ip-protocols-upgrade-1",
+        "prompt": "自動でIPアドレス等の設定を配る仕組みと、ホスト名から宛先情報を調べる仕組みの正しい組合せはどれか。",
+        "options": [
+          "DHCP、DNS",
+          "DNS、DHCP",
+          "SMTP、IMAP",
+          "HTTP、NTP"
+        ],
+        "answer": 0,
+        "explanation": "DHCPは設定の自動配布、DNSは名前に対応する情報の照会です。",
+        "lesson": "ip-protocols",
+        "field": "technology"
+      }
+    ],
+    "ip-security-risk": [
+      {
+        "id": "ip-security-risk-upgrade-1",
+        "prompt": "対策後に残るリスクの受容として最も適切なものはどれか。",
+        "options": [
+          "一度も点検せず放置する",
+          "保険加入で説明責任が全てなくなるとする",
+          "脅威の名称が分からなければ必ず安全とする",
+          "責任者が影響を認識し、判断と見直し条件を記録する"
+        ],
+        "answer": 3,
+        "explanation": "残余リスクの受容は認識と責任ある判断を伴います。対策や保険であらゆる責任や影響が消えるわけではありません。",
+        "lesson": "ip-security-risk",
+        "field": "technology"
+      },
+      {
+        "id": "ip-security-risk-upgrade-2",
+        "prompt": "誰が予約を変更したかを追えるよう、個人の識別情報と操作記録を対応させる。直接関わる性質はどれか。",
+        "options": [
+          "解像度",
+          "可逆圧縮",
+          "責任追跡性",
+          "画面の物理寸法"
+        ],
+        "answer": 2,
+        "explanation": "どの行為を誰へ結び付けられるかという責任追跡性です。ログの保管・改変防止等の運用も必要です。",
+        "lesson": "ip-security-risk",
+        "field": "technology"
+      }
+    ],
+    "ip-security-controls": [
+      {
+        "id": "ip-security-controls-upgrade-1",
+        "prompt": "WAFの導入に関する説明として適切なものはどれか。",
+        "options": [
+          "バックアップの復元を必ず成功させる",
+          "利用者の職務に応じた権限設計は一切不要になる",
+          "Web要求への検知・防御を助けるが、安全な実装の修正を不要にはしない",
+          "すべての業務上の誤承認を完全に防ぐ"
+        ],
+        "answer": 2,
+        "explanation": "WAFはWebアプリケーションへの攻撃対策を補助しますが、原因となる実装や業務手順まで全て置き換えるものではありません。",
+        "lesson": "ip-security-controls",
+        "field": "technology"
+      }
+    ],
+    "ip-cryptography": [
+      {
+        "id": "ip-cryptography-upgrade-1",
+        "prompt": "Aが送る文書へAの電子署名を付け、Bがその署名を検証する。鍵の正しい組合せはどれか。",
+        "options": [
+          "Bの秘密鍵をAへ送って署名する",
+          "Aの秘密鍵で署名しAの公開鍵で検証",
+          "Bの公開鍵で署名しBの秘密鍵で検証",
+          "Aの公開鍵だけで誰でも同じ署名を作る"
+        ],
+        "answer": 1,
+        "explanation": "署名する主体Aの秘密鍵と、それに対応するAの公開鍵を使います。暗号化してBだけに読ませる鍵選択とは区別します。",
+        "lesson": "ip-cryptography",
+        "field": "technology"
+      }
+    ],
+    "ip-release-decision": [
+      {
+        "id": "ip-release-decision-upgrade-1",
+        "prompt": "要件は「各拠点の失敗率3％以下」である。北2.5％、南4％、全体2.8％という記録から正しい結論はどれか。",
+        "options": [
+          "南が未達なので全拠点の条件は満たさない",
+          "全体2.8％なので全拠点とも達成",
+          "北と南の率を単純平均してだけ判定する",
+          "南の件数を報告から除けば元の要件は達成"
+        ],
+        "answer": 0,
+        "explanation": "各拠点という条件に対し、南4％が未達です。全体値や都合のよい除外で置き換えません。",
+        "lesson": "ip-release-decision",
+        "field": "technology"
+      }
+    ],
+    "ip-normalization": [
+      {
+        "id": "ip-normalization-upgrade-1",
+        "prompt": "同じ講座の現在名を申込の各行に保存していたため、訂正後に旧名と新名が混在した。最も直接的な問題はどれか。",
+        "options": [
+          "暗号の鍵長不足",
+          "通信の輻輳",
+          "標本化周波数の不足",
+          "更新異常"
+        ],
+        "answer": 3,
+        "explanation": "同じ事実を複数か所で変更するため、更新漏れによる矛盾が生じています。",
+        "lesson": "ip-normalization",
+        "field": "technology"
+      },
+      {
+        "id": "ip-normalization-upgrade-2",
+        "prompt": "新講座を申込なしで登録できるようにしたい。適切な設計はどれか。",
+        "options": [
+          "講座の現在名を全申込へ複製する",
+          "主キーをなくして全て空欄にする",
+          "講座表を申込表とは別に用意する",
+          "架空の受講者で必ず一件申込む"
+        ],
+        "answer": 2,
+        "explanation": "講座自体の事実と申込という対応を別に管理すれば、申込がなくても講座を追加できます。",
+        "lesson": "ip-normalization",
+        "field": "technology"
+      },
+      {
+        "id": "ip-normalization-upgrade-3",
+        "prompt": "現在価格1200円、過去の申込時料金1000円を持つ講座で、過去の請求額を示すために適切な扱いはどれか。",
+        "options": [
+          "正規化すれば時点の区別は不要になる",
+          "申込時料金を取引の履歴として保持する",
+          "過去の請求額も必ず現在価格に直す",
+          "価格の列をすべて削除する"
+        ],
+        "answer": 1,
+        "explanation": "現在価格と申込時料金は時点・意味が異なる事実です。履歴を現在値で上書きしません。",
+        "lesson": "ip-normalization",
+        "field": "technology"
+      },
+      {
+        "id": "ip-normalization-upgrade-4",
+        "prompt": "最後の申込を削除すると講座自体の情報まで失われる。改善の目的として適切なものはどれか。",
+        "options": [
+          "講座と申込の異なる事実を分ける",
+          "申込の削除を永久に禁止するだけ",
+          "顧客名をすべて同じにする",
+          "文字列の符号化方式だけ変える"
+        ],
+        "answer": 0,
+        "explanation": "対象である講座と、対応である申込を分けると、申込の削除が講座の削除を意味しなくなります。",
+        "lesson": "ip-normalization",
+        "field": "technology"
+      },
+      {
+        "id": "ip-normalization-upgrade-5",
+        "prompt": "同じ現在名を5件の申込行へ重複保存している。講座表の1行へ分けると、現在名の保存箇所は何か所減るか。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "4"
+        ],
+        "explanation": "5か所から1か所になるので5−1＝4か所減ります。申込5件の事実は別に保持します。",
+        "lesson": "ip-normalization",
+        "field": "technology"
+      },
+      {
+        "id": "ip-normalization-upgrade-6",
+        "prompt": "表を分けた後に確かめることとして適切なものはどれか。",
+        "options": [
+          "表の数が増えれば必ず正しいかだけ",
+          "全列が数値になったかだけ",
+          "同じ顧客の複数注文を全て削除したか",
+          "参照先が存在し、必要な対応を結び直せるか"
+        ],
+        "answer": 3,
+        "explanation": "分割だけでは正しさは保証されません。参照整合性と意味を再現できる関連を確認します。",
+        "lesson": "ip-normalization",
+        "field": "technology"
+      }
+    ],
+    "ip-transaction-recovery": [
+      {
+        "id": "ip-transaction-recovery-upgrade-1",
+        "prompt": "二口座間の送金で減額だけ成功し増額に失敗した。片方だけ残さない性質はどれか。",
+        "options": [
+          "通信の帯域",
+          "名前解決",
+          "原子性",
+          "画像の可逆性"
+        ],
+        "answer": 2,
+        "explanation": "原子性は、関連する処理を一体として成功または取消しにします。減額だけ残すと送金前後で合計残高が変わるため、両更新を同じ取引へ含めます。",
+        "lesson": "ip-transaction-recovery",
+        "field": "technology"
+      },
+      {
+        "id": "ip-transaction-recovery-upgrade-2",
+        "prompt": "残席1を二人が同時に読み、両者が予約を確定した。直接見直す対象はどれか。",
+        "options": [
+          "画像の圧縮率",
+          "空席確認から更新までの競合制御",
+          "画面の色だけ",
+          "名前のアルファベット順"
+        ],
+        "answer": 1,
+        "explanation": "同じ状態を読んだ複数取引の影響を制御する必要があります。",
+        "lesson": "ip-transaction-recovery",
+        "field": "technology"
+      },
+      {
+        "id": "ip-transaction-recovery-upgrade-3",
+        "prompt": "デッドロックの説明はどれか。",
+        "options": [
+          "AがXを保持してYを待ち、BがYを保持してXを待つ",
+          "一つの処理が一秒かかった",
+          "通信速度が公称値より低い",
+          "パスワードが一度間違った"
+        ],
+        "answer": 0,
+        "explanation": "互いの資源の解放を循環して待つ状態です。単に時間がかかる状態とは区別します。",
+        "lesson": "ip-transaction-recovery",
+        "field": "technology"
+      },
+      {
+        "id": "ip-transaction-recovery-upgrade-4",
+        "prompt": "保存状態は在庫20個。確定した出荷4個の後、未確定の出荷3個の途中で障害が起きた。確定記録を正しく反映した復旧後の在庫は何個か。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "16"
+        ],
+        "explanation": "確定した4個だけを反映して20−4＝16。未確定3個は確定結果として残しません。",
+        "lesson": "ip-transaction-recovery",
+        "field": "technology"
+      },
+      {
+        "id": "ip-transaction-recovery-upgrade-5",
+        "prompt": "バックアップ時点以降の確定更新まで復旧したい。必要な考え方はどれか。",
+        "options": [
+          "バックアップを戻せばその後の全記録も必ず存在する",
+          "全取引を未確定として消す",
+          "通信の暗号化だけを行う",
+          "バックアップと更新記録を組み合わせる"
+        ],
+        "answer": 3,
+        "explanation": "取得後の確定更新は、保存してある更新記録等を使って再現する必要があります。",
+        "lesson": "ip-transaction-recovery",
+        "field": "technology"
+      },
+      {
+        "id": "ip-transaction-recovery-upgrade-6",
+        "prompt": "2相コミットメントが必要になる場面の基本的な説明はどれか。",
+        "options": [
+          "一台の成功だけで他の参加先の結果も決める",
+          "暗号鍵を二個持つだけの処理",
+          "複数の参加先で取引の確定・取消しをそろえる",
+          "画面を二回クリックすれば必ず確定する"
+        ],
+        "answer": 2,
+        "explanation": "参加先の準備確認と全体の決定を分け、分散した処理の結果をそろえる考え方です。",
+        "lesson": "ip-transaction-recovery",
+        "field": "technology"
+      }
+    ],
+    "ip-addressing": [
+      {
+        "id": "ip-addressing-upgrade-1",
+        "prompt": "IPアドレス等の設定票で、別のネットワークへ送る中継先に当たるものはどれか。",
+        "options": [
+          "音声チャネル数",
+          "デフォルトゲートウェイ",
+          "画面の解像度",
+          "主キー"
+        ],
+        "answer": 1,
+        "explanation": "ゲートウェイはネットワークの外へ送る際の中継先です。",
+        "lesson": "ip-addressing",
+        "field": "technology"
+      },
+      {
+        "id": "ip-addressing-upgrade-2",
+        "prompt": "192.168.10.20、マスク255.255.255.0の端末と同じネットワークの相手はどれか。",
+        "options": [
+          "192.168.10.50",
+          "192.168.20.50",
+          "192.168.30.20",
+          "192.169.10.20"
+        ],
+        "answer": 0,
+        "explanation": "与えられたマスクでは先頭24ビットに当たる192.168.10が一致する相手です。別のマスクへこの簡略則を無条件に使いません。",
+        "lesson": "ip-addressing",
+        "field": "technology"
+      },
+      {
+        "id": "ip-addressing-upgrade-3",
+        "prompt": "プライベートアドレスについて適切なものはどれか。",
+        "options": [
+          "インターネット全体で必ず一意なグローバル宛先である",
+          "同じLANで同じ値を無条件に複数機器へ付けてよい",
+          "アドレスが私的なら認証は不要になる",
+          "独立した内部ネットワークで同じ値が使われる場合がある"
+        ],
+        "answer": 3,
+        "explanation": "内部利用の範囲なので、互いに独立した組織内で同じ値が使われる場合があります。同じ接続範囲内の重複とは区別します。",
+        "lesson": "ip-addressing",
+        "field": "technology"
+      },
+      {
+        "id": "ip-addressing-upgrade-4",
+        "prompt": "同じLANのプリンタへ届くが外部へ届かない。記録から適切に言えることはどれか。",
+        "options": [
+          "DNSだけが原因と確定する",
+          "どの機器も電源が入っていないと確定する",
+          "LAN内で成功した区間と外部へ追加される区間を分けて調べる",
+          "すべてのケーブルが正常と確定する"
+        ],
+        "answer": 2,
+        "explanation": "成功した区間を証拠として、まだ確かめていない中継先・経路などを調べます。",
+        "lesson": "ip-addressing",
+        "field": "technology"
+      },
+      {
+        "id": "ip-addressing-upgrade-5",
+        "prompt": "DNSサーバの役割はどれか。",
+        "options": [
+          "キーボードの配列を変える",
+          "ホスト名などに対応する情報の照会先になる",
+          "すべての画像を圧縮する",
+          "残席を排他制御する"
+        ],
+        "answer": 1,
+        "explanation": "名前から宛先情報を調べる処理です。設定の配布や外部への中継と混同しません。",
+        "lesson": "ip-addressing",
+        "field": "technology"
+      },
+      {
+        "id": "ip-addressing-upgrade-6",
+        "prompt": "IPv4は32ビットのアドレスである。8ビットずつ区切ると幾つの部分になるか。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "4"
+        ],
+        "explanation": "32÷8＝4部分です。一般のドット区切り表記はこの四つの値を並べます。",
+        "lesson": "ip-addressing",
+        "field": "technology"
+      }
+    ],
+    "ip-web-communication": [
+      {
+        "id": "ip-web-communication-upgrade-1",
+        "prompt": "DNSでホスト名を照会する目的はどれか。",
+        "options": [
+          "名前に対応する宛先情報などを得る",
+          "Webの全内容を暗号化する",
+          "ログイン利用者の全権限を決定する",
+          "画像の圧縮率を決める"
+        ],
+        "answer": 0,
+        "explanation": "DNSによる名前の照会と、暗号化や利用者の権限は別の役割です。",
+        "lesson": "ip-web-communication",
+        "field": "technology"
+      },
+      {
+        "id": "ip-web-communication-upgrade-2",
+        "prompt": "HTTPの404応答を受け取った。最も適切な読み方はどれか。",
+        "options": [
+          "通信が一切成立していないと確定した",
+          "DNSは必ず故障している",
+          "ログインの権限が全て許可された",
+          "要求に対し対象なしという応答が返った"
+        ],
+        "answer": 3,
+        "explanation": "HTTPの応答を受けています。URLのパスや公開先などを調べる手掛かりです。",
+        "lesson": "ip-web-communication",
+        "field": "technology"
+      },
+      {
+        "id": "ip-web-communication-upgrade-3",
+        "prompt": "Cookieとキャッシュを正しく区別したものはどれか。",
+        "options": [
+          "どちらも通信の物理ケーブル",
+          "キャッシュがあれば必ず最新内容になる",
+          "Cookieは要求に添えるデータの保存・送信、キャッシュは得た結果の再利用",
+          "どちらも必ずパスワードそのもの"
+        ],
+        "answer": 2,
+        "explanation": "ブラウザに保存されるという共通点があっても、用途は異なります。",
+        "lesson": "ip-web-communication",
+        "field": "technology"
+      },
+      {
+        "id": "ip-web-communication-upgrade-4",
+        "prompt": "共有端末で画面を閉じた後も前の利用者の状態が残った。適切な改善はどれか。",
+        "options": [
+          "前の利用者と同じ権限を全員へ与える",
+          "定めたログアウトやセッション無効化の手順を確認する",
+          "画面を閉じれば必ず無効と扱う",
+          "DNSの名前を短くするだけ"
+        ],
+        "answer": 1,
+        "explanation": "画面の終了とサービスの状態を終えることは別です。",
+        "lesson": "ip-web-communication",
+        "field": "technology"
+      },
+      {
+        "id": "ip-web-communication-upgrade-5",
+        "prompt": "HTTPSについて適切な説明はどれか。",
+        "options": [
+          "通信の保護に使うが掲載内容の正確さを全て保証するわけではない",
+          "使えば個人の権限設計は不要",
+          "利用する全サイトの商取引を保証する",
+          "DNSもCookieも必ず不要になる"
+        ],
+        "answer": 0,
+        "explanation": "通信の保護と、内容・相手の業務の信頼性や利用者の権限を分けます。",
+        "lesson": "ip-web-communication",
+        "field": "technology"
+      },
+      {
+        "id": "ip-web-communication-upgrade-6",
+        "prompt": "公開サーバは新しい内容だが、ある端末に以前の案内が出る。次の調査として適切なのはどれか。",
+        "options": [
+          "必ずデータベースが壊れたと決める",
+          "画面の色だけ変更する",
+          "全利用者へ管理者権限を与える",
+          "保存済み応答の再利用や更新確認の条件を調べる"
+        ],
+        "answer": 3,
+        "explanation": "キャッシュなどの保存場所と更新条件を確認し、観測した症状から原因を切り分けます。",
+        "lesson": "ip-web-communication",
+        "field": "technology"
+      }
+    ],
+    "ip-auth-access": [
+      {
+        "id": "ip-auth-access-upgrade-1",
+        "prompt": "多要素認証でログインした閲覧担当が、業務に不要な全件削除をできた。直接見直す対象はどれか。",
+        "options": [
+          "DNSの登録だけ",
+          "画面の文字コードだけ",
+          "認可と権限の範囲",
+          "音声の量子化"
+        ],
+        "answer": 2,
+        "explanation": "本人確認が成功しても、不要な操作を許す認可の問題は残ります。",
+        "lesson": "ip-auth-access",
+        "field": "technology"
+      },
+      {
+        "id": "ip-auth-access-upgrade-2",
+        "prompt": "知識要素だけの組合せはどれか。",
+        "options": [
+          "顔の特徴とパスワード",
+          "パスワードと覚えている暗証番号",
+          "パスワードと所持する認証器",
+          "指紋と所持する認証器"
+        ],
+        "answer": 1,
+        "explanation": "パスワードと暗証番号はいずれも知っている値です。入力が二回でも異なる要素とは限りません。",
+        "lesson": "ip-auth-access",
+        "field": "technology"
+      },
+      {
+        "id": "ip-auth-access-upgrade-3",
+        "prompt": "退職者が最近アクセスしていないがアカウントが有効である。適切な扱いはどれか。",
+        "options": [
+          "利用の必要性と状態を照合し、停止・回収を確認する",
+          "アクセスがないので永久に有効にする",
+          "過去の操作記録を必ず全て消す",
+          "全社員へ退職者のパスワードを共有する"
+        ],
+        "answer": 0,
+        "explanation": "過去の利用が少ないことと、現在使う必要があるかは別です。記録の保存は方針に従います。",
+        "lesson": "ip-auth-access",
+        "field": "technology"
+      },
+      {
+        "id": "ip-auth-access-upgrade-4",
+        "prompt": "SSOに関する説明として適切なものはどれか。",
+        "options": [
+          "導入すれば職務権限の見直しは全て不要",
+          "全サービスを誰でも無認証で使えるという意味",
+          "暗号化の鍵を常に全員で共有するという意味",
+          "認証の負担を減らせるが、認証基盤と各サービスの権限を守る必要がある"
+        ],
+        "answer": 3,
+        "explanation": "認証をまとめる利点と、中心基盤への依存や認可の管理を分けて確認します。",
+        "lesson": "ip-auth-access",
+        "field": "technology"
+      },
+      {
+        "id": "ip-auth-access-upgrade-5",
+        "prompt": "本人による認証試行200回のうち4回を拒否した。本人拒否率は何％か。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "2"
+        ],
+        "explanation": "本人試行が分母なので4÷200×100＝2％です。他人による試行と混ぜません。",
+        "lesson": "ip-auth-access",
+        "field": "technology"
+      },
+      {
+        "id": "ip-auth-access-upgrade-6",
+        "prompt": "画面から削除ボタンを隠したが、権限のない利用者が別経路から削除要求を実行できる。適切な評価はどれか。",
+        "options": [
+          "認証に成功した人には常に全操作を許す",
+          "記録を残さなければ問題はない",
+          "表示だけでなく処理側のアクセス制御を確認する",
+          "ボタンが隠れていれば必ず安全"
+        ],
+        "answer": 2,
+        "explanation": "画面の表示を変えることと、要求された操作を本当に制限することは別です。",
+        "lesson": "ip-auth-access",
+        "field": "technology"
+      }
+    ],
+    "ip-web-attacks": [
+      {
+        "id": "ip-web-attacks-upgrade-1",
+        "prompt": "入力内容がSQLの解釈を変える弱点に対する中心的な修正はどれか。",
+        "options": [
+          "Cookieを長期保存するだけ",
+          "命令とデータを分けるパラメータ化等を用いる",
+          "画面の背景色を変える",
+          "保存画像の解像度を下げる"
+        ],
+        "answer": 1,
+        "explanation": "SQLインジェクションの原因となるサーバ側の入力の扱いを修正します。",
+        "lesson": "ip-web-attacks",
+        "field": "technology"
+      },
+      {
+        "id": "ip-web-attacks-upgrade-2",
+        "prompt": "投稿を見ると、別の利用者のブラウザで不正なコードが動く。最も直接的な問題はどれか。",
+        "options": [
+          "XSS",
+          "デッドロック",
+          "標本化誤差",
+          "回線の帯域不足"
+        ],
+        "answer": 0,
+        "explanation": "表示するデータをコードとして解釈させるブラウザ側の実行が問題です。",
+        "lesson": "ip-web-attacks",
+        "field": "technology"
+      },
+      {
+        "id": "ip-web-attacks-upgrade-3",
+        "prompt": "ログイン済みの利用者に、意図していない状態変更要求を送らせる攻撃に対応する対策はどれか。",
+        "options": [
+          "SQLの列名を短くするだけ",
+          "同じ画面を画像にするだけ",
+          "HTTPSなら意図の確認も必ず完了と扱う",
+          "CSRFトークン等で正当な要求を検証する"
+        ],
+        "answer": 3,
+        "explanation": "認証済みの要求と本人の意図を区別し、処理側で要求の正当性を確認します。",
+        "lesson": "ip-web-attacks",
+        "field": "technology"
+      },
+      {
+        "id": "ip-web-attacks-upgrade-4",
+        "prompt": "WAFの役割を適切に説明したものはどれか。",
+        "options": [
+          "データベースの主キーを自動で設計する",
+          "本人の職務を必ず正しく決める",
+          "Web要求等への補助的な検知・防御であり根本修正も必要",
+          "導入すれば安全でない表示処理も必ず安全になる"
+        ],
+        "answer": 2,
+        "explanation": "WAFは原因となる実装の修正を置き換えるものではありません。",
+        "lesson": "ip-web-attacks",
+        "field": "technology"
+      },
+      {
+        "id": "ip-web-attacks-upgrade-5",
+        "prompt": "XSSとCSRFの区別として適切なものはどれか。",
+        "options": [
+          "CSRFには利用者の状態が一切関係しない",
+          "XSSは不正コードの実行、CSRFは本人の意図しない要求に着目する",
+          "どちらも必ず同じ原因と同じ対策だけを持つ",
+          "XSSは音声の圧縮、CSRFは画素数の変更"
+        ],
+        "answer": 1,
+        "explanation": "働く境界が異なります。両者が組み合わさる場合もありますが、同じ問題ではありません。",
+        "lesson": "ip-web-attacks",
+        "field": "technology"
+      },
+      {
+        "id": "ip-web-attacks-upgrade-6",
+        "prompt": "HTTPSだけでは、一般に直接解消したとは言えないものはどれか。",
+        "options": [
+          "アプリケーションが入力をSQL命令として解釈する弱点",
+          "通信経路の盗聴への保護",
+          "通信中の改ざんへの保護",
+          "証明書等を用いる相手の確認"
+        ],
+        "answer": 0,
+        "explanation": "HTTPSの通信保護とアプリケーション内の安全な入力処理は別の役割です。",
+        "lesson": "ip-web-attacks",
+        "field": "technology"
+      }
+    ],
+    "ip-incident-recovery": [
+      {
+        "id": "ip-incident-recovery-upgrade-1",
+        "prompt": "16:00に停止し16:35に再開した。停止から再開までの実績は何分か。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "35"
+        ],
+        "explanation": "16:35−16:00＝35分です。この実績をRTOという目標と比較します。",
+        "lesson": "ip-incident-recovery",
+        "field": "technology"
+      },
+      {
+        "id": "ip-incident-recovery-upgrade-2",
+        "prompt": "16:00に停止し15:40時点のデータへ戻せた。停止前の更新を失い得る幅は何分か。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "20"
+        ],
+        "explanation": "停止16:00と復元した状態15:40を比べ、20分です。再開時刻とは別の計算です。",
+        "lesson": "ip-incident-recovery",
+        "field": "technology"
+      },
+      {
+        "id": "ip-incident-recovery-upgrade-3",
+        "prompt": "日曜フル、月曜・火曜・水曜に前回以降の増分を取得。水曜の状態へ戻すための組合せはどれか。",
+        "options": [
+          "水曜の増分だけ",
+          "日曜フルと水曜増分だけで常に十分",
+          "火曜分は内容にかかわらず不要",
+          "日曜フルと月・火・水の増分"
+        ],
+        "answer": 3,
+        "explanation": "各増分は直前以降の変更なので、必要な連鎖を順に適用します。",
+        "lesson": "ip-incident-recovery",
+        "field": "technology"
+      },
+      {
+        "id": "ip-incident-recovery-upgrade-4",
+        "prompt": "日曜フルを基準とする差分を毎日取得している。水曜の状態へ戻す基本の組合せはどれか。",
+        "options": [
+          "月曜差分だけ",
+          "火曜以前の全差分が必ず全て必要",
+          "日曜フルと水曜差分",
+          "水曜差分だけで常に全件そろう"
+        ],
+        "answer": 2,
+        "explanation": "水曜差分は基準フル以降の変更を対象にしています。",
+        "lesson": "ip-incident-recovery",
+        "field": "technology"
+      },
+      {
+        "id": "ip-incident-recovery-upgrade-5",
+        "prompt": "不審な書換えが共有先で続くとき、復元だけで対応完了としない理由はどれか。",
+        "options": [
+          "認証に成功した操作は全て正常だから",
+          "原因や侵害が残ると復元先が再び被害を受け得る",
+          "バックアップは常に存在しないから",
+          "ログを消せば原因が必ずなくなるから"
+        ],
+        "answer": 1,
+        "explanation": "影響の抑制、調査、安全な復旧先の確認を手順に沿って進めます。",
+        "lesson": "ip-incident-recovery",
+        "field": "technology"
+      },
+      {
+        "id": "ip-incident-recovery-upgrade-6",
+        "prompt": "同時に更新する複製とバックアップについて適切なものはどれか。",
+        "options": [
+          "複製へ誤削除も反映され得るので、過去状態への復元とは区別する",
+          "複製があれば全ての過去状態が必ず戻る",
+          "バックアップは不要な通信の遮断と同じ仕組み",
+          "復元試験はファイル名だけ見れば足りる"
+        ],
+        "answer": 0,
+        "explanation": "可用性のための複製と、誤操作前などの時点へ戻す保存は目的が違います。",
+        "lesson": "ip-incident-recovery",
+        "field": "technology"
+      }
+    ]
+  },
+  "unitReviews": {
+    "18": [
+      {
+        "id": "ip-unit-18-upgrade-review-1",
+        "prompt": "倉庫で手袋を着けて棚卸しし、通信が途切れる区間もある。仕様比較で適切な組合せはどれか。",
+        "options": [
+          "CPUの周波数だけで全て決める",
+          "端子の形が同じなら全機能も同じとする",
+          "画像保存と文字認識を同じ処理とする",
+          "読取り・電池・操作・通信断時の扱いを現場で確かめる"
+        ],
+        "answer": 3,
+        "explanation": "利用環境と必要な仕事を仕様・試験へ対応させます。",
+        "lesson": "ip-hardware",
+        "field": "technology"
+      }
+    ],
+    "19": [
+      {
+        "id": "ip-unit-19-upgrade-review-1",
+        "prompt": "予約フォームの誤りを赤色だけで示し、再送時に全入力が消える。適切な改善はどれか。",
+        "options": [
+          "全操作へ同じ長い確認画面を必ず付ける",
+          "クリック数だけ減れば完了率は調べない",
+          "欄に関連付けた修正説明と入力保持を用意し、操作を検証する",
+          "赤を緑に変えるだけ"
+        ],
+        "answer": 2,
+        "explanation": "原因と直し方、回復のしやすさを実際の課題で確認します。",
+        "lesson": "ip-design",
+        "field": "technology"
+      }
+    ],
+    "20": [
+      {
+        "id": "ip-unit-20-upgrade-review-1",
+        "prompt": "同じ非圧縮画像の幅と高さを両方2倍にし、1画素のビット数は変えない。画素データ量はどうなるか。",
+        "options": [
+          "8分の1",
+          "4倍",
+          "2倍",
+          "同じ"
+        ],
+        "answer": 1,
+        "explanation": "画素数が幅×高さで2×2＝4倍になります。",
+        "lesson": "ip-media",
+        "field": "technology"
+      }
+    ],
+    "21": [
+      {
+        "id": "ip-unit-21-upgrade-review-1",
+        "prompt": "残席確認後の登録と残席更新を一体とし、競合時にも二重割当を防ぎたい。適切な確認はどれか。",
+        "options": [
+          "部分失敗の取消しと、同時更新の競合制御をそれぞれ確認する",
+          "取引を開始したという文言だけで全て安全とする",
+          "バックアップだけで実行中の競合を防ぐ",
+          "主キーがあれば全ての業務制約は自動で決まる"
+        ],
+        "answer": 0,
+        "explanation": "原子性と同時実行の制御は、関連しますが別の検証対象です。",
+        "lesson": "ip-transaction-recovery",
+        "field": "technology"
+      }
+    ],
+    "22": [
+      {
+        "id": "ip-unit-22-upgrade-review-1",
+        "prompt": "名前解決とTLS検証は成功したが、ログイン後に閲覧拒否の応答が返る。まず分けて確認するものはどれか。",
+        "options": [
+          "音声データのビット数",
+          "画面の物理インチ数",
+          "画像のRGB成分数",
+          "利用者の認証状態と対象への権限"
+        ],
+        "answer": 3,
+        "explanation": "名前と通信の成功は、その人に閲覧権限があることを意味しません。",
+        "lesson": "ip-web-communication",
+        "field": "technology"
+      }
+    ],
+    "23": [
+      {
+        "id": "ip-unit-23-upgrade-review-1",
+        "prompt": "多要素認証を導入し、閲覧担当にも全件削除を許可した。直接残る問題はどれか。",
+        "options": [
+          "DNSの階層があること",
+          "画像が二進数で表されること",
+          "職務に不要な権限が付いている",
+          "異なる認証要素があること自体"
+        ],
+        "answer": 2,
+        "explanation": "認証の強化は過大な認可を取り除くものではありません。",
+        "lesson": "ip-auth-access",
+        "field": "technology"
+      },
+      {
+        "id": "ip-unit-23-upgrade-review-2",
+        "prompt": "RTO45分・RPO10分の目標で、停止16:00、再開16:35、データ時点15:40だった。正しい判定はどれか。",
+        "options": [
+          "どちらも35分として判定",
+          "RTOは達成しRPOは未達",
+          "RTOもRPOも達成",
+          "RTOは未達しRPOは達成"
+        ],
+        "answer": 1,
+        "explanation": "再開35分は45分以内、更新の損失幅20分は10分を超えます。",
+        "lesson": "ip-incident-recovery",
+        "field": "technology"
+      }
+    ]
+  }
+}

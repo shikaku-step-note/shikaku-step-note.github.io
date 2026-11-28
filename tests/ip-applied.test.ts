@@ -2,7 +2,8 @@ import { test } from 'node:test';
 import { readFileSync } from 'node:fs';
 import { parse } from 'yaml';
 import assert from 'node:assert/strict';
-import { ipAssessments, questionBank, ipVersion, ipDepthBank, ipTextbookBank, ipTextbookVersion, ipLessonTransfer, ipLessonTransferVersion, ipMockVersions, ipUnitReviewVersion, ipApplicationVersion } from '../src/data/it-passport';
+import { ipAssessments, questionBank, ipVersion, ipDepthBank, ipTextbookBank, ipTextbookVersion, ipLessonTransfer, ipLessonTransferVersion, ipMockVersions, ipUnitReviewVersion, ipApplicationVersion, ipUpgradeVersion, ipUpgradeLessons, ipUpgradeReviews } from '../src/data/it-passport';
+import upgradeManifest from '../src/data/ip-upgrade-manifest.json';
 import { isCorrect, assessmentMaterialIssues, compatibleAttempt, newAttempt } from '../src/lib/assessment';
 
 test('all current lesson checks gain input practice without changing legacy mock records', () => {
@@ -41,7 +42,8 @@ test('the two mock forms use separate versioned banks in the official task forma
   assert.equal(compatibleAttempt(forms[0]!, newAttempt({ ...forms[0]!, version: ipVersion }, 'timed')), false);
   assert.equal(compatibleAttempt(forms[1]!, newAttempt({ ...forms[1]!, version: '2026-11-mock-02-v2' }, 'timed')), false);
   assert.equal(compatibleAttempt(forms[0]!, newAttempt({ ...forms[0]!, version: '2026-11-mock-01-v3' }, 'timed')), false);
-  assert.equal(compatibleAttempt(forms[1]!, newAttempt({ ...forms[1]!, version: '2026-11-mock-02-v4' }, 'timed')), true);
+  assert.equal(compatibleAttempt(forms[1]!, newAttempt({ ...forms[1]!, version: '2026-11-mock-02-v4' }, 'timed')), false);
+  assert.equal(compatibleAttempt(forms[1]!, newAttempt({ ...forms[1]!, version: ipMockVersions[1] }, 'timed')), true);
   const all = forms.flatMap((a) => a.questions);
   assert.equal(new Set(all.map((q) => q.id)).size, 200);
   assert.equal(new Set(all.map((q) => q.prompt)).size, 200);
@@ -161,11 +163,12 @@ test('each upgraded lesson has fresh graded practice and retains the prior quest
     const textbook = ipTextbookBank[lesson]!;
     assert.ok(textbook?.length, lesson);
     const transfer = ipLessonTransfer[lesson] ?? [];
-    const applicationCount = assessment.version === ipApplicationVersion ? 1 : 0;
-    const old = { ...assessment, version: '2026-11-depth-v1', questions: assessment.questions.slice(0, -(textbook.length + transfer.length + applicationCount)) };
-    assert.equal(assessment.version, applicationCount ? ipApplicationVersion : transfer.length ? ipLessonTransferVersion : ipTextbookVersion);
+    const applicationCount = assessment.questions.filter((q) => q.id.includes('-application-')).length;
+    const upgradeCount = ipUpgradeLessons[lesson]?.length ?? 0;
+    const old = { ...assessment, version: '2026-11-depth-v1', questions: assessment.questions.slice(0, -(textbook.length + transfer.length + applicationCount + upgradeCount)) };
+    assert.equal(assessment.version, upgradeCount ? ipUpgradeVersion : applicationCount ? ipApplicationVersion : transfer.length ? ipLessonTransferVersion : ipTextbookVersion);
     if (transfer.length) {
-      const oldTextbook = { ...assessment, version: ipTextbookVersion, questions: assessment.questions.slice(0, -(transfer.length + applicationCount)) };
+      const oldTextbook = { ...assessment, version: ipTextbookVersion, questions: assessment.questions.slice(0, -(transfer.length + applicationCount + upgradeCount)) };
       assert.equal(compatibleAttempt(assessment, newAttempt(oldTextbook, 'practice')), false);
     }
     assert.deepEqual(old.questions.slice(0, 3), questionBank[lesson]!.lesson);
@@ -194,8 +197,9 @@ test('each of the 23 units adds one fresh transfer task without changing its ori
   assert.equal(units.length, 23);
   const cumulative = assessments.find((item) => item.id === 'ip-review-all')!;
   for (const unit of units) {
-    const recent = unit.questions.at(-1)!;
-    assert.equal(unit.version, ipUnitReviewVersion);
+    const upgradeCount = ipUpgradeReviews[unit.unit!]?.length ?? 0;
+    const recent = unit.questions.at(-(upgradeCount + 1))!;
+    assert.equal(unit.version, upgradeCount ? ipUpgradeVersion : ipUnitReviewVersion);
     assert.ok(recent.id.includes('transfer') || recent.id.includes('cumulative'));
     assert.ok(recent.explanation.length > 30);
     assert.ok(cumulative.questions.every((q) => q.id !== recent.id));
@@ -208,7 +212,7 @@ test('each of the 23 units adds one fresh transfer task without changing its ori
 test('the final lesson uses separate evidence and checks scope, elapsed time and missing records', () => {
   const fixtures = [{ data: { stableId: 'ip-release-decision', title: '統合', qualification: 'it-passport', unit: 23, glossary: [] } }];
   const test = ipAssessments(fixtures).find((item) => item.id === 'ip-release-decision-check')!;
-  assert.equal(test.questions.length, 6);
+  assert.equal(test.questions.length, 6 + (ipUpgradeLessons['ip-release-decision']?.length ?? 0));
   assert.deepEqual(assessmentMaterialIssues(test), []);
   assert.equal(test.materials?.length, 2);
   for (const [i, key] of [[1, (12 + 8) / (320 + 680) * 100], [2, 60 - 20 + 18], [3, 20 - 6]] as const) {
@@ -257,7 +261,8 @@ test('new IT Passport lessons extend the existing route and only reversion affec
     const raw = readFileSync(new URL('../src/content/lessons/' + id + '.md', import.meta.url), 'utf8');
     return { data: parse(raw.split('---')[1]!), raw };
   }).sort((a, b) => a.data.order - b.data.order);
-  assert.deepEqual(chapters.map((chapter) => chapter.data.order), Array.from({ length: 47 }, (_, i) => i + 1));
+  assert.equal(chapters.length, 47);
+  assert.ok(chapters.every((chapter, i) => Number.isInteger(chapter.data.order) && chapter.data.order > (chapters[i - 1]?.data.order ?? 0)));
   const fixture = ipAssessments(chapters);
   for (const [id, [previous, unit, size]] of Object.entries(additions)) {
     const index = chapters.findIndex((chapter) => chapter.data.stableId === id);
@@ -267,8 +272,8 @@ test('new IT Passport lessons extend the existing route and only reversion affec
     assert.ok(raw.match(/<figure\b/g)!.length >= 2);
     assert.ok(raw.includes('data-guided-practice') && raw.includes('data-guided-solution'));
     const assessment = fixture.find((a) => a.id === id + '-check')!;
-    assert.equal(assessment.version, ipApplicationVersion);
-    assert.equal(assessment.questions.length, size);
+    assert.equal(assessment.version, ipUpgradeLessons[id]?.length ? ipUpgradeVersion : ipApplicationVersion);
+    assert.equal(assessment.questions.length, size + (ipUpgradeLessons[id]?.length ?? 0));
     assert.ok(assessment.questions.every((q) => q.lesson === id));
     for (const question of assessment.questions) {
       const key = question.input ? question.accepted![0] : question.answer;
@@ -278,14 +283,14 @@ test('new IT Passport lessons extend the existing route and only reversion affec
   }
   for (const unit of [1, 10, 13, 14, 17]) {
     const review = fixture.find((a) => a.id === 'ip-unit-' + unit + '-review')!;
-    assert.equal(review.version, ipApplicationVersion);
+    assert.equal(review.version, ipUpgradeReviews[unit]?.length ? ipUpgradeVersion : ipApplicationVersion);
     assert.equal(review.questions.filter((q) => q.id.includes('-application-')).length, unit === 1 ? 2 : 1);
     assert.equal(compatibleAttempt(review, newAttempt({ ...review, version: ipUnitReviewVersion }, 'practice')), false);
-    assert.equal(fixture.find((a) => a.id === 'ip-unit-' + unit + '-glossary')!.version, ipApplicationVersion);
+    assert.equal(fixture.find((a) => a.id === 'ip-unit-' + unit + '-glossary')!.version, upgradeManifest.changedGlossaryUnits.includes(unit) ? ipUpgradeVersion : ipApplicationVersion);
   }
-  assert.equal(fixture.find((a) => a.id === 'ip-glossary-all')!.version, ipApplicationVersion);
-  assert.equal(fixture.find((a) => a.id === 'ip-unit-2-review')!.version, ipUnitReviewVersion);
-  assert.equal(fixture.find((a) => a.id === 'ip-unit-2-glossary')!.version, ipVersion);
+  assert.equal(fixture.find((a) => a.id === 'ip-glossary-all')!.version, ipUpgradeVersion);
+  assert.equal(fixture.find((a) => a.id === 'ip-unit-2-review')!.version, ipUpgradeReviews[2]?.length ? ipUpgradeVersion : ipUnitReviewVersion);
+  assert.equal(fixture.find((a) => a.id === 'ip-unit-2-glossary')!.version, upgradeManifest.changedGlossaryUnits.includes(2) ? ipUpgradeVersion : ipVersion);
   const residual = fixture.find((a) => a.id === 'ip-regression-residuals-check')!.questions[1]!;
   assert.ok(isCorrect(residual, '−５') && !isCorrect(residual, '5'));
   const oldVersions = ['2026-11-mock-01-v2', '2026-11-mock-02-v3'];

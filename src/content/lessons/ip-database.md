@@ -1,36 +1,75 @@
 ---
 {
-  'stableId': 'ip-database',
-  'qualification': 'it-passport',
-  'title': 'データベースの設計と正規化',
-  'description': '主キーと外部キーの役割を説明する。重複による更新の不整合を防ぐ。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 40,
-  'minutes': 73,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 21,
-  'syllabus': [54, 55],
-  'objectives': ['主キーと外部キーの役割を説明する', '重複による更新の不整合を防ぐ'],
-  'prerequisite': '直前の「画像・音声・動画と圧縮」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['主キー', '外部キー', '正規化', 'インデックス'],
-  'glossary':
-    [
-      {
-        'term': '主キー',
-        'definition': '表の各行を一意に識別し、重複やNULLを許さない属性またはその組合せ。',
-      },
-      { 'term': '外部キー', 'definition': '他の表等のキーとの参照関係を表す属性またはその組合せ。' },
-      { 'term': '正規化', 'definition': 'データの依存関係を整理し、重複や更新異常を抑える設計の手法。' },
-      { 'term': 'インデックス', 'definition': '検索などを効率化するために用意する索引構造。' },
-    ],
-  "inlineGlossary": [
-    {"id": "primary-key", "term": "主キー"},
-    {"id": "foreign-key", "term": "外部キー"},
-    {"id": "normalization", "term": "正規化"},
-    {"id": "index", "term": "インデックス"},
-    {"id": "dbms", "term": "DBMS", "definition": "データベース管理システム（Database Management System）です。データの定義、検索、更新、アクセス制御などを担います。"},
-    {"id": "referential-integrity", "term": "参照整合性", "definition": "表同士の参照が矛盾しないことです。例えば注文表の顧客IDが、実在する顧客表の行を指すようにします。"}
+  "stableId": "ip-database",
+  "qualification": "it-passport",
+  "title": "データベースの設計と正規化",
+  "description": "主キーと外部キーの役割を説明する。重複による更新の不整合を防ぐ。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 60,
+  "minutes": 73,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 21,
+  "syllabus": [
+    54,
+    55
   ],
+  "objectives": [
+    "主キーと外部キーの役割を説明する",
+    "重複による更新の不整合を防ぐ"
+  ],
+  "prerequisite": "表の行と列の意味を本章で学びます。データベースの利用経験は不要です。",
+  "keywords": [
+    "主キー",
+    "外部キー",
+    "正規化",
+    "インデックス"
+  ],
+  "glossary": [
+    {
+      "term": "主キー",
+      "definition": "表の各行を一意に識別し、重複やNULLを許さない属性またはその組合せ。"
+    },
+    {
+      "term": "外部キー",
+      "definition": "他の表等のキーとの参照関係を表す属性またはその組合せ。"
+    },
+    {
+      "term": "正規化",
+      "definition": "データの依存関係を整理し、重複や更新異常を抑える設計の手法。"
+    },
+    {
+      "term": "インデックス",
+      "definition": "検索などを効率化するために用意する索引構造。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "primary-key",
+      "term": "主キー"
+    },
+    {
+      "id": "foreign-key",
+      "term": "外部キー"
+    },
+    {
+      "id": "normalization",
+      "term": "正規化"
+    },
+    {
+      "id": "index",
+      "term": "インデックス"
+    },
+    {
+      "id": "dbms",
+      "term": "DBMS",
+      "definition": "データベース管理システム（Database Management System）です。データの定義、検索、更新、アクセス制御などを担います。"
+    },
+    {
+      "id": "referential-integrity",
+      "term": "参照整合性",
+      "definition": "表同士の参照が矛盾しないことです。例えば注文表の顧客IDが、実在する顧客表の行を指すようにします。"
+    }
+  ]
 }
 ---
 
@@ -56,7 +95,29 @@
 
 ## 正規化と検索
 
-第1正規形では繰返し項目等を整理し、以後はキーへの依存関係を考えて表を分けます。第2正規形では部分関数従属、第3正規形では推移的な依存に着目します。<a class="lesson-term" data-lesson-term href="#lesson-term-normalization">正規化</a>は重複や更新異常の低減を目指しますが、表を分けるだけでは十分ではありません。<a class="lesson-term" data-lesson-term href="#lesson-term-index">インデックス</a>は検索を助ける一方、記憶領域や更新処理の負担もあります。
+現行シラバスでは正規化の必要性を学び、形式的な手順の詳細は問わないとしています。以下の正規形の名称は理解を助ける補足です。第1正規形では繰返し項目等を整理し、以後はキーへの依存関係を考えて表を分けます。第2正規形では部分関数従属、第3正規形では推移的な依存に着目します。<a class="lesson-term" data-lesson-term href="#lesson-term-normalization">正規化</a>は重複や更新異常の低減を目指しますが、表を分けるだけでは十分ではありません。<a class="lesson-term" data-lesson-term href="#lesson-term-index">インデックス</a>は検索を助ける一方、記憶領域や更新処理の負担もあります。
+
+
+<span id="ip-database-upgrade-teaching"></span>
+
+## 一意にしたいものを、表ごとの役割から判断する
+
+キーは、値が数字か文字かではなく、どの行を識別するかによって決まります。顧客表で顧客IDを主キーにするなら、同じIDを別の顧客へ付けることはできません。一方、そのIDを注文表に置く目的は、注文した顧客を示すことです。同じ顧客が二度注文できる業務では、注文表に同じ顧客IDが二度現れても矛盾しません。
+
+基本例として顧客C01が注文O10とO11を出したとき、顧客表はC01の一行、注文表はO10とO11の二行です。注文の主キーを顧客IDにすると、二回目の注文を保存できなくなります。行が顧客一人を表すのか、注文一件を表すのかを先に決める必要があります。
+
+次に、一つの注文に同じ商品を別の発送日で二行載せる要件を加えます。注文IDと商品IDの組は重なることがあるので、これだけで明細を特定する設計は使えません。注文内で重ならない明細番号を加えるか、独立した明細IDを使います。候補の列が一意になるかは、たまたま現在の数行で重ならないだけでなく、業務が許す将来の記録まで考えて判定します。
+
+参照先のない注文も別の問題です。顧客C99が未登録のまま注文からC99を参照すると、どの顧客かを確定できません。参照整合性の制約はこの種の矛盾を抑えます。ただし未登録顧客を業務として扱うなら、一時的な受付の設計などを別に決め、単に制約を外して放置する方法と区別します。
+
+データを分ける目的と更新の不整合は、次の[データ整理の章](../ip-normalization/)で、変更前後の記録を追って学びます。
+
+<figure id="ip-database-key-specimen" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-database-key-specimen-caption"><table><caption id="ip-database-key-specimen-caption">顧客と注文の二つの台帳</caption><thead><tr><th scope="col">台帳</th><th scope="col">行の識別</th><th scope="col">参照する値</th></tr></thead><tbody><tr><td>顧客</td><td>C01＝青葉、C02＝若葉</td><td>顧客IDは重複させない</td></tr><tr><td>注文</td><td>O10、O11、O12</td><td>O10とO11が同じC01を参照してよい</td></tr></tbody></table></div><figcaption>顧客IDは顧客表では主キー、注文表では参照に使う外部キーです。同じ文字列でも表で役割が異なります。</figcaption></figure>
+
+<section class="ip-visual-lab" data-ip-lab id="ip-database-visual-lab"><h3>どの重複が問題なのかを台帳で確かめる</h3><p>同じ値が二回現れることだけでは、正しいか誤りかは決まりません。表と列の役割を条件として読みます。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-database-case">比べる条件</label><select id="ip-database-case" data-ip-lab-choice><option value="0">顧客表のID重複</option><option value="1">注文表の参照重複</option><option value="2">存在しない顧客を参照</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="顧客表の主キーが重複すると、C01だけで一人を特定できません。入力の拒否や識別子の再検討が必要です。"><figure id="ip-database-key-state-0" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-database-key-state-0-caption"><table><caption id="ip-database-key-state-0-caption">顧客表のID重複</caption><thead><tr><th scope="col">識別値</th><th scope="col">値</th></tr></thead><tbody><tr><td>C01</td><td>青葉</td></tr><tr><td>C01</td><td>若葉</td></tr></tbody></table></div><figcaption>顧客表の主キーが重複すると、C01だけで一人を特定できません。入力の拒否や識別子の再検討が必要です。</figcaption></figure><p>顧客表の主キーが重複すると、C01だけで一人を特定できません。入力の拒否や識別子の再検討が必要です。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="別の注文が同じ顧客を指すのは、一人が複数注文できる規則に合っています。注文IDの一意性と分けて考えます。" hidden><figure id="ip-database-key-state-1" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-database-key-state-1-caption"><table><caption id="ip-database-key-state-1-caption">注文表の参照重複</caption><thead><tr><th scope="col">識別値</th><th scope="col">値</th></tr></thead><tbody><tr><td>O10</td><td>C01</td></tr><tr><td>O11</td><td>C01</td></tr></tbody></table></div><figcaption>別の注文が同じ顧客を指すのは、一人が複数注文できる規則に合っています。注文IDの一意性と分けて考えます。</figcaption></figure><p>別の注文が同じ顧客を指すのは、一人が複数注文できる規則に合っています。注文IDの一意性と分けて考えます。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="顧客表にC99が存在しないという条件なら、参照先がありません。外部キー制約を用いる設計では、この不整合を防ぎます。" hidden><figure id="ip-database-key-state-2" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-database-key-state-2-caption"><table><caption id="ip-database-key-state-2-caption">存在しない顧客を参照</caption><thead><tr><th scope="col">識別値</th><th scope="col">値</th></tr></thead><tbody><tr><td>O10</td><td>C01</td></tr><tr><td>O11</td><td>C99</td></tr></tbody></table></div><figcaption>顧客表にC99が存在しないという条件なら、参照先がありません。外部キー制約を用いる設計では、この不整合を防ぎます。</figcaption></figure><p>顧客表にC99が存在しないという条件なら、参照先がありません。外部キー制約を用いる設計では、この不整合を防ぎます。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>全ての条件の考え方を読む</summary><dl><dt>顧客表のID重複</dt><dd>顧客表の主キーが重複すると、C01だけで一人を特定できません。入力の拒否や識別子の再検討が必要です。</dd><dt>注文表の参照重複</dt><dd>別の注文が同じ顧客を指すのは、一人が複数注文できる規則に合っています。注文IDの一意性と分けて考えます。</dd><dt>存在しない顧客を参照</dt><dd>顧客表にC99が存在しないという条件なら、参照先がありません。外部キー制約を用いる設計では、この不整合を防ぎます。</dd></dl></details><p>図の条件変更は練習用です。この操作は学習記録の得点には含みません。</p></section>
+
+<figure id="ip-database-relation-count" data-ip-visual-type="relationship"><svg viewBox="0 0 360 250" width="720" height="500" role="img" aria-label="線は同じ顧客C01を参照する三つの注文です。主キーの一意性を外部キーにも誤って要求すると、この関係を保存できません。" style="max-width:100%;height:auto;color:var(--ink)"><text x="64" y="32" font-size="20" text-anchor="middle" fill="currentColor">顧客C01</text><circle cx="64" cy="72" r="22" fill="var(--mint)" stroke="currentColor"/><path d="M41 125q23 -50 46 0z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="197" y="30" width="126" height="47" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="260" y="60" font-size="18" text-anchor="middle" fill="currentColor">注文O10</text><path d="M88 78L195 54" fill="none" stroke="currentColor" stroke-width="2"/><rect x="197" y="94" width="126" height="47" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="260" y="124" font-size="18" text-anchor="middle" fill="currentColor">注文O11</text><path d="M88 78L195 118" fill="none" stroke="currentColor" stroke-width="2"/><rect x="197" y="158" width="126" height="47" rx="4" fill="var(--paper)" stroke="currentColor"/><text x="260" y="188" font-size="18" text-anchor="middle" fill="currentColor">注文O12</text><path d="M88 78L195 182" fill="none" stroke="currentColor" stroke-width="2"/><text x="180" y="237" font-size="20" text-anchor="middle" fill="currentColor">一人の顧客に複数の注文</text></svg><figcaption>線は同じ顧客C01を参照する三つの注文です。主キーの一意性を外部キーにも誤って要求すると、この関係を保存できません。</figcaption></figure>
+
 
 ## まとめ
 

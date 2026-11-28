@@ -1,35 +1,71 @@
 ---
 {
-  'stableId': 'ip-procurement',
-  'qualification': 'it-passport',
-  'title': 'システム化計画・要件定義・調達',
-  'description': '業務要件と非機能要件を整理する。RFIとRFPを使い分ける。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 16,
-  'minutes': 115,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 7,
-  'syllabus': [22, 23, 24],
-  'objectives': ['業務要件と非機能要件を整理する', 'RFIとRFPを使い分ける'],
-  'prerequisite': '直前の「情報システム戦略と業務プロセス」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['RFI', 'RFP', '非機能要件', 'フィージビリティスタディ'],
-  'glossary':
-    [
-      { 'term': 'RFI', 'definition': '市場や提供可能な製品・技術などの情報提供を求める依頼。' },
-      { 'term': 'RFP', 'definition': '要件や条件を示し、具体的な提案を求める依頼。' },
-      { 'term': '非機能要件', 'definition': '性能、可用性、セキュリティなど、機能以外に求める性質や条件。' },
-      {
-        'term': 'フィージビリティスタディ',
-        'definition': '計画の技術面・経済面・運用面などの実現可能性を調べること。',
-      },
-    ],
-  "inlineGlossary": [
-    {"id": "rfi", "term": "RFI"},
-    {"id": "rfp", "term": "RFP"},
-    {"id": "non-functional-requirement", "term": "非機能要件"},
-    {"id": "feasibility-study", "term": "フィージビリティスタディ"},
-    {"id": "functional-requirement", "term": "機能要件", "definition": "システムに何ができる必要があるかを定めた条件です。「予約を登録できる」などが当たります。"}
+  "stableId": "ip-procurement",
+  "qualification": "it-passport",
+  "title": "システム化計画・要件定義・調達",
+  "description": "業務要件と非機能要件を整理する。RFIとRFPを使い分ける。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 22,
+  "minutes": 115,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 7,
+  "syllabus": [
+    22,
+    23,
+    24
   ],
+  "objectives": [
+    "業務要件と非機能要件を整理する",
+    "RFIとRFPを使い分ける"
+  ],
+  "prerequisite": "直前の「情報システム戦略と業務プロセス」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "RFI",
+    "RFP",
+    "非機能要件",
+    "フィージビリティスタディ"
+  ],
+  "glossary": [
+    {
+      "term": "RFI",
+      "definition": "市場や提供可能な製品・技術などの情報提供を求める依頼。"
+    },
+    {
+      "term": "RFP",
+      "definition": "要件や条件を示し、具体的な提案を求める依頼。"
+    },
+    {
+      "term": "非機能要件",
+      "definition": "性能、可用性、セキュリティなど、機能以外に求める性質や条件。"
+    },
+    {
+      "term": "フィージビリティスタディ",
+      "definition": "計画の技術面・経済面・運用面などの実現可能性を調べること。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "rfi",
+      "term": "RFI"
+    },
+    {
+      "id": "rfp",
+      "term": "RFP"
+    },
+    {
+      "id": "non-functional-requirement",
+      "term": "非機能要件"
+    },
+    {
+      "id": "feasibility-study",
+      "term": "フィージビリティスタディ"
+    },
+    {
+      "id": "functional-requirement",
+      "term": "機能要件",
+      "definition": "システムに何ができる必要があるかを定めた条件です。「予約を登録できる」などが当たります。"
+    }
+  ]
 }
 ---
 
@@ -40,6 +76,70 @@
 その計画を実現できるかを技術・費用・運用などから調べるのが<a class="lesson-term" data-lesson-term href="#lesson-term-feasibility-study">フィージビリティスタディ</a>です。技術的に予約を受け付けられても、現場で更新できない、予算内で保守できないといった問題があれば、計画を見直す必要があります。
 
 費用と効果を比べるときは、完成した日だけで終わらせず、利用する期間にかかる費用も含めます。効果についても「便利になる」という表現を、何の作業がどれだけ変わるかへ具体化します。測る基準と測定方法を決めておくと、候補の評価と導入後の確認を同じ目的へ結び付けられます。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ip-upgrade-strategy-start -->
+
+<span id="ip-procurement-upgrade-foundations"></span>
+
+## 要件と見積りの範囲をそろえてから提案を比較する
+
+調達の提案比較では、必要な機能や条件を満たせるかを確認してから、同じ範囲の費用や運用負担を比べます。導入価格の低さだけで選ぶと、必要な保守や移行が含まれない案を採用するおそれがあります。
+
+情報提供依頼RFIは、考えられる技術や手段を知るための依頼です。提案依頼書RFPは、目的や条件を示して具体的な提案を求めます。提案書と見積書は、それに対して提供側が構成、実現方法、費用等を説明する資料です。誰が作り、何を回答する文書かを区別します。
+
+受入条件は、納入後に合意した要求を満たしていると確認するための条件です。比較の時点から要件と証拠を対応させると、提案のどの主張を後で確かめるかが明らかになります。要件の読み方と、期間を含む総費用の比較は、この後の二つの独立した章でさらに練習します。
+
+<figure id="ip-procurement-upgrade-rfp" data-ip-visual-type="artifact"><div class="ip-worked-artifact"><p><strong>三年間の調達・照合票</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-procurement-strategy-doc-rfp-caption"><table><caption id="ip-procurement-strategy-doc-rfp-caption">三年間の調達・照合票</caption><thead><tr><th scope="col">条件・費目</th><th scope="col">案A</th></tr></thead><tbody><tr><th scope="row">導入</th><td>20万円</td></tr><tr><th scope="row">移行</th><td>5万円</td></tr><tr><th scope="row">年額</th><td>10万円</td></tr><tr><th scope="row">必須の一括取得追加</th><td>8万円</td></tr><tr><th scope="row">三年合計</th><td>63万円</td></tr></tbody></table></div></div><figcaption id="ip-procurement-upgrade-rfp-caption">必要な機能を含め、同じ期間と範囲で比較します。</figcaption></figure>
+
+<span id="ip-procurement-upgrade-case-1"></span>
+
+### 基本例：一回の費用と年額を区別する
+
+導入20万円、移行5万円、年額10万円の案を3年利用するなら、20＋5＋10×3＝55万円です。移行は一回だけという条件なので、5万円まで3倍しません。利用年数と課金単位を確認します。
+
+<figure id="ip-procurement-upgrade-cost" data-ip-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三年間の同条件比較" viewBox="0 0 480 215" width="480" height="215" style="max-width:100%;height:auto;color:var(--ink)"><text x="10" y="66" font-size="26" text-anchor="start" fill="currentColor">案A</text><rect x="175" y="42" width="162.0" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="342.0" y="67" font-size="26" text-anchor="start" fill="currentColor">63万円</text><text x="10" y="141" font-size="26" text-anchor="start" fill="currentColor">案B</text><rect x="175" y="117" width="154.28571428571428" height="34" rx="3" fill="var(--teal)" stroke="currentColor" stroke-width="2"/><text x="334.2857142857143" y="142" font-size="26" text-anchor="start" fill="currentColor">60万円</text><text x="175" y="175" font-size="26" text-anchor="start" fill="currentColor">棒の上限 70万円</text></svg><figcaption id="ip-procurement-upgrade-cost-caption">案Aから一括取得費8万円を除くと55万円ですが、必須条件を満たす範囲ではありません。</figcaption></figure>
+
+<span id="ip-procurement-upgrade-case-2"></span>
+
+### 標準例：必要な機能の追加費用を含める
+
+同じ案に、必須である一括取得機能の追加費用8万円が必要なら、総費用は63万円です。別案が同じ条件を満たして60万円なら、後者が3万円安くなります。安い導入費の比較から、必要な機能を含む同条件の比較へ戻します。
+
+<section class="ip-visual-lab" data-ip-lab id="ip-procurement-visual-lab" aria-labelledby="ip-procurement-visual-lab-title"><h3 id="ip-procurement-visual-lab-title">条件を変えて、見える資料から判断する</h3><p>初めの図と説明を読んだ後、条件を切り替えてください。どの数量・項目・関係が変わり、結論にどう影響するかを確かめます。</p><fieldset data-ip-lab-controls hidden><legend>条件を選ぶ</legend><label for="ip-procurement-lab-choice">比較する条件</label><select id="ip-procurement-lab-choice" data-ip-lab-choice><option value="0">追加費用を含めない</option><option value="1">必要な費用を含める</option><option value="2">記載が不明な案</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-label="追加費用を含めない" data-ip-lab-summary="55万円という数字は必須の一括取得を含みません。このまま同条件の案B60万円と比べて最安と結論しないようにします。"><h4>追加費用を含めない</h4><div class="ip-worked-artifact"><p><strong>案Aの見積範囲</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-procurement-strategy-doc-state0-caption"><table><caption id="ip-procurement-strategy-doc-state0-caption">案Aの見積範囲</caption><thead><tr><th scope="col">含む費用</th><th scope="col">金額</th></tr></thead><tbody><tr><th scope="row">導入＋移行＋三年利用</th><td>55万円</td></tr><tr><th scope="row">一括取得</th><td>含まない</td></tr></tbody></table></div></div><p>55万円という数字は必須の一括取得を含みません。このまま同条件の案B60万円と比べて最安と結論しないようにします。</p></div><div data-ip-lab-state="1" data-ip-lab-label="必要な費用を含める" data-ip-lab-summary="必要な範囲へそろえると63万円です。案B60万円が同じ要件を満たすなら、Bが3万円安くなります。" hidden><h4>必要な費用を含める</h4><div class="ip-worked-artifact"><p><strong>同条件の案A</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-procurement-strategy-doc-state1-caption"><table><caption id="ip-procurement-strategy-doc-state1-caption">同条件の案A</caption><thead><tr><th scope="col">含む費用</th><th scope="col">金額</th></tr></thead><tbody><tr><th scope="row">基本の費用</th><td>55万円</td></tr><tr><th scope="row">必須機能の追加</th><td>8万円</td></tr><tr><th scope="row">合計</th><td>63万円</td></tr></tbody></table></div></div><p>必要な範囲へそろえると63万円です。案B60万円が同じ要件を満たすなら、Bが3万円安くなります。</p></div><div data-ip-lab-state="2" data-ip-lab-label="記載が不明な案" data-ip-lab-summary="不明な項目を0円、対応済みと推測しません。必要な条件と費用を確認してから比較します。" hidden><h4>記載が不明な案</h4><div class="ip-worked-artifact"><p><strong>提案Cの確認事項</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-procurement-strategy-doc-state2-caption"><table><caption id="ip-procurement-strategy-doc-state2-caption">提案Cの確認事項</caption><thead><tr><th scope="col">記載</th><th scope="col">不足する確認</th></tr></thead><tbody><tr><th scope="row">記録取得に対応</th><td>全件か・形式・方法</td></tr><tr><th scope="row">追加費用は別途</th><td>金額と条件</td></tr></tbody></table></div></div><p>不明な項目を0円、対応済みと推測しません。必要な条件と費用を確認してから比較します。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>追加費用を含めない</dt><dd>55万円という数字は必須の一括取得を含みません。このまま同条件の案B60万円と比べて最安と結論しないようにします。</dd><dt>必要な費用を含める</dt><dd>必要な範囲へそろえると63万円です。案B60万円が同じ要件を満たすなら、Bが3万円安くなります。</dd><dt>記載が不明な案</dt><dd>不明な項目を0円、対応済みと推測しません。必要な条件と費用を確認してから比較します。</dd></dl></details><p class="ip-lab-note">図の操作は、このページで理解を確かめる練習です。章末のテストとは別で、操作自体は得点に加算しません。</p></section>
+
+<span id="ip-procurement-upgrade-case-3"></span>
+
+### 条件変更例：条件が不明な提案を保留する
+
+提案書に「記録の取得に対応」とあっても、一件ずつの画面出力なのか、全件を合意した形式で取り出せるのかは違います。一括取得が必要なら、対象、形式、件数、方法、費用などを確認します。不明な項目を、無料で対応済みという意味に読み替えてはいけません。
+
+<span id="ip-procurement-upgrade-independent"></span>
+
+### 新しい条件で自分で確かめる
+
+導入12万円、年額9万円、移行6万円、終了時の記録取得4万円を含む案を4年利用します。総額は何万円ですか。ほかの案と比較する前に何をそろえますか。
+
+<details><summary>解答と考え方を読む</summary><p>12＋9×4＋6＋4＝58万円です。必須の機能、保守、移行、終了時の取得など、比較する期間と範囲をそろえます。含まれている費用を二重に加えないことも確認します。</p></details>
+
+<!-- ip-upgrade-strategy-end -->
+
 
 ## 要件を具体化する
 

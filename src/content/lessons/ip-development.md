@@ -1,33 +1,74 @@
 ---
 {
-  'stableId': 'ip-development',
-  'qualification': 'it-passport',
-  'title': 'システム開発とテスト・移行',
-  'description': 'システム開発の要件・設計とテストの関係を、予約システムの条件と試験表で学びます。単体・結合・受入・回帰テスト、境界値分析、移行の照合まで例題で確かめます。',
-  'order': 17,
-  'minutes': 70,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 8,
-  'syllabus': [25],
-  'objectives': ['開発工程とテストの目的を区別する', '安全な移行と保守を計画する'],
-  'prerequisite': '直前の「システム化計画・要件定義・調達」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['単体テスト', '回帰テスト', '境界値分析', '構成管理'],
-  'glossary':
-    [
-      { 'term': '単体テスト', 'definition': '個々のプログラム部品などを対象に動作を確かめるテスト。' },
-      { 'term': '回帰テスト', 'definition': '変更後に既存の機能へ意図しない影響がないか調べるテスト。' },
-      { 'term': '境界値分析', 'definition': '有効・無効の境界付近の値を選んで調べるテストの考え方。' },
-      { 'term': '構成管理', 'definition': '成果物の版や変更の関係を管理し再現可能にする活動。' },
-    ],
-  "inlineGlossary": [
-    {"id": "unit-test", "term": "単体テスト"},
-    {"id": "regression-test", "term": "回帰テスト"},
-    {"id": "boundary-value-analysis", "term": "境界値分析"},
-    {"id": "configuration-management", "term": "構成管理"},
-    {"id": "acceptance-test", "term": "受入テスト", "definition": "利用者などが、合意した受入条件をシステムが満たしているか確認するテストです。"},
-    {"id": "equivalence-partitioning", "term": "同値分割", "definition": "同じ処理結果になると見込める入力をグループに分け、各グループから代表値を選ぶテスト設計の手法です。"}
+  "stableId": "ip-development",
+  "qualification": "it-passport",
+  "title": "システム開発とテスト・移行",
+  "description": "システム開発の要件・設計とテストの関係を、予約システムの条件と試験表で学びます。単体・結合・受入・回帰テスト、境界値分析、移行の照合まで例題で確かめます。",
+  "order": 25,
+  "minutes": 95,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 8,
+  "syllabus": [
+    25
   ],
+  "objectives": [
+    "開発工程とテストの目的を区別する",
+    "安全な移行と保守を計画する"
+  ],
+  "prerequisite": "直前の「システム化計画・要件定義・調達」を学習済みだと進めやすくなります。各用語は本文でも説明します。",
+  "keywords": [
+    "単体テスト",
+    "回帰テスト",
+    "境界値分析",
+    "構成管理"
+  ],
+  "glossary": [
+    {
+      "term": "単体テスト",
+      "definition": "個々のプログラム部品などを対象に動作を確かめるテスト。"
+    },
+    {
+      "term": "回帰テスト",
+      "definition": "変更後に既存の機能へ意図しない影響がないか調べるテスト。"
+    },
+    {
+      "term": "境界値分析",
+      "definition": "有効・無効の境界付近の値を選んで調べるテストの考え方。"
+    },
+    {
+      "term": "構成管理",
+      "definition": "成果物の版や変更の関係を管理し再現可能にする活動。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "unit-test",
+      "term": "単体テスト"
+    },
+    {
+      "id": "regression-test",
+      "term": "回帰テスト"
+    },
+    {
+      "id": "boundary-value-analysis",
+      "term": "境界値分析"
+    },
+    {
+      "id": "configuration-management",
+      "term": "構成管理"
+    },
+    {
+      "id": "acceptance-test",
+      "term": "受入テスト",
+      "definition": "利用者などが、合意した受入条件をシステムが満たしているか確認するテストです。"
+    },
+    {
+      "id": "equivalence-partitioning",
+      "term": "同値分割",
+      "definition": "同じ処理結果になると見込める入力をグループに分け、各グループから代表値を選ぶテスト設計の手法です。"
+    }
+  ]
 }
 ---
 
@@ -38,6 +79,29 @@
 設計には、利用者から見える振る舞いを具体化する外部設計と、その振る舞いを実現する内部の仕組みを決める内部設計があります。たとえば「予約を取り消せる」という要件なら、外部設計では取消しボタンや確認画面を決めます。内部設計では、どの予約データを更新し、取消し済みの予約を二重に処理しないようにするかを決めます。設計をプログラムに書く作業がコーディングです。
 
 作ったものは、要件と照らして点検します。文書や設計を人が読み合わせて不整合を探すのがレビューです。プログラムを動かして結果を確かめるテストとは、確認する方法が違います。両方を適切な段階で行うと、後から修正する範囲を抑えやすくなります。
+
+
+<span id="ip-development-upgrade-foundations"></span>
+
+## 要件から設計へ、同じ判断条件を引き継ぐ
+
+開発の成果物は、工程が進むたびに形を変えます。利用者の言葉で書いた要求が、画面やデータの設計となり、プログラムと試験の記録へ変わるためです。そのたびに、元の条件が抜け落ちたり、別の意味に変わったりしていないかを確かめます。要件と成果物の対応をたどれることを、トレーサビリティといいます。
+
+機能要件は、予約する、取消す、集計するといった「何ができるか」を表します。非機能要件は、その機能をどの品質や制約の下で提供するかを表します。応答時間、同時利用、信頼性、操作性などが例です。機能があることと、必要な条件で使えることは、別々の確認になります。
+
+たとえば「残数があれば予約できる」という機能だけでは、同時に二人が最後の一つへ申し込んだときの扱いが決まりません。残数の更新をどの単位で確定するかを設計し、同時実行の試験へつなげる必要があります。また「素早く表示する」という品質条件も、何件の同時利用で、どの処理が何秒以内なのかを具体化して、期待する結果を定めます。
+
+### 例題　書類の対応だけでなく、条件の意味を照合する
+
+予約取消しの要件を「利用日の前日まで」と決めたのに、設計書では「利用日当日の9時まで」となっていました。実装が後者の設計どおりに動き、テストも通ったとしても、要件を満たしたとはいえません。設計を試す前提自体が、利用者との合意から変わっているからです。
+
+要件の行、設計の判断条件、その条件を通る試験を対応させると、同じ言葉の意味が保たれているかを調べられます。資料の番号がつながるだけでなく、日付の境界や例外まで同じかを読みます。要件を正式に変える必要があるなら、影響を評価して合意を取り直し、設計・実装・期待結果も一緒に更新します。
+
+以下の本文では、開発の各工程とテストの目的を学びます。境界値と試験記録を作る技能は次の「テスト設計」、データと業務を引き継ぐ技能はその次の「移行と保守」で、別の資料を使って練習します。この章の基本的な説明と例題も、工程全体を見渡すために残しています。
+
+<figure id="ip-development-requirement-record" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" width="480" height="387" role="img" aria-label="要件確認票：貸出受付。対象：会員が予約する。条件：残数が1以上。結果：予約番号を発行。例外：残数0なら受付不可" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V233H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">要件確認票：貸出受付</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">対象：会員が予約する</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">条件：残数が1以上</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">結果：予約番号を発行</text><line x1="40" y1="190" x2="280" y2="190" stroke="currentColor" opacity=".4"/><text x="40" y="218" text-anchor="start" font-size="15">例外：残数0なら受付不可</text></g></svg><figcaption>学習用の独自要件票です。「何をするか」に加えて、判断条件と結果を記録すると、後で試験へ対応させられます。</figcaption></figure><figure id="ip-development-verification-window" data-ip-visual-type="timeline"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 283" width="480" height="424.5" role="img" aria-label="成果物を確認し、次の前提にする。要件は0から2,設計は2から5,実装は5から8,確認は8から10" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="12" y="24" text-anchor="start" font-size="16">成果物を確認し、次の前提にする</text><line x1="64.0" y1="50" x2="64.0" y2="233" stroke="currentColor" opacity=".16"/><text x="64.0" y="45" text-anchor="middle" font-size="15">0</text><line x1="86.4" y1="50" x2="86.4" y2="233" stroke="currentColor" opacity=".16"/><line x1="108.8" y1="50" x2="108.8" y2="233" stroke="currentColor" opacity=".16"/><text x="108.8" y="45" text-anchor="middle" font-size="15">2</text><line x1="131.2" y1="50" x2="131.2" y2="233" stroke="currentColor" opacity=".16"/><line x1="153.6" y1="50" x2="153.6" y2="233" stroke="currentColor" opacity=".16"/><text x="153.6" y="45" text-anchor="middle" font-size="15">4</text><line x1="176.0" y1="50" x2="176.0" y2="233" stroke="currentColor" opacity=".16"/><line x1="198.4" y1="50" x2="198.4" y2="233" stroke="currentColor" opacity=".16"/><text x="198.4" y="45" text-anchor="middle" font-size="15">6</text><line x1="220.8" y1="50" x2="220.8" y2="233" stroke="currentColor" opacity=".16"/><line x1="243.2" y1="50" x2="243.2" y2="233" stroke="currentColor" opacity=".16"/><text x="243.2" y="45" text-anchor="middle" font-size="15">8</text><line x1="265.6" y1="50" x2="265.6" y2="233" stroke="currentColor" opacity=".16"/><line x1="288.0" y1="50" x2="288.0" y2="233" stroke="currentColor" opacity=".16"/><text x="288.0" y="45" text-anchor="middle" font-size="15">10</text><text x="12" y="82" text-anchor="start" font-size="15">要件</text><rect x="64.0" y="64" width="44.8" height="24" fill="var(--mint)" stroke="currentColor" /><text x="12" y="124" text-anchor="start" font-size="15">設計</text><rect x="108.8" y="106" width="67.2" height="24" fill="var(--blue)" stroke="currentColor" /><text x="12" y="166" text-anchor="start" font-size="15">実装</text><rect x="176.0" y="148" width="67.2" height="24" fill="var(--mint)" stroke="currentColor" /><text x="12" y="208" text-anchor="start" font-size="15">確認</text><rect x="243.2" y="190" width="44.8" height="24" fill="var(--blue)" stroke="currentColor" /><text x="176" y="263" text-anchor="middle" font-size="14">開始からの日数</text></g></svg><figcaption>期間は説明用です。上流へ戻る変更もあり、図の順番だけで手戻りが不要になるという意味ではありません。</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-development-visual-lab" data-ip-lab aria-labelledby="ip-development-visual-title"><h3 id="ip-development-visual-title">同じ試験結果を、要件と設計へ戻って読む</h3><p>試験が成功したという言葉だけでは、何に対して正しいかが分かりません。三つの記録の対応を変え、最初に直すべき段階を判断します。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-development-choice">変える条件</label><select id="ip-development-choice" data-ip-lab-choice><option value="0">要件と設計が不一致</option><option value="1">設計と実行結果が不一致</option><option value="2">当日の条件は一致</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="実装以前に、要件と設計が異なっています。プログラムの試験が設計どおり通っても、合意した要件を満たす根拠にはなりません。"><figure id="ip-development-case-0" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="予約取消しの照合票。要件：取消しは前日まで。設計：当日の朝も取消可。試験：当日の取消しが成功" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">予約取消しの照合票</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">要件：取消しは前日まで</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">設計：当日の朝も取消可</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">試験：当日の取消しが成功</text></g></svg><figcaption>要件の食い違い</figcaption></figure><p>実装以前に、要件と設計が異なっています。プログラムの試験が設計どおり通っても、合意した要件を満たす根拠にはなりません。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="要件と設計は対応していますが、実行結果が設計に合っていません。実装や設定を調べ、修正後に再確認します。" hidden><figure id="ip-development-case-1" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="予約取消しの照合票。要件：取消しは前日まで。設計：当日は取消不可。試験：当日の取消しが成功" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">予約取消しの照合票</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">要件：取消しは前日まで</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">設計：当日は取消不可</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">試験：当日の取消しが成功</text></g></svg><figcaption>設計と実装の食い違い</figcaption></figure><p>要件と設計は対応していますが、実行結果が設計に合っていません。実装や設定を調べ、修正後に再確認します。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="この記録は当日の拒否条件に適合します。ただし前日の受付や、返金など他の条件まで確認済みとはしません。" hidden><figure id="ip-development-case-2" data-ip-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" width="480" height="324" role="img" aria-label="予約取消しの照合票。要件：取消しは前日まで。設計：当日は取消不可。試験：当日の取消しは拒否" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><path d="M25 15H258L295 52V191H25Z" fill="var(--paper)" stroke="currentColor"/><line x1="258" y1="15" x2="258" y2="52" stroke="currentColor" /><line x1="258" y1="52" x2="295" y2="52" stroke="currentColor" /><text x="40" y="48" text-anchor="start" font-size="15">予約取消しの照合票</text><line x1="40" y1="64" x2="280" y2="64" stroke="currentColor" opacity=".4"/><text x="40" y="92" text-anchor="start" font-size="15">要件：取消しは前日まで</text><line x1="40" y1="106" x2="280" y2="106" stroke="currentColor" opacity=".4"/><text x="40" y="134" text-anchor="start" font-size="15">設計：当日は取消不可</text><line x1="40" y1="148" x2="280" y2="148" stroke="currentColor" opacity=".4"/><text x="40" y="176" text-anchor="start" font-size="15">試験：当日の取消しは拒否</text></g></svg><figcaption>要件どおりに動く</figcaption></figure><p>この記録は当日の拒否条件に適合します。ただし前日の受付や、返金など他の条件まで確認済みとはしません。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>要件と設計が不一致</dt><dd>実装以前に、要件と設計が異なっています。プログラムの試験が設計どおり通っても、合意した要件を満たす根拠にはなりません。</dd><dt>設計と実行結果が不一致</dt><dd>要件と設計は対応していますが、実行結果が設計に合っていません。実装や設定を調べ、修正後に再確認します。</dd><dt>当日の条件は一致</dt><dd>この記録は当日の拒否条件に適合します。ただし前日の受付や、返金など他の条件まで確認済みとはしません。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## テストごとの役割
 

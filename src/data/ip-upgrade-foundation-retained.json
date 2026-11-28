@@ -1,0 +1,981 @@
+{
+  "lessons": {
+    "ip-binary": [
+      {
+        "id": "ip-binary-upgrade-1",
+        "lesson": "ip-binary",
+        "field": "technology",
+        "prompt": "符号なし5ビット整数の最大値はいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "2の5乗＝32通りには0が含まれるので、最大値は31です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "31"
+        ]
+      },
+      {
+        "id": "ip-binary-upgrade-2",
+        "lesson": "ip-binary",
+        "field": "technology",
+        "prompt": "2進数1101を10進数へ直した値を入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "8＋4＋1＝13です。0の位置の重み2は加えません。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "13"
+        ]
+      },
+      {
+        "id": "ip-binary-upgrade-3",
+        "lesson": "ip-binary",
+        "field": "technology",
+        "prompt": "符号なし4ビットに15を保存し1を加える。適切なのはどれか。",
+        "options": [
+          "数学上16で、4ビットの範囲を超える",
+          "常に16をそのまま4ビットへ保存できる",
+          "最大値は16なので桁あふれはない",
+          "ビット数が1へ減る"
+        ],
+        "answer": 0,
+        "explanation": "4ビットの範囲は0〜15です。実際に下位を残すかエラーにするか等は方式の指定を読みます。"
+      },
+      {
+        "id": "ip-binary-upgrade-4",
+        "lesson": "ip-binary",
+        "field": "technology",
+        "prompt": "10進数6を4ビットの2進数で表すものはどれか。",
+        "options": [
+          "0110",
+          "1100",
+          "0101",
+          "0011"
+        ],
+        "answer": 0,
+        "explanation": "6＝4＋2なので、重み8・4・2・1の順で0110です。"
+      }
+    ],
+    "ip-statistics": [
+      {
+        "id": "ip-statistics-upgrade-1",
+        "lesson": "ip-statistics",
+        "field": "technology",
+        "prompt": "四件全体の値が1、1、5、5。平均はいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "合計12を4で割り、平均3です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "3"
+        ]
+      },
+      {
+        "id": "ip-statistics-upgrade-2",
+        "lesson": "ip-statistics",
+        "field": "technology",
+        "prompt": "上の四件を全件記述の分散としてn＝4で割る。分散はいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "平均3との差は−2、−2、2、2。二乗4を四つ足して4で割り、4です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "4"
+        ]
+      },
+      {
+        "id": "ip-statistics-upgrade-3",
+        "lesson": "ip-statistics",
+        "field": "technology",
+        "prompt": "データの単位が秒のとき、標準偏差の単位はどれか。",
+        "options": [
+          "秒",
+          "秒の二乗",
+          "件",
+          "単位は必ずない"
+        ],
+        "answer": 0,
+        "explanation": "分散は秒の二乗ですが、平方根を取る標準偏差は元の秒へ戻ります。"
+      },
+      {
+        "id": "ip-statistics-upgrade-4",
+        "lesson": "ip-statistics",
+        "field": "technology",
+        "prompt": "平均が同じ二群について適切なのはどれか。",
+        "options": [
+          "すべての値が一致する",
+          "散らばりや分布の形も比較する",
+          "中央値も必ず同じ",
+          "最大値も必ず同じ"
+        ],
+        "answer": 1,
+        "explanation": "合計を件数で割った値が同じでも、内訳や長い待ちの存在は異なります。"
+      }
+    ],
+    "ip-regression-residuals": [
+      {
+        "id": "ip-regression-residuals-upgrade-1",
+        "lesson": "ip-regression-residuals",
+        "field": "technology",
+        "prompt": "予測式が時間＝8＋3×件数で、6件の日の観測が30分だった。残差は何分か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "予測26分なので観測30−予測26＝4分です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "4"
+        ]
+      },
+      {
+        "id": "ip-regression-residuals-upgrade-2",
+        "lesson": "ip-regression-residuals",
+        "field": "technology",
+        "prompt": "残差が−3分だった。意味はどれか。",
+        "options": [
+          "観測が予測より3分短い",
+          "観測が予測より3分長い",
+          "件数が必ず3件少ない",
+          "誤差が全くない"
+        ],
+        "answer": 0,
+        "explanation": "残差は観測−予測なので、負なら観測値が小さいことを表します。"
+      },
+      {
+        "id": "ip-regression-residuals-upgrade-3",
+        "lesson": "ip-regression-residuals",
+        "field": "technology",
+        "prompt": "残差2、−2、1の二乗和はいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "4＋4＋1＝9です。合計1の二乗を求めるのではありません。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "9"
+        ]
+      },
+      {
+        "id": "ip-regression-residuals-upgrade-4",
+        "lesson": "ip-regression-residuals",
+        "field": "technology",
+        "prompt": "二つの候補式を同じ三点の二乗和で比較した。小さい方についていえることはどれか。",
+        "options": [
+          "その三点と指標では当てはまりが良い",
+          "将来すべての観測へ必ず一致する",
+          "すべての式の中で最適と証明された",
+          "因果関係が必ず証明された"
+        ],
+        "answer": 0,
+        "explanation": "比較した候補・資料・指標の範囲での判断です。将来予測や因果には別の根拠が必要です。"
+      }
+    ],
+    "ip-ai-data": [
+      {
+        "id": "ip-ai-data-upgrade-1",
+        "lesson": "ip-ai-data",
+        "field": "technology",
+        "prompt": "画像と、人が確認した傷の有無を組にして学習する。主な方式はどれか。",
+        "options": [
+          "教師あり学習",
+          "教師なし学習",
+          "正解なしのクラスタ分析だけ",
+          "報酬だけによる強化学習"
+        ],
+        "answer": 0,
+        "explanation": "入力画像と正解ラベルの対応を使うため、教師あり学習の例です。"
+      },
+      {
+        "id": "ip-ai-data-upgrade-2",
+        "lesson": "ip-ai-data",
+        "field": "technology",
+        "prompt": "正解なしで画像を似た特徴ごとに分けた。適切なのはどれか。",
+        "options": [
+          "まとまりができれば業務の良否と必ず一致する",
+          "まとまりの意味と利用目的への適合を別に確認する",
+          "正解ラベルを必ず使ったといえる",
+          "分けた件数だけで未知画像の性能を保証する"
+        ],
+        "answer": 1,
+        "explanation": "教師なし学習のまとまりを、確認せず業務上の区分へ読み替えないようにします。"
+      },
+      {
+        "id": "ip-ai-data-upgrade-3",
+        "lesson": "ip-ai-data",
+        "field": "technology",
+        "prompt": "昼の画像だけで学習し夜に使う場合、特に確認することはどれか。",
+        "options": [
+          "枚数だけ多ければ条件差は無関係",
+          "夜の照明等に近い別の記録で誤りを調べる",
+          "学習画像の成績だけを再表示する",
+          "正解の基準を廃止する"
+        ],
+        "answer": 1,
+        "explanation": "利用時と記録の条件が異なるため、その条件で評価する証拠が必要です。"
+      },
+      {
+        "id": "ip-ai-data-upgrade-4",
+        "lesson": "ip-ai-data",
+        "field": "technology",
+        "prompt": "生成した文章が自然だった。適切な対応はどれか。",
+        "options": [
+          "文が自然なら出典の確認は不要",
+          "事実・出典・条件を別に照合する",
+          "機密情報は無条件に送ってよい",
+          "自然さだけを正確さの指標にする"
+        ],
+        "answer": 1,
+        "explanation": "読みやすい出力と事実の正確性は異なります。重要な内容は一次情報へ戻って確認します。"
+      }
+    ],
+    "ip-algorithms": [
+      {
+        "id": "ip-algorithms-upgrade-1",
+        "lesson": "ip-algorithms",
+        "field": "technology",
+        "prompt": "s＝5の状態でs←s＋3を一回実行する。新しいsを入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "更新前の5に3を足して8を保存します。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "8"
+        ]
+      },
+      {
+        "id": "ip-algorithms-upgrade-2",
+        "lesson": "ip-algorithms",
+        "field": "technology",
+        "prompt": "[1,4,5]から4以上だけを合計する。sの初期値0なら結果はいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "1は除外し、4＋5＝9です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "9"
+        ]
+      },
+      {
+        "id": "ip-algorithms-upgrade-3",
+        "lesson": "ip-algorithms",
+        "field": "technology",
+        "prompt": "上の条件を4より大きいへ変えた場合の結果はいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "境界の4は含めず、5だけなので5です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "5"
+        ]
+      },
+      {
+        "id": "ip-algorithms-upgrade-4",
+        "lesson": "ip-algorithms",
+        "field": "technology",
+        "prompt": "条件を満たす要素の個数を数えたい。条件が真のときの更新はどれか。",
+        "options": [
+          "個数←個数＋1",
+          "個数←個数＋要素の値",
+          "個数←0を必ず再実行",
+          "添字を常に先頭へ戻す"
+        ],
+        "answer": 0,
+        "explanation": "個数は一件につき1を加えます。要素の値を足す処理とは求める量が違います。"
+      }
+    ],
+    "ip-function-trace": [
+      {
+        "id": "ip-function-trace-upgrade-1",
+        "lesson": "ip-function-trace",
+        "field": "technology",
+        "prompt": "F(x)は3×x＋2を返す。F(4)の戻り値を入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "3×4＋2＝14を返します。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "14"
+        ]
+      },
+      {
+        "id": "ip-function-trace-upgrade-2",
+        "lesson": "ip-function-trace",
+        "field": "technology",
+        "prompt": "同じFで、result←F(4)＋5のresultを入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "F(4)の14へ呼出し元の5を足し19です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "19"
+        ]
+      },
+      {
+        "id": "ip-function-trace-upgrade-3",
+        "lesson": "ip-function-trace",
+        "field": "technology",
+        "prompt": "関数が途中で8を表示し、最後にreturn 3を実行した。呼出し元が受け取る値はどれか。",
+        "options": [
+          "3",
+          "8",
+          "11",
+          "表示されたので戻り値は存在しない"
+        ],
+        "answer": 0,
+        "explanation": "表示する命令と、値を返すreturnは役割が違います。returnに指定した3です。"
+      },
+      {
+        "id": "ip-function-trace-upgrade-4",
+        "lesson": "ip-function-trace",
+        "field": "technology",
+        "prompt": "G(a,b)はa−bを返す。G(9,4)＋G(4,9)の結果を入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "最初は5、次は−5を返すので合計0です。引数の位置をそれぞれ対応させます。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "0"
+        ]
+      }
+    ],
+    "ip-languages": [
+      {
+        "id": "ip-languages-upgrade-1",
+        "lesson": "ip-languages",
+        "field": "technology",
+        "prompt": "見出しの文章は同じまま、余白と色を変えたい。主に指定する役割はどれか。",
+        "options": [
+          "CSSによる見た目",
+          "HTMLに書く料金の数値",
+          "入力数量を使う計算",
+          "データベースの料金表更新"
+        ],
+        "answer": 0,
+        "explanation": "文書の内容と意味を保ち、色や配置などの装飾を指定します。"
+      },
+      {
+        "id": "ip-languages-upgrade-2",
+        "lesson": "ip-languages",
+        "field": "technology",
+        "prompt": "画面に合計が表示されたが、数量を変えても値が変わらない。確認すべきなのはどれか。",
+        "options": [
+          "入力値を使う計算と結果の更新",
+          "文字色だけ",
+          "見出しの字体だけ",
+          "段落の順番だけ"
+        ],
+        "answer": 0,
+        "explanation": "固定の表示だけでは、入力の変化へ応じません。処理と表示する値を結び付けます。"
+      },
+      {
+        "id": "ip-languages-upgrade-3",
+        "lesson": "ip-languages",
+        "field": "technology",
+        "prompt": "二つの文字列「4」と「5」を順に連結する。得られる文字列はどれか。",
+        "options": [
+          "45",
+          "9",
+          "20",
+          "54"
+        ],
+        "answer": 0,
+        "explanation": "連結は文字を並べる操作です。数値としての加算なら9ですが、与えられた操作は連結です。"
+      },
+      {
+        "id": "ip-languages-upgrade-4",
+        "lesson": "ip-languages",
+        "field": "technology",
+        "prompt": "コンパイルが成功したプログラムについて適切なのはどれか。",
+        "options": [
+          "業務上の期待結果も必ず正しい",
+          "入力と期待結果に基づく動作確認は別に必要",
+          "実行環境の条件は不要になる",
+          "利用者の要件は確認しなくてよい"
+        ],
+        "answer": 1,
+        "explanation": "変換で検出できる問題と、実行した結果の正しさは別です。仕様に対する試験を行います。"
+      }
+    ],
+    "ip-computer": [
+      {
+        "id": "ip-computer-upgrade-1",
+        "lesson": "ip-computer",
+        "field": "technology",
+        "prompt": "実行中のプログラムとデータを主に置く場所はどれか。",
+        "options": [
+          "主記憶",
+          "補助記憶の保存ファイルだけ",
+          "入力装置のキー配列だけ",
+          "出力装置の画面領域だけ"
+        ],
+        "answer": 0,
+        "explanation": "CPUが利用するプログラムやデータを主記憶へ置きます。保存済みファイルの場所と区別します。"
+      },
+      {
+        "id": "ip-computer-upgrade-2",
+        "lesson": "ip-computer",
+        "field": "technology",
+        "prompt": "CPU内で演算に使う値や状態を一時的に置く小さな記憶領域はどれか。",
+        "options": [
+          "レジスタ",
+          "DRAMを使った主記憶",
+          "SSDのファイル領域",
+          "光ディスクの保存領域"
+        ],
+        "answer": 0,
+        "explanation": "レジスタはCPU内部の小さな記憶領域です。主記憶や補助記憶と場所と役割を分けます。"
+      },
+      {
+        "id": "ip-computer-upgrade-3",
+        "lesson": "ip-computer",
+        "field": "technology",
+        "prompt": "読込み4秒、計算6秒、保存2秒を順に行う。計算だけ2倍速なら全体は何秒か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "計算6÷2＝3秒。他は4秒と2秒のままなので合計9秒です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "9"
+        ]
+      },
+      {
+        "id": "ip-computer-upgrade-4",
+        "lesson": "ip-computer",
+        "field": "technology",
+        "prompt": "CPUが結果30を得た直後について適切なのはどれか。",
+        "options": [
+          "指定先への保存や出力がまだ残る場合がある",
+          "必ず全ファイルへ保存済みである",
+          "入力データは必ず消去される",
+          "補助記憶の容量が自動的に増える"
+        ],
+        "answer": 0,
+        "explanation": "演算と、その結果の行き先への受渡しは別の処理として確認します。"
+      }
+    ],
+    "ip-architecture": [
+      {
+        "id": "ip-architecture-upgrade-1",
+        "lesson": "ip-architecture",
+        "field": "technology",
+        "prompt": "独立した装置A0.8、B0.9の両方が必要な直列構成。全体の稼働率を小数で入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "0.8×0.9＝0.72です。両方が動く条件を掛け合わせます。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "0.72"
+        ]
+      },
+      {
+        "id": "ip-architecture-upgrade-2",
+        "lesson": "ip-architecture",
+        "field": "technology",
+        "prompt": "同じ二台の一方だけで提供でき、切替え時間を無視する。全体の稼働率を小数で入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "両方の停止は0.2×0.1＝0.02なので、1−0.02＝0.98です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "0.98"
+        ]
+      },
+      {
+        "id": "ip-architecture-upgrade-3",
+        "lesson": "ip-architecture",
+        "field": "technology",
+        "prompt": "並列部分0.99でも、必要な共通入口0.9が独立して存在する。全体の稼働率を小数で入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "入口と並列部分の両方が必要なので0.9×0.99＝0.891です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "0.891"
+        ]
+      },
+      {
+        "id": "ip-architecture-upgrade-4",
+        "lesson": "ip-architecture",
+        "field": "technology",
+        "prompt": "二台の一方だけで必要な処理能力を満たせない。適切な判断はどれか。",
+        "options": [
+          "台数が二なので無条件に一方動作の並列式を使う",
+          "片側停止時に必要なサービス水準を満たすか別に確認する",
+          "共通装置は必ず存在しない",
+          "故障は常に完全に独立する"
+        ],
+        "answer": 1,
+        "explanation": "並列の式には、一方だけでもサービスを提供できる等の条件が必要です。構成図の見た目だけでは決めません。"
+      }
+    ],
+    "ip-os-files": [
+      {
+        "id": "ip-os-files-upgrade-1",
+        "lesson": "ip-os-files",
+        "field": "technology",
+        "prompt": "現在地/studyからnotes/intro.txtを指定する。対象はどれか。",
+        "options": [
+          "/study/notes/intro.txt",
+          "/notes/study/intro.txt",
+          "/study/images/intro.txt",
+          "常にOSの設定と無関係な同名一件"
+        ],
+        "answer": 0,
+        "explanation": "現在地の下のnotesへ進み、その中のintro.txtです。"
+      },
+      {
+        "id": "ip-os-files-upgrade-2",
+        "lesson": "ip-os-files",
+        "field": "technology",
+        "prompt": "現在地が/study/imagesで、../notes/intro.txtを指定した。対象はどれか。",
+        "options": [
+          "/study/notes/intro.txt",
+          "/study/images/notes/intro.txt",
+          "/images/notes/intro.txt",
+          "/study/intro.txt"
+        ],
+        "answer": 0,
+        "explanation": "../で一つ上のstudyへ戻り、notesへ進みます。"
+      },
+      {
+        "id": "ip-os-files-upgrade-3",
+        "lesson": "ip-os-files",
+        "field": "technology",
+        "prompt": "プロセスの説明はどれか。",
+        "options": [
+          "実行中のプログラムの単位",
+          "実行していないプログラムの保存ファイル",
+          "ファイルをまとめるディレクトリ",
+          "ファイルの形式を示す拡張子"
+        ],
+        "answer": 0,
+        "explanation": "保存されたプログラムと実行している状態を分け、実行中の単位として扱います。"
+      },
+      {
+        "id": "ip-os-files-upgrade-4",
+        "lesson": "ip-os-files",
+        "field": "technology",
+        "prompt": "ファイルを開けないときに適切な切り分けはどれか。",
+        "options": [
+          "利用者全員へ無条件に全権限を渡す",
+          "パス・利用者・許可する操作・使用状態を順に確認する",
+          "CPUの周波数だけ変える",
+          "拡張子が同じなら内容も同じとする"
+        ],
+        "answer": 1,
+        "explanation": "場所の誤りと権限や使用中の条件では必要な対処が違います。"
+      }
+    ],
+    "ip-office-oss": [
+      {
+        "id": "ip-office-oss-upgrade-1",
+        "lesson": "ip-office-oss",
+        "field": "technology",
+        "prompt": "単価150円、数量4。計算式が正しく参照しているとき金額は何円か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "150×4＝600円です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "600"
+        ]
+      },
+      {
+        "id": "ip-office-oss-upgrade-2",
+        "lesson": "ip-office-oss",
+        "field": "technology",
+        "prompt": "計算結果360を固定値として入力した後、数量を変えた。適切なのはどれか。",
+        "options": [
+          "固定値も数量に必ず自動追随する",
+          "式や参照を持たない固定値は、その関係では更新されない",
+          "すべてのファイルが削除される",
+          "単価は必ず0になる"
+        ],
+        "answer": 1,
+        "explanation": "表示が同じでも、式で関係を保持しているかが違います。"
+      },
+      {
+        "id": "ip-office-oss-upgrade-3",
+        "lesson": "ip-office-oss",
+        "field": "technology",
+        "prompt": "無料で入手できたソフトについて適切なのはどれか。",
+        "options": [
+          "改変・再配布も無条件に自由",
+          "価格と許諾範囲を別に確認する",
+          "著作権は必ず存在しない",
+          "サポートが永続的に保証される"
+        ],
+        "answer": 1,
+        "explanation": "無料という価格だけから権利やサポート条件を推定しません。"
+      },
+      {
+        "id": "ip-office-oss-upgrade-4",
+        "lesson": "ip-office-oss",
+        "field": "technology",
+        "prompt": "表計算からCSVへ配布するときの確認はどれか。",
+        "options": [
+          "装飾や複数シート、式の動作がそのまま保持されると決めつける",
+          "受け手に必要な値と文字コード、区切り等を確認する",
+          "常に画像としてしか読めない",
+          "元の式を無条件に実行する保証がある"
+        ],
+        "answer": 1,
+        "explanation": "交換形式として何を保存し、受け手がどう解釈するかを確認します。"
+      }
+    ],
+    "ip-reading-spreadsheets": [
+      {
+        "id": "ip-reading-spreadsheets-upgrade-1",
+        "lesson": "ip-reading-spreadsheets",
+        "field": "technology",
+        "prompt": "C3の=$B3*C$1をD4へコピーする。式はどれか。",
+        "options": [
+          "=$B4*D$1",
+          "=$C4*D$2",
+          "=$B3*C$1",
+          "=$B4*C$1"
+        ],
+        "answer": 0,
+        "explanation": "一列右・一行下へ移り、固定列Bと固定行1はそのまま、相対行3→4、相対列C→Dです。"
+      },
+      {
+        "id": "ip-reading-spreadsheets-upgrade-2",
+        "lesson": "ip-reading-spreadsheets",
+        "field": "technology",
+        "prompt": "上のD4でB4＝180、D1＝3なら結果はいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "180×3＝540です。式が参照する具体的な値を使います。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "540"
+        ]
+      },
+      {
+        "id": "ip-reading-spreadsheets-upgrade-3",
+        "lesson": "ip-reading-spreadsheets",
+        "field": "technology",
+        "prompt": "$B3について正しい説明はどれか。",
+        "options": [
+          "列Bだけ固定、行はコピーで移動する",
+          "行3だけ固定",
+          "列と行の両方固定",
+          "列も行も必ず変わる"
+        ],
+        "answer": 0,
+        "explanation": "$は直後の列記号Bを固定します。行番号3の前にはないので相対です。"
+      },
+      {
+        "id": "ip-reading-spreadsheets-upgrade-4",
+        "lesson": "ip-reading-spreadsheets",
+        "field": "technology",
+        "prompt": "コピー元の結果だけ合っていた。安全に式を配るための確認はどれか。",
+        "options": [
+          "元の数値が合えば全て正しい",
+          "縦と横へ写し、参照先の値と意味を確認する",
+          "$を無条件に全て消す",
+          "数値を固定入力して参照を確認しない"
+        ],
+        "answer": 1,
+        "explanation": "コピーで移る場所に誤りがあると、元のセルだけでは分かりません。表の役割と参照先を対応させます。"
+      }
+    ],
+    "ip-spreadsheet-lookups": [
+      {
+        "id": "ip-spreadsheet-lookups-upgrade-1",
+        "lesson": "ip-spreadsheet-lookups",
+        "field": "technology",
+        "prompt": "下限0の単価200円、下限5が180円、下限10が160円。下限以上へその単価を全数適用する。7個の単価は何円か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "7は5以上10未満なので、下限5の行の180円です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "180"
+        ]
+      },
+      {
+        "id": "ip-spreadsheet-lookups-upgrade-2",
+        "lesson": "ip-spreadsheet-lookups",
+        "field": "technology",
+        "prompt": "上の条件で7個の金額は何円か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "全数に180円を使うので7×180＝1,260円です。帯ごとの部分課金ではありません。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "1260"
+        ]
+      },
+      {
+        "id": "ip-spreadsheet-lookups-upgrade-3",
+        "lesson": "ip-spreadsheet-lookups",
+        "field": "technology",
+        "prompt": "同じ表で数量10の単価はどれか。",
+        "options": [
+          "160円",
+          "180円",
+          "200円",
+          "3行の平均180円"
+        ],
+        "answer": 0,
+        "explanation": "下限10へ一致するので10以上の行の160円を使います。"
+      },
+      {
+        "id": "ip-spreadsheet-lookups-upgrade-4",
+        "lesson": "ip-spreadsheet-lookups",
+        "field": "technology",
+        "prompt": "商品コードを完全一致で探したが見つからない。適切なのはどれか。",
+        "options": [
+          "数値が近い別商品の価格を必ず返す",
+          "不明時の仕様に従い、入力や表を確認する",
+          "下の行を無条件に返す",
+          "返す価格を勝手に作る"
+        ],
+        "answer": 1,
+        "explanation": "完全一致の条件が満たされていません。数量帯の下限検索と混同しないようにします。"
+      }
+    ]
+  },
+  "unitReviews": {
+    "13": [
+      {
+        "id": "ip-unit-13-foundation-retained-1",
+        "lesson": "ip-binary",
+        "field": "technology",
+        "prompt": "符号なし6ビットで表せる値の通り数を入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "各桁二通りなので2の6乗＝64通りです。最大値は63で、通り数と分けます。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "64"
+        ]
+      },
+      {
+        "id": "ip-unit-13-foundation-retained-2",
+        "lesson": "ip-statistics",
+        "field": "technology",
+        "prompt": "五件の対応時間が1、2、2、4、11分。中央値はいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "小さい順の中央、3番目の2です。平均は20÷5＝4で異なります。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "2"
+        ]
+      },
+      {
+        "id": "ip-unit-13-foundation-retained-3",
+        "lesson": "ip-regression-residuals",
+        "field": "technology",
+        "prompt": "予測が5＋2×件数、件数7の観測が16分だった。残差はいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "予測19分、観測16分なので16−19＝−3分です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-3"
+        ],
+        "signed": true
+      },
+      {
+        "id": "ip-unit-13-foundation-retained-4",
+        "lesson": "ip-ai-data",
+        "field": "technology",
+        "prompt": "正解付きの学習画像で良い成績が出たが、利用環境は暗い。適切なのはどれか。",
+        "options": [
+          "同じ学習画像を再表示すれば十分",
+          "利用条件に近い別の記録で評価する",
+          "正解ラベルを省けば性能が必ず上がる",
+          "環境差はAIなら必ず吸収される"
+        ],
+        "answer": 1,
+        "explanation": "学習記録への当てはまりだけで、新しい環境への適合は確認できません。"
+      }
+    ],
+    "14": [
+      {
+        "id": "ip-unit-14-foundation-retained-1",
+        "lesson": "ip-algorithms",
+        "field": "technology",
+        "prompt": "[2,5,6]のうち5以上の要素の個数を数える。初期値0で該当時に1加えると結果はいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "5と6の二件なので2です。値を足した11と混同しないようにします。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "2"
+        ]
+      },
+      {
+        "id": "ip-unit-14-foundation-retained-2",
+        "lesson": "ip-function-trace",
+        "field": "technology",
+        "prompt": "H(x)は2×xを返す。H(4)＋H(7)の結果を入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "8と14がそれぞれ返り、合計22です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "22"
+        ]
+      },
+      {
+        "id": "ip-unit-14-foundation-retained-3",
+        "lesson": "ip-languages",
+        "field": "technology",
+        "prompt": "画面の見出しは読め、構文変換も成功したが、割引額が仕様と違う。適切なのはどれか。",
+        "options": [
+          "変換が成功したので料金は必ず正しい",
+          "入力・型・式・期待結果を照合して動作を確認する",
+          "色だけを変える",
+          "要件を確認せず正解を実行結果へ合わせる"
+        ],
+        "answer": 1,
+        "explanation": "構文が処理できることと業務上の計算が正しいことは別です。"
+      }
+    ],
+    "15": [
+      {
+        "id": "ip-unit-15-foundation-retained-1",
+        "lesson": "ip-computer",
+        "field": "technology",
+        "prompt": "読込み5秒、演算8秒、保存3秒を直列に実行する。演算だけ4倍速なら全体は何秒か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "演算2秒に、読込み5秒と保存3秒を加えて10秒です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "10"
+        ]
+      },
+      {
+        "id": "ip-unit-15-foundation-retained-2",
+        "lesson": "ip-computer",
+        "field": "technology",
+        "prompt": "SSDに十分空きがあるが、実行時の主記憶が不足している。適切なのはどれか。",
+        "options": [
+          "補助記憶と主記憶は同じ役割なので問題ない",
+          "保存先の容量と、実行に使う記憶の条件を分けて調べる",
+          "CPUの命令は存在しない",
+          "画面の色だけが原因"
+        ],
+        "answer": 1,
+        "explanation": "補助記憶はファイル保存、主記憶は実行時に使う領域です。用途を区別して原因を調べます。"
+      }
+    ],
+    "16": [
+      {
+        "id": "ip-unit-16-foundation-retained-1",
+        "lesson": "ip-architecture",
+        "field": "technology",
+        "prompt": "独立した二台がそれぞれ0.9で稼働し、一方だけで必要な仕事をできる。切替え時間を無視すると稼働率はいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "両方停止0.1×0.1＝0.01、1から引き0.99です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "0.99"
+        ]
+      },
+      {
+        "id": "ip-unit-16-foundation-retained-2",
+        "lesson": "ip-architecture",
+        "field": "technology",
+        "prompt": "上の並列部分に、独立した共通入口0.8も必要になった。全体の稼働率はいくつか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "両方が必要なため0.8×0.99＝0.792です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "0.792"
+        ]
+      }
+    ],
+    "17": [
+      {
+        "id": "ip-unit-17-foundation-retained-1",
+        "lesson": "ip-os-files",
+        "field": "technology",
+        "prompt": "この記法で現在地/a/bから../c/x.txtを指定する。対象はどれか。",
+        "options": [
+          "/a/c/x.txt",
+          "/a/b/c/x.txt",
+          "/c/a/x.txt",
+          "/a/x.txt"
+        ],
+        "answer": 0,
+        "explanation": "親の/aへ戻り、cの中のx.txtへ進みます。"
+      },
+      {
+        "id": "ip-unit-17-foundation-retained-2",
+        "lesson": "ip-office-oss",
+        "field": "technology",
+        "prompt": "受け手に再計算してほしい表を、値だけの形式へ変換した。確認が必要な点はどれか。",
+        "options": [
+          "元の式と参照関係が残るか",
+          "背景色だけ",
+          "全員の権限を無条件に最大化すること",
+          "無料ならライセンスはないこと"
+        ],
+        "answer": 0,
+        "explanation": "値が読めても、元の計算の関係を再利用できるとは限りません。目的と形式を対応させます。"
+      },
+      {
+        "id": "ip-unit-17-foundation-retained-3",
+        "lesson": "ip-reading-spreadsheets",
+        "field": "technology",
+        "prompt": "D4の=$B4*D$2を一列右、一行下へコピーする。式はどれか。",
+        "options": [
+          "=$B5*E$2",
+          "=$C5*E$3",
+          "=$B4*D$2",
+          "=$B5*D$2"
+        ],
+        "answer": 0,
+        "explanation": "固定列Bと固定行2は維持し、相対行4→5、相対列D→Eです。"
+      },
+      {
+        "id": "ip-unit-17-foundation-retained-4",
+        "lesson": "ip-spreadsheet-lookups",
+        "field": "technology",
+        "prompt": "下限0が単価300、下限8が280、下限16が250で、該当単価を全数へ適用する。12個の金額を入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "12は8以上16未満で単価280です。12×280＝3,360円です。",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "3360"
+        ]
+      }
+    ]
+  }
+}

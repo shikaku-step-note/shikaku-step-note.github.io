@@ -1,0 +1,631 @@
+{
+  "checked": "2026-11-28",
+  "scope": "13 retained foundation chapters in units13–17",
+  "existingCount": 13,
+  "afterCount": 13,
+  "newChaptersOwnedByLead": "See foundations-fresh-tree.json: seven new distinct methods; this author did not modify them.",
+  "source": {
+    "title": "IPA ITパスポート試験シラバスVer.6.5",
+    "url": "https://www.ipa.go.jp/shiken/syllabus/omgdg50000005kn1-att/syllabus_ip_ver6_5.pdf",
+    "items": "33–48",
+    "verified": "2026-11-28"
+  },
+  "additionalSource": {
+    "title": "Open Source Initiative: The Open Source Definition",
+    "url": "https://opensource.org/osd",
+    "verified": "2026-11-28",
+    "applied": "Price, source availability and redistribution/modification licensing conditions are distinct; individual licenses remain authoritative."
+  },
+  "pedagogy": "Concept-first Japanese textbook explanation, definitions at first use, why the operation is chosen, followed by an original worked case, dynamic source/artifact state and static comparison. Existing full worked and independent tasks preserved.",
+  "lessons": [
+    {
+      "id": "ip-binary",
+      "unit": 13,
+      "status": "existing content retained and deepened",
+      "rationale": "既存の基数変換・補数・論理の説明と演習は保持。位取りの意味と固定幅の判断を深め、新しい論理章へ渡す基礎を明示する。",
+      "newTeachingAnchor": "ip-binary-upgrade-foundations",
+      "activityAnchor": "ip-binary-visual-lab",
+      "outcomes": [
+        "値を重みへ分解し、逆変換で確かめる",
+        "ビット幅から通り数と最大値を区別する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-binary-register",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-binary-place-values",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-binary-case-0",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-binary-case-1",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-binary-case-2",
+          "family": "artifact"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    },
+    {
+      "id": "ip-statistics",
+      "unit": 13,
+      "status": "existing content retained and deepened",
+      "rationale": "既存の確率・期待値・分布・検定・計画の例を保持。平均と分散の関係を、全件の計算と位置の変化から導入する。",
+      "newTeachingAnchor": "ip-statistics-upgrade-foundations",
+      "activityAnchor": "ip-statistics-visual-lab",
+      "outcomes": [
+        "平均と散らばりを別々に説明する",
+        "分散の単位と分母の条件を確認する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-statistics-same-mean",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-statistics-deviation-sheet",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-statistics-case-0",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-statistics-case-1",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-statistics-case-2",
+          "family": "graph"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    },
+    {
+      "id": "ip-regression-residuals",
+      "unit": 13,
+      "status": "existing content retained and deepened",
+      "rationale": "既存の傾き・切片・二乗・別期間検証の演習を保持。残差の符号と候補間比較の限界を、実際の縦距離と照合票で補う。",
+      "newTeachingAnchor": "ip-regression-residuals-upgrade-foundations",
+      "activityAnchor": "ip-regression-residuals-visual-lab",
+      "outcomes": [
+        "同じxにおける観測と予測を比較する",
+        "残差の相殺と二乗和、評価条件の限界を説明する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-regression-residuals-vertical-gap",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-regression-residuals-calculation",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-regression-residuals-case-0",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-regression-residuals-case-1",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-regression-residuals-case-2",
+          "family": "graph"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    },
+    {
+      "id": "ip-ai-data",
+      "unit": 13,
+      "status": "existing content retained and deepened",
+      "rationale": "既存の符号化・AI・評価・生成・推論の例を全て保持。学ぶ材料とモデルの意味を初学者向けに補い、新符号化・モデル評価章へ接続する。",
+      "newTeachingAnchor": "ip-ai-data-upgrade-foundations",
+      "activityAnchor": "ip-ai-data-visual-lab",
+      "outcomes": [
+        "学習の材料と目的から方式を区別する",
+        "学習時と利用時の条件、正解ラベル、評価データを分ける"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-ai-data-labelled-inspection",
+          "family": "illustration"
+        },
+        {
+          "anchor": "ip-ai-data-learning-record",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-ai-data-case-0",
+          "family": "illustration"
+        },
+        {
+          "anchor": "ip-ai-data-case-1",
+          "family": "illustration"
+        },
+        {
+          "anchor": "ip-ai-data-case-2",
+          "family": "timeline"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    },
+    {
+      "id": "ip-algorithms",
+      "unit": 14,
+      "status": "existing content retained and deepened",
+      "rationale": "既存の代入・入替え・分岐・探索・整列・木・注文集計を保持。新しい探索整列章へ進む前の条件と実行状態の橋を追加する。",
+      "newTeachingAnchor": "ip-algorithms-upgrade-foundations",
+      "activityAnchor": "ip-algorithms-visual-lab",
+      "outcomes": [
+        "更新前の値を使って代入結果を求める",
+        "添字と境界、件数と合計を区別してトレースする"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-algorithms-loop-source",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-algorithms-memory-trace",
+          "family": "relationship"
+        },
+        {
+          "anchor": "ip-algorithms-case-0",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-algorithms-case-1",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-algorithms-case-2",
+          "family": "artifact"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    },
+    {
+      "id": "ip-function-trace",
+      "unit": 14,
+      "status": "existing content retained and deepened",
+      "rationale": "既存の引数の位置・複数呼出し・入れ子・戻りと表示の三つの独立ケースを保持し、値の受渡しを実行状態へ可視化する。",
+      "newTeachingAnchor": "ip-function-trace-upgrade-foundations",
+      "activityAnchor": "ip-function-trace-visual-lab",
+      "outcomes": [
+        "実引数と仮引数を対応させる",
+        "戻り値を呼出し元の残る式へ置いて計算する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-function-trace-source-frame",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-function-trace-call-state",
+          "family": "relationship"
+        },
+        {
+          "anchor": "ip-function-trace-case-0",
+          "family": "relationship"
+        },
+        {
+          "anchor": "ip-function-trace-case-1",
+          "family": "relationship"
+        },
+        {
+          "anchor": "ip-function-trace-case-2",
+          "family": "relationship"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    },
+    {
+      "id": "ip-languages",
+      "unit": 14,
+      "status": "existing content retained and deepened",
+      "rationale": "既存のコンパイル・解釈・クラス・型・Webとデータ形式の説明を保持。表現と動作の対象を画面と入力の例から分け、初出の役割を教え直す。",
+      "newTeachingAnchor": "ip-languages-upgrade-foundations",
+      "activityAnchor": "ip-languages-visual-lab",
+      "outcomes": [
+        "HTML・CSS・プログラムの役割を区別する",
+        "構文・型・計算結果の正しさを別々に確認する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-languages-rendered-page",
+          "family": "illustration"
+        },
+        {
+          "anchor": "ip-languages-role-source",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-languages-case-0",
+          "family": "illustration"
+        },
+        {
+          "anchor": "ip-languages-case-1",
+          "family": "illustration"
+        },
+        {
+          "anchor": "ip-languages-case-2",
+          "family": "illustration"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    },
+    {
+      "id": "ip-computer",
+      "unit": 15,
+      "status": "existing content retained and deepened",
+      "rationale": "旧本文の工程別改善・命令周期・記憶階層・転送単位の例を保持。CPUやレジスタを初めて見る学習者へ役割と処理の段階を具体化する。",
+      "newTeachingAnchor": "ip-computer-upgrade-foundations",
+      "activityAnchor": "ip-computer-visual-lab",
+      "outcomes": [
+        "命令・データ・レジスタ・主記憶・保存先を区別する",
+        "演算後にも読込みや書込みの処理が残ることを説明する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-computer-chip-object",
+          "family": "illustration"
+        },
+        {
+          "anchor": "ip-computer-memory-purpose",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-computer-case-0",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-computer-case-1",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-computer-case-2",
+          "family": "artifact"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    },
+    {
+      "id": "ip-architecture",
+      "unit": 16,
+      "status": "existing content retained and deepened",
+      "rationale": "既存の稼働率・共通入口・MTBF/MTTR・性能の全ケースを保持。式の前提と停止条件を、認識できるサーバーの構成図から教える。",
+      "newTeachingAnchor": "ip-architecture-upgrade-foundations",
+      "activityAnchor": "ip-architecture-visual-lab",
+      "outcomes": [
+        "直列と並列の式を動作条件から選ぶ",
+        "共通故障・能力・切替えというモデルの前提を確認する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-architecture-failure-condition",
+          "family": "relationship"
+        },
+        {
+          "anchor": "ip-architecture-availability-comparison",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-architecture-case-0",
+          "family": "relationship"
+        },
+        {
+          "anchor": "ip-architecture-case-1",
+          "family": "relationship"
+        },
+        {
+          "anchor": "ip-architecture-case-2",
+          "family": "relationship"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    },
+    {
+      "id": "ip-os-files",
+      "unit": 17,
+      "status": "existing content retained and deepened",
+      "rationale": "既存のOS・記憶・ファイル・相対パス・権限の演習を保持。プログラムと実行、現在地と目的地の関係を初めて学ぶ人へ補う。",
+      "newTeachingAnchor": "ip-os-files-upgrade-foundations",
+      "activityAnchor": "ip-os-files-visual-lab",
+      "outcomes": [
+        "プロセスと保存済みプログラムを区別する",
+        "現在地から相対パスを順にたどる"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-os-files-directory-map",
+          "family": "spatial"
+        },
+        {
+          "anchor": "ip-os-files-access-record",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-os-files-case-0",
+          "family": "spatial"
+        },
+        {
+          "anchor": "ip-os-files-case-1",
+          "family": "spatial"
+        },
+        {
+          "anchor": "ip-os-files-case-2",
+          "family": "spatial"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    },
+    {
+      "id": "ip-office-oss",
+      "unit": 17,
+      "status": "existing content retained and deepened",
+      "rationale": "既存の表計算・コピー参照・ソフトウェア提供形態の例を保持。セルの内容と表示、形式と利用許諾の関係を具体化し、新集計章へ接続する。",
+      "newTeachingAnchor": "ip-office-oss-upgrade-foundations",
+      "activityAnchor": "ip-office-oss-visual-lab",
+      "outcomes": [
+        "式と固定値、配布形式で残る情報を区別する",
+        "無料という価格とOSSの許諾条件を分ける"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-office-oss-cell-object",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-office-oss-quantity-amount",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-office-oss-case-0",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-office-oss-case-1",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-office-oss-case-2",
+          "family": "artifact"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    },
+    {
+      "id": "ip-reading-spreadsheets",
+      "unit": 17,
+      "status": "existing content retained and deepened",
+      "rationale": "既存の相対・絶対・複合参照、複数条件集計、境界判定の独立例を保持。表の意味から固定位置を選ぶ根拠と二方向コピーを具体化する。",
+      "newTeachingAnchor": "ip-reading-spreadsheets-upgrade-foundations",
+      "activityAnchor": "ip-reading-spreadsheets-visual-lab",
+      "outcomes": [
+        "固定する列・行を表の意味から選ぶ",
+        "コピー先の参照と具体的な計算結果を照合する"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-reading-spreadsheets-copy-grid",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-reading-spreadsheets-amount-comparison",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-reading-spreadsheets-case-0",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-reading-spreadsheets-case-1",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-reading-spreadsheets-case-2",
+          "family": "artifact"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    },
+    {
+      "id": "ip-spreadsheet-lookups",
+      "unit": 17,
+      "status": "existing content retained and deepened",
+      "rationale": "既存の完全一致・数量帯・水平照合・表引き・別シートの全例と問題を保持。境界の意味と全数単価の条件を明示し、新集計章へつなぐ。",
+      "newTeachingAnchor": "ip-spreadsheet-lookups-upgrade-foundations",
+      "activityAnchor": "ip-spreadsheet-lookups-visual-lab",
+      "outcomes": [
+        "完全一致と下限表の範囲判定を区別する",
+        "境界に一致した行と返す項目を正しく選ぶ"
+      ],
+      "oldAnchorsPreserved": true,
+      "oldParagraphsPreserved": true,
+      "visuals": [
+        {
+          "anchor": "ip-spreadsheet-lookups-step-chart",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-spreadsheet-lookups-price-list",
+          "family": "artifact"
+        },
+        {
+          "anchor": "ip-spreadsheet-lookups-case-0",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-spreadsheet-lookups-case-1",
+          "family": "graph"
+        },
+        {
+          "anchor": "ip-spreadsheet-lookups-case-2",
+          "family": "graph"
+        }
+      ],
+      "activityStates": 3,
+      "existingQuestionBankChanged": false
+    }
+  ],
+  "questionCounts": {
+    "lesson": 52,
+    "unitReview": 15
+  },
+  "arithmeticReview": {
+    "binary": {
+      "0011": 3,
+      "1010": 10,
+      "1111": 15,
+      "1101": 13,
+      "width4Overflow": 17
+    },
+    "variance": {
+      "sameMean2": [
+        0,
+        4,
+        3
+      ]
+    },
+    "regression": {
+      "data": [
+        [
+          4,
+          24
+        ],
+        [
+          8,
+          28
+        ],
+        [
+          12,
+          40
+        ]
+      ],
+      "prediction": [
+        22,
+        30,
+        38
+      ],
+      "residuals": [
+        2,
+        -2,
+        2
+      ],
+      "SSE": 12,
+      "alternativeSSE": 32
+    },
+    "trace": {
+      "values": [
+        2,
+        3,
+        4
+      ],
+      "atLeast3Sums": [
+        0,
+        3,
+        7
+      ]
+    },
+    "function": {
+      "args": [
+        0,
+        3,
+        5
+      ],
+      "returns": [
+        1,
+        7,
+        11
+      ],
+      "plus2": [
+        3,
+        9,
+        13
+      ]
+    },
+    "seriesParallel": {
+      "series": 0.72,
+      "parallel": 0.98,
+      "commonEntry": 0.931
+    },
+    "spreadsheet": {
+      "C3": 200,
+      "C4": 300,
+      "D4": 450
+    },
+    "lookup": {
+      "quantities": [
+        9,
+        10,
+        20
+      ],
+      "unitPrices": [
+        100,
+        90,
+        80
+      ],
+      "amounts": [
+        900,
+        900,
+        1600
+      ]
+    }
+  },
+  "browserReview": "Root integrated browser review pending. SVG and structure are checked separately; this author does not claim every browser passed.",
+  "illustrationRecommendation": "Root may insert the generated CPU/device illustration beside ip-computer conceptual anatomy. Native chip and memory-state examples are already present.",
+  "scopeBoundary": "Specific CPU internals, advanced model metrics, programming-language syntax and individual license interpretation are not claimed as required expert-level IP knowledge. Worked values are original teaching assumptions.",
+  "authorFinalChecks": {
+    "existingParagraphsAndAnchors": "Preserved; checked programmatically against saved pre-edit content",
+    "SVG": "All source SVG parsed as XML; no duplicate page IDs in author scope",
+    "questions": "Unique IDs and options/keys/numeric accepted structure verified; deliberately plausible nearby distractors revised without changing keys",
+    "Japanese": "Manual concept-first paragraph linkage, definition-before-use, conditions, units, scoped contrast and explanation review. Installed lint invoked but tokenizer unavailable; no lint-success claim.",
+    "signedInput": "Negative residual answer−3 has signed:true for a mobile minus keyboard",
+    "scopeFrozen": "No further author-script reruns after lead integration; those scratch scripts predate final option/signed corrections."
+  }
+}

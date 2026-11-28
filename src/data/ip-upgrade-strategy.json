@@ -1,0 +1,2159 @@
+{
+  "lessons": {
+    "ip-financial-statements": [
+      {
+        "id": "ip-financial-statements-upgrade-1",
+        "lesson": "ip-financial-statements",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "期首現金200万円のみで始まった企業が、商品を現金40万円で仕入れ、すべて70万円で掛売りした。税金等は考えない。当月末の状態として適切なものはどれか。",
+        "options": [
+          "利益30万円、現金230万円、売掛金0万円",
+          "利益70万円、現金160万円、売掛金70万円",
+          "利益30万円、現金160万円、売掛金70万円",
+          "利益40万円、現金270万円、売掛金0万円"
+        ],
+        "answer": 2,
+        "explanation": "売上70−売上原価40＝利益30万円。現金は200−40＝160万円で、未回収の売掛金70万円が残ります。資産230万円と、当初純資産200＋利益30＝230万円が一致します。利益をそのまま現金へ足したり、売上の全額を利益にしたりしません。"
+      },
+      {
+        "id": "ip-financial-statements-upgrade-2",
+        "lesson": "ip-financial-statements",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "前問の企業が翌月、売掛金70万円を全額回収した。他の取引がないとき、回収の影響はどれか。",
+        "options": [
+          "現金が増え、売掛金が減る。回収による新しい売上はない",
+          "現金と売掛金がともに増え、売上も増える",
+          "売掛金だけが増え、現金は変わらない",
+          "70万円の利益が新たに生じる"
+        ],
+        "answer": 0,
+        "explanation": "既に販売時に売上と売掛金を記録しています。回収は売掛金から現金への資産内訳の変化です。同じ販売をもう一度売上へ計上すると二重になります。"
+      },
+      {
+        "id": "ip-financial-statements-upgrade-3",
+        "lesson": "ip-financial-statements",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "現金180万円、売掛金60万円、商品40万円、借入金90万円だけがある。純資産は何万円か。数字だけ入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "資産は180＋60＋40＝280万円。資産＝負債＋純資産から、純資産は280−90＝190万円です。",
+        "input": "number",
+        "accepted": [
+          "190"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-financial-statements-upgrade-4",
+        "lesson": "ip-financial-statements",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "流動資産270万円、流動負債180万円のとき、流動比率は何％か。数字だけ入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "270÷180×100＝150％です。短期の資産の内訳も確認する必要があり、この比率だけで資金繰りの安全を保証しません。",
+        "input": "number",
+        "accepted": [
+          "150"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-financial-statements-upgrade-5",
+        "lesson": "ip-financial-statements",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "売上と利益が増えた一方、商品代金の回収が翌々月となったため手元資金が減った。最も適切な説明はどれか。",
+        "options": [
+          "利益は必ず同額の現金増加なので、資料は矛盾している",
+          "売掛金の増加などにより、利益と現金増加が一致しないことがある",
+          "売上が増えた期間は仕入代金の支払を費用として扱えない",
+          "借入を売上へ含めれば資金不足は解消する"
+        ],
+        "answer": 1,
+        "explanation": "利益は発生した収益と費用を対応させます。回収前の売上は売掛金となり、先に仕入代金等を支払えば、黒字でも現金が減ることがあります。借入は現金と負債を増やし、売上とは区別します。"
+      },
+      {
+        "id": "ip-financial-statements-upgrade-6",
+        "lesson": "ip-financial-statements",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "銀行借入の元本を現金で返済した。利息等はない。基本的な影響として適切なものはどれか。",
+        "options": [
+          "現金と負債が減り、返済だけによる費用は生じない",
+          "現金は減るが負債は変わらない",
+          "現金と同額の利益が必ず減る",
+          "売上が減り、売掛金が増える"
+        ],
+        "answer": 0,
+        "explanation": "元本返済は現金という資産と借入金という負債を減らす取引です。支払をすべて費用にするものではありません。利息がある場合は元本と分けます。"
+      }
+    ],
+    "ip-cvp-decisions": [
+      {
+        "id": "ip-cvp-decisions-upgrade-1",
+        "lesson": "ip-cvp-decisions",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "販売価格2,400円、単位変動費1,500円、固定費270,000円のとき、損益分岐点販売量は何個か。数字だけ入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "一個当たり限界利益は2,400−1,500＝900円。270,000÷900＝300個です。売上720,000円と総費用450,000＋270,000＝720,000円も一致します。",
+        "input": "number",
+        "accepted": [
+          "300"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-cvp-decisions-upgrade-2",
+        "lesson": "ip-cvp-decisions",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "上と同じ条件で利益90,000円を得るには何個販売すればよいか。数字だけ入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "必要な限界利益は270,000＋90,000＝360,000円。360,000÷900＝400個です。",
+        "input": "number",
+        "accepted": [
+          "400"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-cvp-decisions-upgrade-3",
+        "lesson": "ip-cvp-decisions",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "価格1,600円、単位変動費1,000円、固定費100,000円で利益20,000円以上を得る。整数単位で販売する場合、必要な最少数量は何個か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "限界利益600円なので、(100,000＋20,000)÷600＝200個です。費用と利益を先に合計します。",
+        "input": "number",
+        "accepted": [
+          "200"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-cvp-decisions-upgrade-4",
+        "lesson": "ip-cvp-decisions",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "単位変動費が販売価格と同じで、固定費は正の金額である。ほかの利益源はない。このモデルの判断として適切なものはどれか。",
+        "options": [
+          "数量を2倍にすれば固定費を必ず回収できる",
+          "通常の固定費÷限界利益の式で分母0を1へ直せばよい",
+          "販売量を増やすだけでは固定費を回収できない",
+          "限界利益率は必ず100％となる"
+        ],
+        "answer": 2,
+        "explanation": "一個当たり限界利益は0円なので、売上から変動費を引くと何も残りません。数量を増やしても固定費を回収する部分が生じず、0で割る計算を無理に解釈しません。"
+      },
+      {
+        "id": "ip-cvp-decisions-upgrade-5",
+        "lesson": "ip-cvp-decisions",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "一個当たり限界利益700円の商品の販売可能数を増やすため、月額固定費を35,000円追加する。追加販売の見込みが40個なら、利益への増分の影響はどれか。",
+        "options": [
+          "7,000円増える",
+          "7,000円減る",
+          "28,000円増える",
+          "35,000円増える"
+        ],
+        "answer": 1,
+        "explanation": "追加の限界利益は700×40＝28,000円。追加固定費35,000円を引くと−7,000円です。従来分を含む総額と、案の変更による増分を区別します。"
+      },
+      {
+        "id": "ip-cvp-decisions-upgrade-6",
+        "lesson": "ip-cvp-decisions",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "値下げ後の目標利益に必要な数量を450個と求めたが、月の販売能力は420個だった。適切な判断はどれか。",
+        "options": [
+          "必要数量を四捨五入して420個にする",
+          "売上が増える計画なので能力制約を無視する",
+          "450個と420個の平均を実行量とする",
+          "現状の能力では目標未達なので、価格・費用・能力等の条件を再検討する"
+        ],
+        "answer": 3,
+        "explanation": "必要数量は目標を満たす条件、能力は実行可能性の条件です。両方を照合し、達成できない計画を平均や丸めで達成済みにしません。"
+      }
+    ],
+    "ip-privacy-sharing": [
+      {
+        "id": "ip-privacy-sharing-upgrade-1",
+        "lesson": "ip-privacy-sharing",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "民間事業者が顧客情報を検索できる名簿として体系的に整理している。この名簿を構成する個人情報に対応する用語はどれか。",
+        "options": [
+          "個人データ",
+          "すべて匿名加工情報",
+          "すべて公開情報",
+          "個人情報ではない営業資料"
+        ],
+        "answer": 0,
+        "explanation": "個人情報データベース等を構成する個人情報が個人データです。名簿に整理したことで個人を識別できなくなるわけではありません。"
+      },
+      {
+        "id": "ip-privacy-sharing-upgrade-2",
+        "lesson": "ip-privacy-sharing",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "国内の発送会社へ、利用目的の範囲内の発送だけを委託する。宛名印刷に不要な会員パスワードも出力できる。適切な対応はどれか。",
+        "options": [
+          "出力可能なら全項目を渡す",
+          "必要な項目へ絞り、取扱いと委託先の監督を確認する",
+          "委託という名称を付ければ利用目的を問わない",
+          "パスワードだけ渡せば宛名は不要"
+        ],
+        "answer": 1,
+        "explanation": "技術的に出力できることと、委託業務で必要なことは違います。発送に必要な項目に限定し、権限・利用範囲・保管や消去などを確認します。委託先の必要かつ適切な監督も残ります。"
+      },
+      {
+        "id": "ip-privacy-sharing-upgrade-3",
+        "lesson": "ip-privacy-sharing",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "委託先が受け取った宛名一覧を自社商品の広告にも使いたいと申し出た。発送だけの委託という当初の説明に対し、適切な判断はどれか。",
+        "options": [
+          "契約名が委託なので独自利用も無条件に含まれる",
+          "氏名と住所を取得済みなら同意確認は不要",
+          "目的と第三者提供等の条件を改めて確認する",
+          "広告なら個人データの扱いに関係しない"
+        ],
+        "answer": 2,
+        "explanation": "相手の独自の営業目的が追加されています。依頼元の発送だけを行う委託の扱いをそのまま広げず、目的・本人同意や法定の条件等を確認します。"
+      },
+      {
+        "id": "ip-privacy-sharing-upgrade-4",
+        "lesson": "ip-privacy-sharing",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "名簿から氏名だけを消したが、会員番号から元の表へ容易に照合できる。適切な説明はどれか。",
+        "options": [
+          "氏名のない情報はすべて匿名加工情報である",
+          "会員番号は数字なので個人情報に関係しない",
+          "列を一つ消せば復元不能になる",
+          "氏名削除だけで個人情報でなくなったとは言えない"
+        ],
+        "answer": 3,
+        "explanation": "容易な照合で本人を識別できるかなどを確認します。匿名加工情報・仮名加工情報にはそれぞれ法律上の要件があり、氏名欄を消しただけで満たしたとは判断しません。"
+      },
+      {
+        "id": "ip-privacy-sharing-upgrade-5",
+        "lesson": "ip-privacy-sharing",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "個人データの管理において、暗号化したファイルの復号鍵を全従業員が共通の場所から取得できる。どの説明が適切か。",
+        "options": [
+          "暗号化があれば権限や運用は確認しなくてよい",
+          "技術対策に加えて権限・教育・手順などを確認する",
+          "暗号化は人的対策だけで実現する",
+          "暗号化すれば送付先の確認は不要になる"
+        ],
+        "answer": 1,
+        "explanation": "暗号化は一つの対策です。復号できる範囲、送信の手順、教育等の措置も必要で、組織・人・物・技術を組み合わせて考えます。"
+      },
+      {
+        "id": "ip-privacy-sharing-upgrade-6",
+        "lesson": "ip-privacy-sharing",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "個人データを国内事業者へ適切な範囲で委託した場合の説明として適切なものはどれか。",
+        "options": [
+          "委託元は相手の取扱いに関して一切関与しない",
+          "委託先が別法人なら常に同じ第三者提供の規則だけを適用する",
+          "必要かつ適切な委託先の監督を行う",
+          "委託という契約名により本人の情報は著作権になる"
+        ],
+        "answer": 2,
+        "explanation": "第三者に該当しない取扱いとして整理できる委託でも、委託元の必要かつ適切な監督は残ります。契約の名称だけで判断せず、実際の目的と範囲を確認します。"
+      }
+    ],
+    "ip-work-contracts": [
+      {
+        "id": "ip-work-contracts-upgrade-1",
+        "lesson": "ip-work-contracts",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "A社が雇用する労働者が、労働者派遣契約に基づきB社の指揮命令で働く。雇用関係と指揮命令の組合せはどれか。",
+        "options": [
+          "雇用も指揮命令も必ずB社",
+          "雇用はA社、現場の指揮命令はB社",
+          "雇用はB社、指揮命令はA社",
+          "勤務場所だけで雇用先が自動的に切り替わる"
+        ],
+        "answer": 1,
+        "explanation": "派遣では、派遣元が雇用し、派遣先が現場で指揮命令するという関係を区別します。働く場所と雇用先を同じ概念にしません。"
+      },
+      {
+        "id": "ip-work-contracts-upgrade-2",
+        "lesson": "ip-work-contracts",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "請負会社の責任者が作業者へ指示し、注文者は責任者へ成果物の仕様変更を依頼している。この事実の読み方として適切なものはどれか。",
+        "options": [
+          "仕様変更の依頼だけで注文者が作業者を直接雇用したことになる",
+          "仕様変更という言葉があれば常に偽装請負である",
+          "契約の相手への成果物の要求と、作業者個人への具体的な指揮命令を分けて確認する",
+          "作業者が注文者の施設にいれば雇用関係は消滅する"
+        ],
+        "answer": 2,
+        "explanation": "誰から誰へ何を伝えたかを確認します。成果物への要求を契約の相手に伝えることと、個々の従業員の作業方法等を直接指示することを区別します。"
+      },
+      {
+        "id": "ip-work-contracts-upgrade-3",
+        "lesson": "ip-work-contracts",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "請負と準委任の基本的な違いを整理する観点として適切なものはどれか。",
+        "options": [
+          "請負は仕事の完成、準委任は法律行為でない事務の処理という契約の目的を見る",
+          "契約書のページ数だけを見る",
+          "作業場所が屋外なら請負、屋内なら準委任とする",
+          "時間単価なら例外なく雇用とする"
+        ],
+        "answer": 0,
+        "explanation": "基本的な契約の目的を確認します。報酬の方式や場所だけから類型を一律に決めず、内容と実態を読みます。"
+      },
+      {
+        "id": "ip-work-contracts-upgrade-4",
+        "lesson": "ip-work-contracts",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "契約書は請負だが、注文者が受託会社の作業者へ毎日の担当や方法を直接決めている。適切な対応はどれか。",
+        "options": [
+          "名称が請負なので実態を調べない",
+          "契約の名称と実態のずれを調べ、派遣・請負の区分などを確認する",
+          "注文者の施設であればすべて適法な請負とする",
+          "指示がメールなら指揮命令にはならない"
+        ],
+        "answer": 1,
+        "explanation": "偽装請負等の問題が生じ得るため、指揮命令と業務管理の実態を確認します。場所や連絡手段だけで判断しません。"
+      },
+      {
+        "id": "ip-work-contracts-upgrade-5",
+        "lesson": "ip-work-contracts",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "取適法の基本的な目的に最も近いものはどれか。",
+        "options": [
+          "インターネットの通信速度を統一する",
+          "すべての広告文を著作物として登録する",
+          "対象となる中小受託取引の支払遅延等を防ぎ、取引を適正化する",
+          "すべての会社に同じ販売価格を義務付ける"
+        ],
+        "answer": 2,
+        "explanation": "中小受託取引適正化法の目的です。適用には当事者や取引内容等の条件を確認します。通信規格や知的財産の登録の法律とは異なります。"
+      },
+      {
+        "id": "ip-work-contracts-upgrade-6",
+        "lesson": "ip-work-contracts",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "NDAを結んだ外部の調査会社へ顧客データを渡す。適切な説明はどれか。",
+        "options": [
+          "NDAがあれば他の法令の義務はなくなる",
+          "必要性や利用目的を問わず全項目を渡せる",
+          "秘密保持の約束と、個人情報の適法な取扱いや必要性を別に確認する",
+          "NDAは従業員の勤務時間を定めるための法律である"
+        ],
+        "answer": 2,
+        "explanation": "NDAは秘密情報の扱いを取り決めます。個人情報の利用目的や委託・提供の条件、必要な項目などの確認を省けません。"
+      }
+    ],
+    "ip-business-systems": [
+      {
+        "id": "ip-business-systems-upgrade-1",
+        "lesson": "ip-business-systems",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "販売・生産・会計の基幹業務を統合的に管理し、同じ取引の記録を整合させたい。最も対応する用語はどれか。",
+        "options": [
+          "ERP",
+          "WAF",
+          "DNS",
+          "コンパイラ"
+        ],
+        "answer": 0,
+        "explanation": "ERPは基幹業務の統合的な管理に対応します。WAFはWeb攻撃対策、DNSは名前解決、コンパイラはプログラムの変換であり、目的が異なります。"
+      },
+      {
+        "id": "ip-business-systems-upgrade-2",
+        "lesson": "ip-business-systems",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "複数企業にまたがる調達・生産・配送を調整し、供給網全体の在庫と納期を改善したい。対応する用語はどれか。",
+        "options": [
+          "SFA",
+          "SCM",
+          "OCR",
+          "PKI"
+        ],
+        "answer": 1,
+        "explanation": "供給網全体を管理するSCMが対応します。SFAは営業活動支援、OCRは文字認識、PKIは公開鍵基盤です。"
+      },
+      {
+        "id": "ip-business-systems-upgrade-3",
+        "lesson": "ip-business-systems",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "実在庫150個のうち、他の注文へ110個を確保している。今日の新規注文が55個で、入荷は明後日の場合、今日全数を出荷するには何個不足するか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "今日使えるのは150−110＝40個。55−40＝15個不足します。明後日の入荷を今日の在庫へ加えません。",
+        "input": "number",
+        "accepted": [
+          "15"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-business-systems-upgrade-4",
+        "lesson": "ip-business-systems",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "商談の見積額80万円、成約見込み50％がSFAへ登録された。適切な読み方はどれか。",
+        "options": [
+          "80万円の入金が既にあった",
+          "80万円の売上が必ず成立した",
+          "営業の見込み情報であり、確定した売上・請求・入金とは分ける",
+          "見込みが50％なので40万円の現金が必ず存在する"
+        ],
+        "answer": 2,
+        "explanation": "商談段階の予測と、成立済みの取引や入出金は別です。確率を掛けた計画上の値も、実在の現金とは異なります。"
+      },
+      {
+        "id": "ip-business-systems-upgrade-5",
+        "lesson": "ip-business-systems",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "連携前に同じ商品コードP01を、販売部門は商品A、生産部門は商品Bへ使っていると分かった。適切な対応はどれか。",
+        "options": [
+          "まず全データを接続し、意味は後で決める",
+          "商品コードの意味と管理ルールを統一してから対応付ける",
+          "コードが同じなので同じ商品とみなす",
+          "連携先が増えれば自動的に意味が統一される"
+        ],
+        "answer": 1,
+        "explanation": "同じ識別子の意味が一致していないと、接続によって誤りが広がります。マスターデータの対応、変更責任、単位等を整えます。"
+      },
+      {
+        "id": "ip-business-systems-upgrade-6",
+        "lesson": "ip-business-systems",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "問い合わせ履歴を共有して継続的な顧客対応を改善する目的と、訪問・見積り・次の営業対応を共有する目的に対応する組合せはどれか。",
+        "options": [
+          "前者CRM、後者SFA",
+          "前者DNS、後者ERP",
+          "前者コンパイラ、後者SCM",
+          "前者SFA、後者WAF"
+        ],
+        "answer": 0,
+        "explanation": "CRMは顧客との関係、SFAは営業活動の管理という目的から整理できます。実際の製品で機能が重なる場合でも、まず何を改善したいかを確認します。"
+      }
+    ],
+    "ip-process-modeling": [
+      {
+        "id": "ip-process-modeling-upgrade-1",
+        "lesson": "ip-process-modeling",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "入力した注文データが、どの処理を通り、どこへ保存されるかを知りたい。最も適した基本的な図はどれか。",
+        "options": [
+          "DFD",
+          "損益分岐点グラフ",
+          "PPM",
+          "財務比率の一覧"
+        ],
+        "answer": 0,
+        "explanation": "DFDはデータの流れを表します。作業時間や財務の大小など、別の問いを表す図とは区別します。"
+      },
+      {
+        "id": "ip-process-modeling-upgrade-2",
+        "lesson": "ip-process-modeling",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "業務フローで「承認された場合だけ発送へ進む」という条件を確認したい。着目する内容はどれか。",
+        "options": [
+          "データの色数",
+          "活動の順序と分岐条件",
+          "CPUのクロック周波数",
+          "売上の発生主義"
+        ],
+        "answer": 1,
+        "explanation": "BPMN等の業務フローでは、活動とその進行条件を確認します。単に保存する実体間の関係とは違います。"
+      },
+      {
+        "id": "ip-process-modeling-upgrade-3",
+        "lesson": "ip-process-modeling",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "一人の顧客が複数の注文をする、という保存データの関係を整理したい。対応する図はどれか。",
+        "options": [
+          "E-R図",
+          "回線速度の測定グラフ",
+          "日程だけのガントチャート",
+          "CPUの配線図"
+        ],
+        "answer": 0,
+        "explanation": "顧客と注文という実体の関係を扱うのでE-R図が適します。複数の注文があることは、処理の開始順序を意味しません。"
+      },
+      {
+        "id": "ip-process-modeling-upgrade-4",
+        "lesson": "ip-process-modeling",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "DFDの矢印に「申込内容」とある。この矢印の基本的な意味はどれか。",
+        "options": [
+          "作業者が移動する距離",
+          "データの移動",
+          "作業に必要な日数",
+          "費用の増加率"
+        ],
+        "answer": 1,
+        "explanation": "DFDのデータフローはデータの移動です。時間や人の移動などを勝手に読み込まず、図が表す対象を確認します。"
+      },
+      {
+        "id": "ip-process-modeling-upgrade-5",
+        "lesson": "ip-process-modeling",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "受付と会計で同じ顧客住所を入力し直し、食い違いが生じている。改善の検討として適切なものはどれか。",
+        "options": [
+          "確認・承認をすべて省けば必ず安全になる",
+          "入力を速くするだけで意味の違いは自動解消する",
+          "共有する記録と担当・確認を整理し、重複入力の原因を調べる",
+          "図を増やすだけで入力ミスは必ずなくなる"
+        ],
+        "answer": 2,
+        "explanation": "重複の削減と、必要な確認の維持を両方検討します。現状と目標の担当、記録、確認を対応させることが必要です。"
+      },
+      {
+        "id": "ip-process-modeling-upgrade-6",
+        "lesson": "ip-process-modeling",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "誤った業務ルールの操作をRPAでそのまま自動化した場合の説明として適切なものはどれか。",
+        "options": [
+          "自動化により誤ったルールも正しくなる",
+          "業務分析は不要となる",
+          "同じ誤りが速く繰り返されるおそれがある",
+          "データモデルと処理順序が必ず一致する"
+        ],
+        "answer": 2,
+        "explanation": "自動化は手段です。先に現状の業務ルールと問題を確認し、必要な改善を行わなければ、誤りを効率よく繰り返してしまうことがあります。"
+      }
+    ],
+    "ip-requirement-evidence": [
+      {
+        "id": "ip-requirement-evidence-upgrade-1",
+        "lesson": "ip-requirement-evidence",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "「予約を取り消せる」と「同時100人でも検索要求の95％が2秒以内に応答する」の組合せとして適切なものはどれか。",
+        "options": [
+          "前者は機能要件、後者は非機能要件",
+          "どちらも要件ではない",
+          "前者は見積書、後者は著作権",
+          "前者は必ず非機能、後者は必ず機能"
+        ],
+        "answer": 0,
+        "explanation": "前者は何ができるか、後者は性能の条件です。同じ業務でも別の性質を確認します。"
+      },
+      {
+        "id": "ip-requirement-evidence-upgrade-2",
+        "lesson": "ip-requirement-evidence",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "800件の要求の97％以上が基準時間内であることを求める。少なくとも何件が時間内である必要があるか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "800×0.97＝776件です。割合の分母が要求数であることを確認します。",
+        "input": "number",
+        "accepted": [
+          "776"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-requirement-evidence-upgrade-3",
+        "lesson": "ip-requirement-evidence",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "500件の95％以上が2秒未満という条件で、2秒未満474件、2秒ちょうど3件、2秒超23件だった。適切な判定はどれか。",
+        "options": [
+          "2秒ちょうどを含め477件で達成",
+          "474件では475件の境界に届かず未達",
+          "表示を95％へ丸めれば達成",
+          "平均時間を計算しなくても必ず達成"
+        ],
+        "answer": 1,
+        "explanation": "必要件数は475件です。「未満」なので2秒ちょうどは含めず474件となります。丸めで要件を満たしたことにはしません。"
+      },
+      {
+        "id": "ip-requirement-evidence-upgrade-4",
+        "lesson": "ip-requirement-evidence",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "同時100人で確認すべき性能条件について、一人での試行では条件内の応答が99％だった。適切な説明はどれか。",
+        "options": [
+          "99％なので同時100人の条件も達成とする",
+          "人数の違いは性能の証拠に関係しない",
+          "環境が合っていないため、要求された同時利用条件で追加確認する",
+          "99％を100で割れば同時100人の結果になる"
+        ],
+        "answer": 2,
+        "explanation": "計算された値と、その値が要件の証拠として適切かを分けます。人数やデータ量などの環境が違うと、求める条件の証拠にはなりません。"
+      },
+      {
+        "id": "ip-requirement-evidence-upgrade-5",
+        "lesson": "ip-requirement-evidence",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "システムが14:10に停止し、15:05に再開した。停止から再開まで何分か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "14:10から15:00まで50分、15:05まで5分で55分です。復元したデータの時点との差とは分けます。",
+        "input": "number",
+        "accepted": [
+          "55"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-requirement-evidence-upgrade-6",
+        "lesson": "ip-requirement-evidence",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "試験結果が基準に届かなかったため、担当者が承認なしに判定対象を狭めて合格とした。適切な対応はどれか。",
+        "options": [
+          "試験が終わっていれば基準を自由に変えてよい",
+          "条件変更の理由と影響を関係者で合意・承認し、適切な記録で改めて判定する",
+          "対象が狭ければ他のすべての条件も消える",
+          "古い版の記録は常に新版へ流用できる"
+        ],
+        "answer": 1,
+        "explanation": "要件の変更は業務への影響と権限を確認して行います。変更後も適用される条件を確かめ、対象と版が合う証拠を用意します。"
+      }
+    ],
+    "ip-proposal-selection": [
+      {
+        "id": "ip-proposal-selection-upgrade-1",
+        "lesson": "ip-proposal-selection",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "実現手段や技術動向がまだ十分に分からず、提案依頼に先立って情報を集めたい。対応するものはどれか。",
+        "options": [
+          "RFI",
+          "請求書",
+          "検収書",
+          "売掛金台帳"
+        ],
+        "answer": 0,
+        "explanation": "RFIは情報提供依頼です。RFPは条件を示して提案を求める文書で、目的が違います。"
+      },
+      {
+        "id": "ip-proposal-selection-upgrade-2",
+        "lesson": "ip-proposal-selection",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "導入の概要と調達条件を示し、提供側に実現方法の提案を求める依頼側の文書はどれか。",
+        "options": [
+          "提供側の提案書",
+          "RFP",
+          "提供側の見積書",
+          "入金記録"
+        ],
+        "answer": 1,
+        "explanation": "RFPは提案依頼書です。それを受けた提供側が提案書や見積書を作るという役割を区別します。"
+      },
+      {
+        "id": "ip-proposal-selection-upgrade-3",
+        "lesson": "ip-proposal-selection",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "導入15万円、年額9万円、初回移行6万円、終了時取得4万円の案を5年間利用する。これらをすべて含む総費用は何万円か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "15＋9×5＋6＋4＝70万円です。年額だけを年数倍し、一回限りの費用は各一回加えます。",
+        "input": "number",
+        "accepted": [
+          "70"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-proposal-selection-upgrade-4",
+        "lesson": "ip-proposal-selection",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "必要な記録の一括取得が必須だが、最安案にその対応と費用の記載がない。適切な対応はどれか。",
+        "options": [
+          "最安なので対応済みと推定する",
+          "必須条件の確認を省き、価格だけで選ぶ",
+          "対応条件と追加費用を確認し、同じ範囲へそろえて比較する",
+          "不明な費用は必ず0円とする"
+        ],
+        "answer": 2,
+        "explanation": "必要な機能と費用が不明なので、同条件の価格とは言えません。形式、件数、手順、費用等を追加確認し、必須条件に適合する案を比較します。"
+      },
+      {
+        "id": "ip-proposal-selection-upgrade-5",
+        "lesson": "ip-proposal-selection",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "案Aは初回等の一回費用30万円と年額12万円、案Bは一回費用42万円と年額8万円。ほかの費用はなく、同条件を満たす。整数年で総費用が初めて同じになる利用年数は何年か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "30＋12n＝42＋8nより4n＝12、n＝3年です。両案66万円で一致します。",
+        "input": "number",
+        "accepted": [
+          "3"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-proposal-selection-upgrade-6",
+        "lesson": "ip-proposal-selection",
+        "field": "strategy",
+        "objectives": [
+          2
+        ],
+        "prompt": "提供側の提案を比較する際の説明として適切なものはどれか。",
+        "options": [
+          "必須条件の未達は他項目の高得点で無断に相殺してよい",
+          "金額が同じなら利用範囲・保守・終了条件を確かめなくてよい",
+          "提案後に一社だけへ有利な尺度へ変えるのがよい",
+          "必須条件への適合を確認し、合意した比較基準で同じ範囲を評価する"
+        ],
+        "answer": 3,
+        "explanation": "基準と対象をそろえた比較が必要です。必須条件、比較の重み、契約へ引き継ぐ前提を整理します。"
+      }
+    ],
+    "ip-organization": [
+      {
+        "id": "ip-organization-upgrade-1",
+        "lesson": "ip-organization",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "一日に46件の承認依頼が届き、本部は30件処理できる。他の変化がなければ一日に未処理は何件増えるか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "46−30＝16件増えます。届く量と処理できる量の差を求めます。",
+        "input": "number",
+        "accepted": [
+          "16"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-organization-upgrade-2",
+        "lesson": "ip-organization",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "専門部門とプロジェクトの二つの軸から仕事を管理するマトリックス組織で、特に確認すべきことはどれか。",
+        "options": [
+          "指示の食い違いを調整する権限と優先順位",
+          "部門の名前をすべて同じにすること",
+          "すべての仕事を一人だけで行うこと",
+          "複数の軸があれば調整が不要になること"
+        ],
+        "answer": 0,
+        "explanation": "複数の軸の利点を生かすには、優先順位や権限の調整を明らかにする必要があります。線を増やすだけでは指示の矛盾は解消しません。"
+      },
+      {
+        "id": "ip-organization-upgrade-3",
+        "lesson": "ip-organization",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "通常案件を店舗へ任せ、本部へは例外だけを送る案を評価する際、数量以外に必要な確認はどれか。",
+        "options": [
+          "店舗の判断条件、教育、例外連絡と記録",
+          "本部へ届く件数が減ればすべて適切である",
+          "通常案件の定義を担当者ごとに変える",
+          "判断の根拠を残さず自由に処理する"
+        ],
+        "answer": 0,
+        "explanation": "権限移譲では何を判断できるか、例外は何か、適切に行われたかの確認も必要です。負荷の改善と判断の適切さを分けて評価します。"
+      },
+      {
+        "id": "ip-organization-upgrade-4",
+        "lesson": "ip-organization",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "研修出席率100％だったが、自力で必要な処理を完了できたのは受講者の60％だった。適切な評価はどれか。",
+        "options": [
+          "出席と業務習得を区別し、止まった操作と必要な支援を確かめる",
+          "全員が業務を習得したとする",
+          "出席数だけで人的資本の成果を保証する",
+          "未完了者を母数から無断で除く"
+        ],
+        "answer": 0,
+        "explanation": "研修の実施と、実務で能力を発揮できることは別の段階です。目的に対応する成果を確認します。"
+      },
+      {
+        "id": "ip-organization-upgrade-5",
+        "lesson": "ip-organization",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "地域の移動需要をWebだけで集め、端末を使わない人が含まれていなかった。適切な対応はどれか。",
+        "options": [
+          "記録がない人には需要がないとする",
+          "誰の課題を解決するかを確認し、電話等の収集方法も検討する",
+          "データが多ければ収集範囲は問わない",
+          "Webという技術名だけで社会課題の解決を達成とする"
+        ],
+        "answer": 1,
+        "explanation": "データが代表する範囲を確かめます。ITを使ったという事実ではなく、対象となる人の課題へ役立っているかを見ます。"
+      }
+    ],
+    "ip-analysis": [
+      {
+        "id": "ip-analysis-upgrade-1",
+        "lesson": "ip-analysis",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "A店は販売400件のうち苦情12件、B店は販売600件のうち苦情12件。両店を合算した苦情割合は何％か。小数で入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "苦情24件÷販売1,000件×100＝2.4％です。店別の分母と分子をそれぞれ合計します。",
+        "input": "number",
+        "accepted": [
+          "2.4"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-analysis-upgrade-2",
+        "lesson": "ip-analysis",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "分類した苦情の件数は配送が最大だが、一件当たり損失を掛けると請求の総損失が最大だった。適切な説明はどれか。",
+        "options": [
+          "どちらかの資料が必ず誤りである",
+          "件数と損失額は別の尺度なので、改善の目的に合わせて使い分ける",
+          "大きい方の数字を必ず採用する",
+          "損失額は件数と無関係に決まる"
+        ],
+        "answer": 1,
+        "explanation": "件数と、一件当たり損失を掛けた総額では順位が違うことがあります。何を減らす目的かを明確にします。"
+      },
+      {
+        "id": "ip-analysis-upgrade-3",
+        "lesson": "ip-analysis",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "散布図で広告費と売上がともに増えていた。この図だけから言えることとして適切なものはどれか。",
+        "options": [
+          "広告費が売上増の唯一の原因と確定する",
+          "季節など他の要因は存在しない",
+          "関係が見られるが、因果関係は追加の確認が必要である",
+          "因果が確定しないのでデータは一切使えない"
+        ],
+        "answer": 2,
+        "explanation": "相関は関係の手掛かりですが、第三の要因等の可能性が残ります。対象や期間、比較条件を確認して判断を進めます。"
+      },
+      {
+        "id": "ip-analysis-upgrade-4",
+        "lesson": "ip-analysis",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "販売数0の行と、未集計のため空欄の行が混在している。適切な前処理はどれか。",
+        "options": [
+          "すべて0へ変える",
+          "空欄の意味を確認し、欠損と測定された0を区別して処理を記録する",
+          "都合の悪い値だけを消す",
+          "平均が高くなるよう値を選ぶ"
+        ],
+        "answer": 1,
+        "explanation": "0は結果、空欄は値が分からない状態かもしれません。意味を確認して扱いを決めます。"
+      },
+      {
+        "id": "ip-analysis-upgrade-5",
+        "lesson": "ip-analysis",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "商品コード100、200、300の平均を売上の特徴として報告した。適切な指摘はどれか。",
+        "options": [
+          "数字で書かれたコードは必ず量である",
+          "識別や分類の値に、量としての平均の意味があるとは限らない",
+          "平均はどんな値にも同じ意味を持つ",
+          "コードを足せば必ず利益となる"
+        ],
+        "answer": 1,
+        "explanation": "見た目が数字でも、対象を識別する値と測定した量は違います。何を表す値かから分析方法を選びます。"
+      },
+      {
+        "id": "ip-analysis-upgrade-6",
+        "lesson": "ip-analysis",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "改善案を集めた後、意味の近い案をまとめたい。対応する方法と注意の組合せはどれか。",
+        "options": [
+          "親和図法などで整理するが、まとまりができただけで原因が証明されたとはしない",
+          "案を多く出せば因果が確定する",
+          "すべての意見を一つの数値へ無条件で置き換える",
+          "反対意見を削除すれば検証は不要"
+        ],
+        "answer": 0,
+        "explanation": "発想・整理と、事実の検証は違います。整理した仮説を資料や実験で確かめます。"
+      }
+    ],
+    "ip-source-bias-decision": [
+      {
+        "id": "ip-source-bias-decision-upgrade-1",
+        "lesson": "ip-source-bias-decision",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "A群の満足率80％、B群40％。A群150人、B群50人のとき、全体の満足率は何％か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "満足は150×0.8＋50×0.4＝140人。全体200人なので70％です。率の単純平均60％とは違います。",
+        "input": "number",
+        "accepted": [
+          "70"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-source-bias-decision-upgrade-2",
+        "lesson": "ip-source-bias-decision",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "施設の全利用者の意見を知りたいが、Web予約者だけの名簿から抽出した。適切な説明はどれか。",
+        "options": [
+          "名簿にない利用者が選ばれない偏りを確認する",
+          "人数を増やせば名簿の欠けは必ず消える",
+          "回答した人数が多ければ全利用者の意見と同じになる",
+          "無作為に抽出すれば元の名簿の範囲を問わない"
+        ],
+        "answer": 0,
+        "explanation": "抽出方法だけでなく、誰が選ばれる機会を持つ名簿かを確認します。名簿にない集団は、その中で人数を増やしても選ばれません。"
+      },
+      {
+        "id": "ip-source-bias-decision-upgrade-3",
+        "lesson": "ip-source-bias-decision",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "二つの集団の満足率は変わっていないが、全体の満足率が上がった。あり得る説明はどれか。",
+        "options": [
+          "満足率が高い集団の構成比が増えた",
+          "集団別の率が同じなら全体率は必ず同じ",
+          "全体率は構成比に無関係である",
+          "率に人数を掛けてはいけない"
+        ],
+        "answer": 0,
+        "explanation": "全体率は各集団の率と人数の構成に影響されます。構成の変化と各集団内の改善を分けて読みます。"
+      }
+    ],
+    "ip-inventory-decisions": [
+      {
+        "id": "ip-inventory-decisions-upgrade-1",
+        "lesson": "ip-inventory-decisions",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "一日8個を使い、入荷まで5日、安全在庫16個とする。単純化した発注点は何個か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "リードタイム中の需要8×5＝40個に、安全在庫16個を加えて56個です。",
+        "input": "number",
+        "accepted": [
+          "56"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-inventory-decisions-upgrade-2",
+        "lesson": "ip-inventory-decisions",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "実在庫120個、他注文への引当90個で、新しい注文45個を今日出荷したい。ほかの入荷はない。何個不足するか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "使える在庫は120−90＝30個なので、45−30＝15個不足します。",
+        "input": "number",
+        "accepted": [
+          "15"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-inventory-decisions-upgrade-3",
+        "lesson": "ip-inventory-decisions",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "予定より入荷が遅れる可能性を検討する際の説明として適切なものはどれか。",
+        "options": [
+          "安全在庫があればあらゆる遅れを吸収できる",
+          "入荷予定は常に今日の在庫と同じである",
+          "日ごとの消費と入荷の実際の時点を追い、欠品の可能性を確認する",
+          "発注した時点で現物在庫が必ず増える"
+        ],
+        "answer": 2,
+        "explanation": "安全在庫には限りがあります。予定数量だけでなく、使う時点と入荷の時点を対応させて考えます。"
+      }
+    ],
+    "ip-finance": [
+      {
+        "id": "ip-finance-upgrade-1",
+        "lesson": "ip-finance",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "売上180万円、売上原価100万円、販売費及び一般管理費53万円。ほかの項目がないとき、営業利益は何万円か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "売上総利益180−100＝80万円から、販管費53万円を引いて27万円です。",
+        "input": "number",
+        "accepted": [
+          "27"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-finance-upgrade-2",
+        "lesson": "ip-finance",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "売上180万円、営業利益27万円のとき、売上高営業利益率は何％か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "27÷180×100＝15％です。分子には営業利益を使います。",
+        "input": "number",
+        "accepted": [
+          "15"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-finance-upgrade-3",
+        "lesson": "ip-finance",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "追加売上が40万円、追加原価が24万円、追加販促費が10万円の見込みである。営業利益の増分はどれか。",
+        "options": [
+          "40万円",
+          "16万円",
+          "10万円",
+          "6万円"
+        ],
+        "answer": 3,
+        "explanation": "追加で変わる収益と費用を対応させ、40−24−10＝6万円です。売上の増分を利益の増分と同一視しません。"
+      }
+    ],
+    "ip-reading-business-data": [
+      {
+        "id": "ip-reading-business-data-upgrade-1",
+        "lesson": "ip-reading-business-data",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "A会場は成功30件／試行50件、B会場は成功90件／試行100件。全体の成功率は何％か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "成功120件÷試行150件×100＝80％です。60％と90％の単純平均75％とは違います。",
+        "input": "number",
+        "accepted": [
+          "80"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-reading-business-data-upgrade-2",
+        "lesson": "ip-reading-business-data",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "新しい施策で追加購入25件、一件当たり限界利益1,400円、施策費22,000円とする。利益の増分は何円か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "25×1,400−22,000＝13,000円です。すべてを追加購入とする条件を確認します。",
+        "input": "number",
+        "accepted": [
+          "13000"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-reading-business-data-upgrade-3",
+        "lesson": "ip-reading-business-data",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "施策前後で全体率が改善したとき、確認として適切なものはどれか。",
+        "options": [
+          "集団の構成、対象期間、分子と分母の定義も合わせて見る",
+          "改善していれば母数を確認しなくてよい",
+          "割合だけを見て元の件数を捨てる",
+          "一つの集団の結果を全体へ無条件で代用する"
+        ],
+        "answer": 0,
+        "explanation": "率は対象と構成に依存します。全体の変化が各集団内の改善によるのか、構成の変化によるのかを分けます。"
+      }
+    ],
+    "ip-rights": [
+      {
+        "id": "ip-rights-upgrade-1",
+        "lesson": "ip-rights",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "計測器の新しい内部技術、外観のデザイン、商品名、説明書の創作的な写真を確認する。適切な考え方はどれか。",
+        "options": [
+          "商品全体には著作権だけが関係する",
+          "対象を分け、特許・意匠・商標・著作権等の要件を確認する",
+          "商品名は必ず特許だけで保護する",
+          "外観と内部技術は常に同じ一つの対象である"
+        ],
+        "answer": 1,
+        "explanation": "保護する対象が違います。一つの製品に複数の権利が関係し得るため、対象と各制度の要件を対応させます。"
+      },
+      {
+        "id": "ip-rights-upgrade-2",
+        "lesson": "ip-rights",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "素材の条件が社内利用のみを明示している。一般公開へ変更したいときの対応はどれか。",
+        "options": [
+          "無料なら自由に公開する",
+          "既に入手したので条件を無視する",
+          "一般公開が認められるかを確認し、必要な許諾や表示条件を満たす",
+          "ファイル名を変えれば条件はなくなる"
+        ],
+        "answer": 2,
+        "explanation": "社内での利用と一般公開は行為の範囲が違います。実際のライセンスで公開や再配布、表示等の条件を照合します。"
+      },
+      {
+        "id": "ip-rights-upgrade-3",
+        "lesson": "ip-rights",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "OSSを改変し、外部へ配布する予定である。適切な対応はどれか。",
+        "options": [
+          "OSSならすべて条件なしに配布できる",
+          "価格だけで許される行為が決まる",
+          "改変・配布に関わる実際のライセンス条件を確認する",
+          "著作権表示をすべて削除してから配る"
+        ],
+        "answer": 2,
+        "explanation": "OSSには異なるライセンスがあります。表示、文書やソース等の条件を、行う利用方法と対応させて確認します。"
+      },
+      {
+        "id": "ip-rights-upgrade-4",
+        "lesson": "ip-rights",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "自作の歌詞・曲に、他人が演奏・録音した音源を使って広告を作る。適切な確認はどれか。",
+        "options": [
+          "自作の曲なら音源に関する他者の権利はない",
+          "詞・曲の権利と、実演・録音等に関する権利を別に確認する",
+          "音声には権利が生じない",
+          "広告でなければすべて自由"
+        ],
+        "answer": 1,
+        "explanation": "著作者の権利と著作隣接権等は別に関係します。利用する音源と行為に応じて確認します。"
+      },
+      {
+        "id": "ip-rights-upgrade-5",
+        "lesson": "ip-rights",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "教育に役立つ一般公開サイトへ他人の作品全体を転載したい。適切な説明はどれか。",
+        "options": [
+          "教育目的というだけですべて自由に転載できる",
+          "授業等の例外の対象と条件を確認し、実際の利用に合う許諾・引用等を検討する",
+          "出典さえ書けばあらゆる転載が認められる",
+          "無料サイトなら権利者の利益を確認しない"
+        ],
+        "answer": 1,
+        "explanation": "教育機関の授業等に関する権利制限には条件があります。一般公開という行為を教育目的という一語だけで同じ扱いにしません。"
+      }
+    ],
+    "ip-law-ethics": [
+      {
+        "id": "ip-law-ethics-upgrade-1",
+        "lesson": "ip-law-ethics",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "正規IDでアクセスできた従業員が、顧客名簿を自分の事業へ転用しようとしている。適切な説明はどれか。",
+        "options": [
+          "認証できたので目的外利用は問題にならない",
+          "目的・権限・規程や個人情報等の条件を別途確認する",
+          "IDが正しければ守秘義務は消える",
+          "転用するコピーだけを作れば法令と無関係になる"
+        ],
+        "answer": 1,
+        "explanation": "認証の成功は、あらゆる目的で使える許諾を示しません。何を誰が何のために利用するかを確認します。"
+      },
+      {
+        "id": "ip-law-ethics-upgrade-2",
+        "lesson": "ip-law-ethics",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "広告であることを隠し、一般の感想であるように見せる表示を検討している。着目する法律と目的の組合せとして適切なものはどれか。",
+        "options": [
+          "景品表示法・一般消費者の利益の保護",
+          "特許法・通信の手順の統一",
+          "労働基準法・市場の接続規格",
+          "不正アクセス禁止法・商品原価の計算"
+        ],
+        "answer": 0,
+        "explanation": "不当な表示等から一般消費者の利益を守る景品表示法の視点が関係します。表示の実態と消費者に与える認識を確認します。"
+      },
+      {
+        "id": "ip-law-ethics-upgrade-3",
+        "lesson": "ip-law-ethics",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "全期間の成果として報告する資料で、不利な期間を説明なく除外した。適切な対応はどれか。",
+        "options": [
+          "見栄えがよければそのまま報告する",
+          "対象期間・除外条件・根拠を明らかにし、読む側が誤認しないようにする",
+          "母数を隠せば率の誤解はなくなる",
+          "元のデータも好都合な値へ書き換える"
+        ],
+        "answer": 1,
+        "explanation": "対象を限定した分析と、全体を示すように装った報告を区別します。正確さと透明性を保ち、元の記録を捏造しません。"
+      },
+      {
+        "id": "ip-law-ethics-upgrade-4",
+        "lesson": "ip-law-ethics",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "支払を一人で申請・承認・実行でき、変更記録もない。企業統治や内部統制の観点で適切な対応はどれか。",
+        "options": [
+          "規程があれば運用の証拠は不要",
+          "権限の分担と記録の点検を検討し、設計と運用を確かめる",
+          "記録がないので必ず不正が起きたと断定する",
+          "担当者を増やせば手続は一切不要"
+        ],
+        "answer": 1,
+        "explanation": "不正や誤りを防ぎ、発見できる仕組みと実際の運用を確認します。証拠不足と不正の確定も区別します。"
+      },
+      {
+        "id": "ip-law-ethics-upgrade-5",
+        "lesson": "ip-law-ethics",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "行政機関が保有する文書を知りたい手続と、SNSの権利侵害投稿への対応を検討している。適切な説明はどれか。",
+        "options": [
+          "同じ相手への同じ手続である",
+          "目的と相手が異なるので、情報公開請求とプラットフォーム等の取扱いを分ける",
+          "公開という言葉があればすべて自由に閲覧できる",
+          "どちらも特許の出願手続である"
+        ],
+        "answer": 1,
+        "explanation": "何を誰へ求める制度かを整理します。言葉の一部が似ていても制度の目的は異なります。"
+      }
+    ],
+    "ip-standards": [
+      {
+        "id": "ip-standards-upgrade-1",
+        "lesson": "ip-standards",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "送信元の数量4は「個」だが、受信先は「箱」として処理する。一箱12個なら、受信先では何個相当として扱われるか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "4箱×12個＝48個です。形式が読めても単位が違えば意味が変わるため、交換仕様をそろえます。",
+        "input": "number",
+        "accepted": [
+          "48"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-standards-upgrade-2",
+        "lesson": "ip-standards",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "先頭の0を含む五桁の商品識別子00018を、数値18へ変換した。適切な説明はどれか。",
+        "options": [
+          "数値として同じなら識別子の仕様は必ず維持される",
+          "計算する量と識別子を分け、必要な桁と表現を保持する",
+          "コードはすべて加算して使う",
+          "標準化にはデータの意味は関係しない"
+        ],
+        "answer": 1,
+        "explanation": "識別子の表現には意味や要件があります。元の形式と照合し、先頭0を失ってもよいという条件を勝手に追加しません。"
+      },
+      {
+        "id": "ip-standards-upgrade-3",
+        "lesson": "ip-standards",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "同じ形のコネクタを持つ機器を接続した。適切な確認はどれか。",
+        "options": [
+          "形が同じなら通信性能や給電も同じとする",
+          "機器とケーブル等の対応規格・機能・条件を確認する",
+          "接続できれば認証範囲は無制限になる",
+          "規格の版は互換性に影響しない"
+        ],
+        "answer": 1,
+        "explanation": "物理的な形と通信・給電等の条件は別です。必要な機能へ適合しているかを実際の仕様で確認します。"
+      }
+    ],
+    "ip-strategy": [
+      {
+        "id": "ip-strategy-upgrade-1",
+        "lesson": "ip-strategy",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "自社の市場占有率18％、最大競合の占有率24％である。競合を基準とする相対的市場占有率を小数で入力する。",
+        "options": [],
+        "answer": 0,
+        "explanation": "18÷24＝0.75です。市場成長率とは別の軸であることを確認します。",
+        "input": "number",
+        "accepted": [
+          "0.75"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-strategy-upgrade-2",
+        "lesson": "ip-strategy",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "自社の高い配送能力と、競合の新規参入をSWOTで整理する。適切な組合せはどれか。",
+        "options": [
+          "どちらも内部の弱み",
+          "前者は内部の強み、後者は外部の脅威となる可能性",
+          "どちらも外部の機会と確定する",
+          "前者は外部環境、後者は自社の資源"
+        ],
+        "answer": 1,
+        "explanation": "自社の能力は内部、競合の動きは外部です。有利・不利への影響は事業の状況と併せて読みます。"
+      },
+      {
+        "id": "ip-strategy-upgrade-3",
+        "lesson": "ip-strategy",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "営業訪問件数の目標は達成したが、利益目標は未達だった。適切な確認はどれか。",
+        "options": [
+          "訪問件数が達成なら利益目標も達成済みとする",
+          "成約率や一件当たり利益など、活動から成果へ至る条件も確かめる",
+          "KPIがあればKGIは不要になる",
+          "成果が未達でも数字の定義を変更すればよい"
+        ],
+        "answer": 1,
+        "explanation": "活動指標と最終成果は別です。どの段階の変化が未達につながったかを対応する記録で調べます。"
+      }
+    ],
+    "ip-marketing": [
+      {
+        "id": "ip-marketing-upgrade-1",
+        "lesson": "ip-marketing",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "広告表示12,000回、クリック360回である。クリック率は何％か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "360÷12,000×100＝3％です。分母は表示回数です。",
+        "input": "number",
+        "accepted": [
+          "3"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-marketing-upgrade-2",
+        "lesson": "ip-marketing",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "クリック360回のうち購入18件だった。クリック後の購入率は何％か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "18÷360×100＝5％です。表示回数を分母にした率とは別の指標です。",
+        "input": "number",
+        "accepted": [
+          "5"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-marketing-upgrade-3",
+        "lesson": "ip-marketing",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "すべて追加購入とする18件、一件当たり限界利益2,500円、広告費32,000円の場合、利益の増分は何円か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "18×2,500−32,000＝13,000円です。売上高ではなく限界利益から追加の広告費を引きます。",
+        "input": "number",
+        "accepted": [
+          "13000"
+        ],
+        "strictNumber": true
+      }
+    ],
+    "ip-tech-business": [
+      {
+        "id": "ip-tech-business-upgrade-1",
+        "lesson": "ip-tech-business",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "実験室で画像一枚を正しく判定できた。毎分80個を扱う現場へ導入する前の確認として適切なものはどれか。",
+        "options": [
+          "一枚で成功したので数量条件は達成済み",
+          "撮影・搬送・判定等を含む工程で処理量を満たすかを確認する",
+          "PoCで成功すれば保守は不要となる",
+          "技術の名称が新しければ環境条件を無視する"
+        ],
+        "answer": 1,
+        "explanation": "原理や一回の動作と、現場の処理量・運用等への適合は別の検証です。"
+      },
+      {
+        "id": "ip-tech-business-upgrade-2",
+        "lesson": "ip-tech-business",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "試作時と導入場所の照明条件が違う。適切な対応はどれか。",
+        "options": [
+          "現場の条件を反映したデータで再検証する",
+          "過去の正解率を無条件でそのまま保証する",
+          "照明は画像へ影響しないと仮定する",
+          "正解率を高く表示し直す"
+        ],
+        "answer": 0,
+        "explanation": "環境の違いが測定や判定へ影響し得るため、対象条件に合う証拠を確かめます。"
+      },
+      {
+        "id": "ip-tech-business-upgrade-3",
+        "lesson": "ip-tech-business",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "不良品の見逃しを減らす目的で画像判定を評価する。資料の大半が良品だった。適切な説明はどれか。",
+        "options": [
+          "全体正解率だけで必ず目的を評価できる",
+          "不良品の見逃しなど、目的に対応する指標と資料も確認する",
+          "良品が多ければ不良品の試行は不要になる",
+          "全体正解率と見逃し率は常に同じ"
+        ],
+        "answer": 1,
+        "explanation": "クラスの構成によって全体正解率が高く見える場合があります。守りたい目的と誤りの種類を対応させます。"
+      },
+      {
+        "id": "ip-tech-business-upgrade-4",
+        "lesson": "ip-tech-business",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "正解ラベルのない顧客データから、似た購買傾向の集まりを見つけたい。候補となる基本的な学習の考え方はどれか。",
+        "options": [
+          "教師なし学習",
+          "すべて手作業の転記",
+          "必ず強化学習のみ",
+          "音声を圧縮する符号化"
+        ],
+        "answer": 0,
+        "explanation": "事前の正解ラベルがなく、構造や集まりを見つける目的なので、教師なし学習の視点が候補となります。"
+      },
+      {
+        "id": "ip-tech-business-upgrade-5",
+        "lesson": "ip-tech-business",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "生成AIの回答案が自然な文章だったが、出典と時点が不明だった。適切な対応はどれか。",
+        "options": [
+          "自然な文章なので必ず正しいとする",
+          "一次資料等で根拠・時点・条件を確かめ、情報や権利の取扱いも確認する",
+          "出典がなくても顧客へ正確さを保証する",
+          "学習していれば古い情報は絶対に含まれない"
+        ],
+        "answer": 1,
+        "explanation": "自然な表現と正確さは別です。誤りや偏り、古い情報の可能性を踏まえ、人が確認する範囲を決めます。"
+      }
+    ],
+    "ip-ecommerce": [
+      {
+        "id": "ip-ecommerce-upgrade-1",
+        "lesson": "ip-ecommerce",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "注文を受け付けたが決済の結果は未確定である。適切な記録の扱いはどれか。",
+        "options": [
+          "受付済みなので入金済みとする",
+          "注文と決済の状態を分け、同じ取引へ対応させる",
+          "決済結果は出荷後も調べない",
+          "注文番号を毎回無関係な値へ変える"
+        ],
+        "answer": 1,
+        "explanation": "受付、決済、出荷等は別の状態です。一つの完了表示から他の完了を推測しません。"
+      },
+      {
+        "id": "ip-ecommerce-upgrade-2",
+        "lesson": "ip-ecommerce",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "通信応答が届かず、利用者が同じ注文要求を再送した。二重請求を防ぐための観点として適切なものはどれか。",
+        "options": [
+          "同じ取引を識別し、処理済みの状態と照合する",
+          "届いた要求をすべて別の購入とする",
+          "記録を残さず毎回初期化する",
+          "注文番号を使わず画面の色だけで区別する"
+        ],
+        "answer": 0,
+        "explanation": "再送と新規取引を区別できる識別子や状態管理が必要です。"
+      },
+      {
+        "id": "ip-ecommerce-upgrade-3",
+        "lesson": "ip-ecommerce",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "出荷前の注文取消は済んだが、決済済み金額の返金結果は未確認である。適切な判断はどれか。",
+        "options": [
+          "取消の記録があれば返金も必ず完了している",
+          "取消と返金の記録を分け、返金の依頼と結果を追う",
+          "出荷していなければ決済の記録は不要である",
+          "返金結果を確認せず利用者へ完了を断定する"
+        ],
+        "answer": 1,
+        "explanation": "取消と金銭の返金は別の処理です。対応する記録を追い、完了が確認できる範囲を限定します。"
+      }
+    ],
+    "ip-engineering-iot": [
+      {
+        "id": "ip-engineering-iot-upgrade-1",
+        "lesson": "ip-engineering-iot",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "温度を測る装置、条件を判定する部分、換気扇等を動かす部分の役割として適切なものはどれか。",
+        "options": [
+          "入力、処理、出力を分けて考える",
+          "すべてセンサーの同じ役割である",
+          "出力だけあれば測定は不要になる",
+          "通信できれば実際の稼働確認は不要になる"
+        ],
+        "answer": 0,
+        "explanation": "測定、判定、動作は別の役割です。入力が正しいことと、必要な出力が実行されたことを分けて確認します。"
+      },
+      {
+        "id": "ip-engineering-iot-upgrade-2",
+        "lesson": "ip-engineering-iot",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "30℃を超えたら開始する条件で、測定値は30℃ちょうどだった。適切な判定はどれか。",
+        "options": [
+          "開始条件を満たす",
+          "開始条件を満たさない",
+          "以上と超えるは常に同じ",
+          "温度の単位を見ずに判断してよい"
+        ],
+        "answer": 1,
+        "explanation": "30℃は30℃より大きくないため、「超える」の条件では開始しません。「以上」なら境界を含みます。"
+      },
+      {
+        "id": "ip-engineering-iot-upgrade-3",
+        "lesson": "ip-engineering-iot",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "センサー値が未取得となった。適切な扱いはどれか。",
+        "options": [
+          "未取得は必ず0℃とする",
+          "古い値を新しい正常測定と表示する",
+          "未取得を測定値と区別し、仕様で定めた異常時の処理へ進む",
+          "通信が失敗した場合は記録を削除する"
+        ],
+        "answer": 2,
+        "explanation": "値が分からない状態と、温度0℃という測定結果は違います。異常時の制御や報告を仕様で明確にします。"
+      }
+    ],
+    "ip-system-strategy": [
+      {
+        "id": "ip-system-strategy-upgrade-1",
+        "lesson": "ip-system-strategy",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "入力12分、承認待ち50分、確認8分の業務で、入力だけを半分にする。他は同じとき全体は何分か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "入力は6分となり、6＋50＋8＝64分です。一部分の半減が全体の半減とは限りません。",
+        "input": "number",
+        "accepted": [
+          "64"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-system-strategy-upgrade-2",
+        "lesson": "ip-system-strategy",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "新システムのアカウントを200人へ配り、実際の利用者が120人、仕事の完了者が90人だった。適切な説明はどれか。",
+        "options": [
+          "配布数200をそのまま完了者数とする",
+          "導入・利用・業務完了を区別し、目的に合う指標を測る",
+          "利用者数があれば業務の目的を問わない",
+          "画面数を増やせば業務成果も必ず増える"
+        ],
+        "answer": 1,
+        "explanation": "配布、利用、完了は別の段階です。目的と測定対象を対応させ、どこで課題が生じたかを調べます。"
+      },
+      {
+        "id": "ip-system-strategy-upgrade-3",
+        "lesson": "ip-system-strategy",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "既製ソフト、クラウドサービス、個別開発の選択として適切な考え方はどれか。",
+        "options": [
+          "新しい名称のものを常に選ぶ",
+          "最初の価格だけで決める",
+          "業務への適合、運用、費用、データや保守の条件を比較する",
+          "導入形態だけで成果が決まる"
+        ],
+        "answer": 2,
+        "explanation": "実現したい業務と条件が基準です。提供形態だけで一律の優劣を決めません。"
+      },
+      {
+        "id": "ip-system-strategy-upgrade-4",
+        "lesson": "ip-system-strategy",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "個人所有端末を業務に利用するBYODの計画で適切な確認はどれか。",
+        "options": [
+          "会社所有でないので業務データの管理は不要",
+          "紛失・更新・権限・データ保存や退職後の扱い等も決める",
+          "端末購入費だけを比べればよい",
+          "利用者のプライバシーは必ず無関係"
+        ],
+        "answer": 1,
+        "explanation": "所有者と業務情報の管理責任を混同しません。利用範囲と必要な管理・運用を明確にします。"
+      },
+      {
+        "id": "ip-system-strategy-upgrade-5",
+        "lesson": "ip-system-strategy",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "SaaSの利用開始後も、利用側が確認すべき仕事として適切なものはどれか。",
+        "options": [
+          "利用者の登録、アクセス権、入力する情報等の管理",
+          "提供者へ任せたので利用者の権限も一切確認しない",
+          "契約と責任分界を読まない",
+          "入力した情報の目的をすべて失わせる"
+        ],
+        "answer": 0,
+        "explanation": "完成したアプリケーションを使う形でも、利用側の仕事や責任は残ります。提供者と利用者の分担を確認します。"
+      }
+    ],
+    "ip-procurement": [
+      {
+        "id": "ip-procurement-upgrade-1",
+        "lesson": "ip-procurement",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "導入16万円、移行4万円、年額9万円の案を4年間利用する。他の費用はない。総費用は何万円か。",
+        "options": [],
+        "answer": 0,
+        "explanation": "16＋4＋9×4＝56万円です。一回限りの費用と年額を区別します。",
+        "input": "number",
+        "accepted": [
+          "56"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "ip-procurement-upgrade-2",
+        "lesson": "ip-procurement",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "安い案には必須の一括取得機能が含まれない。適切な比較はどれか。",
+        "options": [
+          "含まれない機能を無視する",
+          "必要な対応と追加費用を含めて、同じ期間・範囲で比べる",
+          "別案からもその機能を無断で除く",
+          "価格が安ければ要件は変更済みとする"
+        ],
+        "answer": 1,
+        "explanation": "必須条件と比較範囲をそろえます。条件を変更するなら、理由と影響について権限のある関係者の合意が必要です。"
+      },
+      {
+        "id": "ip-procurement-upgrade-3",
+        "lesson": "ip-procurement",
+        "field": "strategy",
+        "objectives": [
+          1
+        ],
+        "prompt": "記録取得に「対応可能」とだけ書かれている。全件を同じ形式で取得することが必要な場合の対応はどれか。",
+        "options": [
+          "一件ずつでも必ず同じ要件を満たすとする",
+          "形式・件数・方法・費用等を追加確認する",
+          "不明な費用を0円にする",
+          "提供側の文書なので検収をしない"
+        ],
+        "answer": 1,
+        "explanation": "「対応可能」の条件を具体化し、必要な業務を満たすかを確かめます。提案の表現から不足する事実を推測で埋めません。"
+      }
+    ]
+  },
+  "unitReviews": {
+    "1": [
+      {
+        "id": "ip-unit-1-upgrade-cumulative-1",
+        "lesson": "ip-reading-business-data",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "二店舗の追加販売はA10個、B30個。一個当たり限界利益はA800円、B600円で、共通の追加施策費は20,000円。この施策の利益増分はどれか。",
+        "options": [
+          "6,000円",
+          "20,000円",
+          "26,000円",
+          "−6,000円"
+        ],
+        "answer": 0,
+        "explanation": "限界利益は10×800＋30×600＝26,000円。共通費20,000円を一回引いて6,000円です。店ごとに同じ共通費を二回引かないようにします。"
+      },
+      {
+        "id": "ip-unit-1-upgrade-cumulative-2",
+        "lesson": "ip-financial-statements",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "商品代金は掛売り、仕入代金は現金で支払う企業で、販売数量を増やした。確認として適切なものはどれか。",
+        "options": [
+          "利益が増えれば現金も同額増える",
+          "利益計画と、回収までの支払に足りる資金計画を別々に確認する",
+          "売掛金をすべて売上へ二重計上する",
+          "現金仕入はすべて資金へ影響しない"
+        ],
+        "answer": 1,
+        "explanation": "利益は収益と費用、資金は入出金の時点から確かめます。売上増加に伴って先行支払や売掛金が増える場合があります。"
+      }
+    ],
+    "2": [
+      {
+        "id": "ip-unit-2-upgrade-cumulative-1",
+        "lesson": "ip-privacy-sharing",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "委託先が社内利用を認められた画像素材と顧客名簿を受け取り、その両方を使う自社広告を一般公開しようとしている。適切な確認はどれか。",
+        "options": [
+          "委託という名前があれば両方自由に公開できる",
+          "画像の公開許諾と、個人データの目的・提供等の条件を別々に確認する",
+          "画像の出典だけ書けば名簿も公開できる",
+          "正規IDで受け取れば利用目的は問わない"
+        ],
+        "answer": 1,
+        "explanation": "知的財産の利用条件と個人データの適法な取扱いは別の確認です。一つの許可から他の範囲の許可を推測しません。"
+      },
+      {
+        "id": "ip-unit-2-upgrade-cumulative-2",
+        "lesson": "ip-standards",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "受託会社との交換データで、先頭0の商品コードと箱数を個数として誤読した。最も適切な改善はどれか。",
+        "options": [
+          "契約書の名称だけを変える",
+          "コード表現、単位、権限と担当を合意し、変換後の実際の記録を照合する",
+          "通信が成功すれば内容は調べない",
+          "受信側の解釈をすべて事実とする"
+        ],
+        "answer": 1,
+        "explanation": "形式の成功と意味の一致を分け、業務と交換仕様を対応させます。必要な情報の扱いや責任も確認します。"
+      }
+    ],
+    "3": [
+      {
+        "id": "ip-unit-3-upgrade-cumulative-1",
+        "lesson": "ip-business-systems",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "短納期を顧客価値とする施策で広告への反応は増えたが、在庫不足で受け取れない件数が増えた。適切な判断はどれか。",
+        "options": [
+          "クリック率だけが達成していれば成功とする",
+          "顧客へ約束した価値と、供給・在庫・受取の記録を対応させて改善する",
+          "広告と供給は同じ事業に関係しない",
+          "すべての問題をSFAの登録数だけで評価する"
+        ],
+        "answer": 1,
+        "explanation": "施策の活動量だけでなく、顧客の成果へつなぐ必要があります。SCM等の供給情報と顧客対応の情報を併せて確認します。"
+      },
+      {
+        "id": "ip-unit-3-upgrade-cumulative-2",
+        "lesson": "ip-strategy",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "市場成長率が高い事業の相対的市場占有率は0.6、別の事業は1.4だった。適切な説明はどれか。",
+        "options": [
+          "高い成長率があれば占有率の軸は不要",
+          "成長と相対的な位置を別々に読み、収益・投資等も合わせて判断する",
+          "相対値0.6は必ず市場成長率60％を意味する",
+          "占有率だけで他の条件は無視できる"
+        ],
+        "answer": 1,
+        "explanation": "二つの軸は別の意味を持ちます。資料が示す事実から施策を検討し、一指標で判断を自動化しません。"
+      }
+    ],
+    "4": [
+      {
+        "id": "ip-unit-4-upgrade-cumulative-1",
+        "lesson": "ip-tech-business",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "AIの概念実証では高い全体正解率だったが、現場では見逃しと通信停止が問題となった。次の確認として適切なものはどれか。",
+        "options": [
+          "過去の全体正解率だけを報告する",
+          "現場のデータ構成、誤りの種類、処理量と停止時の運用を確認する",
+          "概念実証後は追加検証をしない",
+          "通信できないときはすべて正常とする"
+        ],
+        "answer": 1,
+        "explanation": "原理の成功と事業で使える条件は別です。目的に合う評価と、運用上の制約を確認します。"
+      },
+      {
+        "id": "ip-unit-4-upgrade-cumulative-2",
+        "lesson": "ip-tech-business",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "技術ロードマップへ製品目標と技術開発の段階を記載する目的として適切なものはどれか。",
+        "options": [
+          "全工程の成功を保証する",
+          "事業に必要な能力と時点を対応させ、各段階の検証や資源を考える",
+          "過去の発明名だけを並べる",
+          "保有技術の評価を省略する"
+        ],
+        "answer": 1,
+        "explanation": "ロードマップは目標と技術の段階を時間軸へ対応させる手掛かりです。段階ごとに確かめる問いを明確にします。"
+      }
+    ],
+    "5": [
+      {
+        "id": "ip-unit-5-upgrade-cumulative-1",
+        "lesson": "ip-engineering-iot",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "温室の温度情報で換気を制御し、資材発注は翌日の入荷予定を参照する。適切な考え方はどれか。",
+        "options": [
+          "未取得温度と0℃は同じで、入荷予定は今日の実在庫と同じ",
+          "測定値の状態と時点、在庫と入荷の時点をそれぞれ区別する",
+          "どちらも数字なので時点は問わない",
+          "ネットワークがあれば装置や商品は不要となる"
+        ],
+        "answer": 1,
+        "explanation": "物の状態と情報の時点を合わせます。未取得や予定を、現在確認できた事実へ勝手に置き換えません。"
+      },
+      {
+        "id": "ip-unit-5-upgrade-cumulative-2",
+        "lesson": "ip-ecommerce",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "注文取消を受け、出荷は止めたが返金結果が不明だった。適切な対応はどれか。",
+        "options": [
+          "取消済みなので返金確認を省く",
+          "注文番号で取消・決済・返金を対応させ、未確認の処理を追う",
+          "別の注文番号へ移して関連を消す",
+          "決済が確定した記録を削除する"
+        ],
+        "answer": 1,
+        "explanation": "注文、出荷、決済、返金は異なる状態です。完了の範囲を一つずつ確かめます。"
+      }
+    ],
+    "6": [
+      {
+        "id": "ip-unit-6-upgrade-cumulative-1",
+        "lesson": "ip-process-modeling",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "同じ住所を二部署で再入力しているため、共有化を検討する。現状と目標のモデルで確認すべきことはどれか。",
+        "options": [
+          "削減する重複入力だけでなく、記録の責任と必要な確認も対応させる",
+          "すべての承認と確認を無条件に消す",
+          "図があれば記録の意味を確認しない",
+          "部門名だけを変えれば二重入力はなくなる"
+        ],
+        "answer": 0,
+        "explanation": "改善する作業と残す必要のある役割を区別します。モデルは現実の業務と対応している必要があります。"
+      },
+      {
+        "id": "ip-unit-6-upgrade-cumulative-2",
+        "lesson": "ip-system-strategy",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "導入前の所要時間は80分、入力短縮後は76分だった。担当者は「入力は半減したので全体も半減した」と報告した。適切な説明はどれか。",
+        "options": [
+          "部分の改善率と全体の改善を混同している",
+          "半減という言葉があれば80分と76分は同じ意味になる",
+          "待ち時間は全体へ含まれない",
+          "全体の指標を測る必要はない"
+        ],
+        "answer": 0,
+        "explanation": "対象と分母が違います。顧客が体験する全体の時間と、個々の入力作業の時間を分けて報告します。"
+      }
+    ],
+    "7": [
+      {
+        "id": "ip-unit-7-upgrade-cumulative-1",
+        "lesson": "ip-proposal-selection",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "必須の受入条件を満たすA案は4年間70万円、B案は63万円だが必要な保守費が不明。適切な選定はどれか。",
+        "options": [
+          "Bが安いと断定する",
+          "Bの保守範囲・費用を確認し、同条件の総費用と証拠をそろえる",
+          "必須条件を無断に削除する",
+          "不明な費用を負の値にする"
+        ],
+        "answer": 1,
+        "explanation": "金額の比較には同じ期間と範囲が必要です。要件の達成と必要な費用を確認してから選びます。"
+      },
+      {
+        "id": "ip-unit-7-upgrade-cumulative-2",
+        "lesson": "ip-requirement-evidence",
+        "field": "strategy",
+        "objectives": [
+          0
+        ],
+        "prompt": "受入条件は会場ごとの失敗率2％以下だが、東が3％、西が1％、全体1.5％だった。適切な判定はどれか。",
+        "options": [
+          "全体が2％以下なので両会場達成",
+          "東が未達であり、全体率で置き換えない",
+          "東と西の単純平均を必ず使う",
+          "割合を整数へ丸めれば全会場合格"
+        ],
+        "answer": 1,
+        "explanation": "条件の対象は各会場です。全体の集計値で、東会場の未達を隠さないようにします。"
+      }
+    ]
+  }
+}

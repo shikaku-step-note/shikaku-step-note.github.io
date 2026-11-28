@@ -4,15 +4,15 @@
   "qualification": "it-passport",
   "title": "擬似言語の関数を読む：引数・戻り値と処理の追い方",
   "description": "ITパスポートの擬似言語で、引数を渡すところから戻り値を次の計算に使うところまでを学びます。境界値や異なる呼出しを表に分けて追う解説と演習です。",
-  "order": 29,
+  "order": 46,
   "unit": 14,
-  "minutes": 78,
+  "minutes": 103,
   "sample": false,
   "syllabus": [
     37
   ],
   "scopeLabel": "現行シラバス Ver.6.5：37 アルゴリズムとプログラミング",
-  "updated": "2026-11-20",
+  "updated": "2026-11-28",
   "objectives": [
     "関数の定義と呼出しを見分け、渡す値と戻る値を対応させる",
     "分岐、境界値、呼出しごとの変数を表に記録して、複数の戻り値から最終結果を求める",
@@ -122,6 +122,30 @@
 掛け算だけの例では二つの引数を逆にしても答えは同じです。引数の順序が結果に影響する例として、`残数(在庫, 払出数)` が「在庫−払出数」を返す場合を考えます。`残数(11, 4)` なら7ですが、`残数(4, 11)` では式の値が−7になります。数量が負になるときの追加処理はこの定義にないため、勝手に0へ置き換えません。
 
 <span id="objective-2"></span>
+
+
+<span id="ip-function-trace-upgrade-foundations"></span>
+
+## 関数の中の計算と、戻った後の式を分ける
+
+関数を呼ぶ式は、まず引数の値を求め、その値を関数へ渡します。定義側で値を受け取る変数を仮引数、実際に渡す値や式を実引数と呼ぶことがあります。引数の並びと受け取る変数を対応させると、呼出し元と定義で名前が違っていても追えます。
+
+この章では、数値や論理値を値として渡す練習です。たとえばF(x)が2×x＋1を返すなら、F(3)の回ではxは3、F(5)の回ではxは5です。同じ定義を使っていても、呼出しごとに受け取った値と途中の記録を分けます。配列や共有状態の扱いなど、別の前提がある問題では、その指定を別途読みます。
+
+### 例題　関数から戻った後にも、計算が残っている
+
+result←F(3)＋2を追います。Fへ3を渡し、関数内で2×3＋1＝7を求めて返します。戻り値7を呼出しの位置へ置くと、元の式は7＋2です。最後に9をresultへ保存します。Fの戻り値7と、元の式の結果9を同じものにしないことが重要です。
+
+F(3)＋F(5)なら、最初の回は7、次の回は11を返し、最後に18を求めます。関数の定義を二度書く必要はありませんが、実行の記録は二回分必要です。画面へ途中の数を表示する命令がある場合も、表示した数がそのまま戻り値になるとは限らないので、returnの行で返す値まで追います。
+
+以下の例題では、複数引数、呼出しの中の別の呼出し、条件の境界を扱います。関数へ入る値、内部の処理、返す値、呼出し元で続く処理を一組として記録すると、途中の表示へ惑わされにくくなります。
+
+<figure id="ip-function-trace-source-frame" data-ip-visual-type="artifact"><pre tabindex="0" role="region" aria-label="関数の定義と呼出し元を分ける練習記述"><code>関数 F(x)
+    return 2 × x + 1
+
+result ← F(3) + 2</code></pre><figcaption>関数の定義と呼出し元を分ける練習記述</figcaption></figure><figure id="ip-function-trace-call-state" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 278" width="480" height="417" role="img" aria-label="Fへ3を渡し、関数内のxは3、戻り値7を受け取って2を加え9。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">F(x) は 2×x＋1 を返す</text><rect x="20" y="46" width="280" height="47" fill="var(--paper)" stroke="currentColor" /><text x="160" y="76" text-anchor="middle" font-size="19">呼出し：F(3)＋2</text><line x1="75" y1="94" x2="75" y2="119" stroke="currentColor" stroke-width="2"/><rect x="36" y="121" width="248" height="98" fill="var(--blue)" stroke="currentColor" /><text x="52" y="147" text-anchor="start" font-size="16">関数内の x＝3</text><text x="52" y="178" text-anchor="start" font-size="16">return 6＋1 → 7</text><line x1="250" y1="120" x2="250" y2="95" stroke="currentColor" stroke-width="2"/><text x="160" y="253" text-anchor="middle" font-size="19">戻った後：7＋2＝9</text></g></svg><figcaption>今回の呼出しの中で計算した7が、F(3)の位置へ戻ります。resultへ保存する値はさらに2を足した9です。</figcaption></figure>
+
+<section class="ip-visual-lab" id="ip-function-trace-visual-lab" data-ip-lab aria-labelledby="ip-function-trace-visual-title"><h3 id="ip-function-trace-visual-title">渡す値を変え、戻り値を式へ入れる</h3><p>練習用の関数F(x)は2×x＋1を返します。呼出し元の式はF(引数)＋2です。関数内の計算が終わってから、呼出し元に残った加算を行います。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-function-trace-choice">変える条件</label><select id="ip-function-trace-choice" data-ip-lab-choice><option value="0">引数0</option><option value="1">引数3</option><option value="2">引数5</option></select></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="呼出し側から0を渡し、その回の関数内ではx＝0です。戻り値は2×0＋1＝1。呼出し元の式はその値に2を加え、3になります。"><figure id="ip-function-trace-case-0" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 278" width="480" height="417" role="img" aria-label="Fへ0を渡し、関数内のxは0、戻り値1を受け取って2を加え3。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">F(x) は 2×x＋1 を返す</text><rect x="20" y="46" width="280" height="47" fill="var(--paper)" stroke="currentColor" /><text x="160" y="76" text-anchor="middle" font-size="19">呼出し：F(0)＋2</text><line x1="75" y1="94" x2="75" y2="119" stroke="currentColor" stroke-width="2"/><rect x="36" y="121" width="248" height="98" fill="var(--blue)" stroke="currentColor" /><text x="52" y="147" text-anchor="start" font-size="16">関数内の x＝0</text><text x="52" y="178" text-anchor="start" font-size="16">return 0＋1 → 1</text><line x1="250" y1="120" x2="250" y2="95" stroke="currentColor" stroke-width="2"/><text x="160" y="253" text-anchor="middle" font-size="19">戻った後：1＋2＝3</text></g></svg><figcaption>引数0</figcaption></figure><p>呼出し側から0を渡し、その回の関数内ではx＝0です。戻り値は2×0＋1＝1。呼出し元の式はその値に2を加え、3になります。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="呼出し側から3を渡し、その回の関数内ではx＝3です。戻り値は2×3＋1＝7。呼出し元の式はその値に2を加え、9になります。" hidden><figure id="ip-function-trace-case-1" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 278" width="480" height="417" role="img" aria-label="Fへ3を渡し、関数内のxは3、戻り値7を受け取って2を加え9。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">F(x) は 2×x＋1 を返す</text><rect x="20" y="46" width="280" height="47" fill="var(--paper)" stroke="currentColor" /><text x="160" y="76" text-anchor="middle" font-size="19">呼出し：F(3)＋2</text><line x1="75" y1="94" x2="75" y2="119" stroke="currentColor" stroke-width="2"/><rect x="36" y="121" width="248" height="98" fill="var(--blue)" stroke="currentColor" /><text x="52" y="147" text-anchor="start" font-size="16">関数内の x＝3</text><text x="52" y="178" text-anchor="start" font-size="16">return 6＋1 → 7</text><line x1="250" y1="120" x2="250" y2="95" stroke="currentColor" stroke-width="2"/><text x="160" y="253" text-anchor="middle" font-size="19">戻った後：7＋2＝9</text></g></svg><figcaption>引数3</figcaption></figure><p>呼出し側から3を渡し、その回の関数内ではx＝3です。戻り値は2×3＋1＝7。呼出し元の式はその値に2を加え、9になります。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="呼出し側から5を渡し、その回の関数内ではx＝5です。戻り値は2×5＋1＝11。呼出し元の式はその値に2を加え、13になります。" hidden><figure id="ip-function-trace-case-2" data-ip-visual-type="relationship"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 278" width="480" height="417" role="img" aria-label="Fへ5を渡し、関数内のxは5、戻り値11を受け取って2を加え13。" style="max-width:100%;height:auto"><g font-size="16" fill="currentColor" font-family="sans-serif"><text x="160" y="22" text-anchor="middle" font-size="16">F(x) は 2×x＋1 を返す</text><rect x="20" y="46" width="280" height="47" fill="var(--paper)" stroke="currentColor" /><text x="160" y="76" text-anchor="middle" font-size="19">呼出し：F(5)＋2</text><line x1="75" y1="94" x2="75" y2="119" stroke="currentColor" stroke-width="2"/><rect x="36" y="121" width="248" height="98" fill="var(--blue)" stroke="currentColor" /><text x="52" y="147" text-anchor="start" font-size="16">関数内の x＝5</text><text x="52" y="178" text-anchor="start" font-size="16">return 10＋1 → 11</text><line x1="250" y1="120" x2="250" y2="95" stroke="currentColor" stroke-width="2"/><text x="160" y="253" text-anchor="middle" font-size="19">戻った後：11＋2＝13</text></g></svg><figcaption>引数5</figcaption></figure><p>呼出し側から5を渡し、その回の関数内ではx＝5です。戻り値は2×5＋1＝11。呼出し元の式はその値に2を加え、13になります。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>すべての条件と解説を読む</summary><dl><dt>引数0</dt><dd>呼出し側から0を渡し、その回の関数内ではx＝0です。戻り値は2×0＋1＝1。呼出し元の式はその値に2を加え、3になります。</dd><dt>引数3</dt><dd>呼出し側から3を渡し、その回の関数内ではx＝3です。戻り値は2×3＋1＝7。呼出し元の式はその値に2を加え、9になります。</dd><dt>引数5</dt><dd>呼出し側から5を渡し、その回の関数内ではx＝5です。戻り値は2×5＋1＝11。呼出し元の式はその値に2を加え、13になります。</dd></dl></details><p>図の操作はこのページの練習です。操作した条件は学習記録の得点には加えません。</p></section>
 
 ## 呼出しごとに変数を記録してから、戻り値を合算する
 

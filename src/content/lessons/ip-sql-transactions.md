@@ -1,33 +1,75 @@
 ---
 {
-  'stableId': 'ip-sql-transactions',
-  'qualification': 'it-passport',
-  'title': 'SQLとトランザクション',
-  'description': '検索・集計の基本を読む。同時更新と復旧の必要性を説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。',
-  'order': 41,
-  'minutes': 83,
-  'sample': false,
-  'updated': '2026-11-20',
-  'unit': 21,
-  'syllabus': [56, 57],
-  'objectives': ['検索・集計の基本を読む', '同時更新と復旧の必要性を説明する'],
-  'prerequisite': '直前の「データベースの設計と正規化」を学習済みだと進めやすくなります。各用語は本文でも説明します。',
-  'keywords': ['トランザクション', 'COMMIT', 'ROLLBACK', 'デッドロック'],
-  'glossary':
-    [
-      { 'term': 'トランザクション', 'definition': '一体として成功または取消し等を扱う一連の処理単位。' },
-      { 'term': 'COMMIT', 'definition': 'トランザクションの更新結果を確定する操作。' },
-      { 'term': 'ROLLBACK', 'definition': 'トランザクションの更新を取り消す操作。' },
-      { 'term': 'デッドロック', 'definition': '複数の処理が互いの資源の解放を待ち、進まなくなる状態。' },
-    ],
-  "inlineGlossary": [
-    {"id": "transaction", "term": "トランザクション"},
-    {"id": "commit", "term": "COMMIT"},
-    {"id": "rollback", "term": "ROLLBACK"},
-    {"id": "deadlock", "term": "デッドロック"},
-    {"id": "acid", "term": "ACID", "definition": "トランザクションを扱う際の四つの性質です。原子性・一貫性・独立性・永続性の英語表記の頭文字を取っています。"},
-    {"id": "projection", "term": "射影", "definition": "関係データベースの表から必要な列を取り出す操作です。条件に合う行を取り出す選択と区別します。"}
+  "stableId": "ip-sql-transactions",
+  "qualification": "it-passport",
+  "title": "SQLとトランザクション",
+  "description": "検索・集計の基本を読む。同時更新と復旧の必要性を説明する。具体例と理解度チェックで学ぶITパスポートの無料レッスンです。",
+  "order": 62,
+  "minutes": 83,
+  "sample": false,
+  "updated": "2026-11-28",
+  "unit": 21,
+  "syllabus": [
+    56,
+    57
   ],
+  "objectives": [
+    "検索・集計の基本を読む",
+    "同時更新と復旧の必要性を説明する"
+  ],
+  "prerequisite": "データベースの行・列・主キーと外部キーを学習済みであること。",
+  "keywords": [
+    "トランザクション",
+    "COMMIT",
+    "ROLLBACK",
+    "デッドロック"
+  ],
+  "glossary": [
+    {
+      "term": "トランザクション",
+      "definition": "一体として成功または取消し等を扱う一連の処理単位。"
+    },
+    {
+      "term": "COMMIT",
+      "definition": "トランザクションの更新結果を確定する操作。"
+    },
+    {
+      "term": "ROLLBACK",
+      "definition": "トランザクションの更新を取り消す操作。"
+    },
+    {
+      "term": "デッドロック",
+      "definition": "複数の処理が互いの資源の解放を待ち、進まなくなる状態。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "transaction",
+      "term": "トランザクション"
+    },
+    {
+      "id": "commit",
+      "term": "COMMIT"
+    },
+    {
+      "id": "rollback",
+      "term": "ROLLBACK"
+    },
+    {
+      "id": "deadlock",
+      "term": "デッドロック"
+    },
+    {
+      "id": "acid",
+      "term": "ACID",
+      "definition": "トランザクションを扱う際の四つの性質です。原子性・一貫性・独立性・永続性の英語表記の頭文字を取っています。"
+    },
+    {
+      "id": "projection",
+      "term": "射影",
+      "definition": "関係データベースの表から必要な列を取り出す操作です。条件に合う行を取り出す選択と区別します。"
+    }
+  ]
 }
 ---
 
@@ -48,6 +90,28 @@
 ## 例：口座間の振替
 
 A口座から1,000円を引き、B口座へ1,000円を加える途中で故障した場合、片方だけの更新を残さないようにします。同時更新にはロック等を使いますが、互いの資源を待つ<a class="lesson-term" data-lesson-term href="#lesson-term-deadlock">デッドロック</a>が起こる場合があります。ログ、バックアップ、復旧の方式も重要です。可用性を高める複製と、誤更新からの復旧を混同しないようにします。
+
+
+<span id="ip-sql-transactions-upgrade-teaching"></span>
+
+## 表を変える操作は、途中の結果を書いて確かめる
+
+データ操作では、条件を読む対象が何かを先に確定します。行を残す選択、列を取り出す射影、対応する記録を組み合わせる結合は、変えるものが異なります。結果を頭の中だけで一度に作ろうとせず、操作を一つ行うごとにどんな表になったかを確かめると、集計の前後を取り違えにくくなります。
+
+基本例では、顧客表から東京都の顧客だけを選び、氏名と連絡先だけを表示します。東京都という条件は行に、氏名と連絡先という指定は列に対応します。選択で顧客が減ることと、射影で一人について示す項目が減ることを分けて読みます。
+
+集計の例では、確定した売上だけを残してから店舗別に足します。東600円、東500円、西800円なら、店舗別結果は東1100円と西800円です。合計1000円以上という条件を先に各明細へ掛けると、600円も500円も消え、正しい東1100円を作れません。条件をどの段階に掛けるかで答えが変わることが、この問題の中心です。
+
+結合では、行数が必ず元の表と同じになるわけではありません。一人の顧客に注文が三件あれば、顧客と注文を対応させた結果は三行になります。注文のない顧客も残したいなら、一致しない行を残す結合を選ぶ必要があります。金額を足す前に、同じ注文が複数の明細との結合で重複していないかを確認します。
+
+現行シラバスではSQLの文法自体は問わないため、本文中のSQLは操作を具体的に表す補助です。同時更新と障害回復の仕組みは、[トランザクションの章](../ip-transaction-recovery/)で別の学習段階として詳しく扱います。
+
+<figure id="ip-sql-transactions-operation-source" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-sql-transactions-operation-source-caption"><table><caption id="ip-sql-transactions-operation-source-caption">集計前の売上明細</caption><thead><tr><th scope="col">店舗</th><th scope="col">状態</th><th scope="col">金額（円）</th></tr></thead><tbody><tr><td>東</td><td>確定</td><td>600</td></tr><tr><td>東</td><td>確定</td><td>500</td></tr><tr><td>東</td><td>取消</td><td>900</td></tr><tr><td>西</td><td>確定</td><td>800</td></tr></tbody></table></div><figcaption>取消は売上の確定と意味が違うため、合計の前に行の条件を判定します。SQLの文法暗記ではなく、行・列・対応・集計の意味を中心に学びます。</figcaption></figure>
+
+<section class="ip-visual-lab" data-ip-lab id="ip-sql-transactions-visual-lab"><h3>行の条件と合計の条件を順に適用する</h3><p>どの段階の表を見ているかを選択し、行数と金額を追ってください。</p><fieldset data-ip-lab-controls hidden><legend>条件を変えて確かめる</legend><label for="ip-sql-transactions-case-0"><input id="ip-sql-transactions-case-0" type="radio" name="ip-sql-transactions-case" value="0" data-ip-lab-choice checked>明細を選ぶ</label><label for="ip-sql-transactions-case-1"><input id="ip-sql-transactions-case-1" type="radio" name="ip-sql-transactions-case" value="1" data-ip-lab-choice>店舗ごとに合計</label><label for="ip-sql-transactions-case-2"><input id="ip-sql-transactions-case-2" type="radio" name="ip-sql-transactions-case" value="2" data-ip-lab-choice>合計1000円以上</label></fieldset><div data-ip-lab-state="0" data-ip-lab-summary="条件は明細一行ずつに適用します。この段階で金額が1000円以上という条件を付けると、必要な600円と500円まで消えてしまいます。"><figure id="ip-sql-transactions-operation-0" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-sql-transactions-operation-0-caption"><table><caption id="ip-sql-transactions-operation-0-caption">状態が確定の行だけを残す</caption><thead><tr><th scope="col">店舗</th><th scope="col">金額</th></tr></thead><tbody><tr><td>東</td><td>600</td></tr><tr><td>東</td><td>500</td></tr><tr><td>西</td><td>800</td></tr></tbody></table></div><figcaption>元の四行から取消を除くと三行です。</figcaption></figure><p>条件は明細一行ずつに適用します。この段階で金額が1000円以上という条件を付けると、必要な600円と500円まで消えてしまいます。</p></div><div data-ip-lab-state="1" data-ip-lab-summary="対象が一行の金額から店舗別の合計へ変わりました。グループの合計を見る条件は、この結果に適用します。" hidden><figure id="ip-sql-transactions-operation-1" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-sql-transactions-operation-1-caption"><table><caption id="ip-sql-transactions-operation-1-caption">店舗でまとめた中間結果</caption><thead><tr><th scope="col">店舗</th><th scope="col">合計</th></tr></thead><tbody><tr><td>東</td><td>1100</td></tr><tr><td>西</td><td>800</td></tr></tbody></table></div><figcaption>東の二行を足して1100円、西は800円です。</figcaption></figure><p>対象が一行の金額から店舗別の合計へ変わりました。グループの合計を見る条件は、この結果に適用します。</p></div><div data-ip-lab-state="2" data-ip-lab-summary="最終結果は東1100円だけです。元のどの行を残し、何でまとめ、集計後に何を比べたかを順に説明できます。" hidden><figure id="ip-sql-transactions-operation-2" data-ip-visual-type="artifact"><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-sql-transactions-operation-2-caption"><table><caption id="ip-sql-transactions-operation-2-caption">集計後の条件を満たす結果</caption><thead><tr><th scope="col">店舗</th><th scope="col">合計</th></tr></thead><tbody><tr><td>東</td><td>1100</td></tr></tbody></table></div><figcaption>西800円は合計条件を満たしません。</figcaption></figure><p>最終結果は東1100円だけです。元のどの行を残し、何でまとめ、集計後に何を比べたかを順に説明できます。</p></div><p data-ip-lab-status role="status"></p><details class="ip-lab-static"><summary>全ての条件の考え方を読む</summary><dl><dt>明細を選ぶ</dt><dd>条件は明細一行ずつに適用します。この段階で金額が1000円以上という条件を付けると、必要な600円と500円まで消えてしまいます。</dd><dt>店舗ごとに合計</dt><dd>対象が一行の金額から店舗別の合計へ変わりました。グループの合計を見る条件は、この結果に適用します。</dd><dt>合計1000円以上</dt><dd>最終結果は東1100円だけです。元のどの行を残し、何でまとめ、集計後に何を比べたかを順に説明できます。</dd></dl></details><p>図の条件変更は練習用です。この操作は学習記録の得点には含みません。</p></section>
+
+<figure id="ip-sql-transactions-operation-totals" data-ip-visual-type="graph"><svg viewBox="0 0 360 240" width="720" height="480" role="img" aria-label="確定した明細を店舗別に合計した結果。取消900円を含めた東2000円とは別の値になります。" style="max-width:100%;height:auto;color:var(--ink)"><path d="M42 16v165h292" fill="none" stroke="currentColor" stroke-width="2"/><text x="34" y="188" font-size="16" text-anchor="end" fill="currentColor">0</text><rect x="65.0" y="56.25" width="85" height="123.75" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="65.0" y="45.25" font-size="18" text-anchor="start" fill="currentColor">1100</text><text x="65.0" y="210" font-size="16" text-anchor="start" fill="currentColor">東</text><rect x="195.0" y="90.0" width="85" height="90.0" rx="4" fill="var(--mint)" stroke="currentColor"/><text x="195.0" y="79.0" font-size="18" text-anchor="start" fill="currentColor">800</text><text x="195.0" y="210" font-size="16" text-anchor="start" fill="currentColor">西</text></svg><figcaption>確定した明細を店舗別に合計した結果。取消900円を含めた東2000円とは別の値になります。</figcaption></figure>
+
 
 ## まとめ
 
