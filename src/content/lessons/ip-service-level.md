@@ -74,9 +74,9 @@
 
 サービスレベルは、利用者が使うサービスについて、どの程度の品質を提供するかを表す水準です。「安定している」「速い」といった言葉だけでは、同じ結果を見ても判断が分かれます。提供時間、使えない時間、応答時間、問い合わせへの対応などを測れる条件に直し、提供者と利用者の間で合意する必要があります。
 
-この合意をSLA、Service Level Agreementと呼びます。SLAでは、品質の数値だけでなく、対象のサービスと利用者、測る時間帯、除外する条件、報告や見直しの扱いなども明らかにします。サービスレベル管理SLMは、その合意を作り、実績を測り、レビューや改善につなげる活動です。文書としての合意と、その水準を維持・改善する仕事を区別します。
+この合意を<a class="lesson-term" data-lesson-term href="#lesson-term-term-1">SLA</a>、Service Level Agreementと呼びます。SLAでは、品質の数値だけでなく、対象のサービスと利用者、測る時間帯、除外する条件、報告や見直しの扱いなども明らかにします。サービスレベル管理<a class="lesson-term" data-lesson-term href="#lesson-term-term-2">SLM</a>は、その合意を作り、実績を測り、レビューや改善につなげる活動です。文書としての合意と、その水準を維持・改善する仕事を区別します。
 
-SLOはService Level Objectiveで、目標とする水準です。SLIはService Level Indicatorで、実績を判断するために使う指標です。たとえば「合意した時間中に予約できた割合」を指標にし、「99％以上」を目標にします。実測98.5％なら、その値を目標へ戻して未達を判断できます。いずれも同じ対象と測り方で比較することが前提です。
+<a class="lesson-term" data-lesson-term href="#lesson-term-term-3">SLO</a>はService Level Objectiveで、目標とする水準です。<a class="lesson-term" data-lesson-term href="#lesson-term-term-4">SLI</a>はService Level Indicatorで、実績を判断するために使う指標です。たとえば「合意した時間中に予約できた割合」を指標にし、「99％以上」を目標にします。実測98.5％なら、その値を目標へ戻して未達を判断できます。いずれも同じ対象と測り方で比較することが前提です。
 
 <span id="ip-service-level-contract"></span>
 

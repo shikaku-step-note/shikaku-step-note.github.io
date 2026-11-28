@@ -90,6 +90,8 @@
 
 「使いやすい」「安全」「速い」のような表現は、追加の確認が必要です。誰が何をどこまでできることを目指すかを具体化し、測定や観察の方法を合意します。初めて利用する人を対象とするなら、開発担当者だけが操作して完了したという記録では、その要件を十分に確かめられません。
 
+<a class="lesson-term" data-lesson-term href="#lesson-term-requirement-evidence-term-4">受入条件</a>は、完成したシステムを利用者側が受け入れられるか判断するために合意した条件です。次の例では、検索の対象、測定する環境、応答時間と達成すべき割合をそろえ、結果を判定できる形にしています。
+
 <figure id="ip-requirement-evidence-spec" data-ip-visual-type="artifact"><div class="ip-worked-artifact"><p><strong>検索性能の受入条件 R-12</strong></p><div class="table-scroll" role="region" tabindex="0" aria-labelledby="ip-requirement-evidence-strategy-doc-spec-caption"><table><caption id="ip-requirement-evidence-strategy-doc-spec-caption">検索性能の受入条件 R-12</caption><thead><tr><th scope="col">確認項目</th><th scope="col">合意した条件</th></tr></thead><tbody><tr><th scope="row">対象</th><td>検索要求500件</td></tr><tr><th scope="row">環境</th><td>同時100人、データ10万件</td></tr><tr><th scope="row">境界</th><td>2秒以内</td></tr><tr><th scope="row">必要割合</th><td>95％以上</td></tr><tr><th scope="row">必要な件数</th><td>475件以上</td></tr></tbody></table></div></div><figcaption id="ip-requirement-evidence-spec-caption">試行件数、利用者数、データ件数は違う値です。条件と記録の対象をそろえます。</figcaption></figure>
 
 <span id="ip-requirement-evidence-teaching-3"></span>

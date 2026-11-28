@@ -1,10 +1,36 @@
 import { test } from 'node:test';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { parse } from 'yaml';
 import assert from 'node:assert/strict';
 import { ipAssessments, questionBank, ipVersion, ipDepthBank, ipTextbookBank, ipTextbookVersion, ipLessonTransfer, ipLessonTransferVersion, ipMockVersions, ipUnitReviewVersion, ipApplicationVersion, ipUpgradeVersion, ipUpgradeLessons, ipUpgradeReviews } from '../src/data/it-passport';
 import upgradeManifest from '../src/data/ip-upgrade-manifest.json';
 import { isCorrect, assessmentMaterialIssues, compatibleAttempt, newAttempt } from '../src/lib/assessment';
+
+test('every curated IT Passport term has a usable inline explanation link', () => {
+  let chapters = 0;
+  for (const filename of readdirSync('src/content/lessons').filter((name) => name.startsWith('ip-') && name.endsWith('.md'))) {
+    const source = readFileSync('src/content/lessons/' + filename, 'utf8');
+    const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
+    assert.ok(match, filename + ': frontmatter');
+    const metadata = match[1]!;
+    const body = match[2]!;
+    const data = parse(metadata);
+    if (data.qualification !== 'it-passport' || data.archived || data.sample) continue;
+    chapters++;
+    assert.ok(data.inlineGlossary.length > 0, filename + ': curated terms');
+    for (const entry of data.inlineGlossary) {
+      const id = 'lesson-term-' + entry.id;
+      const links = [...body.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)];
+      assert.ok(links.some(([, attributes = '', text = '']) =>
+        /\bdata-lesson-term(?:\s|=|$)/.test(attributes)
+        && attributes.includes('href="#' + id + '"')
+        && text.replace(/<[^>]*>/g, '').trim().length > 0), filename + ': ' + entry.term);
+      assert.ok(data.glossary.some((g: { term: string; definition?: string }) => g.term === entry.term && g.definition) || entry.definition,
+        filename + ': definition for ' + entry.term);
+    }
+  }
+  assert.equal(chapters, 74);
+});
 
 test('all current lesson checks gain input practice without changing legacy mock records', () => {
   const fixtures = Object.keys(questionBank).map((stableId) => ({
