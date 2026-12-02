@@ -34,10 +34,10 @@ const lessons = entries.filter(
 const tests = bokiAssessments(entries);
 const mock = tests.find((a) => a.id === 'boki-2-mock')!;
 test('five bookkeeping tracks have substantive lessons, distinct identifiers and honest source coverage', () => {
-  assert.equal(lessons.length, beginnerLessonIds.length + 115);
+  assert.equal(lessons.length, beginnerLessonIds.length + 116);
   assert.deepEqual(
     bokiCourses.map((c) => lessons.filter((l) => l.data.qualification === c.id).length),
-    [beginnerLessonIds.length, 33, 58, 10, 14],
+    [beginnerLessonIds.length, 34, 58, 10, 14],
   );
   assert.equal(new Set(entries.map((l) => l.data.stableId)).size, entries.length);
   for (const c of bokiCourses) {
@@ -75,6 +75,7 @@ test('five bookkeeping tracks have substantive lessons, distinct identifiers and
       } else if (['bb2-foundations-case', 'bb2-sales-returns', 'bb2-trade-case', 'cb2-cost-sheet-audit', 'cb2-monthly-profit-statement', 'cb2-cvp-planning-case', 'cb2-department-cost-route', 'cb2-inventory-cutoff', 'cb2-mix-planning', 'cb2-sales-ledger-reconciliation'].includes(l.data.stableId)) assert.deepEqual(l.data.glossary, []);
       else if (c.id === 'boki-beginner')
         assert.ok(l.data.glossary.length >= 4,l.data.stableId);
+      else if(l.data.stableId==='cb2-missing-cell-reconciliation') assert.equal(l.data.glossary.length,4);
       else if (c.id === 'cost-beginner' || l.data.stableId.startsWith('b3x-'))
         assert.ok(l.data.glossary.length >= 6,l.data.stableId);
       else assert.equal(l.data.glossary.length, 4);

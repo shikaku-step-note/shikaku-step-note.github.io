@@ -1,0 +1,1078 @@
+{
+  "verifiedOn": "2026-12-02",
+  "reviewer": "cb_official_review",
+  "artifact": "work/cb-current-glossary-review.json",
+  "sha256": "1bf8cc790d478d4684a3705d1c3a8178793a9b57fb51af66a1a881a693de0b0a",
+  "count": 161,
+  "method": "Manual semantic review of every actual rendered-definition prompt, four options, selected answer and full explanation; independent programmatic checks supplement the semantic review. This is not a blind arithmetic solve.",
+  "manualAll161Read": true,
+  "existingTerms": 157,
+  "newTerms": [
+    "確定値",
+    "未確定値",
+    "販売可能原価",
+    "数量制約"
+  ],
+  "overlapClusters": [
+    [
+      "単位原価",
+      "単位当たり原価"
+    ],
+    [
+      "当月製品製造原価",
+      "当月完成品原価"
+    ],
+    [
+      "配賦額",
+      "製品別配賦額"
+    ],
+    [
+      "経費",
+      "製造経費"
+    ],
+    [
+      "原価計算対象",
+      "原価計算の単位"
+    ],
+    [
+      "売上高差異",
+      "予算差額"
+    ],
+    [
+      "作業時間",
+      "直接作業時間",
+      "間接作業時間"
+    ],
+    [
+      "サービス別原価",
+      "案件別原価",
+      "完了した役務の原価"
+    ],
+    [
+      "製品別損益",
+      "製品別営業利益"
+    ]
+  ],
+  "duplicateOptions": 0,
+  "reviewedSpecificBoundaries": [
+    "経費/製造経費; general vs manufacturing scope",
+    "単位原価/単位当たり原価 aliases",
+    "当月製品製造原価/当月完成品原価 aliases",
+    "配賦額/製品別配賦額 aliases",
+    "売上高差異/予算差額 general vs specific",
+    "サービス別原価/案件別原価/完了した役務の原価",
+    "製品別損益/製品別営業利益",
+    "新章の確定値/未確定値/販売可能原価/数量制約",
+    "営業利益 formula vs inventory-constant CVP condition",
+    "Positive contribution model, nonnegative vs strictlypositive profit and positive denominators"
+  ],
+  "outcome": "No ambiguous competing correct option or inaccurate explanation found in the actual 161-question snapshot. All four new definitions align with the new full chapter. No required source correction.",
+  "nonBlockingObservation": "Some generated distractors are easy because they belong to distant topic families, especially appended explanatory terms. This is a terminology-recognition review, not a mastery claim; application skill is separately assessed in unit/course reviews. Future semantic topic tagging could strengthen plausible distractors while maintaining alias exclusions.",
+  "items": [
+    {
+      "id": "cb2-term-8775f9d",
+      "answerTerm": "原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-52739682",
+      "answerTerm": "資源",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-919606d9",
+      "answerTerm": "原価計算対象",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-b2e7eb31",
+      "answerTerm": "消費量",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-534a2a4f",
+      "answerTerm": "消費単価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-8700f916",
+      "answerTerm": "総原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-e224d95e",
+      "answerTerm": "単位当たり原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-ec11c65b",
+      "answerTerm": "材料費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-5d09aaf",
+      "answerTerm": "労務費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-34ba3a30",
+      "answerTerm": "経費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-2c8a0c2c",
+      "answerTerm": "製造原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-5c4ae1fb",
+      "answerTerm": "販売費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-9fc6b7f3",
+      "answerTerm": "一般管理費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-5da1234d",
+      "answerTerm": "形態別分類",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-8f7c61eb",
+      "answerTerm": "直接費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-5d78c2da",
+      "answerTerm": "間接費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-480e4043",
+      "answerTerm": "直課",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-80bb91da",
+      "answerTerm": "配賦",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-b6f1a942",
+      "answerTerm": "直接材料費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-f241522f",
+      "answerTerm": "間接労務費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-57e538e5",
+      "answerTerm": "製造間接費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-9a3780f5",
+      "answerTerm": "部門",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-e55d460f",
+      "answerTerm": "責任者",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-748d2c94",
+      "answerTerm": "部門別原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-f97e5a1b",
+      "answerTerm": "部門共通費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-d7d0bf77",
+      "answerTerm": "部門別損益",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-2f7696e0",
+      "answerTerm": "予算",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-760b35b0",
+      "answerTerm": "実績",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-1deb0e9c",
+      "answerTerm": "受入数量",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-cb6c381f",
+      "answerTerm": "払出数量",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-816bfff6",
+      "answerTerm": "材料消費額",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-480f1c00",
+      "answerTerm": "材料元帳",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-68dfc529",
+      "answerTerm": "月初材料",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-54a90b0f",
+      "answerTerm": "月末材料",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-b3262c29",
+      "answerTerm": "作業時間",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-7da5729a",
+      "answerTerm": "時間当たり原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-796e40e2",
+      "answerTerm": "直接作業時間",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-7e81b6a9",
+      "answerTerm": "間接作業時間",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-6053607e",
+      "answerTerm": "直接労務費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-1198a205",
+      "answerTerm": "製造経費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-4c6c4a3",
+      "answerTerm": "減価償却費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-2b22c142",
+      "answerTerm": "配賦基準",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-4c55867",
+      "answerTerm": "配賦率",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-b847083f",
+      "answerTerm": "基準総量",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-43f8b270",
+      "answerTerm": "機械運転時間",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-56bd07dc",
+      "answerTerm": "製品別配賦額",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-bf104bae",
+      "answerTerm": "直接労務費基準",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-ca0e2b21",
+      "answerTerm": "端数調整",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-322de307",
+      "answerTerm": "勘定",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-10315eb5",
+      "answerTerm": "借方",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-bd618c5a",
+      "answerTerm": "貸方",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-8b5adcb9",
+      "answerTerm": "仕訳",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-2c54b5d0",
+      "answerTerm": "仕掛品",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-91c0b7cb",
+      "answerTerm": "製品",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-7f8f2d95",
+      "answerTerm": "売上原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-9ed77ef5",
+      "answerTerm": "月初仕掛品原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-7cff56b8",
+      "answerTerm": "当月製造費用",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-d2d2bed7",
+      "answerTerm": "月末仕掛品原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-96b1b8c5",
+      "answerTerm": "当月製品製造原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-fbea2418",
+      "answerTerm": "原価の保存関係",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-d193513c",
+      "answerTerm": "月初製品原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-4a2a19a4",
+      "answerTerm": "完成数量",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-bac9947b",
+      "answerTerm": "販売数量",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-8b934cf6",
+      "answerTerm": "単位原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-c3bfa396",
+      "answerTerm": "月末製品原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-215c6417",
+      "answerTerm": "数量の保存関係",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-4b6f2cbd",
+      "answerTerm": "損益計算書",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-a6283d8f",
+      "answerTerm": "売上高",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-2506db75",
+      "answerTerm": "売上総利益",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-c88c97b0",
+      "answerTerm": "販売費及び一般管理費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-860ec6cf",
+      "answerTerm": "営業利益",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-3b7bf4f6",
+      "answerTerm": "売上総利益率",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-f4170ea6",
+      "answerTerm": "営業損失",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-7fdc991b",
+      "answerTerm": "原価明細",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-ac3376fd",
+      "answerTerm": "製品別損益",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-33664641",
+      "answerTerm": "共通販管費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-78acbdbc",
+      "answerTerm": "売上高比による配賦",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-e405f8fa",
+      "answerTerm": "配賦前利益",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-9f683254",
+      "answerTerm": "製品別営業利益",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-b3c41833",
+      "answerTerm": "行列の検算",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-d837315f",
+      "answerTerm": "サービス別原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-fcbe2189",
+      "answerTerm": "原価計算の単位",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-1c994172",
+      "answerTerm": "案件別原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-bd722fcf",
+      "answerTerm": "完了した役務の原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-c63c030d",
+      "answerTerm": "未完了案件の原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-c1abd3f8",
+      "answerTerm": "商品売上原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-2afe67e3",
+      "answerTerm": "確定値",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-7ef50bcb",
+      "answerTerm": "未確定値",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-627749b6",
+      "answerTerm": "販売可能原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-34411792",
+      "answerTerm": "数量制約",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-9a7e6008",
+      "answerTerm": "変動費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-3ca2d4ea",
+      "answerTerm": "固定費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-37604b41",
+      "answerTerm": "単位変動費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-d3401f3b",
+      "answerTerm": "単位固定費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-dd544e16",
+      "answerTerm": "活動量",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-f4a85c50",
+      "answerTerm": "関連範囲",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-697765c7",
+      "answerTerm": "固変分解",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-89ee1086",
+      "answerTerm": "貢献利益",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-4296681d",
+      "answerTerm": "単位貢献利益",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-2345da93",
+      "answerTerm": "貢献利益率",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-c378ca1d",
+      "answerTerm": "変動費率",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-1828b08d",
+      "answerTerm": "変動販売費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-42984856",
+      "answerTerm": "固定費回収",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-c0c0e3db",
+      "answerTerm": "損益分岐点",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-a97b9da",
+      "answerTerm": "損益分岐点数量",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-4e381591",
+      "answerTerm": "損益分岐点売上高",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-ea9b8c46",
+      "answerTerm": "黒字",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-d23faac",
+      "answerTerm": "赤字",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-ca5bcef5",
+      "answerTerm": "非赤字数量",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-4ee03562",
+      "answerTerm": "切上げ",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-7a08032a",
+      "answerTerm": "目標営業利益",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-15bfc839",
+      "answerTerm": "必要販売数量",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-27ad84c",
+      "answerTerm": "目標売上高",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-cdf38cd6",
+      "answerTerm": "必要売価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-e041a56c",
+      "answerTerm": "費用上限",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-c815988b",
+      "answerTerm": "計画条件",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-c71e208e",
+      "answerTerm": "達成可能性",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-b23c3481",
+      "answerTerm": "安全余裕額",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-698fc803",
+      "answerTerm": "安全余裕率",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-810b2d43",
+      "answerTerm": "条件変更",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-2b504c43",
+      "answerTerm": "増分利益",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-c95df6bd",
+      "answerTerm": "追加固定費",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-b3185973",
+      "answerTerm": "感度の比較",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-fb7af461",
+      "answerTerm": "販売構成",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-fbbf68e4",
+      "answerTerm": "予算売上高",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-39683a9d",
+      "answerTerm": "実際売上高",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-9b60e9f9",
+      "answerTerm": "売上高差異",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-1dcd7c19",
+      "answerTerm": "予算達成率",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-faf69cc5",
+      "answerTerm": "予算差額",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-8dc627a",
+      "answerTerm": "対象期間",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-e5c0fedf",
+      "answerTerm": "比較条件",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-e7abf16d",
+      "answerTerm": "販売数量差異",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-8cb947c9",
+      "answerTerm": "販売価格差異",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-b0c93c0c",
+      "answerTerm": "比較用売上高",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-4e12ab2b",
+      "answerTerm": "予算単価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-2fa6f7dc",
+      "answerTerm": "実際単価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-d52b4178",
+      "answerTerm": "差異の照合",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-3dcdb446",
+      "answerTerm": "交差項",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-57d5e534",
+      "answerTerm": "製品別差異",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-5d185941",
+      "answerTerm": "差異の集計",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-574e7787",
+      "answerTerm": "相殺",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-93a37bbb",
+      "answerTerm": "平均販売単価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-55416ea9",
+      "answerTerm": "純販売数量",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-ddebccbb",
+      "answerTerm": "サービス単位",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-9594a8fb",
+      "answerTerm": "分析方式",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-cd1aeb39",
+      "answerTerm": "当月完成品原価",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-3d7018b5",
+      "answerTerm": "配賦額",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-a34f87a0",
+      "answerTerm": "在庫の増減",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-cb76df16",
+      "answerTerm": "損益計算の前提",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-c8f1e0ab",
+      "answerTerm": "CVPの前提",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-a9b439d7",
+      "answerTerm": "総合検算",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-4cca851f",
+      "answerTerm": "受入れ",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-a20bfa8b",
+      "answerTerm": "払出し",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-6927d6f3",
+      "answerTerm": "正味消費量",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-75d99c0f",
+      "answerTerm": "月末残高",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-92919ce4",
+      "answerTerm": "案件番号",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-40b074fd",
+      "answerTerm": "完了記録",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-b65fd646",
+      "answerTerm": "共通費控除前の差額",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-776cfc5",
+      "answerTerm": "期末製品",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-bf9b21b2",
+      "answerTerm": "原票",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    },
+    {
+      "id": "cb2-term-9211a2ac",
+      "answerTerm": "二重計上",
+      "semanticReview": "pass",
+      "explanationReview": "pass"
+    }
+  ],
+  "wrongWrongClusterCooccurrences": [
+    [
+      "cb2-term-54a90b0f",
+      [
+        "直接作業時間",
+        "作業時間"
+      ]
+    ],
+    [
+      "cb2-term-7da5729a",
+      [
+        "直接作業時間",
+        "間接作業時間"
+      ]
+    ],
+    [
+      "cb2-term-9f683254",
+      [
+        "サービス別原価",
+        "案件別原価"
+      ]
+    ],
+    [
+      "cb2-term-b3c41833",
+      [
+        "案件別原価",
+        "サービス別原価"
+      ]
+    ],
+    [
+      "cb2-term-39683a9d",
+      [
+        "売上高差異",
+        "予算差額"
+      ]
+    ]
+  ],
+  "targetVsDistractorClusterViolations": [],
+  "clusterInterpretation": "The exclusion rule prevents an overlapping distractor competing with the target term. Five pairs of overlapping terms occur only as two incorrect options for an unrelated definition; these do not introduce a second valid answer."
+}

@@ -1,0 +1,943 @@
+{
+  "checkedOn": "2026-12-02",
+  "engine": "actual src/lib/assessment.ts isCorrect and assessmentMaterialIssues",
+  "count": 68,
+  "inputCounts": {
+    "number": 52,
+    "choice": 14,
+    "journal": 2
+  },
+  "materialIssues": [],
+  "rows": [
+    {
+      "id": "cb-up-purpose-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-purpose-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-purpose-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-purpose-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-material-use-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-material-use-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-material-use-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-material-use-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-elements-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-elements-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-elements-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-elements-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-traceability-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-traceability-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-traceability-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-traceability-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-departments-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-departments-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-departments-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-departments-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-matched-revenue-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-matched-revenue-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-matched-revenue-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-matched-revenue-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-profit-boundary-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-profit-boundary-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-profit-boundary-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-profit-boundary-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-classification-case-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-classification-case-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-classification-case-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-classification-case-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-materials-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-materials-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-materials-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-materials-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-labor-expenses-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-labor-expenses-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-labor-expenses-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-labor-expenses-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-allocation-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-allocation-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-allocation-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-allocation-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-department-cost-route-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-department-cost-route-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-department-cost-route-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-department-cost-route-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-cost-flow-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-cost-flow-02",
+      "input": "journal",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "swappedRejected": true,
+        "fullwidth": true,
+        "blankRowsAccepted": true,
+        "unbalancedRejected": true
+      }
+    },
+    {
+      "id": "cb-up-cost-flow-03",
+      "input": "journal",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "swappedRejected": true,
+        "fullwidth": true,
+        "blankRowsAccepted": true,
+        "unbalancedRejected": true
+      }
+    },
+    {
+      "id": "cb-up-cost-flow-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-04",
+      "input": "choice",
+      "checks": {
+        "correct": true,
+        "blankRejected": true,
+        "wrongRejected": true
+      }
+    },
+    {
+      "id": "cb-up-classification-case-review-u1-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-classification-case-review-u1-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-classification-case-review-u1-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-classification-case-review-u1-04",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-classification-case-review-u1-05",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-classification-case-review-u1-06",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-review-u2-01",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-review-u2-02",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-review-u2-03",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-review-u2-04",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-review-u2-05",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-review-u2-06",
+      "input": "number",
+      "checks": {
+        "correct": true,
+        "fullwidth": true,
+        "comma": true,
+        "blankRejected": true,
+        "wrongRejected": true,
+        "unitsRejected": true,
+        "exponentRejected": true,
+        "spacesInsideRejected": true,
+        "strict": true
+      }
+    }
+  ]
+}

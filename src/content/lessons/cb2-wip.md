@@ -1,18 +1,59 @@
 ---
 {
-  "stableId":"cb2-wip","qualification":"cost-beginner","title":"月末仕掛品と完成原価の計算",
-  "description":"月初仕掛品と当月製造費から、月末仕掛品と完成原価を求めます。未完成の作業を原票で見分け、完成記録に誤りがあるときの検算も練習します。",
-  "order":15,"minutes":92,"sample":false,"unit":3,"subject":"cost","syllabus":[3],"scopeLabel":"原価計算初級の現行出題範囲に基づく独自教材。2026年度・2027年度とも範囲変更なし。","updated":"2026-11-18",
-  "objectives":["仕掛品の月初・当月投入・完成・月末の関係から完成品原価を求める","未完成の製品に直接追跡できる原価と指定配賦額を集めて月末仕掛品を評価する","不明な投入額や残高を逆算し、翌月の引継ぎと二方向の検算を行う"],
-  "prerequisite":"材料費・労務費・経費、直課と配賦、材料から仕掛品・製品へ移る原価の流れを確認してください。",
-  "keywords":["仕掛品","月末仕掛品原価","当月製造費用","当月製品製造原価","原価の流れ","月初仕掛品","月末仕掛品原価の求め方"],
-  "glossary":[
-    {"term":"仕掛品","definition":"材料や作業等の原価が集められている、まだ製造が完了していないもの。"},
-    {"term":"月初仕掛品原価","definition":"前月末から当月の製造へ引き継いだ未完成品の原価。"},
-    {"term":"当月製造費用","definition":"当月の製造のために新たに消費した材料費・労務費・経費の合計額。"},
-    {"term":"月末仕掛品原価","definition":"月末時点で未完成の製品に集められ、次月へ引き継ぐ原価。"},
-    {"term":"当月製品製造原価","definition":"当月に完成した製品へ仕掛品から振り替える原価。"},
-    {"term":"原価の保存関係","definition":"集計対象にあった原価と当月の追加額が、次の段階へ移る額と月末に残る額の合計に一致する関係。"}
+  "stableId": "cb2-wip",
+  "qualification": "cost-beginner",
+  "title": "月末仕掛品と完成原価の計算",
+  "description": "月初仕掛品と当月製造費から、月末仕掛品と完成原価を求めます。未完成の作業を原票で見分け、完成記録に誤りがあるときの検算も練習します。",
+  "order": 15,
+  "minutes": 104,
+  "sample": false,
+  "unit": 3,
+  "subject": "cost",
+  "syllabus": [
+    3
+  ],
+  "scopeLabel": "原価計算初級の現行出題範囲に基づく独自教材。2026年度・2027年度とも範囲変更なし。",
+  "updated": "2026-12-02",
+  "objectives": [
+    "仕掛品の月初・当月投入・完成・月末の関係から完成品原価を求める",
+    "未完成の製品に直接追跡できる原価と指定配賦額を集めて月末仕掛品を評価する",
+    "不明な投入額や残高を逆算し、翌月の引継ぎと二方向の検算を行う"
+  ],
+  "prerequisite": "材料費・労務費・経費、直課と配賦、材料から仕掛品・製品へ移る原価の流れを確認してください。",
+  "keywords": [
+    "仕掛品",
+    "月末仕掛品原価",
+    "当月製造費用",
+    "当月製品製造原価",
+    "原価の流れ",
+    "月初仕掛品",
+    "月末仕掛品原価の求め方"
+  ],
+  "glossary": [
+    {
+      "term": "仕掛品",
+      "definition": "材料や作業等の原価が集められている、まだ製造が完了していないもの。"
+    },
+    {
+      "term": "月初仕掛品原価",
+      "definition": "前月末から当月の製造へ引き継いだ未完成品の原価。"
+    },
+    {
+      "term": "当月製造費用",
+      "definition": "当月の製造のために新たに消費した材料費・労務費・経費の合計額。"
+    },
+    {
+      "term": "月末仕掛品原価",
+      "definition": "月末時点で未完成の製品に集められ、次月へ引き継ぐ原価。"
+    },
+    {
+      "term": "当月製品製造原価",
+      "definition": "当月に完成した製品へ仕掛品から振り替える原価。"
+    },
+    {
+      "term": "原価の保存関係",
+      "definition": "集計対象にあった原価と当月の追加額が、次の段階へ移る額と月末に残る額の合計に一致する関係。"
+    }
   ],
   "inlineGlossary": [
     {
@@ -36,7 +77,7 @@
 
 <span id="first-reading"></span>
 
-製造途中の品に使った材料や作業の金額を、完成品から分けて記録します。このとき、月の初めに作りかけだった分の原価が<a class="lesson-term" data-lesson-term href="#lesson-term-open-wip">月初仕掛品</a>、月の終わりにも作りかけている分の原価が<a class="lesson-term" data-lesson-term href="#lesson-term-close-wip">月末仕掛品</a>です。月初からの原価と、その月に製造へ使った原価を合わせてみましょう。完成した品に対応する<a class="lesson-term" data-lesson-term href="#lesson-term-finished-cost">完成原価</a>と、作りかけの品に対応する月末仕掛品に分かれます。
+仕掛品は、材料や作業を加えている途中で、まだ製造を終えていない品物です。月の初めに残るものを<a class="lesson-term" data-lesson-term href="#lesson-term-open-wip">月初仕掛品</a>、月の終わりに残るものを<a class="lesson-term" data-lesson-term href="#lesson-term-close-wip">月末仕掛品</a>と呼びます。それぞれに集まっている材料費や作業の金額が、月初仕掛品原価・月末仕掛品原価です。月初からの原価と、その月に製造へ使った原価を合わせてみましょう。完成した品に対応する<a class="lesson-term" data-lesson-term href="#lesson-term-finished-cost">完成原価</a>と、作りかけの品に対応する月末仕掛品に分かれます。
 
 月末の区分を決める手掛かりは、作業票や完了記録です。材料を出しただけでは、品物が完成したかどうかは分かりません。どの仕事が完了しているかを先に確かめれば、まだ途中の仕事に使った金額まで完成原価に含めずに済みます。完成品を販売したときの計算は、次の章で学びます。
 
@@ -136,6 +177,23 @@ Rの材料費は12×800＝9,600円、労務費は5×1,600＝8,000円、配賦額
 
 6月初めへ引き継ぐ仕掛品はRの51,000円です。6月1日に必要な検査に合格し、それまでに追加の製造費用がなければ、51,000円を6月の完成分へ移します。6月に製品置場へ運んだKは、5月の完成分に含まれているため、6月の仕掛品から改めて振り替えることはありません。
 
+<!-- cb-upgrade-unit34:start -->
+
+同じ159,000円を管理していても、どの仕事が完成したかによって原価の行き先は変わります。下では、検査の条件を一つだけ変え、合計の一致だけで見逃す誤りも比べます。
+
+<figure id="cb2-wip-inventory-scene" data-cb-visual-type="scene" class="cb-generated-illustration"><img src="/images/cost-beginner/inventory-stages-600.webp" srcset="/images/cost-beginner/inventory-stages-600.webp 600w, /images/cost-beginner/inventory-stages-1200.webp 1200w" sizes="(max-width: 700px) 100vw, 680px" width="600" height="400" loading="lazy" alt="工房の作業台に製造途中の木製玩具、棚に組立て済みの玩具、出入口に発送準備中の荷物が分かれて置かれている。"><figcaption>製造途中、完成済みで未販売、発送準備中を見分けるための架空の模式図です。発送準備や出荷だけで売上の計上月を決めず、設例で指定された引渡しなどの条件を確認します。</figcaption></figure>
+
+<section class="cb-visual-lab" id="cb2-wip-visual-lab" data-cb-lab aria-labelledby="cb2-wip-visual-lab-heading">
+<h3 id="cb2-wip-visual-lab-heading">図・資料の条件を変えて確かめる</h3>
+<p id="cb2-wip-visual-lab-intro">直前のK・R・Sの例を使います。月初54,000円と当月105,000円、各仕事の原価は同じです。必要な検査への合格日だけを読み替えてください。</p>
+<fieldset data-cb-lab-controls hidden><legend>比較する条件</legend><label for="cb2-wip-cb-choice-baseline"><input type="radio" id="cb2-wip-cb-choice-baseline" name="cb2-wip-cb-cases" data-cb-lab-choice value="baseline" aria-describedby="cb2-wip-visual-lab-intro" checked>KとSが月内に検査合格</label><label for="cb2-wip-cb-choice-all-finished"><input type="radio" id="cb2-wip-cb-choice-all-finished" name="cb2-wip-cb-cases" data-cb-lab-choice value="all-finished" aria-describedby="cb2-wip-visual-lab-intro">Rも月内に検査合格した条件</label><label for="cb2-wip-cb-choice-wrong-input"><input type="radio" id="cb2-wip-cb-choice-wrong-input" name="cb2-wip-cb-cases" data-cb-lab-choice value="wrong-input" aria-describedby="cb2-wip-visual-lab-intro">検査前の入力だけでRを完成にする誤り</label></fieldset>
+<div data-cb-lab-state="baseline" data-cb-lab-label="KとSが月内に検査合格" data-cb-lab-summary="K66,000円とS42,000円は月内に必要な検査に合格したため、完成原価は108,000円です。R51,000円は月末に未完成で残り、合計159,000円は変わりません。"><figure id="cb2-wip-state-baseline" data-cb-visual-type="graph"><svg viewBox="0 0 440 208" role="img" aria-labelledby="cb2-wip-state-baseline-title cb2-wip-state-baseline-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-wip-state-baseline-title">完成と未完成に分かれる原価</title><desc id="cb2-wip-state-baseline-desc">完成原価108,000円。月末仕掛品51,000円</desc><text x="20" y="25" font-size="20" text-anchor="start">完成と未完成に分かれる原価</text><text x="20" y="58" font-size="18" text-anchor="start">完成原価</text><text x="420" y="58" font-size="18" text-anchor="end">108,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="271.6981" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">月末仕掛品</text><text x="420" y="123" font-size="18" text-anchor="end">51,000円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="128.3019" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="196" font-size="18" text-anchor="start">同じ尺度：0〜159,000円</text></svg><figcaption>原価の合計159,000円は共通です。完成の根拠は各条件の検査日で確かめます。</figcaption></figure><figure id="cb2-wip-record-baseline" data-cb-visual-type="artifact"><svg viewBox="0 0 440 297" role="img" aria-labelledby="cb2-wip-record-baseline-title cb2-wip-record-baseline-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-wip-record-baseline-title">Rの最終検査記録</title><desc id="cb2-wip-record-baseline-desc">集計した原価：51,000円。完了入力：5月31日。検査合格：6月1日</desc><path d="M25 15 H365 L415 65 V277 H25 Z M365 15 V65 H415" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="45" y="52" font-size="20" text-anchor="start">Rの最終検査記録</text><rect x="40" y="71" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="93" font-size="18" text-anchor="start">集計した原価</text><text x="392" y="121" font-size="20" text-anchor="end">51,000円</text><rect x="40" y="135" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="157" font-size="18" text-anchor="start">完了入力</text><text x="392" y="185" font-size="20" text-anchor="end">5月31日</text><rect x="40" y="199" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="221" font-size="18" text-anchor="start">検査合格</text><text x="392" y="249" font-size="20" text-anchor="end">6月1日</text></svg><figcaption>学習用の架空の記録です。完了入力と必要な検査への合格を別の欄で読みます。</figcaption></figure><p>K66,000円とS42,000円は月内に必要な検査に合格したため、完成原価は108,000円です。R51,000円は月末に未完成で残り、合計159,000円は変わりません。</p></div>
+<div data-cb-lab-state="all-finished" data-cb-lab-label="Rも月内に検査合格した条件" data-cb-lab-summary="Rも月内に必要な検査に合格していたと条件を変えると、51,000円も完成へ移ります。完成原価159,000円、月末仕掛品0円です。原価の総額を新たに増やす処理ではありません。" hidden><figure id="cb2-wip-state-all-finished" data-cb-visual-type="graph"><svg viewBox="0 0 440 208" role="img" aria-labelledby="cb2-wip-state-all-finished-title cb2-wip-state-all-finished-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-wip-state-all-finished-title">完成と未完成に分かれる原価</title><desc id="cb2-wip-state-all-finished-desc">完成原価159,000円。月末仕掛品0円</desc><text x="20" y="25" font-size="20" text-anchor="start">完成と未完成に分かれる原価</text><text x="20" y="58" font-size="18" text-anchor="start">完成原価</text><text x="420" y="58" font-size="18" text-anchor="end">159,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="400.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">月末仕掛品</text><text x="420" y="123" font-size="18" text-anchor="end">0円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="0.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="196" font-size="18" text-anchor="start">同じ尺度：0〜159,000円</text></svg><figcaption>原価の合計159,000円は共通です。完成の根拠は各条件の検査日で確かめます。</figcaption></figure><figure id="cb2-wip-record-all-finished" data-cb-visual-type="artifact"><svg viewBox="0 0 440 297" role="img" aria-labelledby="cb2-wip-record-all-finished-title cb2-wip-record-all-finished-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-wip-record-all-finished-title">Rの最終検査記録</title><desc id="cb2-wip-record-all-finished-desc">集計した原価：51,000円。完了入力：5月31日。検査合格：5月31日</desc><path d="M25 15 H365 L415 65 V277 H25 Z M365 15 V65 H415" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="45" y="52" font-size="20" text-anchor="start">Rの最終検査記録</text><rect x="40" y="71" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="93" font-size="18" text-anchor="start">集計した原価</text><text x="392" y="121" font-size="20" text-anchor="end">51,000円</text><rect x="40" y="135" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="157" font-size="18" text-anchor="start">完了入力</text><text x="392" y="185" font-size="20" text-anchor="end">5月31日</text><rect x="40" y="199" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="221" font-size="18" text-anchor="start">検査合格</text><text x="392" y="249" font-size="20" text-anchor="end">5月31日</text></svg><figcaption>学習用の架空の記録です。完了入力と必要な検査への合格を別の欄で読みます。</figcaption></figure><p>Rも月内に必要な検査に合格していたと条件を変えると、51,000円も完成へ移ります。完成原価159,000円、月末仕掛品0円です。原価の総額を新たに増やす処理ではありません。</p></div>
+<div data-cb-lab-state="wrong-input" data-cb-lab-label="検査前の入力だけでRを完成にする誤り" data-cb-lab-summary="元の条件ではRの検査合格は翌月です。入力名だけで完成へ移すと、完成159,000円・仕掛品0円と合計は合いますが、R51,000円の置き場所を誤ります。検査記録へ戻って108,000円・51,000円へ直します。" hidden><figure id="cb2-wip-state-wrong-input" data-cb-visual-type="graph"><svg viewBox="0 0 440 208" role="img" aria-labelledby="cb2-wip-state-wrong-input-title cb2-wip-state-wrong-input-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-wip-state-wrong-input-title">完成と未完成に分かれる原価</title><desc id="cb2-wip-state-wrong-input-desc">完成原価159,000円。月末仕掛品0円</desc><text x="20" y="25" font-size="20" text-anchor="start">完成と未完成に分かれる原価</text><text x="20" y="58" font-size="18" text-anchor="start">完成原価</text><text x="420" y="58" font-size="18" text-anchor="end">159,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="400.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">月末仕掛品</text><text x="420" y="123" font-size="18" text-anchor="end">0円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="0.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="196" font-size="18" text-anchor="start">同じ尺度：0〜159,000円</text></svg><figcaption>原価の合計159,000円は共通です。完成の根拠は各条件の検査日で確かめます。</figcaption></figure><figure id="cb2-wip-record-wrong-input" data-cb-visual-type="artifact"><svg viewBox="0 0 440 297" role="img" aria-labelledby="cb2-wip-record-wrong-input-title cb2-wip-record-wrong-input-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-wip-record-wrong-input-title">Rの最終検査記録</title><desc id="cb2-wip-record-wrong-input-desc">集計した原価：51,000円。完了入力：5月31日。検査合格：6月1日</desc><path d="M25 15 H365 L415 65 V277 H25 Z M365 15 V65 H415" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="45" y="52" font-size="20" text-anchor="start">Rの最終検査記録</text><rect x="40" y="71" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="93" font-size="18" text-anchor="start">集計した原価</text><text x="392" y="121" font-size="20" text-anchor="end">51,000円</text><rect x="40" y="135" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="157" font-size="18" text-anchor="start">完了入力</text><text x="392" y="185" font-size="20" text-anchor="end">5月31日</text><rect x="40" y="199" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="221" font-size="18" text-anchor="start">検査合格</text><text x="392" y="249" font-size="20" text-anchor="end">6月1日</text></svg><figcaption>学習用の架空の記録です。完了入力と必要な検査への合格を別の欄で読みます。</figcaption></figure><p>元の条件ではRの検査合格は翌月です。入力名だけで完成へ移すと、完成159,000円・仕掛品0円と合計は合いますが、R51,000円の置き場所を誤ります。検査記録へ戻って108,000円・51,000円へ直します。</p></div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算を文章で読む</summary><dl><dt>KとSが月内に検査合格</dt><dd>K66,000円とS42,000円は月内に必要な検査に合格したため、完成原価は108,000円です。R51,000円は月末に未完成で残り、合計159,000円は変わりません。</dd><dt>Rも月内に検査合格した条件</dt><dd>Rも月内に必要な検査に合格していたと条件を変えると、51,000円も完成へ移ります。完成原価159,000円、月末仕掛品0円です。原価の総額を新たに増やす処理ではありません。</dd><dt>検査前の入力だけでRを完成にする誤り</dt><dd>元の条件ではRの検査合格は翌月です。入力名だけで完成へ移すと、完成159,000円・仕掛品0円と合計は合いますが、R51,000円の置き場所を誤ります。検査記録へ戻って108,000円・51,000円へ直します。</dd></dl></details></section>
+
+<!-- cb-upgrade-unit34:end -->
+
 ## 完成割合を勝手に仮定しない
 
 「作業が半分ほど進んだ」という情報だけで、原価全体の半分を仕掛品とすることはできません。材料を最初に全部投入する場合と、作業に応じて少しずつ使う場合では、残る原価の内容が違います。必要な条件が与えられているかを確認してください。
@@ -233,4 +291,4 @@ Rに集まった原価は13,000円です。検査が終わっているので、�
 - [日本商工会議所：原価計算初級 出題範囲・内容](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)：月末仕掛品・月末製品原価、原価集計。
 - [日本商工会議所：上位級とのつながり](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)：初級で扱う内容と計算形態の範囲。
 
-資料確認日：2026年10月28日。数値例と練習問題は独自に作成しています。
+資料確認日：2026年12月2日。数値例と練習問題は独自に作成しています。

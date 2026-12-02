@@ -1,0 +1,346 @@
+{
+  "base": "73b3d4b99f0b0db7c99e799be7fc7d8ad1a00164",
+  "checkedOn": "2026-12-02",
+  "method": "Compare all original anchors and chapter headings; verify document grows; native SVG rect geometry check. Semantic preservation manually reviewed separately.",
+  "rows": [
+    {
+      "id": "cb2-purpose",
+      "oldChars": 11928,
+      "currentChars": 20510,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "artifact",
+        "graph"
+      ],
+      "newFigureIds": {
+        "cb2-purpose-resource-scene": "scene",
+        "cb2-purpose-repair-ticket": "artifact",
+        "cb2-purpose-case-a": "graph",
+        "cb2-purpose-case-used": "graph",
+        "cb2-purpose-case-contract": "graph"
+      },
+      "labStates": [
+        "a",
+        "used",
+        "contract"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-material-use",
+      "oldChars": 12408,
+      "currentChars": 22407,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "graph",
+        "spatial"
+      ],
+      "newFigureIds": {
+        "cb2-material-use-resource-scene": "scene",
+        "cb2-material-use-stock-locations": "spatial",
+        "cb2-material-use-case-base": "graph",
+        "cb2-material-use-case-consume": "graph",
+        "cb2-material-use-case-return": "graph"
+      },
+      "labStates": [
+        "base",
+        "consume",
+        "return"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-elements",
+      "oldChars": 14137,
+      "currentChars": 23954,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "artifact",
+        "graph"
+      ],
+      "newFigureIds": {
+        "cb2-elements-payroll-record": "artifact",
+        "cb2-elements-case-pending": "graph",
+        "cb2-elements-case-inspect": "graph",
+        "cb2-elements-case-demo": "graph"
+      },
+      "labStates": [
+        "pending",
+        "inspect",
+        "demo"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-traceability",
+      "oldChars": 13412,
+      "currentChars": 22592,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "artifact",
+        "graph"
+      ],
+      "newFigureIds": {
+        "cb2-traceability-equipment-evidence": "artifact",
+        "cb2-traceability-case-base": "graph",
+        "cb2-traceability-case-b": "graph",
+        "cb2-traceability-case-a": "graph"
+      },
+      "labStates": [
+        "base",
+        "b",
+        "a"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-departments",
+      "oldChars": 11869,
+      "currentChars": 21792,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "graph",
+        "spatial"
+      ],
+      "newFigureIds": {
+        "cb2-departments-department-plan": "spatial",
+        "cb2-departments-case-equal": "graph",
+        "cb2-departments-case-area": "graph",
+        "cb2-departments-case-rent": "graph"
+      },
+      "labStates": [
+        "equal",
+        "area",
+        "rent"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-matched-revenue",
+      "oldChars": 11765,
+      "currentChars": 22113,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "graph",
+        "timeline"
+      ],
+      "newFigureIds": {
+        "cb2-matched-revenue-completion-timeline": "timeline",
+        "cb2-matched-revenue-case-m": "graph",
+        "cb2-matched-revenue-case-both": "graph",
+        "cb2-matched-revenue-case-none": "graph"
+      },
+      "labStates": [
+        "m",
+        "both",
+        "none"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-profit-boundary",
+      "oldChars": 13631,
+      "currentChars": 39777,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "artifact",
+        "spatial"
+      ],
+      "newFigureIds": {
+        "cb2-profit-boundary-profit-statement": "artifact",
+        "cb2-profit-boundary-case-before": "spatial",
+        "cb2-profit-boundary-case-correct": "spatial",
+        "cb2-profit-boundary-case-all": "spatial"
+      },
+      "labStates": [
+        "before",
+        "correct",
+        "all"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-classification-case",
+      "oldChars": 11676,
+      "currentChars": 20402,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "artifact",
+        "graph"
+      ],
+      "newFigureIds": {
+        "cb2-classification-case-electricity-source": "artifact",
+        "cb2-classification-case-case-base": "graph",
+        "cb2-classification-case-case-a": "graph",
+        "cb2-classification-case-case-b": "graph"
+      },
+      "labStates": [
+        "base",
+        "a",
+        "b"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-materials",
+      "oldChars": 15009,
+      "currentChars": 24908,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "artifact",
+        "graph"
+      ],
+      "newFigureIds": {
+        "cb2-materials-return-ticket": "artifact",
+        "cb2-materials-case-before": "graph",
+        "cb2-materials-case-returned": "graph",
+        "cb2-materials-case-correct": "graph"
+      },
+      "labStates": [
+        "before",
+        "returned",
+        "correct"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-labor-expenses",
+      "oldChars": 15671,
+      "currentChars": 25958,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "graph",
+        "spatial"
+      ],
+      "newFigureIds": {
+        "cb2-labor-expenses-resource-scene": "scene",
+        "cb2-labor-expenses-meter-objects": "spatial",
+        "cb2-labor-expenses-case-known": "graph",
+        "cb2-labor-expenses-case-missing": "graph",
+        "cb2-labor-expenses-case-changed": "graph"
+      },
+      "labStates": [
+        "known",
+        "missing",
+        "changed"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-allocation",
+      "oldChars": 13259,
+      "currentChars": 20598,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "artifact",
+        "graph"
+      ],
+      "newFigureIds": {
+        "cb2-allocation-time-evidence": "artifact",
+        "cb2-allocation-case-wrong": "graph",
+        "cb2-allocation-case-correct": "graph",
+        "cb2-allocation-case-dedicated": "graph"
+      },
+      "labStates": [
+        "wrong",
+        "correct",
+        "dedicated"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-department-cost-route",
+      "oldChars": 16946,
+      "currentChars": 27727,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "graph",
+        "spatial"
+      ],
+      "newFigureIds": {
+        "cb2-department-cost-route-building-plan": "spatial",
+        "cb2-department-cost-route-case-base": "graph",
+        "cb2-department-cost-route-case-selling": "graph",
+        "cb2-department-cost-route-case-factory": "graph"
+      },
+      "labStates": [
+        "base",
+        "selling",
+        "factory"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-cost-flow",
+      "oldChars": 12866,
+      "currentChars": 22532,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "artifact",
+        "graph"
+      ],
+      "newFigureIds": {
+        "cb2-cost-flow-product-ledger": "ledger",
+        "cb2-cost-flow-case-wrong": "graph",
+        "cb2-cost-flow-case-completion": "graph",
+        "cb2-cost-flow-case-correct": "graph"
+      },
+      "labStates": [
+        "wrong",
+        "completion",
+        "correct"
+      ],
+      "SVGRectBoundsPass": true
+    },
+    {
+      "id": "cb2-cost-sheet-audit",
+      "oldChars": 8348,
+      "currentChars": 20126,
+      "allOldAnchorsPreserved": true,
+      "allOldHeadingsPreserved": true,
+      "uniqueIds": true,
+      "nativeFamilies": [
+        "artifact",
+        "graph"
+      ],
+      "newFigureIds": {
+        "cb2-cost-sheet-audit-original-document": "artifact",
+        "cb2-cost-sheet-audit-case-duplicate": "graph",
+        "cb2-cost-sheet-audit-case-correct": "graph",
+        "cb2-cost-sheet-audit-case-b": "graph"
+      },
+      "labStates": [
+        "duplicate",
+        "correct",
+        "b"
+      ],
+      "SVGRectBoundsPass": true
+    }
+  ]
+}

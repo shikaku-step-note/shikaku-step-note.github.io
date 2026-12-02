@@ -1,19 +1,63 @@
 ---
 {
-  "stableId":"cb2-product-profit","qualification":"cost-beginner","title":"製品別利益の計算｜配賦と営業利益の逆算",
-  "description":"製品ごとの売上、売上原価、販管費を集計します。配賦基準で利益が変わる理由と、営業利益から売上原価・在庫を逆算する方法を学びます。",
-  "order":18,"minutes":107,"sample":false,"unit":3,"subject":"cost","syllabus":[3],"scopeLabel":"原価計算初級の現行出題範囲に基づく独自教材。2026年度・2027年度とも範囲変更なし。","updated":"2026-11-18",
-  "objectives":["二製品の直接費・配賦費から製造原価と単位原価を組み立てる","数量と在庫条件を使い、製品別の売上原価・売上総利益・営業利益を計算する","配賦基準と直接把握できる費用を区別し、全体との一致と利益比較の条件を説明する"],
-  "prerequisite":"直課と配賦、仕掛品・製品の原価の流れ、売上総利益と営業利益を求める課を終えてください。",
-  "keywords":["製品別損益","原価明細","共通販管費","配賦基準","製品別営業利益","検算","製品別利益の計算"],
-  "glossary":[
-    {"term":"原価明細","definition":"材料費・労務費・経費など、原価を構成する項目の内訳を示す表。"},
-    {"term":"製品別損益","definition":"製品ごとの売上高と対応する費用を集計して求める利益または損失。"},
-    {"term":"共通販管費","definition":"複数の製品やサービスの販売・管理に共通して発生し、対象別に直接把握していない費用。"},
-    {"term":"売上高比による配賦","definition":"共通費を各対象の売上高が合計売上高に占める割合で分ける方法。"},
-    {"term":"配賦前利益","definition":"対象別に直接把握した費用等を引いた後、指定した共通費を配る前の利益。何を控除したかの確認が必要。"},
-    {"term":"製品別営業利益","definition":"製品別売上総利益から、その製品の販売費及び一般管理費を差し引いた利益。"},
-    {"term":"行列の検算","definition":"対象別の縦合計と費目別の横合計など、異なる方向から集計して同じ全体額になるかを確かめること。"}
+  "stableId": "cb2-product-profit",
+  "qualification": "cost-beginner",
+  "title": "製品別利益の計算｜配賦と営業利益の逆算",
+  "description": "製品ごとの売上、売上原価、販管費を集計します。配賦基準で利益が変わる理由と、営業利益から売上原価・在庫を逆算する方法を学びます。",
+  "order": 18,
+  "minutes": 119,
+  "sample": false,
+  "unit": 3,
+  "subject": "cost",
+  "syllabus": [
+    3
+  ],
+  "scopeLabel": "原価計算初級の現行出題範囲に基づく独自教材。2026年度・2027年度とも範囲変更なし。",
+  "updated": "2026-12-02",
+  "objectives": [
+    "二製品の直接費・配賦費から製造原価と単位原価を組み立てる",
+    "数量と在庫条件を使い、製品別の売上原価・売上総利益・営業利益を計算する",
+    "配賦基準と直接把握できる費用を区別し、全体との一致と利益比較の条件を説明する"
+  ],
+  "prerequisite": "直課と配賦、仕掛品・製品の原価の流れ、売上総利益と営業利益を求める課を終えてください。",
+  "keywords": [
+    "製品別損益",
+    "原価明細",
+    "共通販管費",
+    "配賦基準",
+    "製品別営業利益",
+    "検算",
+    "製品別利益の計算"
+  ],
+  "glossary": [
+    {
+      "term": "原価明細",
+      "definition": "材料費・労務費・経費など、原価を構成する項目の内訳を示す表。"
+    },
+    {
+      "term": "製品別損益",
+      "definition": "製品ごとの売上高と対応する費用を集計して求める利益または損失。"
+    },
+    {
+      "term": "共通販管費",
+      "definition": "複数の製品やサービスの販売・管理に共通して発生し、対象別に直接把握していない費用。"
+    },
+    {
+      "term": "売上高比による配賦",
+      "definition": "共通費を各対象の売上高が合計売上高に占める割合で分ける方法。"
+    },
+    {
+      "term": "配賦前利益",
+      "definition": "対象別に直接把握した費用等を引いた後、指定した共通費を配る前の利益。何を控除したかの確認が必要。"
+    },
+    {
+      "term": "製品別営業利益",
+      "definition": "製品別売上総利益から、その製品の販売費及び一般管理費を差し引いた利益。"
+    },
+    {
+      "term": "行列の検算",
+      "definition": "対象別の縦合計と費目別の横合計など、異なる方向から集計して同じ全体額になるかを確かめること。"
+    }
   ],
   "inlineGlossary": [
     {
@@ -139,6 +183,23 @@ Aの売上総利益70,000円、B25,000円、各製品に直接対応する販管
 
 この条件付きの例は、配賦後利益の意味を確かめるためのものです。実際に事業の継続可否を判断するには、費用が減る条件や他製品への影響などを調べる必要があります。それらを確認せずに、赤字製品をやめれば全体も25,000円改善すると決めつけないでください。
 
+<!-- cb-upgrade-unit34:start -->
+
+共通費の合計が正しいことと、各製品へ指定どおりに負担させたことは、別々に確かめます。売上高比で配る指示を読むときは、製造間接費に使った作業時間の比を持ち込まないようにします。
+
+<figure id="cb2-product-profit-sga-order" data-cb-visual-type="artifact"><svg viewBox="0 0 440 361" role="img" aria-labelledby="cb2-product-profit-sga-order-title cb2-product-profit-sga-order-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-product-profit-sga-order-title">共通管理費の配賦指示</title><desc id="cb2-product-profit-sga-order-desc">当月の共通費：37,000円。売上高：A210,000円／B160,000円。配賦する基準：当月の売上高比。期間の扱い：当月の販管費に全額計上</desc><path d="M25 15 H365 L415 65 V341 H25 Z M365 15 V65 H415" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="45" y="52" font-size="20" text-anchor="start">共通管理費の配賦指示</text><rect x="40" y="71" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="93" font-size="18" text-anchor="start">当月の共通費</text><text x="392" y="121" font-size="20" text-anchor="end">37,000円</text><rect x="40" y="135" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="157" font-size="18" text-anchor="start">売上高</text><text x="392" y="185" font-size="20" text-anchor="end">A210,000円／B160,000円</text><rect x="40" y="199" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="221" font-size="18" text-anchor="start">配賦する基準</text><text x="392" y="249" font-size="20" text-anchor="end">当月の売上高比</text><rect x="40" y="263" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="285" font-size="18" text-anchor="start">期間の扱い</text><text x="392" y="313" font-size="20" text-anchor="end">当月の販管費に全額計上</text></svg><figcaption>例題1の学習用指示書です。金額欄と基準欄の両方を照合し、どの条件で計算したかを残します。</figcaption></figure>
+
+<section class="cb-visual-lab" id="cb2-product-profit-visual-lab" data-cb-lab aria-labelledby="cb2-product-profit-visual-lab-heading">
+<h3 id="cb2-product-profit-visual-lab-heading">図・資料の条件を変えて確かめる</h3>
+<p id="cb2-product-profit-visual-lab-intro">売上総利益A78,000円・B60,800円から共通販管費を引く例です。売上高比という元の指示と、基準を変える別条件、指示を読み落とす誤りを比較します。</p>
+<fieldset data-cb-lab-controls hidden><legend>比較する条件</legend><label for="cb2-product-profit-cb-choice-sales"><input type="radio" id="cb2-product-profit-cb-choice-sales" name="cb2-product-profit-cb-cases" data-cb-lab-choice value="sales" aria-describedby="cb2-product-profit-visual-lab-intro" checked>指定された売上高比21：16</label><label for="cb2-product-profit-cb-choice-hours"><input type="radio" id="cb2-product-profit-cb-choice-hours" name="cb2-product-profit-cb-cases" data-cb-lab-choice value="hours" aria-describedby="cb2-product-profit-visual-lab-intro">別条件：作業時間比60：40</label><label for="cb2-product-profit-cb-choice-all-a"><input type="radio" id="cb2-product-profit-cb-choice-all-a" name="cb2-product-profit-cb-cases" data-cb-lab-choice value="all-a" aria-describedby="cb2-product-profit-visual-lab-intro">Aだけへ37,000円を付ける誤り</label></fieldset>
+<div data-cb-lab-state="sales" data-cb-lab-label="指定された売上高比21：16" data-cb-lab-summary="Aの営業利益57,000円、B44,800円、合計101,800円です。指定する基準が変わると、製品別の負担額と利益が変わります。この共通販管費は当月全額を引く条件なので、合計利益は同じです。"><figure id="cb2-product-profit-state-sales" data-cb-visual-type="graph"><svg viewBox="0 0 440 273" role="img" aria-labelledby="cb2-product-profit-state-sales-title cb2-product-profit-state-sales-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-product-profit-state-sales-title">製品別営業利益と全体の照合</title><desc id="cb2-product-profit-state-sales-desc">製品A57,000円。製品B44,800円。全体101,800円</desc><text x="20" y="25" font-size="20" text-anchor="start">製品別営業利益と全体の照合</text><text x="20" y="58" font-size="18" text-anchor="start">製品A</text><text x="420" y="58" font-size="18" text-anchor="end">57,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="207.2727" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">製品B</text><text x="420" y="123" font-size="18" text-anchor="end">44,800円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="162.9091" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="188" font-size="18" text-anchor="start">全体</text><text x="420" y="188" font-size="18" text-anchor="end">101,800円</text><rect x="20" y="198" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="198" width="370.1818" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="261" font-size="18" text-anchor="start">同じ尺度：0〜110,000円</text></svg><figcaption>売上総利益A78,000円・B60,800円は全条件で同じです。</figcaption></figure><p>Aの営業利益57,000円、B44,800円、合計101,800円です。指定する基準が変わると、製品別の負担額と利益が変わります。この共通販管費は当月全額を引く条件なので、合計利益は同じです。</p></div>
+<div data-cb-lab-state="hours" data-cb-lab-label="別条件：作業時間比60：40" data-cb-lab-summary="Aの営業利益55,800円、B46,000円、合計101,800円です。指定する基準が変わると、製品別の負担額と利益が変わります。この共通販管費は当月全額を引く条件なので、合計利益は同じです。" hidden><figure id="cb2-product-profit-state-hours" data-cb-visual-type="graph"><svg viewBox="0 0 440 273" role="img" aria-labelledby="cb2-product-profit-state-hours-title cb2-product-profit-state-hours-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-product-profit-state-hours-title">製品別営業利益と全体の照合</title><desc id="cb2-product-profit-state-hours-desc">製品A55,800円。製品B46,000円。全体101,800円</desc><text x="20" y="25" font-size="20" text-anchor="start">製品別営業利益と全体の照合</text><text x="20" y="58" font-size="18" text-anchor="start">製品A</text><text x="420" y="58" font-size="18" text-anchor="end">55,800円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="202.9091" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">製品B</text><text x="420" y="123" font-size="18" text-anchor="end">46,000円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="167.2727" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="188" font-size="18" text-anchor="start">全体</text><text x="420" y="188" font-size="18" text-anchor="end">101,800円</text><rect x="20" y="198" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="198" width="370.1818" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="261" font-size="18" text-anchor="start">同じ尺度：0〜110,000円</text></svg><figcaption>売上総利益A78,000円・B60,800円は全条件で同じです。</figcaption></figure><p>Aの営業利益55,800円、B46,000円、合計101,800円です。指定する基準が変わると、製品別の負担額と利益が変わります。この共通販管費は当月全額を引く条件なので、合計利益は同じです。</p></div>
+<div data-cb-lab-state="all-a" data-cb-lab-label="Aだけへ37,000円を付ける誤り" data-cb-lab-summary="Aの営業利益41,000円、B60,800円、合計101,800円です。共通費37,000円を配り切っても、売上高比という指定に反しています。全体の利益だけでは検出できない誤りです。" hidden><figure id="cb2-product-profit-state-all-a" data-cb-visual-type="graph"><svg viewBox="0 0 440 273" role="img" aria-labelledby="cb2-product-profit-state-all-a-title cb2-product-profit-state-all-a-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-product-profit-state-all-a-title">製品別営業利益と全体の照合</title><desc id="cb2-product-profit-state-all-a-desc">製品A41,000円。製品B60,800円。全体101,800円</desc><text x="20" y="25" font-size="20" text-anchor="start">製品別営業利益と全体の照合</text><text x="20" y="58" font-size="18" text-anchor="start">製品A</text><text x="420" y="58" font-size="18" text-anchor="end">41,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="149.0909" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">製品B</text><text x="420" y="123" font-size="18" text-anchor="end">60,800円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="221.0909" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="188" font-size="18" text-anchor="start">全体</text><text x="420" y="188" font-size="18" text-anchor="end">101,800円</text><rect x="20" y="198" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="198" width="370.1818" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="261" font-size="18" text-anchor="start">同じ尺度：0〜110,000円</text></svg><figcaption>売上総利益A78,000円・B60,800円は全条件で同じです。</figcaption></figure><p>Aの営業利益41,000円、B60,800円、合計101,800円です。共通費37,000円を配り切っても、売上高比という指定に反しています。全体の利益だけでは検出できない誤りです。</p></div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算を文章で読む</summary><dl><dt>指定された売上高比21：16</dt><dd>Aの営業利益57,000円、B44,800円、合計101,800円です。指定する基準が変わると、製品別の負担額と利益が変わります。この共通販管費は当月全額を引く条件なので、合計利益は同じです。</dd><dt>別条件：作業時間比60：40</dt><dd>Aの営業利益55,800円、B46,000円、合計101,800円です。指定する基準が変わると、製品別の負担額と利益が変わります。この共通販管費は当月全額を引く条件なので、合計利益は同じです。</dd><dt>Aだけへ37,000円を付ける誤り</dt><dd>Aの営業利益41,000円、B60,800円、合計101,800円です。共通費37,000円を配り切っても、売上高比という指定に反しています。全体の利益だけでは検出できない誤りです。</dd></dl></details></section>
+
+<!-- cb-upgrade-unit34:end -->
+
 ## 共通資料を読むときの順番と検算
 
 複数の設問に同じ資料を使うときも、計算途中の単位と対象を残します。最初の単位原価を誤ると、在庫と売上原価の両方へ誤りが伝わります。原価明細の全体合計を先に確認し、その後に完成数で割ると、早い段階で修正できます。
@@ -252,4 +313,4 @@ Bも全量が当月に販売されていた場合、配り方を変えると工�
 - [日本商工会議所：原価計算初級 出題範囲・内容](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)：原価集計、在庫、製品別の売上原価・販管費・利益。
 - [日本商工会議所：上位級とのつながり](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)：製品・サービス別の利益計算を重視する趣旨。
 
-資料確認日：2026年10月28日。数値例と練習問題は独自に作成しています。
+資料確認日：2026年12月2日。数値例と練習問題は独自に作成しています。

@@ -1,0 +1,753 @@
+[
+  {
+    "id": "cb2-wip",
+    "activityAnchor": "cb2-wip-visual-lab",
+    "placementBefore": "## 完成割合を勝手に仮定しない",
+    "purpose": "直前のK・R・Sの例を使います。月初54,000円と当月105,000円、各仕事の原価は同じです。必要な検査への合格日だけを読み替えてください。",
+    "states": [
+      {
+        "key": "baseline",
+        "label": "KとSが月内に検査合格",
+        "summary": "K66,000円とS42,000円は月内に必要な検査に合格したため、完成原価は108,000円です。R51,000円は月末に未完成で残り、合計159,000円は変わりません。",
+        "values": {
+          "completed": 108000,
+          "wip": 51000,
+          "total": 159000
+        }
+      },
+      {
+        "key": "all-finished",
+        "label": "Rも月内に検査合格した条件",
+        "summary": "Rも月内に必要な検査に合格していたと条件を変えると、51,000円も完成へ移ります。完成原価159,000円、月末仕掛品0円です。原価の総額を新たに増やす処理ではありません。",
+        "values": {
+          "completed": 159000,
+          "wip": 0,
+          "total": 159000
+        }
+      },
+      {
+        "key": "wrong-input",
+        "label": "検査前の入力だけでRを完成にする誤り",
+        "summary": "元の条件ではRの検査合格は翌月です。入力名だけで完成へ移すと、完成159,000円・仕掛品0円と合計は合いますが、R51,000円の置き場所を誤ります。検査記録へ戻って108,000円・51,000円へ直します。",
+        "values": {
+          "completed": 159000,
+          "wip": 0,
+          "total": 159000
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-wip-inventory-scene",
+        "scene"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  },
+  {
+    "id": "cb2-finished",
+    "activityAnchor": "cb2-finished-visual-lab",
+    "placementBefore": "## 逆算も、数量の式と原価の式を分けて進める",
+    "purpose": "直前のX30個・Y70個、販売76個の例を、倉庫図と同じ数字で比べます。販売した番号の変更と、誤った一律評価が売上原価へどう表れるかを確かめてください。",
+    "states": [
+      {
+        "key": "original",
+        "label": "出荷票どおり：X22個・Y54個",
+        "summary": "売上原価は75,520円、月末製品は23,680円です。販売は計76個で変わりません。残るX8個とY16個を、それぞれ880円と1,040円で評価し、合計99,200円を照合します。",
+        "values": {
+          "soldX": 22,
+          "soldY": 54,
+          "cogs": 75520,
+          "closing": 23680
+        }
+      },
+      {
+        "key": "corrected",
+        "label": "5個のロットを訂正：X27個・Y49個",
+        "summary": "売上原価は74,720円、月末製品は24,480円です。販売は計76個で変わりません。残るX3個とY21個を、それぞれ880円と1,040円で評価し、合計99,200円を照合します。",
+        "values": {
+          "soldX": 27,
+          "soldY": 49,
+          "cogs": 74720,
+          "closing": 24480
+        }
+      },
+      {
+        "key": "wrong-price",
+        "label": "残る24個をすべてYの単価にする誤り",
+        "summary": "売上原価は74,240円、月末製品は24,960円です。24個へ一律1,040円を掛けると、Xの8個まで高い単価になります。合計99,200円に戻っても、ロット別の対応が違うため正しい評価ではありません。",
+        "values": {
+          "soldX": 22,
+          "soldY": 54,
+          "cogs": 74240,
+          "closing": 24960
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-finished-lot-rack",
+        "spatial"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  },
+  {
+    "id": "cb2-pnl",
+    "activityAnchor": "cb2-pnl-visual-lab",
+    "placementBefore": "## 費用の集計先と、費用を負担する月を別々に直す",
+    "purpose": "直前の売上100,000円・原価55,000円・販管費20,000円の例です。外注分は当月に全量販売した製品の原価、広告分は翌月費用という条件を使います。",
+    "states": [
+      {
+        "key": "draft",
+        "label": "集計途中",
+        "summary": "売上総利益は45,000円、販管費は20,000円、営業利益は25,000円です。売上原価55,000円と販管費20,000円を引いた状態です。明細の内容と対象月をまだ直していません。",
+        "values": {
+          "sales": 100000,
+          "cogs": 55000,
+          "sga": 20000,
+          "grossProfit": 45000,
+          "operatingProfit": 25000
+        }
+      },
+      {
+        "key": "reclass",
+        "label": "外注加工費5,000円の組替え",
+        "summary": "売上総利益は40,000円、販管費は15,000円、営業利益は25,000円です。組替えだけでは同じ月の総費用は変わらず、営業利益25,000円を保ちます。",
+        "values": {
+          "sales": 100000,
+          "cogs": 60000,
+          "sga": 15000,
+          "grossProfit": 40000,
+          "operatingProfit": 25000
+        }
+      },
+      {
+        "key": "period",
+        "label": "翌月広告費2,500円も外す",
+        "summary": "売上総利益は40,000円、販管費は12,500円、営業利益は27,500円です。翌月広告費を当月から外すため、当月の総費用が2,500円減り、営業利益が同額増えます。",
+        "values": {
+          "sales": 100000,
+          "cogs": 60000,
+          "sga": 12500,
+          "grossProfit": 40000,
+          "operatingProfit": 27500
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-pnl-expense-slip",
+        "artifact"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  },
+  {
+    "id": "cb2-product-profit",
+    "activityAnchor": "cb2-product-profit-visual-lab",
+    "placementBefore": "## 共通資料を読むときの順番と検算",
+    "purpose": "売上総利益A78,000円・B60,800円から共通販管費を引く例です。売上高比という元の指示と、基準を変える別条件、指示を読み落とす誤りを比較します。",
+    "states": [
+      {
+        "key": "sales",
+        "label": "指定された売上高比21：16",
+        "summary": "Aの営業利益57,000円、B44,800円、合計101,800円です。指定する基準が変わると、製品別の負担額と利益が変わります。この共通販管費は当月全額を引く条件なので、合計利益は同じです。",
+        "values": {
+          "sgaA": 21000,
+          "sgaB": 16000,
+          "profitA": 57000,
+          "profitB": 44800,
+          "total": 101800
+        }
+      },
+      {
+        "key": "hours",
+        "label": "別条件：作業時間比60：40",
+        "summary": "Aの営業利益55,800円、B46,000円、合計101,800円です。指定する基準が変わると、製品別の負担額と利益が変わります。この共通販管費は当月全額を引く条件なので、合計利益は同じです。",
+        "values": {
+          "sgaA": 22200,
+          "sgaB": 14800,
+          "profitA": 55800,
+          "profitB": 46000,
+          "total": 101800
+        }
+      },
+      {
+        "key": "all-a",
+        "label": "Aだけへ37,000円を付ける誤り",
+        "summary": "Aの営業利益41,000円、B60,800円、合計101,800円です。共通費37,000円を配り切っても、売上高比という指定に反しています。全体の利益だけでは検出できない誤りです。",
+        "values": {
+          "sgaA": 37000,
+          "sgaB": 0,
+          "profitA": 41000,
+          "profitB": 60800,
+          "total": 101800
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-product-profit-sga-order",
+        "artifact"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  },
+  {
+    "id": "cb2-services",
+    "activityAnchor": "cb2-services-visual-lab",
+    "placementBefore": "### 自分で対象と単位を決める練習",
+    "purpose": "直前のA4時間・B2時間、設備費9,000円の例です。Bの設備使用の条件だけを変え、数値が同じでも判断根拠が違う場合を確かめます。",
+    "states": [
+      {
+        "key": "all-use",
+        "label": "Bも設備を2時間使用",
+        "summary": "Aの完了原価28,000円、Bの繰越原価14,000円、営業利益18,000円です。配賦は設備を使った時間で行い、その後に完了した原価と未完了で残す原価を分けます。",
+        "values": {
+          "overheadA": 6000,
+          "overheadB": 3000,
+          "costA": 28000,
+          "costB": 14000,
+          "profit": 18000,
+          "equipmentUsedByB": true
+        }
+      },
+      {
+        "key": "only-a",
+        "label": "別条件：Bは設備を使わない",
+        "summary": "Aの完了原価31,000円、Bの繰越原価11,000円、営業利益15,000円です。配賦は設備を使った時間で行い、その後に完了した原価と未完了で残す原価を分けます。",
+        "values": {
+          "overheadA": 9000,
+          "overheadB": 0,
+          "costA": 31000,
+          "costB": 11000,
+          "profit": 15000,
+          "equipmentUsedByB": false
+        }
+      },
+      {
+        "key": "ignored-b",
+        "label": "Bも使ったのにAだけで割る誤り",
+        "summary": "Aの完了原価31,000円、Bの繰越原価11,000円、営業利益15,000円です。Bが設備を使った時間を除くと、Aへ3,000円を余分に負担させます。計算額が「Bは使わない」条件と同じでも、資料の事実に反するので誤りです。",
+        "values": {
+          "overheadA": 9000,
+          "overheadB": 0,
+          "costA": 31000,
+          "costB": 11000,
+          "profit": 15000,
+          "equipmentUsedByB": true
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-services-repair-order",
+        "artifact"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  },
+  {
+    "id": "cb2-monthly-profit-statement",
+    "activityAnchor": "cb2-monthly-profit-statement-visual-lab",
+    "placementBefore": "## 売上原価の計算が合っても、在庫の分類は別に照合する",
+    "purpose": "Aの月末残高の訂正を独立した二つの条件として比べます。他の額は正しく、月末製品の評価と月末仕掛品の評価は別に確定するという設例です。",
+    "states": [
+      {
+        "key": "original",
+        "label": "Aの元の評価表",
+        "summary": "Aの完成原価46,000円、売上原価40,000円、営業利益23,500円です。Aの月初仕掛品8,000円、当月製造費48,000円、月初製品9,000円を順に使った元の表です。",
+        "values": {
+          "wip": 10000,
+          "fg": 15000,
+          "completed": 46000,
+          "cogs": 40000,
+          "profitA": 23500
+        }
+      },
+      {
+        "key": "wip",
+        "label": "Aの月末仕掛品だけ2,000円増",
+        "summary": "Aの完成原価44,000円、売上原価38,000円、営業利益25,500円です。仕掛品を増やすと、製品へ移す完成原価から変わります。",
+        "values": {
+          "wip": 12000,
+          "fg": 15000,
+          "completed": 44000,
+          "cogs": 38000,
+          "profitA": 25500
+        }
+      },
+      {
+        "key": "fg",
+        "label": "Aの月末製品だけ2,000円増",
+        "summary": "Aの完成原価46,000円、売上原価38,000円、営業利益25,500円です。製品残高だけの訂正では完成原価は46,000円のままです。売上原価から先の行が変わります。",
+        "values": {
+          "wip": 10000,
+          "fg": 17000,
+          "completed": 46000,
+          "cogs": 38000,
+          "profitA": 25500
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-monthly-profit-statement-inventory-check",
+        "artifact"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  },
+  {
+    "id": "cb2-inventory-cutoff",
+    "activityAnchor": "cb2-inventory-cutoff-visual-lab",
+    "placementBefore": "## 投入した原価そのものが別の月へ入っていたとき",
+    "purpose": "当初の6月・7月の資料へ戻り、原価12,000円の一組に着目します。完了だけが変わる場合と、売価18,000円の販売月も変わる独立条件を比べます。",
+    "states": [
+      {
+        "key": "draft",
+        "label": "当初記録：7月完成としていた",
+        "summary": "当初の6月集計は仕掛品30,000円・製品50,000円、売上原価120,000円です。原価12,000円の一組の完成日がまだ正しく反映されていません。",
+        "values": {
+          "wip": 30000,
+          "fg": 50000,
+          "cogs": 120000,
+          "sales": 220000,
+          "operatingProfit": 66000
+        }
+      },
+      {
+        "key": "completion",
+        "label": "完了票だけ6月30日と確認",
+        "summary": "原価12,000円を仕掛品から製品へ移します。引渡日は7月10日のままなので、6月の売上原価120,000円と営業利益66,000円は変わりません。",
+        "values": {
+          "wip": 18000,
+          "fg": 62000,
+          "cogs": 120000,
+          "sales": 220000,
+          "operatingProfit": 66000
+        }
+      },
+      {
+        "key": "delivery",
+        "label": "別条件：同じ組の引渡しも6月30日",
+        "summary": "この条件では同じ一組の売価18,000円も7月に記録していたとします。売上18,000円と対応原価12,000円を6月へ移し、営業利益は6,000円増え72,000円です。完成日だけの訂正と区別します。",
+        "values": {
+          "wip": 18000,
+          "fg": 50000,
+          "cogs": 132000,
+          "sales": 238000,
+          "operatingProfit": 72000
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-inventory-cutoff-event-timeline",
+        "timeline"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  },
+  {
+    "id": "cb2-behavior",
+    "activityAnchor": "cb2-behavior-visual-lab",
+    "placementBefore": "## 自分で計算してから、総額と単位を照合する",
+    "purpose": "直前の基本固定費54,000円、501個以上の追加18,000円、材料140円/個の例です。500個と501個の差を、固定費と変動費に分けて読んでください。",
+    "states": [
+      {
+        "key": "q430",
+        "label": "430個を製造する月",
+        "summary": "430個の変動費は60,200円、固定費は54,000円、総費用は114,200円です。この範囲では基本固定費54,000円が同じです。数量を掛けるのは一個当たりの変動費140円です。",
+        "values": {
+          "quantity": 430,
+          "variable": 60200,
+          "fixed": 54000,
+          "total": 114200
+        }
+      },
+      {
+        "key": "q500",
+        "label": "500個を製造する月",
+        "summary": "500個の変動費は70,000円、固定費は54,000円、総費用は124,000円です。この範囲では基本固定費54,000円が同じです。数量を掛けるのは一個当たりの変動費140円です。",
+        "values": {
+          "quantity": 500,
+          "variable": 70000,
+          "fixed": 54000,
+          "total": 124000
+        }
+      },
+      {
+        "key": "q501",
+        "label": "501個を製造する月",
+        "summary": "501個の変動費は70,140円、固定費は72,000円、総費用は142,140円です。501個で契約の範囲が変わるため、一個増やす影響は材料140円と追加固定費18,000円の合計18,140円です。",
+        "values": {
+          "quantity": 501,
+          "variable": 70140,
+          "fixed": 72000,
+          "total": 142140
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-behavior-equipment-capacity",
+        "spatial"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty.",
+    "scale": "All stacked states share 0–160000yen full400px frame; not normalized100percent."
+  },
+  {
+    "id": "cb2-contribution",
+    "activityAnchor": "cb2-contribution-visual-lab",
+    "placementBefore": "## 手順を少しずつ自分で補う練習",
+    "purpose": "直前の店頭売価1,500円、通販売価1,800円、材料700円/個の例です。一個当たりを比べ、10％と20％は別の手数料条件として選びます。",
+    "states": [
+      {
+        "key": "shop",
+        "label": "店頭：手数料なし",
+        "summary": "1個の売上1,500円から材料700円と手数料0円を引き、貢献利益は800円です。ここでは固定費をまだ引いていません。月の販売数を掛けた後で、月額の固定費を一回だけ引きます。",
+        "values": {
+          "sale": 1500,
+          "material": 700,
+          "fee": 0,
+          "contribution": 800
+        }
+      },
+      {
+        "key": "web",
+        "label": "通販：手数料10％",
+        "summary": "1個の売上1,800円から材料700円と手数料180円を引き、貢献利益は920円です。ここでは固定費をまだ引いていません。月の販売数を掛けた後で、月額の固定費を一回だけ引きます。",
+        "values": {
+          "sale": 1800,
+          "material": 700,
+          "fee": 180,
+          "contribution": 920
+        }
+      },
+      {
+        "key": "fee20",
+        "label": "別条件：通販手数料20％",
+        "summary": "1個の売上1,800円から材料700円と手数料360円を引き、貢献利益は740円です。売価が店頭より高くても、20％の手数料なら残る額は店頭800円を下回ります。経路の名前や売価だけで判断しません。",
+        "values": {
+          "sale": 1800,
+          "material": 700,
+          "fee": 360,
+          "contribution": 740
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-contribution-sale-statement",
+        "artifact"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty.",
+    "scale": "All stacked states share 0–1800yen full400px frame; materials700yen have identical width."
+  },
+  {
+    "id": "cb2-break-even",
+    "activityAnchor": "cb2-break-even-visual-lab",
+    "placementBefore": "## 自力練習：式を立ててから分岐点を検算する",
+    "purpose": "単位貢献利益450円は同じまま、500個以下と501個以上で固定費が変わる例です。グラフの点と利益の符号を比較します。",
+    "states": [
+      {
+        "key": "q500",
+        "label": "500個の利益を確かめる",
+        "summary": "500個では固定費240,000円、営業利益-15,000円です。固定費を選ぶ根拠は販売数量です。旧契約で計算した約533.33個は500個以下の範囲に入らず、採用できません。",
+        "values": {
+          "quantity": 500,
+          "unitContribution": 450,
+          "fixed": 240000,
+          "profit": -15000
+        }
+      },
+      {
+        "key": "q501",
+        "label": "501個の利益を確かめる",
+        "summary": "501個では固定費330,000円、営業利益-104,550円です。固定費を選ぶ根拠は販売数量です。旧契約で計算した約533.33個は500個以下の範囲に入らず、採用できません。",
+        "values": {
+          "quantity": 501,
+          "unitContribution": 450,
+          "fixed": 330000,
+          "profit": -104550
+        }
+      },
+      {
+        "key": "q734",
+        "label": "734個の利益を確かめる",
+        "summary": "734個では固定費330,000円、営業利益300円です。733個なら150円の赤字ですが、734個なら300円の黒字です。501個以上の契約範囲で赤字を避ける最小の整数になります。",
+        "values": {
+          "quantity": 734,
+          "unitContribution": 450,
+          "fixed": 330000,
+          "profit": 300
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-break-even-contract",
+        "artifact"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  },
+  {
+    "id": "cb2-target-profit",
+    "activityAnchor": "cb2-target-profit-visual-lab",
+    "placementBefore": "## ガイドを外して計画を立てる練習",
+    "purpose": "固定費と目標利益の合計72,000円を80件で負担する例です。売価だけを一円刻みとし、途中の金額は丸めずに比べてください。",
+    "states": [
+      {
+        "key": "p1587",
+        "label": "20％手数料・売価1,587円",
+        "summary": "一件当たりの貢献利益は899.6円、80件で71,968円です。固定費54,000円を引くと営業利益17,968円。目標18,000円を32円下回るため、この売価では足りません。",
+        "values": {
+          "price": 1587,
+          "fee": 317.4,
+          "unitContribution": 899.6,
+          "contribution": 71968.0,
+          "profit": 17968.0,
+          "target": 18000
+        }
+      },
+      {
+        "key": "p1588",
+        "label": "20％手数料・売価1,588円",
+        "summary": "一件当たりの貢献利益は900.4円、80件で72,032円です。固定費54,000円を引くと営業利益18,032円。目標18,000円を満たします。20％の条件では一円安い候補が届かないことも確かめます。",
+        "values": {
+          "price": 1588,
+          "fee": 317.6,
+          "unitContribution": 900.4,
+          "contribution": 72032.0,
+          "profit": 18032.0,
+          "target": 18000
+        }
+      },
+      {
+        "key": "fixed-fee",
+        "label": "別条件：一件200円・売価1,470円",
+        "summary": "一件当たりの貢献利益は900円、80件で72,000円です。固定費54,000円を引くと営業利益18,000円。手数料が円額で一定なら、売価を変えても200円のままです。20％の式とは別の契約なので、同じ割り算を使いません。",
+        "values": {
+          "price": 1470,
+          "fee": 200,
+          "unitContribution": 900,
+          "contribution": 72000,
+          "profit": 18000,
+          "target": 18000
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-target-profit-fee-contract",
+        "artifact"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  },
+  {
+    "id": "cb2-safety-changes",
+    "activityAnchor": "cb2-safety-changes-visual-lab",
+    "placementBefore": "## 自力比較：原価削減案と設備案を混ぜずに比べる",
+    "purpose": "直前の案Aと案Bの売上高だけを同額ずつ変えます。安全余裕はCVPの意味を確かめる補足で、実際の需要の確かさを表す指標ではありません。",
+    "states": [
+      {
+        "key": "s400000",
+        "label": "売上高400,000円",
+        "summary": "売上高400,000円で、案Aの営業利益は32,000円、案Bは48,000円です。両案の分岐点は320,000円ですが、売上の変化に対する利益の傾きは同じではありません。安全余裕率だけで損益の変化額を決めません。",
+        "values": {
+          "sales": 400000,
+          "profitA": 32000.0,
+          "profitB": 48000.0,
+          "breakEvenSales": 320000
+        }
+      },
+      {
+        "key": "s350000",
+        "label": "売上高350,000円",
+        "summary": "売上高350,000円で、案Aの営業利益は12,000円、案Bは18,000円です。両案の分岐点は320,000円ですが、売上の変化に対する利益の傾きは同じではありません。安全余裕率だけで損益の変化額を決めません。",
+        "values": {
+          "sales": 350000,
+          "profitA": 12000.0,
+          "profitB": 18000.0,
+          "breakEvenSales": 320000
+        }
+      },
+      {
+        "key": "s300000",
+        "label": "売上高300,000円",
+        "summary": "売上高300,000円で、案Aの営業利益は-8,000円、案Bは-12,000円です。共通の分岐点320,000円を下回るため両案とも赤字です。案Bは売上1円当たりの利益変化が大きく、損失も大きくなります。",
+        "values": {
+          "sales": 300000,
+          "profitA": -8000.0,
+          "profitB": -12000.0,
+          "breakEvenSales": 320000
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-safety-changes-plan-evidence",
+        "artifact"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  },
+  {
+    "id": "cb2-cvp-planning-case",
+    "activityAnchor": "cb2-cvp-planning-case-visual-lab",
+    "placementBefore": "用語の復習では、1件当たりの**貢献利益**",
+    "purpose": "直前の現行75人・値上げ案55人の例を使います。現行は一人2,500円・固定費72,000円、新案は2,900円・78,000円で、材料費は一人1,100円のままです。",
+    "states": [
+      {
+        "key": "current",
+        "label": "現行：2,500円・75人",
+        "summary": "75人なら一人当たり貢献利益1,400円、営業利益33,000円です。この33,000円を、新しい計画でも維持する目標として比較します。",
+        "values": {
+          "price": 2500,
+          "quantity": 75,
+          "unitContribution": 1400,
+          "fixed": 72000,
+          "profit": 33000,
+          "newCapacity": 60
+        }
+      },
+      {
+        "key": "proposal",
+        "label": "値上げ案：2,900円・55人",
+        "summary": "55人なら一人当たり貢献利益1,800円、営業利益21,000円です。現行より分岐点が低くなっても、この見込み人数で同じ利益を残せるかは別に計算します。",
+        "values": {
+          "price": 2900,
+          "quantity": 55,
+          "unitContribution": 1800,
+          "fixed": 78000,
+          "profit": 21000,
+          "newCapacity": 60
+        }
+      },
+      {
+        "key": "maintain",
+        "label": "現行利益を確保：62人",
+        "summary": "62人なら一人当たり貢献利益1,800円、営業利益33,600円です。現行の33,000円を超えます。ただし値上げ案の受入上限60人という条件では実行できない人数です。利益式と人数の制約を両方満たす必要があります。",
+        "values": {
+          "price": 2900,
+          "quantity": 62,
+          "unitContribution": 1800,
+          "fixed": 78000,
+          "profit": 33600,
+          "newCapacity": 60
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-cvp-planning-case-reservation-sheet",
+        "artifact"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  },
+  {
+    "id": "cb2-mix-planning",
+    "activityAnchor": "cb2-mix-planning-visual-lab",
+    "placementBefore": "## 組数が割り切れない場合は、分岐点と実行できる数量を分ける",
+    "purpose": "直前のA売価1,000円・単位変動費600円、B売価2,000円・単位変動費900円、固定費180,500円の例です。構成と販売上限の条件をそれぞれ確認してください。",
+    "states": [
+      {
+        "key": "base",
+        "label": "A2個・B1個を95組",
+        "summary": "A190個とB95個から貢献利益180,500円が得られ、固定費180,500円を引くと営業利益0円です。貢献利益と固定費がちょうど一致します。この結論は2対1の販売構成を維持する条件に基づきます。",
+        "values": {
+          "A": 190,
+          "B": 95,
+          "groups": 95,
+          "contribution": 180500,
+          "fixed": 180500,
+          "profit": 0
+        }
+      },
+      {
+        "key": "limit",
+        "label": "A2個・B1個を上限90組",
+        "summary": "A180個とB90個から貢献利益171,000円が得られ、固定費180,500円を引くと営業利益-9,500円です。Bの上限90個がある条件では90組までです。Aに余りがあっても、2対1の構成のままBを追加することはできません。",
+        "values": {
+          "A": 180,
+          "B": 90,
+          "groups": 90,
+          "contribution": 171000,
+          "fixed": 180500,
+          "profit": -9500
+        }
+      },
+      {
+        "key": "different",
+        "label": "別構成：A1個・B2個を70組",
+        "summary": "A70個とB140個から貢献利益182,000円が得られ、固定費180,500円を引くと営業利益1,500円です。構成が変わるので、一組の売上高も貢献利益も別に計算します。最初の47.5％を使い続けません。",
+        "values": {
+          "A": 70,
+          "B": 140,
+          "groups": 70,
+          "contribution": 182000,
+          "fixed": 180500,
+          "profit": 1500
+        }
+      }
+    ],
+    "staticFigures": [
+      [
+        "cb2-mix-planning-composition",
+        "spatial"
+      ]
+    ],
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  },
+  {
+    "id": "cb2-missing-cell-reconciliation",
+    "activityAnchor": "cb2-missing-cell-reconciliation-visual-lab",
+    "staticFigures": [
+      [
+        "cb2-missing-cell-reconciliation-source-record",
+        "artifact"
+      ]
+    ],
+    "states": [
+      {
+        "key": "profit",
+        "label": "確認済み利益から逆算",
+        "summary": "Yの月末製品は60,000円・40個、全体の営業利益は86,000円です。営業利益を確定値として全体の売上原価へ戻り、Xの分を除いてYを求めます。",
+        "values": {
+          "closingY": 60000,
+          "profit": 86000,
+          "status": "営業利益86,000円は確認済み"
+        }
+      },
+      {
+        "key": "records",
+        "label": "販売58個を原票で確認",
+        "summary": "Yの月末製品は63,000円・42個、全体の営業利益は89,000円です。独立した記録でYの販売58個と他の条件が正しいと確認したため、集計途中の営業利益を89,000円へ直せます。",
+        "values": {
+          "closingY": 63000,
+          "profit": 89000,
+          "status": "他の条件と販売58個を確認済み"
+        }
+      },
+      {
+        "key": "conflict",
+        "label": "資料が食い違い未確認",
+        "summary": "利益86,000円からはYの月末40個、販売58個の記録からは月末42個になります。どちらも未確認なので、この時点で一方へ決めません。対象月や引渡記録・原価明細を照合し、どの条件を確定できるかを調べます。",
+        "values": {
+          "closingY": null,
+          "profit": null,
+          "status": "利益と販売数量は未確認"
+        }
+      }
+    ],
+    "purpose": "例題2・3の工房の資料です。何を正しいと確認したかを変えると、計算で確定できる値と、保留する値が変わります。根拠と計算結果を一緒に読んでください。",
+    "verification": "All three states exercised at 320px and1280px in actual preview; no document overflow or qualifying SVG text outside viewBox. Initial live region intentionally empty."
+  }
+]

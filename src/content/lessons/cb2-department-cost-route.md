@@ -1,71 +1,5 @@
 ---
-{
-  "stableId": "cb2-department-cost-route",
-  "qualification": "cost-beginner",
-  "title": "共通費を部門から製品へ配賦する｜工場と販売部門の家賃",
-  "description": "共通の建物代を製造と販売の部門へ分け、機械時間・作業時間で製品X・Yの原価を求めます。部門の使用面積を訂正したとき、在庫・売上原価・営業利益へどう伝わるかを表と例題で確認します。",
-  "order": 12,
-  "minutes": 78,
-  "sample": false,
-  "updated": "2026-11-18",
-  "unit": 2,
-  "syllabus": [
-    1,
-    3
-  ],
-  "scopeLabel": "原価計算初級・現行範囲の基礎を組み合わせた独自演習",
-  "subject": "cost",
-  "objectives": [
-    "共通の請求額を用途と使用面積から部門へ分け、製造間接費と販管費に整理する",
-    "部門ごとに指定された時間を使い、製品別の負担額と完成品の単位原価を求める",
-    "使用面積の訂正で変わる製品原価、販売分、在庫、営業利益を順に検算する"
-  ],
-  "prerequisite": "部門固有費・共通費、配賦基準と配賦率を学んでから進みます。製品に費用を集める計算を、部門から始めて練習します。",
-  "keywords": [
-    "部門共通費",
-    "配賦",
-    "配賦率",
-    "製造間接費",
-    "販管費",
-    "部門から製品",
-    "部門共通費 配賦 計算",
-    "工場と販売部門の家賃",
-    "製造原価と販管費"
-  ],
-  "glossary": [],
-  "inlineGlossary": [
-    {
-      "id": "department-common",
-      "term": "部門共通費",
-      "definition": "複数の部門の活動に共通してかかる費用。負担の根拠となる面積などの資料から、部門別の金額に分けます。"
-    },
-    {
-      "id": "department-specific",
-      "term": "部門固有費",
-      "definition": "請求書や作業記録を見て、どの部門で生じたかを金額まで確かめられる費用。部門の中で複数の製品に共通することもあります。"
-    },
-    {
-      "id": "manufacturing-overhead",
-      "term": "製造間接費",
-      "definition": "製造にかかった費用のうち、特定の製品に直接結び付けられないもの。指定された基準で製品に配賦します。"
-    },
-    {
-      "id": "selling-admin",
-      "term": "販売費および一般管理費",
-      "definition": "販売活動や会社全体の管理活動にかかる費用。製造原価の集計とは分け、営業利益を求める段階で売上総利益から引きます。"
-    },
-    {
-      "id": "allocation-base",
-      "term": "配賦基準",
-      "definition": "共通する費用を分けるための尺度。この章では、使用面積、機械の運転時間、担当者の作業時間を使い分けます。"
-    },
-    {
-      "id": "unit-cost",
-      "term": "単位原価",
-      "definition": "製品一個当たりの原価。ここでは、同じ条件で完成した製品の原価を完成数量で割って求めます。"
-    }
-  ]
-}
+{"stableId":"cb2-department-cost-route","qualification":"cost-beginner","title":"共通費を部門から製品へ配賦する｜工場と販売部門の家賃","description":"共通の建物代を製造と販売の部門へ分け、機械時間・作業時間で製品X・Yの原価を求めます。部門の使用面積を訂正したとき、在庫・売上原価・営業利益へどう伝わるかを表と例題で確認します。","order": 12,"minutes":90,"sample":false,"updated":"2026-12-02","unit":2,"syllabus":[1,3],"scopeLabel":"原価計算初級・現行範囲の基礎を組み合わせた独自演習","subject":"cost","objectives":["共通の請求額を用途と使用面積から部門へ分け、製造間接費と販管費に整理する","部門ごとに指定された時間を使い、製品別の負担額と完成品の単位原価を求める","使用面積の訂正で変わる製品原価、販売分、在庫、営業利益を順に検算する"],"prerequisite":"部門固有費・共通費、配賦基準と配賦率を学んでから進みます。製品に費用を集める計算を、部門から始めて練習します。","keywords":["部門共通費","配賦","配賦率","製造間接費","販管費","部門から製品","部門共通費 配賦 計算","工場と販売部門の家賃","製造原価と販管費"],"glossary":[],"inlineGlossary":[{"id":"department-common","term":"部門共通費","definition":"複数の部門の活動に共通してかかる費用。負担の根拠となる面積などの資料から、部門別の金額に分けます。"},{"id":"department-specific","term":"部門固有費","definition":"請求書や作業記録を見て、どの部門で生じたかを金額まで確かめられる費用。部門の中で複数の製品に共通することもあります。"},{"id":"manufacturing-overhead","term":"製造間接費","definition":"製造にかかった費用のうち、特定の製品に直接結び付けられないもの。指定された基準で製品に配賦します。"},{"id":"selling-admin","term":"販売費および一般管理費","definition":"販売活動や会社全体の管理活動にかかる費用。製造原価の集計とは分け、営業利益を求める段階で売上総利益から引きます。"},{"id":"allocation-base","term":"配賦基準","definition":"共通する費用を分けるための尺度。この章では、使用面積、機械の運転時間、担当者の作業時間を使い分けます。"},{"id":"unit-cost","term":"単位原価","definition":"製品一個当たりの原価。ここでは、同じ条件で完成した製品の原価を完成数量で割って求めます。"}]}
 ---
 
 建物を複数の部門で使う場合、一枚の家賃請求書から、そのまま製品一つの負担額を読むことはできません。まず、どの部門が建物のどの範囲を使ったかを調べ、請求額を部門に分けます。この段階で、工場に集める分と、売場などの販売活動に集める分が決まります。
@@ -87,6 +21,8 @@
 ### 例題1　家賃72,000円のうち、製造と販売はいくらか
 
 この工房の当月の家賃は72,000円です。共用通路など別に計算する面積はなく、三部門の使用面積の合計が請求書の対象と一致します。切削と仕上には、家賃とは別に、それぞれ28,000円と42,000円の部門固有の製造間接費があります。
+
+<figure id="cb2-department-cost-route-building-plan" data-cb-visual-type="spatial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 300" width="432" height="300" role="img" aria-labelledby="cb2-department-cost-route-building-plan-title cb2-department-cost-route-building-plan-desc"><title id="cb2-department-cost-route-building-plan-title">建物120㎡の使用区分</title><desc id="cb2-department-cost-route-building-plan-desc">切削60平方メートル、仕上30平方メートル、販売30平方メートル。作業台を置いた工房の平面模式図。縦の長さは共通で、部屋の幅を面積60：30：30の比にしています。家賃72,000円はこの120㎡で分けます。</desc><g font-family="sans-serif" font-size="18" fill="currentColor"><text x="16" y="28" font-size="20" text-anchor="start" fill="currentColor">建物120㎡の使用区分</text><text x="16" y="56" font-size="18" text-anchor="start" fill="currentColor">面積の合計 120㎡</text><rect x="24.0000" y="80" width="192.0000" height="165" fill="var(--mint)" stroke="var(--muted)" stroke-width="2"/><text x="120.0" y="116" font-size="18" text-anchor="middle" fill="currentColor">切削</text><text x="120.0" y="145" font-size="18" text-anchor="middle" fill="currentColor">60㎡</text><rect x="39.0000" y="171" width="162.0000" height="36" fill="var(--paper)" stroke="var(--muted)"/><path d="M49.0000 207V225 M191.0000 207V225" stroke="var(--muted)"/><circle cx="120.0000" cy="189" r="9" fill="var(--teal)"/><rect x="216.0000" y="80" width="96.0000" height="165" fill="var(--paper)" stroke="var(--muted)" stroke-width="2"/><text x="264.0" y="116" font-size="18" text-anchor="middle" fill="currentColor">仕上</text><text x="264.0" y="145" font-size="18" text-anchor="middle" fill="currentColor">30㎡</text><rect x="312.0000" y="80" width="96.0000" height="165" fill="var(--mint)" stroke="var(--muted)" stroke-width="2"/><text x="360.0" y="116" font-size="18" text-anchor="middle" fill="currentColor">販売</text><text x="360.0" y="145" font-size="18" text-anchor="middle" fill="currentColor">30㎡</text><text x="24" y="275" font-size="18" text-anchor="start" fill="currentColor">部屋の幅の比＝使用面積の比</text></g></svg><figcaption>作業台を置いた工房の平面模式図。縦の長さは共通で、部屋の幅を面積60：30：30の比にしています。家賃72,000円はこの120㎡で分けます。</figcaption></figure>
 
 <figure id="cb2-department-cost-route-usage"><div class="table-scroll" tabindex="0" role="region" aria-labelledby="cb2-department-cost-route-usage-caption"><table><thead><tr><th scope="col">部門</th><th scope="col">活動</th><th scope="col">面積</th><th scope="col">当月の部門固有の製造間接費</th></tr></thead><tbody><tr><th scope="row">切削部門</th><td>木を削る</td><td>60㎡</td><td>28,000円</td></tr><tr><th scope="row">仕上部門</th><td>磨き、表面を整える</td><td>30㎡</td><td>42,000円</td></tr><tr><th scope="row">販売部門</th><td>店頭で販売する</td><td>30㎡</td><td>集計対象外</td></tr><tr><th scope="row">計</th><td>共用建物</td><td>120㎡</td><td>70,000円</td></tr></tbody></table></div><figcaption id="cb2-department-cost-route-usage-caption">一枚の請求書の費用を、各部門の使用面積へ対応させます。製造部門の固有費は別資料の金額です。</figcaption></figure>
 
@@ -183,6 +119,9 @@
 <figure id="cb2-department-cost-route-correction"><div class="table-scroll" tabindex="0" role="region" aria-labelledby="cb2-department-cost-route-correction-caption"><table><thead><tr><th scope="col">段階</th><th scope="col">訂正前</th><th scope="col">訂正後</th></tr></thead><tbody><tr><th scope="row">切削・仕上・販売の面積</th><td>60・30・30㎡</td><td>60・20・40㎡</td></tr><tr><th scope="row">切削・仕上・販売の家賃</th><td>36,000・18,000・18,000円</td><td>36,000・12,000・24,000円</td></tr><tr><th scope="row">A・Bの完成した原価</th><td>120,000・100,000円</td><td>117,600・96,400円</td></tr><tr><th scope="row">売上原価の合計</th><td>159,000円</td><td>154,620円</td></tr><tr><th scope="row">月末製品原価の合計</th><td>61,000円</td><td>59,380円</td></tr><tr><th scope="row">販管費の合計</th><td>30,000円</td><td>36,000円</td></tr><tr><th scope="row">営業利益</th><td>122,000円</td><td>120,380円</td></tr></tbody></table></div><figcaption id="cb2-department-cost-route-correction-caption">面積の訂正を反映した原価。各部門の固有費と作業時間は最初の資料のままです。</figcaption></figure>
 
 訂正後の売上総利益は311,000−154,620＝156,380円です。販管費は家賃24,000円と販売費12,000円で36,000円。営業利益は120,380円になります。売上原価は4,380円減りましたが、販管費は6,000円増えたため、営業利益は1,620円減ります。製造費用から販売費用へ移した6,000円のうち、以前は1,620円が売れ残った製品に含まれていました。移動後は全額が当月の費用に入ります。
+
+
+<section class="cb-visual-lab" id="cb2-department-cost-route-visual-lab" data-cb-lab aria-labelledby="cb2-department-cost-route-lab-title"><h3 id="cb2-department-cost-route-lab-title">建物の用途から、当月利益への経路をたどる</h3><p>完成数・販売数・売価・各部門の固有費と作業時間は例題のままです。面積の内訳だけを変え、販売費と製品の原価へどう伝わるか比較します。</p><fieldset data-cb-lab-controls hidden><legend>条件を比べる</legend><label for="cb2-department-cost-route-control-base"><input id="cb2-department-cost-route-control-base" type="radio" name="cb2-department-cost-route-case" value="base" data-cb-lab-choice checked> 面積60・30・30㎡</label><label for="cb2-department-cost-route-control-selling"><input id="cb2-department-cost-route-control-selling" type="radio" name="cb2-department-cost-route-case" value="selling" data-cb-lab-choice> 仕上の10㎡を販売へ訂正</label><label for="cb2-department-cost-route-control-factory"><input id="cb2-department-cost-route-control-factory" type="radio" name="cb2-department-cost-route-case" value="factory" data-cb-lab-choice> 販売の10㎡を仕上へ移した比較</label></fieldset><div data-cb-lab-state="base" data-cb-lab-label="面積60・30・30㎡" data-cb-lab-summary="家賃は切削36,000円・仕上18,000円・販売18,000円です。売上原価159,000円、販管費30,000円で、営業利益は122,000円です。"><figure id="cb2-department-cost-route-case-base" data-cb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 332" width="432" height="332" role="img" aria-labelledby="cb2-department-cost-route-case-base-title cb2-department-cost-route-case-base-desc"><title id="cb2-department-cost-route-case-base-title">同じ売上311,000円の損益</title><desc id="cb2-department-cost-route-case-base-desc">売上高311000円、売上原価159000円、販管費30000円、営業利益122000円。家賃は切削36,000円・仕上18,000円・販売18,000円です。売上原価159,000円、販管費30,000円で、営業利益は122,000円です。</desc><g font-family="sans-serif" font-size="18" fill="currentColor"><text x="16" y="27" font-size="20" text-anchor="start" fill="currentColor">同じ売上311,000円の損益</text><path d="M18 230.0H416" stroke="var(--muted)"/><text x="18" y="248.0" font-size="18" text-anchor="start" fill="currentColor">0円</text><rect x="27" y="50.0000" width="64" height="180.0000" fill="var(--teal)" stroke="var(--muted)"/><text x="59" y="41.0" font-size="18" text-anchor="middle" fill="currentColor">311,000</text><text x="59" y="283" font-size="18" text-anchor="middle" fill="currentColor">売上高</text><rect x="127" y="50.0000" width="64" height="92.0257" fill="var(--amber)" stroke="var(--muted)"/><text x="159" y="41.0" font-size="18" text-anchor="middle" fill="currentColor">−159,000</text><text x="159" y="283" font-size="18" text-anchor="middle" fill="currentColor">売上原価</text><rect x="227" y="142.0257" width="64" height="17.3633" fill="var(--amber)" stroke="var(--muted)"/><text x="259" y="133.0257234726688" font-size="18" text-anchor="middle" fill="currentColor">−30,000</text><text x="259" y="283" font-size="18" text-anchor="middle" fill="currentColor">販管費</text><rect x="327" y="159.3891" width="64" height="70.6109" fill="var(--teal)" stroke="var(--muted)"/><text x="359" y="150.38906752411575" font-size="18" text-anchor="middle" fill="currentColor">122,000</text><text x="359" y="283" font-size="18" text-anchor="middle" fill="currentColor">営業利益</text><text x="16" y="313" font-size="18" text-anchor="start" fill="currentColor">費用は前の残額から差し引く（円）</text></g></svg><figcaption>家賃は切削36,000円・仕上18,000円・販売18,000円です。売上原価159,000円、販管費30,000円で、営業利益は122,000円です。</figcaption></figure></div><div data-cb-lab-state="selling" data-cb-lab-label="仕上の10㎡を販売へ訂正" data-cb-lab-summary="面積60・20・40㎡では仕上の製造費が6,000円減り、販売費が6,000円増えます。売上原価154,620円・在庫59,380円となり、営業利益は120,380円です。" hidden><figure id="cb2-department-cost-route-case-selling" data-cb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 332" width="432" height="332" role="img" aria-labelledby="cb2-department-cost-route-case-selling-title cb2-department-cost-route-case-selling-desc"><title id="cb2-department-cost-route-case-selling-title">同じ売上311,000円の損益</title><desc id="cb2-department-cost-route-case-selling-desc">売上高311000円、売上原価154620円、販管費36000円、営業利益120380円。面積60・20・40㎡では仕上の製造費が6,000円減り、販売費が6,000円増えます。売上原価154,620円・在庫59,380円となり、営業利益は120,380円です。</desc><g font-family="sans-serif" font-size="18" fill="currentColor"><text x="16" y="27" font-size="20" text-anchor="start" fill="currentColor">同じ売上311,000円の損益</text><path d="M18 230.0H416" stroke="var(--muted)"/><text x="18" y="248.0" font-size="18" text-anchor="start" fill="currentColor">0円</text><rect x="27" y="50.0000" width="64" height="180.0000" fill="var(--teal)" stroke="var(--muted)"/><text x="59" y="41.0" font-size="18" text-anchor="middle" fill="currentColor">311,000</text><text x="59" y="283" font-size="18" text-anchor="middle" fill="currentColor">売上高</text><rect x="127" y="50.0000" width="64" height="89.4907" fill="var(--amber)" stroke="var(--muted)"/><text x="159" y="41.0" font-size="18" text-anchor="middle" fill="currentColor">−154,620</text><text x="159" y="283" font-size="18" text-anchor="middle" fill="currentColor">売上原価</text><rect x="227" y="139.4907" width="64" height="20.8360" fill="var(--amber)" stroke="var(--muted)"/><text x="259" y="130.49067524115753" font-size="18" text-anchor="middle" fill="currentColor">−36,000</text><text x="259" y="283" font-size="18" text-anchor="middle" fill="currentColor">販管費</text><rect x="327" y="160.3267" width="64" height="69.6733" fill="var(--teal)" stroke="var(--muted)"/><text x="359" y="151.32668810289388" font-size="18" text-anchor="middle" fill="currentColor">120,380</text><text x="359" y="283" font-size="18" text-anchor="middle" fill="currentColor">営業利益</text><text x="16" y="313" font-size="18" text-anchor="start" fill="currentColor">費用は前の残額から差し引く（円）</text></g></svg><figcaption>面積60・20・40㎡では仕上の製造費が6,000円減り、販売費が6,000円増えます。売上原価154,620円・在庫59,380円となり、営業利益は120,380円です。</figcaption></figure></div><div data-cb-lab-state="factory" data-cb-lab-label="販売の10㎡を仕上へ移した比較" data-cb-lab-summary="面積60・40・20㎡とする比較です。仕上費は66,000円、完成原価A122,400円・B103,600円、売上原価163,380円・在庫62,620円。販管費24,000円を引いた営業利益は123,620円です。" hidden><figure id="cb2-department-cost-route-case-factory" data-cb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 332" width="432" height="332" role="img" aria-labelledby="cb2-department-cost-route-case-factory-title cb2-department-cost-route-case-factory-desc"><title id="cb2-department-cost-route-case-factory-title">同じ売上311,000円の損益</title><desc id="cb2-department-cost-route-case-factory-desc">売上高311000円、売上原価163380円、販管費24000円、営業利益123620円。面積60・40・20㎡とする比較です。仕上費は66,000円、完成原価A122,400円・B103,600円、売上原価163,380円・在庫62,620円。販管費24,000円を引いた営業利益は123,620円です。</desc><g font-family="sans-serif" font-size="18" fill="currentColor"><text x="16" y="27" font-size="20" text-anchor="start" fill="currentColor">同じ売上311,000円の損益</text><path d="M18 230.0H416" stroke="var(--muted)"/><text x="18" y="248.0" font-size="18" text-anchor="start" fill="currentColor">0円</text><rect x="27" y="50.0000" width="64" height="180.0000" fill="var(--teal)" stroke="var(--muted)"/><text x="59" y="41.0" font-size="18" text-anchor="middle" fill="currentColor">311,000</text><text x="59" y="283" font-size="18" text-anchor="middle" fill="currentColor">売上高</text><rect x="127" y="50.0000" width="64" height="94.5608" fill="var(--amber)" stroke="var(--muted)"/><text x="159" y="41.0" font-size="18" text-anchor="middle" fill="currentColor">−163,380</text><text x="159" y="283" font-size="18" text-anchor="middle" fill="currentColor">売上原価</text><rect x="227" y="144.5608" width="64" height="13.8907" fill="var(--amber)" stroke="var(--muted)"/><text x="259" y="135.56077170418007" font-size="18" text-anchor="middle" fill="currentColor">−24,000</text><text x="259" y="283" font-size="18" text-anchor="middle" fill="currentColor">販管費</text><rect x="327" y="158.4514" width="64" height="71.5486" fill="var(--teal)" stroke="var(--muted)"/><text x="359" y="149.4514469453376" font-size="18" text-anchor="middle" fill="currentColor">123,620</text><text x="359" y="283" font-size="18" text-anchor="middle" fill="currentColor">営業利益</text><text x="16" y="313" font-size="18" text-anchor="start" fill="currentColor">費用は前の残額から差し引く（円）</text></g></svg><figcaption>面積60・40・20㎡とする比較です。仕上費は66,000円、完成原価A122,400円・B103,600円、売上原価163,380円・在庫62,620円。販管費24,000円を引いた営業利益は123,620円です。</figcaption></figure></div><p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>三つの条件と理由を読む</summary><dl><dt>面積60・30・30㎡</dt><dd>家賃は切削36,000円・仕上18,000円・販売18,000円です。売上原価159,000円、販管費30,000円で、営業利益は122,000円です。</dd><dt>仕上の10㎡を販売へ訂正</dt><dd>面積60・20・40㎡では仕上の製造費が6,000円減り、販売費が6,000円増えます。売上原価154,620円・在庫59,380円となり、営業利益は120,380円です。</dd><dt>販売の10㎡を仕上へ移した比較</dt><dd>面積60・40・20㎡とする比較です。仕上費は66,000円、完成原価A122,400円・B103,600円、売上原価163,380円・在庫62,620円。販管費24,000円を引いた営業利益は123,620円です。</dd></dl></details></section>
 
 ### 金額を二つの方向から確かめる
 

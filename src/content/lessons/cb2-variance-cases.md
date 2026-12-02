@@ -4,7 +4,7 @@
   "qualification": "cost-beginner",
   "title": "複数製品の売上高差異｜返品・新商品・集計",
   "description": "製品・サービスごとに数量差異と価格差異を出して、売上全体に照合します。返品や予算単価のない新商品をどう扱うかも確かめます。",
-  "order": 31,
+  "order": 32,
   "unit": 5,
   "minutes": 102,
   "sample": false,
@@ -13,7 +13,7 @@
     2
   ],
   "scopeLabel": "原価計算初級の現行出題範囲に基づく独自教材",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "objectives": [
     "複数製品の売上差異を製品ごとに分解して合計する",
     "相殺された増減と単位の違いを説明する",
@@ -81,7 +81,6 @@
   ]
 }
 ---
-
 <span id="first-reading"></span>
 
 複数の製品を扱う店では、売価の高い製品が多く売れるだけで、売上高を全体の数量で割った<a class="lesson-term" data-lesson-term href="#lesson-term-aggregate-price">全体の平均単価</a>が上がることがあります。どの製品がどれだけ売れたかという内訳が<a class="lesson-term" data-lesson-term href="#lesson-term-sales-mix">販売構成</a>です。この内訳が動いた月は、全体の平均単価の変化だけでは、個々の製品を値上げしたかどうかが分かりません。
@@ -125,7 +124,7 @@ Bの予算売上高300,000円、実際288,000円で、差異−12,000円です�
 
 ## 合計がゼロでも、内訳の動きは残る
 
-予算と実績の合計が一致すれば売上高差異は0円です。しかし数量差異と価格差異が両方0円とは限りません。＋20,000円と−20,000円が相殺されているかもしれません。「変化がなかった」と説明する前に、元の数量と単価を見ます。
+予算と実績の合計が一致すれば売上高差異は0円です。しかし数量差異と価格差異が両方0円とは限りません。＋20,000円と−20,000円が互いに打ち消し合い、相殺されているかもしれません。「変化がなかった」と説明する前に、元の数量と単価を見ます。
 
 <span id="worked-2"></span>
 
@@ -143,6 +142,33 @@ Bの予算売上高300,000円、実際288,000円で、差異−12,000円です�
 
 A1,000円、B2,000円なら、予算売上高300,000円、平均単価1,500円。実績は350,000円、平均単価1,750円です。しかし各製品の価格差異は0円です。数量差異はA−50,000円、B＋100,000円、合計＋50,000円となります。平均単価の増加250円を、そのまま各商品の値上げと説明することはできません。
 
+<section class="cb-visual-lab" id="cb2-variance-cases-visual-lab" data-cb-lab aria-labelledby="cb2-variance-cases-visual-title">
+<h3 id="cb2-variance-cases-visual-title">同じ200個でも、売上高と平均単価はどう変わるか</h3>
+<p>上のA1,000円・B2,000円という条件を使います。どちらの商品も値上げせず、販売した200個の内訳だけを変えます。</p>
+<fieldset data-cb-lab-controls hidden><legend>条件を比べる</legend><label for="cb2-variance-cases-choice-0"><input id="cb2-variance-cases-choice-0" name="cb2-variance-cases-case" type="radio" data-cb-lab-choice value="high" checked>Bを多く販売</label><label for="cb2-variance-cases-choice-1"><input id="cb2-variance-cases-choice-1" name="cb2-variance-cases-case" type="radio" data-cb-lab-choice value="low" >Aを多く販売</label><label for="cb2-variance-cases-choice-2"><input id="cb2-variance-cases-choice-2" name="cb2-variance-cases-case" type="radio" data-cb-lab-choice value="same" >構成も予算どおり</label></fieldset>
+<div data-cb-lab-state="high" data-cb-lab-label="Bを多く販売" data-cb-lab-summary="合計個数はどれも200個です。Aの数量差異は-50,000円、Bは+100,000円で、合計+50,000円。個別単価は変わっていないので価格差異は0円です。" >
+<figure id="cb2-variance-cases-mix-high" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 315" role="img" aria-labelledby="cb2-variance-cases-mix-high-title cb2-variance-cases-mix-high-desc"><title id="cb2-variance-cases-mix-high-title">商品構成を変えた売上高</title><desc id="cb2-variance-cases-mix-high-desc">予算A100個B100個、実績A50個B150個。各商品の単価は不変。</desc><text x="20" y="24" font-size="17" text-anchor="start" fill="var(--ink)">単価はA1,000円・B2,000円のまま</text><text x="20" y="62" font-size="18" text-anchor="start" fill="var(--ink)">予算：A100個・B100個</text><text x="380" y="89" font-size="18" text-anchor="end" fill="var(--ink)">合計 300,000円</text><rect x="40" y="102" width="75.0" height="22" fill="var(--teal)"/><rect x="115.0" y="102" width="150.0" height="22" fill="var(--blue-accent)"/><text x="20" y="160" font-size="18" text-anchor="start" fill="var(--ink)">実績：A50個・B150個</text><text x="380" y="187" font-size="18" text-anchor="end" fill="var(--ink)">合計 350,000円</text><rect x="40" y="200" width="37.5" height="22" fill="var(--teal)"/><rect x="77.5" y="200" width="225.0" height="22" fill="var(--blue-accent)"/><text x="40" y="264" font-size="18" text-anchor="start" fill="var(--ink)">0</text><text x="340" y="264" font-size="18" text-anchor="end" fill="var(--ink)">上限400,000円</text><text x="20" y="295" font-size="17" text-anchor="start" fill="var(--ink)">積み上げの内訳：左A、右B</text></svg>
+<figcaption>合計個数だけでなく、どの商品が増減したかを残します。左右の区分はAとB、棒全体の長さは合計売上高です。</figcaption>
+</figure>
+<p>合計個数はどれも200個です。Aの数量差異は-50,000円、Bは+100,000円で、合計+50,000円。個別単価は変わっていないので価格差異は0円です。</p>
+</div>
+<div data-cb-lab-state="low" data-cb-lab-label="Aを多く販売" data-cb-lab-summary="合計個数はどれも200個です。Aの数量差異は+50,000円、Bは-100,000円で、合計-50,000円。個別単価は変わっていないので価格差異は0円です。" hidden>
+<figure id="cb2-variance-cases-mix-low" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 315" role="img" aria-labelledby="cb2-variance-cases-mix-low-title cb2-variance-cases-mix-low-desc"><title id="cb2-variance-cases-mix-low-title">商品構成を変えた売上高</title><desc id="cb2-variance-cases-mix-low-desc">予算A100個B100個、実績A150個B50個。各商品の単価は不変。</desc><text x="20" y="24" font-size="17" text-anchor="start" fill="var(--ink)">単価はA1,000円・B2,000円のまま</text><text x="20" y="62" font-size="18" text-anchor="start" fill="var(--ink)">予算：A100個・B100個</text><text x="380" y="89" font-size="18" text-anchor="end" fill="var(--ink)">合計 300,000円</text><rect x="40" y="102" width="75.0" height="22" fill="var(--teal)"/><rect x="115.0" y="102" width="150.0" height="22" fill="var(--blue-accent)"/><text x="20" y="160" font-size="18" text-anchor="start" fill="var(--ink)">実績：A150個・B50個</text><text x="380" y="187" font-size="18" text-anchor="end" fill="var(--ink)">合計 250,000円</text><rect x="40" y="200" width="112.5" height="22" fill="var(--teal)"/><rect x="152.5" y="200" width="75.0" height="22" fill="var(--blue-accent)"/><text x="40" y="264" font-size="18" text-anchor="start" fill="var(--ink)">0</text><text x="340" y="264" font-size="18" text-anchor="end" fill="var(--ink)">上限400,000円</text><text x="20" y="295" font-size="17" text-anchor="start" fill="var(--ink)">積み上げの内訳：左A、右B</text></svg>
+<figcaption>合計個数だけでなく、どの商品が増減したかを残します。左右の区分はAとB、棒全体の長さは合計売上高です。</figcaption>
+</figure>
+<p>合計個数はどれも200個です。Aの数量差異は+50,000円、Bは-100,000円で、合計-50,000円。個別単価は変わっていないので価格差異は0円です。</p>
+</div>
+<div data-cb-lab-state="same" data-cb-lab-label="構成も予算どおり" data-cb-lab-summary="合計個数はどれも200個です。Aの数量差異は+0円、Bは+0円で、合計+0円。個別単価は変わっていないので価格差異は0円です。" hidden>
+<figure id="cb2-variance-cases-mix-same" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 315" role="img" aria-labelledby="cb2-variance-cases-mix-same-title cb2-variance-cases-mix-same-desc"><title id="cb2-variance-cases-mix-same-title">商品構成を変えた売上高</title><desc id="cb2-variance-cases-mix-same-desc">予算A100個B100個、実績A100個B100個。各商品の単価は不変。</desc><text x="20" y="24" font-size="17" text-anchor="start" fill="var(--ink)">単価はA1,000円・B2,000円のまま</text><text x="20" y="62" font-size="18" text-anchor="start" fill="var(--ink)">予算：A100個・B100個</text><text x="380" y="89" font-size="18" text-anchor="end" fill="var(--ink)">合計 300,000円</text><rect x="40" y="102" width="75.0" height="22" fill="var(--teal)"/><rect x="115.0" y="102" width="150.0" height="22" fill="var(--blue-accent)"/><text x="20" y="160" font-size="18" text-anchor="start" fill="var(--ink)">実績：A100個・B100個</text><text x="380" y="187" font-size="18" text-anchor="end" fill="var(--ink)">合計 300,000円</text><rect x="40" y="200" width="75.0" height="22" fill="var(--teal)"/><rect x="115.0" y="200" width="150.0" height="22" fill="var(--blue-accent)"/><text x="40" y="264" font-size="18" text-anchor="start" fill="var(--ink)">0</text><text x="340" y="264" font-size="18" text-anchor="end" fill="var(--ink)">上限400,000円</text><text x="20" y="295" font-size="17" text-anchor="start" fill="var(--ink)">積み上げの内訳：左A、右B</text></svg>
+<figcaption>合計個数だけでなく、どの商品が増減したかを残します。左右の区分はAとB、棒全体の長さは合計売上高です。</figcaption>
+</figure>
+<p>合計個数はどれも200個です。Aの数量差異は+0円、Bは+0円で、合計+0円。個別単価は変わっていないので価格差異は0円です。</p>
+</div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算と理由を読む</summary><dl><dt>Bを多く販売</dt><dd>合計個数はどれも200個です。Aの数量差異は-50,000円、Bは+100,000円で、合計+50,000円。個別単価は変わっていないので価格差異は0円です。</dd><dt>Aを多く販売</dt><dd>合計個数はどれも200個です。Aの数量差異は+50,000円、Bは-100,000円で、合計-50,000円。個別単価は変わっていないので価格差異は0円です。</dd><dt>構成も予算どおり</dt><dd>合計個数はどれも200個です。Aの数量差異は+0円、Bは+0円で、合計+0円。個別単価は変わっていないので価格差異は0円です。</dd></dl></details></section>
+
 <span id="objective-3"></span>
 
 ## 返品や調整があるとき、何を数量に含めるか決める
@@ -158,6 +184,11 @@ A1,000円、B2,000円なら、予算売上高300,000円、平均単価1,500円�
 予算売上高350,000円に対し、実際売上高は540×680−20×680＝353,600円です。数量差異は（520−500）×700＝＋14,000円、価格差異は（680−700）×520＝−10,400円となり、合計＋3,600円です。
 
 実際数量に540個を使うと、返品分まで売上を残した分析になります。また、返品額13,600円を控除した後で純数量も20個減らすと、返品を二重に減額します。純数量で計算する方法と、販売総額から返品額を引く方法が同じ売上高になるかを照合してください。
+
+<figure id="cb2-variance-cases-return-slip" data-cb-visual-type="artifact">
+<svg viewBox="0 0 400 326" role="img" aria-labelledby="cb2-variance-cases-return-slip-title cb2-variance-cases-return-slip-desc"><title id="cb2-variance-cases-return-slip-title">同月販売分の返品票</title><desc id="cb2-variance-cases-return-slip-desc">販売時の単価：1個 680円。返品した数量：20個。取り消す商品代金：13,600円。返却と代金の対象：当月の同じ商品</desc><path d="M16 12H344L384 52V314H16Z M344 12V52H384" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/><text x="34" y="46" font-size="19" text-anchor="start" fill="var(--ink)">同月販売分の返品票</text><text x="34" y="73" font-size="18" text-anchor="start" fill="var(--muted)">学習用の架空資料</text><text x="34" y="103" font-size="17" text-anchor="start" fill="var(--ink)">販売時の単価</text><text x="366" y="128" font-size="19" text-anchor="end" fill="var(--ink)">1個 680円</text><path d="M32 137H368" stroke="var(--line)"/><text x="34" y="157" font-size="17" text-anchor="start" fill="var(--ink)">返品した数量</text><text x="366" y="182" font-size="19" text-anchor="end" fill="var(--ink)">20個</text><path d="M32 191H368" stroke="var(--line)"/><text x="34" y="211" font-size="17" text-anchor="start" fill="var(--ink)">取り消す商品代金</text><text x="366" y="236" font-size="19" text-anchor="end" fill="var(--ink)">13,600円</text><path d="M32 245H368" stroke="var(--line)"/><text x="34" y="265" font-size="17" text-anchor="start" fill="var(--ink)">返却と代金の対象</text><text x="366" y="290" font-size="19" text-anchor="end" fill="var(--ink)">当月の同じ商品</text><path d="M32 299H368" stroke="var(--line)"/></svg>
+<figcaption>540個の販売から、この20個を数量と金額の両方で引きます。返品の元の明細と同じ単価を使う条件です。</figcaption>
+</figure>
 
 ## 比較の結論は、資料のある範囲まで書く
 
@@ -283,4 +314,4 @@ A1,000円、B2,000円なら、予算売上高300,000円、平均単価1,500円�
 
 ## 公式資料
 
-日本商工会議所の[原価計算初級・出題範囲](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)と[出題内容の説明](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)を2026年10月28日に確認しています。例題と練習問題の数値・文章は本教材の独自作成です。
+日本商工会議所の[原価計算初級・出題範囲](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)と[出題内容の説明](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)を2026年12月2日に再確認しています。例題と練習問題の数値・文章は本教材の独自作成です。

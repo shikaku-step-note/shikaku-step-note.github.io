@@ -4,7 +4,7 @@
   "qualification": "cost-beginner",
   "title": "販売明細から売上高差異を求める｜値引き・返品と実際単価",
   "description": "単価の異なる販売、返品、値引きを数量欄と金額欄で分け、実際売上高と純販売数量を求めます。丸めずに販売数量差異と販売価格差異を計算し、明細に戻って検算します。",
-  "order": 32,
+  "order": 33,
   "unit": 5,
   "minutes": 85,
   "sample": false,
@@ -13,7 +13,7 @@
     2
   ],
   "scopeLabel": "原価計算初級の現行出題範囲2(2)を用いた独自の応用教材",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "objectives": [
     "単価の異なる販売、返品、金額だけの値引きを明細から拾い、純販売数量と実際売上高を集計する",
     "実際売上高と純販売数量から実際単価を読み、端数を丸めずに数量差異と価格差異を求める",
@@ -58,8 +58,7 @@
   ]
 }
 ---
-
-販売数量と売上高は、販売明細の同じ行を見ても、別々に集計する必要があります。商品が返品されれば、個数と販売代金が減ります。商品を届けたまま代金だけを減らしたときは、個数は変わりません。販売価格の違う明細が並ぶ場合は、一行ずつ数量と金額を確かめ、最後に売上高差異を分けます。
+販売後に返品や値引きがあったときは、販売数量と売上高を別々に集計します。返品では、戻ってきた商品の個数と、取り消す販売代金の両方が減ります。商品は返さず代金だけを下げる値引きでは、個数は変わりません。販売価格の違う明細が並ぶ場合は、一行ずつ数量と金額を確かめ、最後に売上高差異を分けます。
 
 この章の例題では、一つの製品の一か月分について、予算と実績の対象を税抜の商品代金にそろえます。指定の月に反映する返品と値引きは明細に示されているので、その指示に従います。先月の商品が今月に返品された場合など、どの月の売上から引くかが決まっていないときは、資料を確認してから比較します。
 
@@ -98,6 +97,11 @@
 
 「顧客から送料を受け取った」「配送業者へ送料を払った」という二行は、支払と受取で意味が異なります。この例の計算では、予算も実績も整理箱の商品代金という条件なので、受取600円を足さず、支払900円も引きません。送料を含める売上の指示がある別の問題では、その指示に合わせて両側の集計範囲をそろえます。
 
+<figure id="cb2-sales-ledger-reconciliation-credit-slip" data-cb-visual-type="artifact">
+<svg viewBox="0 0 400 326" role="img" aria-labelledby="cb2-sales-ledger-reconciliation-credit-slip-title cb2-sales-ledger-reconciliation-credit-slip-desc"><title id="cb2-sales-ledger-reconciliation-credit-slip-title">販売明細に添える調整票</title><desc id="cb2-sales-ledger-reconciliation-credit-slip-desc">通常販売分の返品：5個 × 1,280円＝6,400円。催事販売分の値引き：数量の変化0個／金額5,750円。数量欄に反映するのは：返品の−5個。金額欄に反映するのは：−6,400円と−5,750円</desc><path d="M16 12H344L384 52V314H16Z M344 12V52H384" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/><text x="34" y="46" font-size="19" text-anchor="start" fill="var(--ink)">販売明細に添える調整票</text><text x="34" y="73" font-size="18" text-anchor="start" fill="var(--muted)">学習用の架空資料</text><text x="34" y="103" font-size="17" text-anchor="start" fill="var(--ink)">通常販売分の返品</text><text x="366" y="128" font-size="19" text-anchor="end" fill="var(--ink)">5個 × 1,280円＝6,400円</text><path d="M32 137H368" stroke="var(--line)"/><text x="34" y="157" font-size="17" text-anchor="start" fill="var(--ink)">催事販売分の値引き</text><text x="366" y="182" font-size="19" text-anchor="end" fill="var(--ink)">数量の変化0個／金額5,750円</text><path d="M32 191H368" stroke="var(--line)"/><text x="34" y="211" font-size="17" text-anchor="start" fill="var(--ink)">数量欄に反映するのは</text><text x="366" y="236" font-size="19" text-anchor="end" fill="var(--ink)">返品の−5個</text><path d="M32 245H368" stroke="var(--line)"/><text x="34" y="265" font-size="17" text-anchor="start" fill="var(--ink)">金額欄に反映するのは</text><text x="366" y="290" font-size="19" text-anchor="end" fill="var(--ink)">−6,400円と−5,750円</text><path d="M32 299H368" stroke="var(--line)"/></svg>
+<figcaption>返品票と値引通知の役割を分けた控えです。金額が減るという共通点だけで、どちらも返品数量へ入れないようにします。</figcaption>
+</figure>
+
 <span id="objective-2"></span>
 <span id="worked-2"></span>
 
@@ -133,7 +137,34 @@
 
 上の例で事後値引きがなければ、売上高は119,980円となります。販売した個数と返品した個数は同じなので、純販売数量98個と比較用売上高122,500円はそのままです。価格差異は119,980−122,500＝−2,520円。5,750円を値引きしたことで、価格差異は−8,270円へ変わりました。総額だけ値を引く調整は、数量を変えないため、この分析では価格側に現れます。
 
-反対に、通常販売分を1個さらに返品するなら、純販売数量が1個減り、実際売上高は1,280円減ります。この章の基準では数量差異が1,250円小さくなり、価格差異は残る30円だけ小さくなります。返品額全体を価格差異に入れると、返った個数を予算単価で評価し直す作業が抜けます。
+反対に、通常販売分を1個さらに返品するなら、純販売数量が1個減り、実際売上高は1,280円減ります。この章の基準では数量差異が1,250円小さくなり、価格差異は−8,300円となり、不利の金額が30円増えます。返品額全体を価格差異に入れると、返った個数を予算単価で評価し直す作業が抜けます。
+
+<section class="cb-visual-lab" id="cb2-sales-ledger-reconciliation-visual-lab" data-cb-lab aria-labelledby="cb2-sales-ledger-reconciliation-visual-title">
+<h3 id="cb2-sales-ledger-reconciliation-visual-title">返品と値引きのどちらを変えたか、図で追う</h3>
+<p>例題1の通常販売64個・催事販売39個を使います。返品だけ、または値引きだけを変え、どの欄が動くかを比較してください。</p>
+<fieldset data-cb-lab-controls hidden><legend>条件を比べる</legend><label for="cb2-sales-ledger-reconciliation-choice">変える条件</label><select id="cb2-sales-ledger-reconciliation-choice" data-cb-lab-choice><option value="base">返品5個・値引きあり</option><option value="lessreturn">返品3個へ変更</option><option value="nocredit">値引きなしへ変更</option></select></fieldset>
+<div data-cb-lab-state="base" data-cb-lab-label="返品5個・値引きあり" data-cb-lab-summary="純販売数量は98個、実際売上高は114,230円です。比較用売上高98×1,250＝122,500円を挟むと、数量差異+10,000円と価格差異-8,270円に分かれます。表示用の平均単価を丸めて掛け戻す必要はありません。" >
+<figure id="cb2-sales-ledger-reconciliation-bridge-base" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 350" role="img" aria-labelledby="cb2-sales-ledger-reconciliation-bridge-base-title cb2-sales-ledger-reconciliation-bridge-base-desc"><title id="cb2-sales-ledger-reconciliation-bridge-base-title">丸めた平均単価を使わない売上比較</title><desc id="cb2-sales-ledger-reconciliation-bridge-base-desc">予算112500円、比較用122500円、実際114230円。</desc><text x="20" y="24" font-size="17" text-anchor="start" fill="var(--ink)">三つの売上高（金額：円）</text><rect x="30" y="69.23076923076925" width="75" height="155.76923076923075" fill="var(--blue-accent)"/><text x="67.5" y="59.230769230769255" font-size="18" text-anchor="middle" fill="var(--ink)">112,500</text><text x="67.5" y="250" font-size="17" text-anchor="middle" fill="var(--ink)">予算</text><text x="67.5" y="274" font-size="17" text-anchor="middle" fill="var(--ink)">90個</text><rect x="155" y="55.38461538461539" width="75" height="169.6153846153846" fill="var(--blue-accent)"/><text x="192.5" y="45.38461538461539" font-size="18" text-anchor="middle" fill="var(--ink)">122,500</text><text x="192.5" y="250" font-size="17" text-anchor="middle" fill="var(--ink)">数量だけ</text><text x="192.5" y="274" font-size="17" text-anchor="middle" fill="var(--ink)">98個</text><rect x="280" y="66.83538461538461" width="75" height="158.1646153846154" fill="var(--teal)"/><text x="317.5" y="56.83538461538461" font-size="18" text-anchor="middle" fill="var(--ink)">114,230</text><text x="317.5" y="250" font-size="17" text-anchor="middle" fill="var(--ink)">実績</text><text x="317.5" y="274" font-size="17" text-anchor="middle" fill="var(--ink)">98個</text><path d="M20 225H380" stroke="var(--ink)"/><text x="20" y="305" font-size="18" text-anchor="start" fill="var(--ink)">数量差異 +10,000円</text><text x="20" y="331" font-size="18" text-anchor="start" fill="var(--ink)">価格差異 -8,270円</text></svg>
+<figcaption>三本とも0円からの同じ尺度です。数量を先にそろえ、次に実際の金額へ移ります。</figcaption>
+</figure>
+<p>純販売数量は98個、実際売上高は114,230円です。比較用売上高98×1,250＝122,500円を挟むと、数量差異+10,000円と価格差異-8,270円に分かれます。表示用の平均単価を丸めて掛け戻す必要はありません。</p>
+</div>
+<div data-cb-lab-state="lessreturn" data-cb-lab-label="返品3個へ変更" data-cb-lab-summary="純販売数量は100個、実際売上高は116,790円です。比較用売上高100×1,250＝125,000円を挟むと、数量差異+12,500円と価格差異-8,210円に分かれます。表示用の平均単価を丸めて掛け戻す必要はありません。" hidden>
+<figure id="cb2-sales-ledger-reconciliation-bridge-lessreturn" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 350" role="img" aria-labelledby="cb2-sales-ledger-reconciliation-bridge-lessreturn-title cb2-sales-ledger-reconciliation-bridge-lessreturn-desc"><title id="cb2-sales-ledger-reconciliation-bridge-lessreturn-title">丸めた平均単価を使わない売上比較</title><desc id="cb2-sales-ledger-reconciliation-bridge-lessreturn-desc">予算112500円、比較用125000円、実際116790円。</desc><text x="20" y="24" font-size="17" text-anchor="start" fill="var(--ink)">三つの売上高（金額：円）</text><rect x="30" y="69.23076923076925" width="75" height="155.76923076923075" fill="var(--blue-accent)"/><text x="67.5" y="59.230769230769255" font-size="18" text-anchor="middle" fill="var(--ink)">112,500</text><text x="67.5" y="250" font-size="17" text-anchor="middle" fill="var(--ink)">予算</text><text x="67.5" y="274" font-size="17" text-anchor="middle" fill="var(--ink)">90個</text><rect x="155" y="51.923076923076934" width="75" height="173.07692307692307" fill="var(--blue-accent)"/><text x="192.5" y="41.923076923076934" font-size="18" text-anchor="middle" fill="var(--ink)">125,000</text><text x="192.5" y="250" font-size="17" text-anchor="middle" fill="var(--ink)">数量だけ</text><text x="192.5" y="274" font-size="17" text-anchor="middle" fill="var(--ink)">100個</text><rect x="280" y="63.29076923076923" width="75" height="161.70923076923077" fill="var(--teal)"/><text x="317.5" y="53.29076923076923" font-size="18" text-anchor="middle" fill="var(--ink)">116,790</text><text x="317.5" y="250" font-size="17" text-anchor="middle" fill="var(--ink)">実績</text><text x="317.5" y="274" font-size="17" text-anchor="middle" fill="var(--ink)">100個</text><path d="M20 225H380" stroke="var(--ink)"/><text x="20" y="305" font-size="18" text-anchor="start" fill="var(--ink)">数量差異 +12,500円</text><text x="20" y="331" font-size="18" text-anchor="start" fill="var(--ink)">価格差異 -8,210円</text></svg>
+<figcaption>三本とも0円からの同じ尺度です。数量を先にそろえ、次に実際の金額へ移ります。</figcaption>
+</figure>
+<p>純販売数量は100個、実際売上高は116,790円です。比較用売上高100×1,250＝125,000円を挟むと、数量差異+12,500円と価格差異-8,210円に分かれます。表示用の平均単価を丸めて掛け戻す必要はありません。</p>
+</div>
+<div data-cb-lab-state="nocredit" data-cb-lab-label="値引きなしへ変更" data-cb-lab-summary="純販売数量は98個、実際売上高は119,980円です。比較用売上高98×1,250＝122,500円を挟むと、数量差異+10,000円と価格差異-2,520円に分かれます。表示用の平均単価を丸めて掛け戻す必要はありません。" hidden>
+<figure id="cb2-sales-ledger-reconciliation-bridge-nocredit" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 350" role="img" aria-labelledby="cb2-sales-ledger-reconciliation-bridge-nocredit-title cb2-sales-ledger-reconciliation-bridge-nocredit-desc"><title id="cb2-sales-ledger-reconciliation-bridge-nocredit-title">丸めた平均単価を使わない売上比較</title><desc id="cb2-sales-ledger-reconciliation-bridge-nocredit-desc">予算112500円、比較用122500円、実際119980円。</desc><text x="20" y="24" font-size="17" text-anchor="start" fill="var(--ink)">三つの売上高（金額：円）</text><rect x="30" y="69.23076923076925" width="75" height="155.76923076923075" fill="var(--blue-accent)"/><text x="67.5" y="59.230769230769255" font-size="18" text-anchor="middle" fill="var(--ink)">112,500</text><text x="67.5" y="250" font-size="17" text-anchor="middle" fill="var(--ink)">予算</text><text x="67.5" y="274" font-size="17" text-anchor="middle" fill="var(--ink)">90個</text><rect x="155" y="55.38461538461539" width="75" height="169.6153846153846" fill="var(--blue-accent)"/><text x="192.5" y="45.38461538461539" font-size="18" text-anchor="middle" fill="var(--ink)">122,500</text><text x="192.5" y="250" font-size="17" text-anchor="middle" fill="var(--ink)">数量だけ</text><text x="192.5" y="274" font-size="17" text-anchor="middle" fill="var(--ink)">98個</text><rect x="280" y="58.87384615384616" width="75" height="166.12615384615384" fill="var(--teal)"/><text x="317.5" y="48.87384615384616" font-size="18" text-anchor="middle" fill="var(--ink)">119,980</text><text x="317.5" y="250" font-size="17" text-anchor="middle" fill="var(--ink)">実績</text><text x="317.5" y="274" font-size="17" text-anchor="middle" fill="var(--ink)">98個</text><path d="M20 225H380" stroke="var(--ink)"/><text x="20" y="305" font-size="18" text-anchor="start" fill="var(--ink)">数量差異 +10,000円</text><text x="20" y="331" font-size="18" text-anchor="start" fill="var(--ink)">価格差異 -2,520円</text></svg>
+<figcaption>三本とも0円からの同じ尺度です。数量を先にそろえ、次に実際の金額へ移ります。</figcaption>
+</figure>
+<p>純販売数量は98個、実際売上高は119,980円です。比較用売上高98×1,250＝122,500円を挟むと、数量差異+10,000円と価格差異-2,520円に分かれます。表示用の平均単価を丸めて掛け戻す必要はありません。</p>
+</div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算と理由を読む</summary><dl><dt>返品5個・値引きあり</dt><dd>純販売数量は98個、実際売上高は114,230円です。比較用売上高98×1,250＝122,500円を挟むと、数量差異+10,000円と価格差異-8,270円に分かれます。表示用の平均単価を丸めて掛け戻す必要はありません。</dd><dt>返品3個へ変更</dt><dd>純販売数量は100個、実際売上高は116,790円です。比較用売上高100×1,250＝125,000円を挟むと、数量差異+12,500円と価格差異-8,210円に分かれます。表示用の平均単価を丸めて掛け戻す必要はありません。</dd><dt>値引きなしへ変更</dt><dd>純販売数量は98個、実際売上高は119,980円です。比較用売上高98×1,250＝122,500円を挟むと、数量差異+10,000円と価格差異-2,520円に分かれます。表示用の平均単価を丸めて掛け戻す必要はありません。</dd></dl></details></section>
 
 <span id="objective-3"></span>
 <span id="worked-3"></span>
@@ -214,7 +245,7 @@
 
 ## 公式資料
 
-この章の計算は、日本商工会議所の出題範囲2(2)「予算実績差異分析」にある予算・実績売上高および販売数量差異・販売価格差異の応用です。明細と例題は独自に作成しました。返品・値引き・配送料の扱いは各設例の条件に従います。2026年度・2027年度の原価計算初級は、同じ出題範囲が適用されます。2026年11月16日確認。
+この章の計算は、日本商工会議所の出題範囲2(2)「予算実績差異分析」にある予算・実績売上高および販売数量差異・販売価格差異の応用です。明細と例題は独自に作成しました。返品・値引き・配送料の扱いは各設例の条件に従います。2026年度・2027年度の原価計算初級は、同じ出題範囲が適用されます。2026年12月2日確認。
 
 - [日本商工会議所 原価計算初級の出題範囲・内容](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)
 - [日本商工会議所 簿記出題区分表と適用年度](https://www.kentei.ne.jp/bookkeeping/exam-list)

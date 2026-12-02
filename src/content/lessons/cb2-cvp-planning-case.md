@@ -1,5 +1,51 @@
 ---
-{"stableId":"cb2-cvp-planning-case","qualification":"cost-beginner","title":"CVP分析の例題｜営業計画と値上げ後の損益","description":"営業計画の資料から変動費・固定費、貢献利益、損益分岐点を計算します。値上げと販売見込みを分けて、利益が改善する条件を表で比べます。","order":27,"minutes":97,"sample":false,"unit":4,"subject":"cost","syllabus":[2],"scopeLabel":"原価計算初級の現行出題範囲に基づく独自教材。2026年度・2027年度とも範囲変更なし。","updated":"2026-11-18","objectives":["売価・販売数量と複数の費用明細から売上高と営業利益の表を作る","貢献利益率と単位貢献利益から販売数量・売上高の分岐点を求める","値上げ後の分岐点と営業利益を計算し、条件次第で結果が変わる理由を説明する"],"prerequisite":"変動費・固定費、貢献利益と損益分岐点を扱うユニット4の章を確認します。","keywords":["CVP分析の例題","CVP分析の計算","CVP計算表","値上げ 損益分岐点","価格変更と営業利益"],"glossary":[],"inlineGlossary":[{"id":"cvp","term":"CVP分析","definition":"売価、単位当たりの変動費、売上数量、固定費と利益の関係を確かめる分析。"},{"id":"forecast-sales","term":"見込み売上高","definition":"計画した販売数量と売価などを使って見積もった売上高。"},{"id":"break-even","term":"損益分岐点","definition":"与えられた単価と費用で、営業利益がゼロとなる売上の水準。"}]}
+{
+  "stableId": "cb2-cvp-planning-case",
+  "qualification": "cost-beginner",
+  "title": "CVP分析の例題｜営業計画と値上げ後の損益",
+  "description": "営業計画の資料から変動費・固定費、貢献利益、損益分岐点を計算します。値上げと販売見込みを分けて、利益が改善する条件を表で比べます。",
+  "order": 28,
+  "minutes": 109,
+  "sample": false,
+  "unit": 4,
+  "subject": "cost",
+  "syllabus": [
+    2
+  ],
+  "scopeLabel": "原価計算初級の現行出題範囲に基づく独自教材。2026年度・2027年度とも範囲変更なし。",
+  "updated": "2026-12-02",
+  "objectives": [
+    "売価・販売数量と複数の費用明細から売上高と営業利益の表を作る",
+    "貢献利益率と単位貢献利益から販売数量・売上高の分岐点を求める",
+    "値上げ後の分岐点と営業利益を計算し、条件次第で結果が変わる理由を説明する"
+  ],
+  "prerequisite": "変動費・固定費、貢献利益と損益分岐点を扱うユニット4の章を確認します。",
+  "keywords": [
+    "CVP分析の例題",
+    "CVP分析の計算",
+    "CVP計算表",
+    "値上げ 損益分岐点",
+    "価格変更と営業利益"
+  ],
+  "glossary": [],
+  "inlineGlossary": [
+    {
+      "id": "cvp",
+      "term": "CVP分析",
+      "definition": "売価、単位当たりの変動費、売上数量、固定費と利益の関係を確かめる分析。"
+    },
+    {
+      "id": "forecast-sales",
+      "term": "見込み売上高",
+      "definition": "計画した販売数量と売価などを使って見積もった売上高。"
+    },
+    {
+      "id": "break-even",
+      "term": "損益分岐点",
+      "definition": "与えられた単価と費用で、営業利益がゼロとなる売上の水準。"
+    }
+  ]
+}
 ---
 
 <span id="first-reading"></span>
@@ -167,6 +213,23 @@
 <p data-guided-solution>回収する固定費48,000円と残す利益30,000円の合計78,000円を、新計画の1件当たり貢献利益1,000円で割ります。78件が必要です。</p>
 </details>
 </section>
+
+<!-- cb-upgrade-unit34:start -->
+
+人数の答えには、何を達成するための人数かを添えます。赤字を避ける人数、現行の利益を守る人数、実際に受け入れられる人数は、それぞれ違う問いに答えています。
+
+<figure id="cb2-cvp-planning-case-reservation-sheet" data-cb-visual-type="artifact"><svg viewBox="0 0 440 361" role="img" aria-labelledby="cb2-cvp-planning-case-reservation-sheet-title cb2-cvp-planning-case-reservation-sheet-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-cvp-planning-case-reservation-sheet-title">値上げ案の月間予約条件</title><desc id="cb2-cvp-planning-case-reservation-sheet-desc">参加料金／材料費：2,900円／一人1,100円。月の固定費：78,000円。申込みの見込み：55人。この会場の受入上限：月60人</desc><path d="M25 15 H365 L415 65 V341 H25 Z M365 15 V65 H415" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="45" y="52" font-size="20" text-anchor="start">値上げ案の月間予約条件</text><rect x="40" y="71" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="93" font-size="18" text-anchor="start">参加料金／材料費</text><text x="392" y="121" font-size="20" text-anchor="end">2,900円／一人1,100円</text><rect x="40" y="135" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="157" font-size="18" text-anchor="start">月の固定費</text><text x="392" y="185" font-size="20" text-anchor="end">78,000円</text><rect x="40" y="199" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="221" font-size="18" text-anchor="start">申込みの見込み</text><text x="392" y="249" font-size="20" text-anchor="end">55人</text><rect x="40" y="263" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="285" font-size="18" text-anchor="start">この会場の受入上限</text><text x="392" y="313" font-size="20" text-anchor="end">月60人</text></svg><figcaption>直前の値上げ案の学習用記録です。見込み55人は需要の条件、60人は受入能力の条件として別に読みます。</figcaption></figure>
+
+<section class="cb-visual-lab" id="cb2-cvp-planning-case-visual-lab" data-cb-lab aria-labelledby="cb2-cvp-planning-case-visual-lab-heading">
+<h3 id="cb2-cvp-planning-case-visual-lab-heading">図・資料の条件を変えて確かめる</h3>
+<p id="cb2-cvp-planning-case-visual-lab-intro">直前の現行75人・値上げ案55人の例を使います。現行は一人2,500円・固定費72,000円、新案は2,900円・78,000円で、材料費は一人1,100円のままです。</p>
+<fieldset data-cb-lab-controls hidden><legend>比較する条件</legend><label for="cb2-cvp-planning-case-cb-choice-current"><input type="radio" id="cb2-cvp-planning-case-cb-choice-current" name="cb2-cvp-planning-case-cb-cases" data-cb-lab-choice value="current" aria-describedby="cb2-cvp-planning-case-visual-lab-intro" checked>現行：2,500円・75人</label><label for="cb2-cvp-planning-case-cb-choice-proposal"><input type="radio" id="cb2-cvp-planning-case-cb-choice-proposal" name="cb2-cvp-planning-case-cb-cases" data-cb-lab-choice value="proposal" aria-describedby="cb2-cvp-planning-case-visual-lab-intro">値上げ案：2,900円・55人</label><label for="cb2-cvp-planning-case-cb-choice-maintain"><input type="radio" id="cb2-cvp-planning-case-cb-choice-maintain" name="cb2-cvp-planning-case-cb-cases" data-cb-lab-choice value="maintain" aria-describedby="cb2-cvp-planning-case-visual-lab-intro">現行利益を確保：62人</label></fieldset>
+<div data-cb-lab-state="current" data-cb-lab-label="現行：2,500円・75人" data-cb-lab-summary="75人なら一人当たり貢献利益1,400円、営業利益33,000円です。この33,000円を、新しい計画でも維持する目標として比較します。"><figure id="cb2-cvp-planning-case-state-current" data-cb-visual-type="graph"><svg viewBox="0 0 440 370" role="img" aria-labelledby="cb2-cvp-planning-case-state-current-title cb2-cvp-planning-case-state-current-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-cvp-planning-case-state-current-title">分岐点・見込み・維持したい利益</title><desc id="cb2-cvp-planning-case-state-current-desc">選んだ料金・固定費での営業利益。選んだ人は75。横軸は月間の人数です。62人の候補は旧利益を保ちますが、上限60人を超える条件では採用できません。</desc><text x="15" y="24" font-size="20" text-anchor="start">分岐点・見込み・維持したい利益</text><text x="15" y="52" font-size="18" text-anchor="start">縦：千円　横：人</text><path d="M65 70 V262 H410" fill="none" stroke="currentColor" stroke-width="2"/><path d="M65 262.0000 H410" stroke="var(--muted)" stroke-dasharray="4 4" fill="none"/><text x="59" y="268.0" font-size="18" text-anchor="end">-80</text><path d="M65 176.6667 H410" stroke="var(--muted)" stroke-dasharray="4 4" fill="none"/><text x="59" y="182.66666666666669" font-size="18" text-anchor="end">0</text><path d="M65 70.0000 H410" stroke="var(--muted)" stroke-dasharray="4 4" fill="none"/><text x="59" y="76.0" font-size="18" text-anchor="end">100</text><text x="65" y="289" font-size="18" text-anchor="middle">0</text><text x="410" y="289" font-size="18" text-anchor="end">90</text><path d="M65.0000 253.4667 L410.0000 119.0667" fill="none" stroke="var(--teal)" stroke-width="3" /><path d="M20 318 H55" stroke="var(--teal)" stroke-width="3" /><text x="65" y="324" font-size="18" text-anchor="start">選んだ料金・固定費での営業利益</text><path d="M352.5000 70 V262" stroke="var(--muted)" stroke-dasharray="3 4"/><circle cx="352.5000" cy="141.4667" r="6" fill="var(--paper)" stroke="var(--teal)" stroke-width="3"/></svg><figcaption>横軸は月間の人数です。62人の候補は旧利益を保ちますが、上限60人を超える条件では採用できません。</figcaption></figure><p>75人なら一人当たり貢献利益1,400円、営業利益33,000円です。この33,000円を、新しい計画でも維持する目標として比較します。</p></div>
+<div data-cb-lab-state="proposal" data-cb-lab-label="値上げ案：2,900円・55人" data-cb-lab-summary="55人なら一人当たり貢献利益1,800円、営業利益21,000円です。現行より分岐点が低くなっても、この見込み人数で同じ利益を残せるかは別に計算します。" hidden><figure id="cb2-cvp-planning-case-state-proposal" data-cb-visual-type="graph"><svg viewBox="0 0 440 370" role="img" aria-labelledby="cb2-cvp-planning-case-state-proposal-title cb2-cvp-planning-case-state-proposal-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-cvp-planning-case-state-proposal-title">分岐点・見込み・維持したい利益</title><desc id="cb2-cvp-planning-case-state-proposal-desc">選んだ料金・固定費での営業利益。選んだ人は55。横軸は月間の人数です。62人の候補は旧利益を保ちますが、上限60人を超える条件では採用できません。</desc><text x="15" y="24" font-size="20" text-anchor="start">分岐点・見込み・維持したい利益</text><text x="15" y="52" font-size="18" text-anchor="start">縦：千円　横：人</text><path d="M65 70 V262 H410" fill="none" stroke="currentColor" stroke-width="2"/><path d="M65 262.0000 H410" stroke="var(--muted)" stroke-dasharray="4 4" fill="none"/><text x="59" y="268.0" font-size="18" text-anchor="end">-80</text><path d="M65 176.6667 H410" stroke="var(--muted)" stroke-dasharray="4 4" fill="none"/><text x="59" y="182.66666666666669" font-size="18" text-anchor="end">0</text><path d="M65 70.0000 H410" stroke="var(--muted)" stroke-dasharray="4 4" fill="none"/><text x="59" y="76.0" font-size="18" text-anchor="end">100</text><text x="65" y="289" font-size="18" text-anchor="middle">0</text><text x="410" y="289" font-size="18" text-anchor="end">90</text><path d="M65.0000 259.8667 L410.0000 87.0667" fill="none" stroke="var(--teal)" stroke-width="3" /><path d="M20 318 H55" stroke="var(--teal)" stroke-width="3" /><text x="65" y="324" font-size="18" text-anchor="start">選んだ料金・固定費での営業利益</text><path d="M275.8333 70 V262" stroke="var(--muted)" stroke-dasharray="3 4"/><circle cx="275.8333" cy="154.2667" r="6" fill="var(--paper)" stroke="var(--teal)" stroke-width="3"/></svg><figcaption>横軸は月間の人数です。62人の候補は旧利益を保ちますが、上限60人を超える条件では採用できません。</figcaption></figure><p>55人なら一人当たり貢献利益1,800円、営業利益21,000円です。現行より分岐点が低くなっても、この見込み人数で同じ利益を残せるかは別に計算します。</p></div>
+<div data-cb-lab-state="maintain" data-cb-lab-label="現行利益を確保：62人" data-cb-lab-summary="62人なら一人当たり貢献利益1,800円、営業利益33,600円です。現行の33,000円を超えます。ただし値上げ案の受入上限60人という条件では実行できない人数です。利益式と人数の制約を両方満たす必要があります。" hidden><figure id="cb2-cvp-planning-case-state-maintain" data-cb-visual-type="graph"><svg viewBox="0 0 440 370" role="img" aria-labelledby="cb2-cvp-planning-case-state-maintain-title cb2-cvp-planning-case-state-maintain-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-cvp-planning-case-state-maintain-title">分岐点・見込み・維持したい利益</title><desc id="cb2-cvp-planning-case-state-maintain-desc">選んだ料金・固定費での営業利益。選んだ人は62。横軸は月間の人数です。62人の候補は旧利益を保ちますが、上限60人を超える条件では採用できません。</desc><text x="15" y="24" font-size="20" text-anchor="start">分岐点・見込み・維持したい利益</text><text x="15" y="52" font-size="18" text-anchor="start">縦：千円　横：人</text><path d="M65 70 V262 H410" fill="none" stroke="currentColor" stroke-width="2"/><path d="M65 262.0000 H410" stroke="var(--muted)" stroke-dasharray="4 4" fill="none"/><text x="59" y="268.0" font-size="18" text-anchor="end">-80</text><path d="M65 176.6667 H410" stroke="var(--muted)" stroke-dasharray="4 4" fill="none"/><text x="59" y="182.66666666666669" font-size="18" text-anchor="end">0</text><path d="M65 70.0000 H410" stroke="var(--muted)" stroke-dasharray="4 4" fill="none"/><text x="59" y="76.0" font-size="18" text-anchor="end">100</text><text x="65" y="289" font-size="18" text-anchor="middle">0</text><text x="410" y="289" font-size="18" text-anchor="end">90</text><path d="M65.0000 259.8667 L410.0000 87.0667" fill="none" stroke="var(--teal)" stroke-width="3" /><path d="M20 318 H55" stroke="var(--teal)" stroke-width="3" /><text x="65" y="324" font-size="18" text-anchor="start">選んだ料金・固定費での営業利益</text><path d="M302.6667 70 V262" stroke="var(--muted)" stroke-dasharray="3 4"/><circle cx="302.6667" cy="140.8267" r="6" fill="var(--paper)" stroke="var(--teal)" stroke-width="3"/></svg><figcaption>横軸は月間の人数です。62人の候補は旧利益を保ちますが、上限60人を超える条件では採用できません。</figcaption></figure><p>62人なら一人当たり貢献利益1,800円、営業利益33,600円です。現行の33,000円を超えます。ただし値上げ案の受入上限60人という条件では実行できない人数です。利益式と人数の制約を両方満たす必要があります。</p></div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算を文章で読む</summary><dl><dt>現行：2,500円・75人</dt><dd>75人なら一人当たり貢献利益1,400円、営業利益33,000円です。この33,000円を、新しい計画でも維持する目標として比較します。</dd><dt>値上げ案：2,900円・55人</dt><dd>55人なら一人当たり貢献利益1,800円、営業利益21,000円です。現行より分岐点が低くなっても、この見込み人数で同じ利益を残せるかは別に計算します。</dd><dt>現行利益を確保：62人</dt><dd>62人なら一人当たり貢献利益1,800円、営業利益33,600円です。現行の33,000円を超えます。ただし値上げ案の受入上限60人という条件では実行できない人数です。利益式と人数の制約を両方満たす必要があります。</dd></dl></details></section>
+
+<!-- cb-upgrade-unit34:end -->
 
 用語の復習では、1件当たりの**貢献利益**と、売上高に占める**貢献利益率**を区別します。**固定費**を回収した後に残る金額が営業利益です。[ユニットの総合確認](../tests/cost-beginner-unit-4-review/)では、新しい資料から分岐点と値上げ後の利益を確かめます。
 

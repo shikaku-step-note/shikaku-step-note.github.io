@@ -1,0 +1,363 @@
+[
+  {
+    "id": "cb2-wip",
+    "bodyCharactersExcludingSVG": 13342,
+    "fullCharacters": 21969,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "artifact",
+      "graph",
+      "scene"
+    ],
+    "activityStates": [
+      "baseline",
+      "all-finished",
+      "wrong-input"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "仕掛品の月初・当月投入・完成・月末の関係から完成品原価を求める",
+      "未完成の製品に直接追跡できる原価と指定配賦額を集めて月末仕掛品を評価する",
+      "不明な投入額や残高を逆算し、翌月の引継ぎと二方向の検算を行う"
+    ]
+  },
+  {
+    "id": "cb2-finished",
+    "bodyCharactersExcludingSVG": 12857,
+    "fullCharacters": 30150,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "graph",
+      "spatial"
+    ],
+    "activityStates": [
+      "original",
+      "corrected",
+      "wrong-price"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "月初製品・当月完成原価・月末製品から売上原価を求める",
+      "完成数量・販売数量・単位原価を区別して製品在庫を評価する",
+      "数量と原価の未知数を逆算し、仕掛品から売上原価まで一貫して検算する"
+    ]
+  },
+  {
+    "id": "cb2-pnl",
+    "bodyCharactersExcludingSVG": 11899,
+    "fullCharacters": 19124,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "artifact",
+      "graph"
+    ],
+    "activityStates": [
+      "draft",
+      "reclass",
+      "period"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "製造原価・売上原価・販売費及び一般管理費を活動と期間から区別する",
+      "売上高から売上総利益と営業利益の表を順に完成し、逆算する",
+      "利益の額と利益率、営業損失の意味を読み、二重控除や集計漏れを検算する"
+    ]
+  },
+  {
+    "id": "cb2-product-profit",
+    "bodyCharactersExcludingSVG": 13601,
+    "fullCharacters": 21406,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "artifact",
+      "graph"
+    ],
+    "activityStates": [
+      "sales",
+      "hours",
+      "all-a"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "二製品の直接費・配賦費から製造原価と単位原価を組み立てる",
+      "数量と在庫条件を使い、製品別の売上原価・売上総利益・営業利益を計算する",
+      "配賦基準と直接把握できる費用を区別し、全体との一致と利益比較の条件を説明する"
+    ]
+  },
+  {
+    "id": "cb2-services",
+    "bodyCharactersExcludingSVG": 14164,
+    "fullCharacters": 25570,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "artifact",
+      "graph"
+    ],
+    "activityStates": [
+      "all-use",
+      "only-a",
+      "ignored-b"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "顧客・作業・案件など原価を計算する単位を決め、直接費と共通費を整理する",
+      "サービス別の作業時間・消費額・配賦条件から原価と利益を計算する",
+      "完了と未完了の指定条件や小売の在庫を区別し、サービスの違いに応じた原価の流れを説明する"
+    ]
+  },
+  {
+    "id": "cb2-monthly-profit-statement",
+    "bodyCharactersExcludingSVG": 11664,
+    "fullCharacters": 21018,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "artifact",
+      "graph"
+    ],
+    "activityStates": [
+      "original",
+      "wip",
+      "fg"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "二製品への製造間接費を集計し、仕掛品と製品を順に調整する",
+      "別の基準で販管費を配賦し、製品別損益表と合計を照合する",
+      "月末残高の訂正が完成原価・売上原価と利益にどう波及するか検算する"
+    ]
+  },
+  {
+    "id": "cb2-inventory-cutoff",
+    "bodyCharactersExcludingSVG": 13279,
+    "fullCharacters": 21336,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "graph",
+      "timeline"
+    ],
+    "activityStates": [
+      "draft",
+      "completion",
+      "delivery"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "仕掛品と製品を別々に繰り越し、二か月の完成原価と売上原価を求める",
+      "完成日の訂正で移る金額と、その月の費用に残る金額を区別する",
+      "販売月の訂正を売上・売上原価・利益に反映し、原票を使って検算する"
+    ]
+  },
+  {
+    "id": "cb2-behavior",
+    "bodyCharactersExcludingSVG": 13026,
+    "fullCharacters": 19956,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "graph",
+      "spatial"
+    ],
+    "activityStates": [
+      "q430",
+      "q500",
+      "q501"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "活動量と費用の関係から変動費・固定費を区別する",
+      "総額と単位当たりの費用を数量に合わせて計算する",
+      "直接・間接の区分との違いと計算の前提を説明する"
+    ]
+  },
+  {
+    "id": "cb2-contribution",
+    "bodyCharactersExcludingSVG": 12998,
+    "fullCharacters": 20713,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "artifact",
+      "graph"
+    ],
+    "activityStates": [
+      "shop",
+      "web",
+      "fee20"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "単位貢献利益と貢献利益総額を計算する",
+      "変動販売費を含む費用区分で営業利益を求める",
+      "貢献利益率と追加販売による利益の変化を説明する"
+    ]
+  },
+  {
+    "id": "cb2-break-even",
+    "bodyCharactersExcludingSVG": 12537,
+    "fullCharacters": 22190,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "artifact",
+      "graph"
+    ],
+    "activityStates": [
+      "q500",
+      "q501",
+      "q734"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "貢献利益と固定費が等しくなる損益分岐点を求める",
+      "数量と売上高の計算を使い分けて結果を検算する",
+      "整数制約と貢献利益が正でない場合を区別する"
+    ]
+  },
+  {
+    "id": "cb2-target-profit",
+    "bodyCharactersExcludingSVG": 12672,
+    "fullCharacters": 19396,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "artifact",
+      "graph"
+    ],
+    "activityStates": [
+      "p1587",
+      "p1588",
+      "fixed-fee"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "目標営業利益を達成する販売数量・売上高を求める",
+      "数量を固定したときの必要売価や費用上限を逆算する",
+      "切上げた数量と計画の活動範囲を検算する"
+    ]
+  },
+  {
+    "id": "cb2-safety-changes",
+    "bodyCharactersExcludingSVG": 13303,
+    "fullCharacters": 22670,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "artifact",
+      "graph"
+    ],
+    "activityStates": [
+      "s400000",
+      "s350000",
+      "s300000"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "実際売上高と損益分岐点の差から販売の余裕を説明する",
+      "売価・単位変動費・固定費の変更案を独立に計算する",
+      "売上変化と利益変化を区別して条件を照合する"
+    ]
+  },
+  {
+    "id": "cb2-cvp-planning-case",
+    "bodyCharactersExcludingSVG": 11935,
+    "fullCharacters": 19538,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "artifact",
+      "graph"
+    ],
+    "activityStates": [
+      "current",
+      "proposal",
+      "maintain"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "売価・販売数量と複数の費用明細から売上高と営業利益の表を作る",
+      "貢献利益率と単位貢献利益から販売数量・売上高の分岐点を求める",
+      "値上げ後の分岐点と営業利益を計算し、条件次第で結果が変わる理由を説明する"
+    ]
+  },
+  {
+    "id": "cb2-mix-planning",
+    "bodyCharactersExcludingSVG": 12185,
+    "fullCharacters": 20446,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 4,
+    "visualFamilies": [
+      "graph",
+      "spatial"
+    ],
+    "activityStates": [
+      "base",
+      "limit",
+      "different"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "販売構成を数量と売上高に分け、全体の貢献利益率を計算する",
+      "販売一組を単位として、理論上の損益分岐点と実行できる最小販売数を求める",
+      "販売上限や商品構成の変化を反映し、営業利益を再計算する"
+    ]
+  },
+  {
+    "id": "cb2-missing-cell-reconciliation",
+    "bodyCharactersExcludingSVG": 12126,
+    "fullCharacters": 22836,
+    "objectiveCount": 3,
+    "recordedQuestionCount": 12,
+    "visualFamilies": [
+      "artifact",
+      "graph"
+    ],
+    "activityStates": [
+      "profit",
+      "records",
+      "conflict"
+    ],
+    "choiceStateMatch": true,
+    "duplicateAnchors": [],
+    "unresolvedTermDefinitions": [],
+    "allOriginalObjectivesStillPresent": [
+      "確定した資料と未確定の欄を分け、原価の保存関係から計算できる空欄を選ぶ",
+      "営業利益から売上原価へ戻り、製品別の原価と単位原価を使って在庫・数量を復元する",
+      "独立した記録と数量の制約で結果を検証し、資料の不一致と情報不足を区別する"
+    ]
+  }
+]

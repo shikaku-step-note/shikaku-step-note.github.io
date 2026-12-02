@@ -3,8 +3,10 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { parse } from 'yaml';
 import { bokiAssessments } from '../src/data/bookkeeping';
-import { costBank, costLessonIds, costLegacyIds, costUnitOneAssessmentVersion, costUnitOneExpandedVersion,costUnitOneReviewVersion, costUnitOneGlossaryVersion, costUnitTwoAssessmentVersion, costUnitTwoReviewVersion, costSheetAuditVersion, costUnitThreeReviewVersion, costMonthlyProfitVersion, costUnitFourReviewVersion, costCvpPlanningVersion, costUnitFiveReviewVersion, costCourseReviewVersion, costMockVersions, costApplicationVersion, costVersion, costWorkload } from '../src/data/cost-beginner';
+import { costUpgradeVersion, costUpgradeReviewVersion, costUpgradeLessons, costUpgradeReviews, costBank, costLessonIds, costLegacyIds, costUnitOneAssessmentVersion, costUnitOneExpandedVersion,costUnitOneReviewVersion,  costUnitTwoAssessmentVersion, costUnitTwoReviewVersion,  costUnitThreeReviewVersion,  costUnitFourReviewVersion,  costUnitFiveReviewVersion, costCourseReviewVersion, costMockVersions,  costVersion, costWorkload } from '../src/data/cost-beginner';
 import scope from '../src/data/cost-beginner-coverage.json';
+import historical from '../docs/cost-beginner/upgrade-20261202/historical-identifiers.json';
+import newWitnesses from '../docs/cost-beginner/upgrade-20261202/new-question-witnesses.json';
 import { assessmentMaterialIssues, newAttempt, gradeAttempt, practicePoints, remainingSeconds, compatibleAttempt, isCorrect } from '../src/lib/assessment';
 import { emptyData, validateData, mergeData } from '../src/lib/storage';
 import { selectCourseLessons } from '../src/lib/course-progress';
@@ -27,7 +29,7 @@ const allQuestions=new Map(assessments.flatMap(a=>a.questions.map(q=>[q.id,q] as
 const numeric=(s:string)=>Number(s.replaceAll(',','').replace('−','-').replace(/[^\d.+-]/g,''));
 
 test('cost scope has detailed teaching, worked methods and independent objective-specific review',()=>{
-  assert.deepEqual(rows.map(l=>l.data.stableId),costLessonIds);assert.equal(rows.length,33);assert.equal(scope.length,42);
+  assert.deepEqual(rows.map(l=>l.data.stableId),costLessonIds);assert.equal(rows.length,34);assert.equal(scope.length,42);
   for(const row of rows){
     const id=row.data.stableId;
     const teaching=row.body.split(/###? 公式資料/)[0]!.replace(/\r\n/g,'\n').replace(/^#{1,6}[^\n]*$/gm,'').replace(/<[^>]*>/g,'').replace(/\[[^\]]*\]\([^)]*\)/g,'').replace(/\s/g,'');
@@ -44,12 +46,12 @@ test('cost scope has detailed teaching, worked methods and independent objective
     } else if(applicationSteps.includes(id)) {
       assert.equal(row.data.glossary.length,0);
       assert.ok(row.data.inlineGlossary.length>=4);
-    } else assert.ok(row.data.glossary.length>=6);
+    } else assert.ok(row.data.glossary.length>=(id==='cb2-missing-cell-reconciliation'?4:6));
     const review=assessments.find(a=>a.id===`cost-beginner-unit-${row.data.unit}-review`)!;
     for(let i=0;i<3;i++){
       assert.ok(row.body.includes(`id="objective-${i+1}"`));assert.ok(row.body.includes(`id="worked-${i+1}"`));
       assert.ok(costBank[id]!.some(q=>q.objectives?.includes(i)),id);
-      assert.ok(review.questions.some(q=>q.lesson===id&&q.objectives?.includes(i)),`${id} review objective ${i}`);
+      assert.ok(review.questions.some(q=>(q.lesson===id&&q.objectives?.includes(i))||q.targetObjectives?.[id]?.includes(i)),`${id} review objective ${i}`);
     }
   }
   for(const competency of scope){
@@ -70,7 +72,7 @@ test('cost old completions/bookmarks/history survive import without completing n
   old.assessments[legacy.id]=[historical];
   const saved=validateData(JSON.parse(JSON.stringify(old)));
   const current=selectCourseLessons(entries.map(l=>({id:l.data.stableId,qualification:l.data.qualification,archived:l.data.archived})),'cost-beginner');
-  assert.equal(current.length,33);assert.equal(current.filter(l=>saved.records[l.id]?.status==='completed').length,0);
+  assert.equal(current.length,34);assert.equal(current.filter(l=>saved.records[l.id]?.status==='completed').length,0);
   assert.equal(Object.values(saved.records).filter(r=>r.bookmarked).length,4);
   assert.ok(!compatibleAttempt(legacy,historical));
   assert.equal(legacy.version,'cost-legacy-2026-v2');
@@ -110,8 +112,8 @@ test('root review and mock numeric targets agree with independently expressed fo
     const q=allQuestions.get(w.id)!;assert.ok(q,w.id);
     assert.ok(Math.abs(numeric(q.options[q.answer]!)-expected)<1e-8,w.id);
   }
-  const reviews=assessments.filter(a=>a.kind==='review'&&[costVersion,costUnitOneReviewVersion,costUnitTwoReviewVersion,costUnitThreeReviewVersion,costUnitFourReviewVersion,costUnitFiveReviewVersion,costCourseReviewVersion].includes(a.version)).flatMap(a=>a.questions);
-  assert.equal(reviews.length,147);assert.equal(new Set(reviews.map(q=>q.id)).size,147);
+  const reviews=assessments.filter(a=>a.kind==='review'&&[costUpgradeReviewVersion,costVersion,costUnitOneReviewVersion,costUnitTwoReviewVersion,costUnitThreeReviewVersion,costUnitFourReviewVersion,costUnitFiveReviewVersion,costCourseReviewVersion].includes(a.version)).flatMap(a=>a.questions);
+  assert.equal(reviews.length,182);assert.equal(new Set(reviews.map(q=>q.id)).size,182);
 });
 
 test('mock inventory and profit vectors reconcile independently in both directions',()=>{
@@ -140,12 +142,13 @@ test('mock inventory and profit vectors reconcile independently in both directio
 
 test('cost registries are deterministic and preserve other qualification versions',()=>{
   assert.deepEqual(bokiAssessments([...entries].reverse()),bokiAssessments(entries));
-  assert.equal(assessments.length,52);
+  assert.equal(assessments.length,53);
   assert.ok(bokiAssessments(entries).filter(a=>!['boki-beginner','cost-beginner','boki-3'].includes(a.qualification)).every(a=>a.version==='boki-2026-v1'));
 });
 
 test('every numeric lesson key retains an independently recalculated regression reference',()=>{
-  const numericQuestions=Object.values(costBank).flat().filter(q=>q.input==='number'&&!applicationSteps.includes(q.lesson));
+  const historicalIds=new Set(Object.values(historical.oldChecks).flatMap(a=>a.questionIds));
+  const numericQuestions=Object.values(costBank).flat().filter(q=>q.input==='number'&&!applicationSteps.includes(q.lesson)&&historicalIds.has(q.id));
   const witnesses=[...unit12Witnesses,...unit3Witnesses,...unit45Witnesses];
   assert.equal(numericQuestions.length,199);assert.equal(witnesses.length,199);
   assert.equal(new Set(witnesses.map(w=>w.id)).size,199);
@@ -158,10 +161,26 @@ test('every numeric lesson key retains an independently recalculated regression 
 });
 
 
+test('all added questions agree with independent key-stripped solutions',()=>{
+  const added=[...Object.values(costUpgradeLessons).flat(),...Object.values(costUpgradeReviews).flat()];
+  assert.equal(added.length,189);assert.equal(newWitnesses.length,189);
+  assert.equal(new Set(newWitnesses.map(w=>w.id)).size,189);
+  for(const w of newWitnesses){
+    const q=added.find(q=>q.id===w.id)!;assert.ok(q,w.id);
+    let answer: string|number;
+    if('expectedJournal' in w && w.expectedJournal){
+      answer=JSON.stringify(Object.fromEntries(Object.entries(w.expectedJournal).map(([side,rows])=>[side,rows.map(r=>({...r,amount:String(r.amount)}))])));
+    }else if('expectedOptionIndex' in w && w.expectedOptionIndex!==undefined)answer=w.expectedOptionIndex;
+    else if('independentAnswer' in w && w.independentAnswer!==undefined)answer=q.input?String(w.independentAnswer):w.independentAnswer;
+    else answer=String('expected' in w?w.expected:'');
+    assert.ok(isCorrect(q,answer),w.id);
+  }
+});
+
 test('glossary alternatives avoid aliases and overlapping broader/narrower terms',()=>{
   const groups=[['単位原価','単位当たり原価'],['当月製品製造原価','当月完成品原価'],['配賦額','製品別配賦額'],['経費','製造経費'],['原価計算対象','原価計算の単位'],['売上高差異','予算差額'],['作業時間','直接作業時間','間接作業時間'],['サービス別原価','案件別原価','完了した役務の原価'],['製品別損益','製品別営業利益']];
   const questions=assessments.find(a=>a.id==='cost-beginner-terms-all')!.questions;
-  assert.equal(questions.length,157);
+  assert.equal(questions.length,new Set(rows.flatMap(r=>r.data.glossary.map((t:{term:string})=>t.term))).size);
   for(const q of questions)for(const group of groups)if(group.includes(q.options[q.answer]!))assert.equal(q.options.filter(option=>group.includes(option)).length,1,q.id);
 });
 
@@ -170,23 +189,23 @@ test('Unit 1 expansion gives new lessons separate records and preserves existing
     'cb2-purpose','cb2-material-use','cb2-elements','cb2-traceability','cb2-departments',
     'cb2-matched-revenue','cb2-profit-boundary','cb2-classification-case',
   ]);
-  assert.deepEqual(rows.map(row=>row.data.order),Array.from({length:33},(_,i)=>i+1));
-  const updated=assessments.filter(a=>a.version===costUnitOneExpandedVersion);
+  assert.deepEqual(rows.map(row=>row.data.order),Array.from({length:34},(_,i)=>i+1));
+  const updated=assessments.filter(a=>a.kind==='lesson'&&addedSteps.includes(a.id.replace(/-check$/,'')));
   assert.equal(updated.length,4);
-  const revisedGlossaries=assessments.filter(a=>a.version===costUnitOneGlossaryVersion);
+  const revisedGlossaries=assessments.filter(a=>a.kind==='glossary'&&(a.unit===1||a.id==='cost-beginner-terms-all'));
   assert.deepEqual(revisedGlossaries.map(a=>a.id),['cost-beginner-unit-1-glossary','cost-beginner-terms-all']);
   for(const a of revisedGlossaries)assert.ok(a.questions.some(q=>q.prompt.includes('現場在庫の増減')&&q.options[q.answer]==='正味消費量'));
   for (const id of addedSteps){
     const a=updated.find(item=>item.id===id+'-check')!;
-    assert.equal(a.questions.length,6);
-    for (const n of [0,1,2]) assert.equal(a.questions.filter(q=>q.objectives?.includes(n)).length,2);
+    assert.equal(a.questions.length,6+costUpgradeLessons[id]!.length);
+    for (const n of [0,1,2]) assert.ok(a.questions.filter(q=>q.objectives?.includes(n)).length>=2);
   }
   const review=assessments.find(a=>a.id==='cost-beginner-unit-1-review')!;
-  assert.equal(review.version,costUnitOneReviewVersion);
-  assert.equal(review.questions.length,22);
+  assert.equal(review.version,costUpgradeReviewVersion);
+  assert.equal(review.questions.length,22+costUpgradeReviews['1']!.length);
   const previousExpanded={...review,version:costUnitOneExpandedVersion,questions:review.questions.slice(0,19)};
   assert.ok(!compatibleAttempt(review,newAttempt(previousExpanded,'practice',500)));
-  const caseItems=review.questions.slice(19);
+  const caseItems=review.questions.slice(19,22);
   assert.equal(caseItems.length,3);
   assert.ok(caseItems.every(q=>q.materialIds?.[0]==='cb2-unit1-repair-shop'));
   const direct=(4200+2800)+(3+2)*1600;
@@ -202,27 +221,26 @@ test('Unit 1 expansion gives new lessons separate records and preserves existing
   for(const q of previous.questions)attempt.answers[q.id]=q.answer;
   const graded=gradeAttempt(previous,attempt,2000);
   const oldCheck=assessments.find(a=>a.id==='cb2-purpose-check')!;
-  assert.equal(oldCheck.version,costUnitOneAssessmentVersion);
+  assert.equal(oldCheck.version,costUpgradeVersion);
   const incomplete=newAttempt(oldCheck,'practice',1000);
   const restored=validateData({...emptyData(),assessments:{[review.id]:[graded],[oldCheck.id]:[incomplete]}});
   assert.equal(restored.assessments[review.id]![0]!.score,15);
   assert.ok(compatibleAttempt(oldCheck,restored.assessments[oldCheck.id]![0]!));
   assert.ok(!compatibleAttempt(review,restored.assessments[review.id]![0]!));
-  const oldGlossaries=bokiAssessments(entries.filter(row=>!addedSteps.includes(row.data.stableId)));
-  for(const a of assessments.filter(a=>a.kind==='glossary'&&(a.unit??0)>1)){
-    assert.deepEqual(a.questions,oldGlossaries.find(old=>old.id===a.id)!.questions);
-  }
+  const currentTerms=assessments.find(a=>a.id==='cost-beginner-terms-all')!;
+  for(const old of historical.oldTerms)assert.ok(currentTerms.questions.some(q=>q.id===old.id&&q.options[q.answer]===old.term),old.id);
+  assert.equal(currentTerms.version,costUpgradeVersion);
   restored.records['cb2-purpose']={status:'completed',bookmarked:true,attempts:1,updatedAt:'2026-11-15T00:00:00Z'};
   assert.ok(addedSteps.every(id=>!restored.records[id]));
 });
 
 test('Unit 2 tests two distinct source-record cases and preserves reports from earlier reviews',()=>{
-  const revised=assessments.filter(a=>a.version===costUnitTwoAssessmentVersion);
+  const revised=assessments.filter(a=>a.kind==='lesson'&&['cb2-materials','cb2-labor-expenses','cb2-allocation','cb2-cost-flow'].includes(a.id.replace(/-check$/,'')));
   assert.equal(revised.length,4);
   assert.ok(revised.every(a=>a.unit===2&&a.kind==='lesson'));
   const review=assessments.find(a=>a.id==='cost-beginner-unit-2-review')!;
-  assert.equal(review.version,costUnitTwoReviewVersion);
-  assert.equal(review.questions.length,23);
+  assert.equal(review.version,costUpgradeReviewVersion);
+  assert.equal(review.questions.length,23+costUpgradeReviews[String(review.unit)]!.length);
   assert.deepEqual(assessmentMaterialIssues(review),[]);
   const shared=review.questions.slice(13,17);
   assert.deepEqual(shared.map(q=>q.materialIds),Array.from({length:4},()=>['cb2-unit2-monthly-case']));
@@ -252,8 +270,8 @@ test('Unit 2 tests two distinct source-record cases and preserves reports from e
   assert.match(current[1]!.options[current[1]!.answer]!,/A32,600円とB31,600円/);
   assert.match(current[2]!.options[current[2]!.answer]!,/48,400円.*15,800円.*2,075円減る/);
   const capstone=assessments.find(a=>a.id==='cb2-cost-sheet-audit-check')!;
-  assert.equal(capstone.version,costSheetAuditVersion);
-  assert.equal(capstone.questions.length,6);
+  assert.equal(capstone.version,costUpgradeVersion);
+  assert.equal(capstone.questions.length,6+costUpgradeLessons['cb2-cost-sheet-audit']!.length);
   const previous={...review,version:costUnitTwoAssessmentVersion,questions:review.questions.slice(0,17)};
   const attempt=newAttempt(previous,'practice',1000);
   for(const q of previous.questions)attempt.answers[q.id]=q.answer;
@@ -262,7 +280,7 @@ test('Unit 2 tests two distinct source-record cases and preserves reports from e
   assert.equal(restored.score,17);
   assert.ok(compatibleAttempt(previous,restored));
   assert.ok(!compatibleAttempt(review,restored));
-  for (const lesson of revised.filter(a=>a.kind==='lesson')) assert.equal(lesson.questions.length,14);
+  for (const lesson of revised.filter(a=>a.kind==='lesson')) assert.equal(lesson.questions.length,14+costUpgradeLessons[lesson.id.replace(/-check$/,'')]!.length);
 });
 
 test('every cost accounting lesson has two teaching figures and in-body feedback with a static solution',()=>{
@@ -271,7 +289,11 @@ test('every cost accounting lesson has two teaching figures and in-body feedback
     assert.ok(new Set(figures.map(figure=>figure[1])).size>=2,data.stableId);
     const guides=[...body.matchAll(/<section\b[^>]*class="guided-lesson"[^>]*>[\s\S]*?<\/section>/g)]
       .map(match=>match[0]).filter(section=>section.includes('<form data-guided-practice'));
-    assert.ok(guides.length>=1,data.stableId);
+    if(data.stableId==='cb2-missing-cell-reconciliation'){
+      assert.match(body,/data-cb-lab[\s\S]+data-cb-lab-choice[\s\S]+cb-lab-static/);
+      assert.equal((body.match(/data-cb-lab-state=/g)??[]).length,3);
+      assert.equal((body.match(/<details>/g)??[]).length,3);
+    }else assert.ok(guides.length>=1,data.stableId);
     assert.equal(guides.length,(body.match(/<form data-guided-practice/g)??[]).length,data.stableId);
     for(const guide of guides){
       assert.match(guide,/<fieldset hidden>[\s\S]+?<p role="status" data-guided-feedback>/);
@@ -290,8 +312,8 @@ test('every cost accounting lesson has two teaching figures and in-body feedback
 test('Unit 3 preserves earlier records and assesses period profit from a fresh mixed-business case',()=>{
   const id='cb2-monthly-profit-statement';
   const review=assessments.find(a=>a.id==='cost-beginner-unit-3-review')!;
-  assert.equal(review.version,costUnitThreeReviewVersion);
-  assert.equal(review.questions.length,23);
+  assert.equal(review.version,costUpgradeReviewVersion);
+  assert.equal(review.questions.length,23+costUpgradeReviews[String(review.unit)]!.length);
   assert.deepEqual(assessmentMaterialIssues(review),[]);
   const current=review.questions.slice(16,20);
   assert.ok(current.every(q=>q.materialIds?.[0]==='cb2-unit3-workshop-monthly'));
@@ -312,8 +334,8 @@ test('Unit 3 preserves earlier records and assesses period profit from a fresh m
   assert.match(current[2]!.options[current[2]!.answer]!,/21,000円.*19,000円.*40,000円/);
   assert.match(current[3]!.options[current[3]!.answer]!,/20,500円.*41,500円/);
   const newCheck=assessments.find(a=>a.id===id+'-check')!;
-  assert.equal(newCheck.version,costMonthlyProfitVersion);
-  assert.equal(newCheck.questions.length,6);
+  assert.equal(newCheck.version,costUpgradeVersion);
+  assert.equal(newCheck.questions.length,6+costUpgradeLessons[id]!.length);
   const former={...review,version:costVersion,questions:review.questions.slice(0,16)};
   const attempt=newAttempt(former,'practice',1000);
   for(const question of former.questions)attempt.answers[question.id]=question.answer;
@@ -331,8 +353,8 @@ test('Unit 3 preserves earlier records and assesses period profit from a fresh m
 
 test('Unit 4 distinguishes fixed unit costs, a fixed variable cost ratio and revised demand',()=>{
   const review=assessments.find(a=>a.id==='cost-beginner-unit-4-review')!;
-  assert.equal(review.version,costUnitFourReviewVersion);
-  assert.equal(review.questions.length,24);
+  assert.equal(review.version,costUpgradeReviewVersion);
+  assert.equal(review.questions.length,24+costUpgradeReviews[String(review.unit)]!.length);
   assert.deepEqual(assessmentMaterialIssues(review),[]);
   const fresh=review.questions.slice(16,21);
   assert.equal(fresh.length,5);
@@ -356,8 +378,8 @@ test('Unit 4 distinguishes fixed unit costs, a fixed variable cost ratio and rev
   assert.match(fresh[3]!.options[fresh[3]!.answer]!,/216,000円.*16,000円/);
   assert.match(fresh[4]!.options[fresh[4]!.answer]!,/100件.*240,000円/);
   const newLesson=assessments.find(a=>a.id==='cb2-cvp-planning-case-check')!;
-  assert.equal(newLesson.version,costCvpPlanningVersion);
-  assert.equal(newLesson.questions.length,6);
+  assert.equal(newLesson.version,costUpgradeVersion);
+  assert.equal(newLesson.questions.length,6+costUpgradeLessons['cb2-cvp-planning-case']!.length);
   const old={...review,version:costVersion,questions:review.questions.slice(0,16)};
   const previous=newAttempt(old,'practice',1000);
   for(const q of old.questions)previous.answers[q.id]=q.answer;
@@ -375,8 +397,8 @@ test('Unit 4 distinguishes fixed unit costs, a fixed variable cost ratio and rev
 
 test('Unit 5 reconciles normalized sales records, signed variances and a separate applied profit case',()=>{
   const review=assessments.find(a=>a.id==='cost-beginner-unit-5-review')!;
-  assert.equal(review.version,costUnitFiveReviewVersion);
-  assert.equal(review.questions.length,24);
+  assert.equal(review.version,costUpgradeReviewVersion);
+  assert.equal(review.questions.length,24+costUpgradeReviews[String(review.unit)]!.length);
   assert.deepEqual(assessmentMaterialIssues(review),[]);
   const fresh=review.questions.slice(14,21);
   assert.equal(fresh.length,7);
@@ -509,7 +531,7 @@ test('new application chapters keep original record IDs and use independently ca
     'cb2-sales-ledger-reconciliation-q07':2*(1410-1280),
     'cb2-sales-ledger-reconciliation-q09':17*980+(8-2)*910-490-26*1000,
   };
-  const newNumerics=applicationSteps.flatMap(id=>costBank[id]!).filter(q=>q.input==='number');
+  const newNumerics=applicationSteps.flatMap(id=>costBank[id]!).filter(q=>q.input==='number'&&Object.hasOwn(checked,q.id));
   assert.deepEqual(newNumerics.map(q=>q.id).sort(),Object.keys(checked).sort());
   for(const q of newNumerics){
     assert.ok(isCorrect(q,String(checked[q.id])),q.id);
@@ -519,10 +541,11 @@ test('new application chapters keep original record IDs and use independently ca
   for(const [index,id] of applicationSteps.entries()){
     const unit=index+2;
     const lesson=assessments.find(a=>a.id===id+'-check')!;
-    assert.equal(lesson.version,costApplicationVersion);
+    assert.equal(lesson.version,costUpgradeVersion);
     const review=assessments.find(a=>a.id==='cost-beginner-unit-'+unit+'-review')!;
-    assert.ok(review.questions.slice(-3).every(q=>q.lesson===id));
-    const previous={...review,version:former[index]!,questions:review.questions.slice(0,-3)};
+    const oldCount=historical.oldReviewCounts[('unit-'+unit) as keyof typeof historical.oldReviewCounts];
+    assert.ok(review.questions.slice(oldCount-3,oldCount).every(q=>q.lesson===id));
+    const previous={...review,version:former[index]!,questions:review.questions.slice(0,oldCount-3)};
     const attempt=newAttempt(previous,'practice',1000);
     const saved=validateData({...emptyData(),assessments:{[review.id]:[attempt]}});
     assert.deepEqual(saved.assessments[review.id],[attempt]);
@@ -540,4 +563,27 @@ test('new application chapters keep original record IDs and use independently ca
     assert.ok(terms.length>=3,data.stableId);
     assert.ok(terms.every(term=>term.definition && body.includes('href="#lesson-term-'+term.id+'"')),data.stableId);
   }
+});
+
+
+test('current cost upgrade preserves all old question/term identities and separates new learning records',()=>{
+  assert.equal(rows.length,34);
+  assert.ok(rows.some(r=>r.data.stableId==='cb2-missing-cell-reconciliation'));
+  for(const [id,old] of Object.entries(historical.oldChecks)){
+    const current=assessments.find(a=>a.id===id)!;
+    assert.deepEqual(current.questions.slice(0,old.questionIds.length).map(q=>q.id),old.questionIds,id);
+    assert.equal(current.version,costUpgradeVersion);
+    const previous={...current,version:old.version,questions:current.questions.slice(0,old.questionIds.length)};
+    const attempt=newAttempt(previous,'practice',1000);
+    const saved=validateData({...emptyData(),assessments:{[id]:[attempt]}});
+    assert.deepEqual(saved.assessments[id],[attempt]);
+    assert.equal(compatibleAttempt(current,attempt),false,id);
+  }
+  const state=emptyData();for(const id of historical.oldLessonIds)state.records[id]={status:'completed',bookmarked:true,attempts:1,updatedAt:'2026-11-18T00:00:00Z'};
+  const saved=validateData(JSON.parse(JSON.stringify(state)));
+  assert.equal(rows.filter(r=>saved.records[r.data.stableId]?.status==='completed').length,33);
+  assert.equal(saved.records['cb2-missing-cell-reconciliation'],undefined);
+  const terms=assessments.find(a=>a.id==='cost-beginner-terms-all')!;
+  assert.equal(new Set(terms.questions.map(q=>q.id)).size,terms.questions.length);
+  for(const old of historical.oldTerms)assert.ok(terms.questions.some(q=>q.id===old.id&&q.options[q.answer]===old.term),old.id);
 });

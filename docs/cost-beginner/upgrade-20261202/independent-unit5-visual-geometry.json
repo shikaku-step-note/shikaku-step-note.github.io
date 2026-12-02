@@ -1,0 +1,211 @@
+{
+  "reviewedOn": "2026-12-02",
+  "method": "Read actualnativeSVGrectcoordinates andlabels, independentlyrecomputedall15statevalues andproportionsfromcaseconditions; notmerelytheauthor evidenceJSON. Fiveartifactsalso examinedagainstsurroundingworkedcases.",
+  "activityStates": 15,
+  "artifactFigures": 5,
+  "checks": [
+    {
+      "lesson": "cb2-budget",
+      "state": "same",
+      "expectedBudget": 912000,
+      "expectedActual": 897000,
+      "difference": -15000,
+      "scale": "300px / 1,200,000円",
+      "geometryMatches": true,
+      "meaning": "Sameperiodcomparison vsfullmonthremaining vsdeliberateadvance-inclusionerror are distinct comparisons."
+    },
+    {
+      "lesson": "cb2-budget",
+      "state": "month",
+      "expectedBudget": 1200000,
+      "expectedActual": 897000,
+      "difference": -303000,
+      "scale": "300px / 1,200,000円",
+      "geometryMatches": true,
+      "meaning": "Sameperiodcomparison vsfullmonthremaining vsdeliberateadvance-inclusionerror are distinct comparisons."
+    },
+    {
+      "lesson": "cb2-budget",
+      "state": "receipt",
+      "expectedBudget": 912000,
+      "expectedActual": 927000,
+      "difference": 15000,
+      "scale": "300px / 1,200,000円",
+      "geometryMatches": true,
+      "meaning": "Sameperiodcomparison vsfullmonthremaining vsdeliberateadvance-inclusionerror are distinct comparisons."
+    },
+    {
+      "lesson": "cb2-sales-variance",
+      "state": "0",
+      "quantityVariance": 200,
+      "priceVariance": 120,
+      "totalVariance": 320,
+      "xScale": "20px/個",
+      "yScale": "1.35px/(円/個)",
+      "areaScale": "27px²/円",
+      "geometryMatches": true,
+      "meaning": "The quantity region holds100円price; the price region usesactualquantity. Opposite effects cancel in8×125 case."
+    },
+    {
+      "lesson": "cb2-sales-variance",
+      "state": "1",
+      "quantityVariance": 200,
+      "priceVariance": -120,
+      "totalVariance": 80,
+      "xScale": "20px/個",
+      "yScale": "1.35px/(円/個)",
+      "areaScale": "27px²/円",
+      "geometryMatches": true,
+      "meaning": "The quantity region holds100円price; the price region usesactualquantity. Opposite effects cancel in8×125 case."
+    },
+    {
+      "lesson": "cb2-sales-variance",
+      "state": "2",
+      "quantityVariance": -200,
+      "priceVariance": 200,
+      "totalVariance": 0,
+      "xScale": "20px/個",
+      "yScale": "1.35px/(円/個)",
+      "areaScale": "27px²/円",
+      "geometryMatches": true,
+      "meaning": "The quantity region holds100円price; the price region usesactualquantity. Opposite effects cancel in8×125 case."
+    },
+    {
+      "lesson": "cb2-variance-cases",
+      "state": "high",
+      "totalQuantity": 200,
+      "sales": 350000,
+      "quantityVariance": 50000,
+      "priceVariance": 0,
+      "scale": "300px/400,000円",
+      "geometryMatches": true,
+      "meaning": "Individualpricesconstant; changingmixchangesaveragesalespricewithoutpricevariance."
+    },
+    {
+      "lesson": "cb2-variance-cases",
+      "state": "low",
+      "totalQuantity": 200,
+      "sales": 250000,
+      "quantityVariance": -50000,
+      "priceVariance": 0,
+      "scale": "300px/400,000円",
+      "geometryMatches": true,
+      "meaning": "Individualpricesconstant; changingmixchangesaveragesalespricewithoutpricevariance."
+    },
+    {
+      "lesson": "cb2-variance-cases",
+      "state": "same",
+      "totalQuantity": 200,
+      "sales": 300000,
+      "quantityVariance": 0,
+      "priceVariance": 0,
+      "scale": "300px/400,000円",
+      "geometryMatches": true,
+      "meaning": "Individualpricesconstant; changingmixchangesaveragesalespricewithoutpricevariance."
+    },
+    {
+      "lesson": "cb2-sales-ledger-reconciliation",
+      "state": "base",
+      "netQuantity": 98,
+      "actualSales": 114230,
+      "quantityVariance": 10000,
+      "priceVariance": -8270,
+      "scale": "180px/130,000円; allbarsstartat225baseline",
+      "geometryMatches": true,
+      "meaning": "Returnschangequantityandamount; price-onlycreditchangesamountbutnotquantity. Useunroundedsales."
+    },
+    {
+      "lesson": "cb2-sales-ledger-reconciliation",
+      "state": "lessreturn",
+      "netQuantity": 100,
+      "actualSales": 116790,
+      "quantityVariance": 12500,
+      "priceVariance": -8210,
+      "scale": "180px/130,000円; allbarsstartat225baseline",
+      "geometryMatches": true,
+      "meaning": "Returnschangequantityandamount; price-onlycreditchangesamountbutnotquantity. Useunroundedsales."
+    },
+    {
+      "lesson": "cb2-sales-ledger-reconciliation",
+      "state": "nocredit",
+      "netQuantity": 98,
+      "actualSales": 119980,
+      "quantityVariance": 10000,
+      "priceVariance": -2520,
+      "scale": "180px/130,000円; allbarsstartat225baseline",
+      "geometryMatches": true,
+      "meaning": "Returnschangequantityandamount; price-onlycreditchangesamountbutnotquantity. Useunroundedsales."
+    },
+    {
+      "lesson": "cb2-integration",
+      "state": "70",
+      "COGS": 45500,
+      "endingStock": 6500,
+      "profitB": 35500,
+      "profitCombined": 73500,
+      "scale": "300px/80個 =300px/52,000円",
+      "geometryMatches": true,
+      "meaning": "Samefinishedcostsplitbetweensoldandunsold; noinventoryat80sold,andfixedsellingexpenseunchanged."
+    },
+    {
+      "lesson": "cb2-integration",
+      "state": "75",
+      "COGS": 48750,
+      "endingStock": 3250,
+      "profitB": 38750,
+      "profitCombined": 76750,
+      "scale": "300px/80個 =300px/52,000円",
+      "geometryMatches": true,
+      "meaning": "Samefinishedcostsplitbetweensoldandunsold; noinventoryat80sold,andfixedsellingexpenseunchanged."
+    },
+    {
+      "lesson": "cb2-integration",
+      "state": "80",
+      "COGS": 52000,
+      "endingStock": 0,
+      "profitB": 42000,
+      "profitCombined": 80000,
+      "scale": "300px/80個 =300px/52,000円",
+      "geometryMatches": true,
+      "meaning": "Samefinishedcostsplitbetweensoldandunsold; noinventoryat80sold,andfixedsellingexpenseunchanged."
+    },
+    {
+      "lesson": "cb2-budget",
+      "figure": "cb2-budget-closing-slip",
+      "family": "artifact",
+      "independentCheck": "760×1200=912000;780×1150=897000;receipts927000lessadvance30000=897000.",
+      "contextPlacementReviewed": true
+    },
+    {
+      "lesson": "cb2-sales-variance",
+      "figure": "cb2-sales-variance-comparison-slip",
+      "family": "artifact",
+      "independentCheck": "600×800=480000→650×800=520000→650×820=533000; oneconditionchangesateachstep.",
+      "contextPlacementReviewed": true
+    },
+    {
+      "lesson": "cb2-variance-cases",
+      "figure": "cb2-variance-cases-return-slip",
+      "family": "artifact",
+      "independentCheck": "20returns×680=13600; bothquantityandamountremovedfromsame-month540sales.",
+      "contextPlacementReviewed": true
+    },
+    {
+      "lesson": "cb2-sales-ledger-reconciliation",
+      "figure": "cb2-sales-ledger-reconciliation-credit-slip",
+      "family": "artifact",
+      "independentCheck": "5×1280=6400returnand5750credit; onlyreturnchangesquantity.",
+      "contextPlacementReviewed": true
+    },
+    {
+      "lesson": "cb2-integration",
+      "figure": "cb2-integration-production-slip",
+      "family": "artifact",
+      "independentCheck": "120m×200+40h×600+60machineh×400=72000; differentphysicalunitsusecorrespondingrates.",
+      "contextPlacementReviewed": true
+    }
+  ],
+  "requiredNumericalFixes": [],
+  "captionClarificationRequested": "Quantity-changebandsalsohaveadashedborderinareafigures; distinguishlargebasebudgetframefromthatchangebandincaption.",
+  "notIncluded": "Actualrenderedbrowserlegibility,keyboardtouch,printandinteractionexecution are lead QA tasks."
+}

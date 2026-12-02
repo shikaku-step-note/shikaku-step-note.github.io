@@ -1,3 +1,7 @@
+import upgradeUnit12 from './cb-upgrade-unit12.json';
+import upgradeUnit34 from './cb-upgrade-unit34.json';
+import upgradeUnit5 from './cb-upgrade-unit5.json';
+import learningStages from './cb-learning-stages.json';
 import plan from './cost-beginner-plan.json';
 import unit12 from './cost-beginner-unit12-questions.json';
 import unitOneSteps from './cost-beginner-unit1-standalone-questions.json';
@@ -18,6 +22,11 @@ import sources from '../../docs/cost-beginner/source-register.json';
 import type { Assessment, Question } from '../lib/assessment';
 
 export const costVersion = plan.version;
+export const costUpgradeVersion = 'cost-2026-12-02-course-v1';
+export const costUpgradeReviewVersion = 'cost-2026-12-02-review-v1';
+export const costLearningStages = learningStages as Record<string,string>;
+export const costUpgradeLessons = {...upgradeUnit12.lessons,...upgradeUnit34.lessons,...upgradeUnit5.lessons} as Record<string,Question[]>;
+export const costUpgradeReviews = {...upgradeUnit12.unitReviews,...upgradeUnit34.unitReviews,...upgradeUnit5.unitReviews} as unknown as Record<string,Question[]>;
 export const costUnitOneGlossaryVersion = 'cost-2026-unit-1-glossary-v5';
 export const costUnitOneExpandedVersion = 'cost-2026-unit-1-v4';
 export const costUnitOneReviewVersion = 'cost-2026-unit-1-review-v5';
@@ -64,9 +73,11 @@ export const costLegacyIds = plan.legacyLessonIds;
 const addedUnitOneIds = new Set(Object.keys(unitOneSteps));
 const applicationLessons = applications.lessons as Record<string, Question[]>;
 const applicationReviews = applications.unitReviews as Record<string, Question[]>;
-export const costBank = { ...unit12, ...unitOneSteps, ...unit3, ...unit45, ...applicationLessons } as Record<string, Question[]>;
+const previousCostBank = { ...unit12, ...unitOneSteps, ...unit3, ...unit45, ...applicationLessons } as Record<string, Question[]>;
+export const costBank = Object.fromEntries([...new Set([...Object.keys(previousCostBank),...Object.keys(costUpgradeLessons)])]
+  .map(id=>[id,[...(previousCostBank[id]??[]),...(costUpgradeLessons[id]??[])]])) as Record<string,Question[]>;
 export const costReviewBank: Record<string, Question[]> = Object.fromEntries(
-  Object.entries(reviews as Record<string, Question[]>).map(([key, bank]) => [key, [...bank, ...(applicationReviews[key] ?? [])]]),
+  Object.entries(reviews as Record<string, Question[]>).map(([key, bank]) => [key, [...bank, ...(applicationReviews[key] ?? []), ...(costUpgradeReviews[key.replace('unit-','')] ?? [])]]),
 );
 export const costMockBank = mocks;
 export const costReviewCount = () => Object.entries(costReviewBank)
@@ -109,17 +120,20 @@ const overlappingTerms = [
   ['製品別損益','製品別営業利益'],
 ];
 
+export const costLessonVersion = (id: string, unit: number | undefined) => costUpgradeLessons[id]?.length
+  ? costUpgradeVersion : applicationLessons[id] ? costApplicationVersion : newLessonVersions[id] ?? (addedUnitOneIds.has(id)
+    ? costUnitOneExpandedVersion : revisedUnitVersions[unit??0] ?? costVersion);
+
 export function costAssessments(lessons: Lesson[], legacyBank: Record<string,Question[]>, legacyMock: Question[]): Assessment[] {
   const rows = lessons.filter(lesson=>lesson.data.qualification==='cost-beginner'&&!lesson.data.archived)
     .sort((a,b)=>(a.data.order??0)-(b.data.order??0)||a.data.stableId.localeCompare(b.data.stableId));
   if(!rows.length)return [];
   const allRows=lessons.filter(lesson=>lesson.data.qualification==='cost-beginner');
-  const base = {qualification:'cost-beginner',version:costVersion,fieldNames:{cost:'原価計算'},
+  const base = {qualification:'cost-beginner',version:costVersion,fieldNames:{cost:'原価計算',cvp:'利益計画'},
     lessonTitles:Object.fromEntries(allRows.map(lesson=>[lesson.data.stableId,lesson.data.title]))};
   const result:Assessment[]=rows.map(lesson=>({...base,id:`${lesson.data.stableId}-check`,
     title:`${lesson.data.title}：理解度チェック`,kind:'lesson',unit:lesson.data.unit,
-    version:applicationLessons[lesson.data.stableId] ? costApplicationVersion : newLessonVersions[lesson.data.stableId] ?? (addedUnitOneIds.has(lesson.data.stableId)
-      ? costUnitOneExpandedVersion : revisedUnitVersions[lesson.data.unit??0] ?? costVersion),
+    version:costLessonVersion(lesson.data.stableId,lesson.data.unit),
     questions:costBank[lesson.data.stableId]??[],
     instructions:'条件を読み、計算の途中や判断の理由も紙に書いて確かめます。理解度チェックの結果は、ページの学習済み状態とは別に保存します。'}));
   const glossary = (selection: Lesson[]) => new Map(selection.flatMap(lesson =>
@@ -146,22 +160,22 @@ export function costAssessments(lessons: Lesson[], legacyBank: Record<string,Que
     const unit=index+1;
     const unitTerms=new Set(rows.filter(lesson=>lesson.data.unit===unit).flatMap(lesson=>lesson.data.glossary.map(term=>term.term)));
     result.push({...base,id:`cost-beginner-unit-${unit}-glossary`,title:`原価計算初級・${title} 用語確認`,kind:'glossary',unit,
-      version:unit===1?costUnitOneGlossaryVersion:costVersion,
+      version:costUpgradeVersion,
       questions:questions.filter((_,n)=>unitTerms.has(terms[n]!.term)),
       instructions:'用語の定義から選ぶ確認です。計算や条件の判断は、単元の総合確認でも確かめてください。'});
     result.push({...base,id:`cost-beginner-unit-${unit}-review`,title:`原価計算初級・${title} 総合確認`,kind:'review',unit,
-      version:unitReviewVersions[unit]??costVersion,
+      version:costUpgradeReviews[String(unit)]?.length ? costUpgradeReviewVersion : unitReviewVersions[unit]??costVersion,
       materials:unitReviewMaterials[unit],
       questions:costReviewBank[`unit-${unit}`]??[],instructions:'レッスン末の問題とは別の条件で、考え方と計算の手順を確かめる問題です。解説から必要なレッスンへ戻れます。'});
   }
-  result.push({...base,id:'cost-beginner-terms-all',title:'原価計算初級 用語総復習',kind:'glossary',version:costUnitOneGlossaryVersion,questions,
+  result.push({...base,id:'cost-beginner-terms-all',title:'原価計算初級 用語総復習',kind:'glossary',version:costUpgradeVersion,questions,
     instructions:'ユニットの用語問題を再利用する総復習です。計算や適用力の確認とは分けて使います。'});
   result.push({...base,id:'cost-beginner-review-all',title:'原価計算初級 総合復習',kind:'review',version:costCourseReviewVersion,
     questions:costReviewBank.all??[],materials:[courseReviewMaterial],
     instructions:'前半で論点ごとの手順を確かめ、後半は工房の共通資料を使います。当月の原価・在庫・損益、翌月のCVP、当月の予算実績差異で使う数字を区別してください。提出後は解説から復習できます。'});
   for(const form of ['a','b'] as const)result.push({...base,id:`cb2-mock-${form}`,title:`原価計算初級 40分総合模試・第${form==='a'?1:2}回`,kind:'mock',minutes:40,version:costMockVersions[form],
     questions:mocks.forms[form] as Question[],materials:mocks.materials[form],
-    instructions:'紙と電卓を用意してください。全37小問の選択式、40分・独自100点です。第1群44点、第2群24点、第3群32点で、第3群は共通の資料と表を使います。各小問は正答した場合だけ配点を加算します。\n公式案内の40分・選択式と、公開サンプルの大問構成を参考にした独自問題です。実試験の固定小問数・小問別配点・部分点・難易度を示すものではありません。練習得点から公式の合否を判定しません。\n時間ありでは、画面やブラウザを閉じている間も期限が進みます。提出後に解説と関連レッスンで解き直せます。'});
+    instructions:'紙と電卓を用意してください。全37小問の選択式、40分・独自100点です。第1群44点、第2群24点、第3群32点で、第3群は共通の資料と表を使います。各小問は正答した場合だけ配点を加算します。\n公式案内の40分・選択式と、公開サンプルの大問構成を参考にした独自問題です。実試験の固定小問数・小問別配点・部分点・難易度を示すものではありません。練習得点から公式の合否を判定しません。受験者による所要時間・難易度の試行校正は未実施です。\n時間ありでは、画面やブラウザを閉じている間も期限が進みます。提出後に解説と関連レッスンで解き直せます。'});
   for(const id of costLegacyIds){
     if(!allRows.some(lesson=>lesson.data.stableId===id))continue;
     const questions=(legacyBank[id]??[]).map(question=>question.id==='cb-cvp-q2'

@@ -1,0 +1,454 @@
+{
+  "reviewedOn": "2026-12-02",
+  "method": "Author answer/accepted/explanation and journal model sides stripped before review. Solve all68from prompts; save beforecomparison.",
+  "questions": [
+    {
+      "id": "cb-up-purpose-01",
+      "reason": "部品2100+75/60時間×1680+設備640=4840。",
+      "kind": "number",
+      "expected": "4840"
+    },
+    {
+      "id": "cb-up-purpose-02",
+      "reason": "(20+60−18)kg×450=27900。",
+      "kind": "number",
+      "expected": "27900"
+    },
+    {
+      "id": "cb-up-purpose-03",
+      "reason": "45×6800−189000=117000。",
+      "kind": "number",
+      "expected": "117000"
+    },
+    {
+      "id": "cb-up-purpose-04",
+      "reason": "全体平均は同一件別原価を意味しない。特定修理は個別記録が必要。",
+      "kind": "choice",
+      "expectedOptionIndex": 1,
+      "expectedOption": "10件全体の平均であり、特定の修理の原価には個別の使用記録も必要になる"
+    },
+    {
+      "id": "cb-up-material-use-01",
+      "reason": "全体月初14+3、受入35、仕入先返品4、月末18+5なので25kg消費。内部倉庫現場移動は重ねない。",
+      "kind": "number",
+      "expected": "25"
+    },
+    {
+      "id": "cb-up-material-use-02",
+      "reason": "現場5+受取23−倉庫返却6−末4=18kg。",
+      "kind": "number",
+      "expected": "18"
+    },
+    {
+      "id": "cb-up-material-use-03",
+      "reason": "当月消費は払出50−未使用戻1=49kg、×700=34300。受入の翌月分７kgは消費を再度引かず正しい倉庫末24kgへ反映。",
+      "kind": "number",
+      "expected": "34300"
+    },
+    {
+      "id": "cb-up-material-use-04",
+      "reason": "帳簿と実物の差だけで使用先を決めず、数え直しや記録を確認。",
+      "kind": "choice",
+      "expectedOptionIndex": 2,
+      "expectedOption": "数え直しや未記入の払出記録などを調べ、使用先と原因を確認する"
+    },
+    {
+      "id": "cb-up-elements-01",
+      "reason": "製造経費は工場電力2400+賃料4500=6900。材料・賃金・広告とは分ける。",
+      "kind": "number",
+      "expected": "6900"
+    },
+    {
+      "id": "cb-up-elements-02",
+      "reason": "製造9000+追加製造２時間×1200=11400。販売１時間は製造へ入れない。",
+      "kind": "number",
+      "expected": "11400"
+    },
+    {
+      "id": "cb-up-elements-03",
+      "reason": "190000−46000−56000−52000=36000。",
+      "kind": "number",
+      "expected": "36000"
+    },
+    {
+      "id": "cb-up-elements-04",
+      "reason": "点検は製造労務、客への購入実演は販売費。場所・人ではなく用途。",
+      "kind": "choice",
+      "expectedOptionIndex": 1,
+      "expectedOption": "点検は製造労務費、購入を案内する実演は販売費"
+    },
+    {
+      "id": "cb-up-traceability-01",
+      "reason": "32000−7000−9000=16000。",
+      "kind": "number",
+      "expected": "16000"
+    },
+    {
+      "id": "cb-up-traceability-02",
+      "reason": "A18000+22000×.6=31200。",
+      "kind": "number",
+      "expected": "31200"
+    },
+    {
+      "id": "cb-up-traceability-03",
+      "reason": "B14000+専用10000+残共通12000×.4=28800。",
+      "kind": "number",
+      "expected": "28800"
+    },
+    {
+      "id": "cb-up-traceability-04",
+      "reason": "工場単位で直接、内部製品別で共通という異なる対象の分類が両立。",
+      "kind": "choice",
+      "expectedOptionIndex": 1,
+      "expectedOption": "工場別に直接把握できることと、製品別に共通であることは両立する"
+    },
+    {
+      "id": "cb-up-departments-01",
+      "reason": "140000+90000−60000=170000。",
+      "kind": "number",
+      "expected": "170000"
+    },
+    {
+      "id": "cb-up-departments-02",
+      "reason": "110000+50000×.7=145000。",
+      "kind": "number",
+      "expected": "145000"
+    },
+    {
+      "id": "cb-up-departments-03",
+      "reason": "配賦移動6000同士は全社費用を変えず、当月消費減2400だけ利益増。",
+      "kind": "number",
+      "expected": "2400"
+    },
+    {
+      "id": "cb-up-departments-04",
+      "reason": "96000/240=400、100800/280=360。平均低下の理由には単価・使用量の追加記録が必要。",
+      "kind": "choice",
+      "expectedOptionIndex": 1,
+      "expectedOption": "製品1個当たり材料費は400円から360円になったが、その理由には追加資料が必要"
+    },
+    {
+      "id": "cb-up-matched-revenue-01",
+      "reason": "P13000−(2200+4800)−当月共通1300=4700。Q前受・未完了原価は当月損益へ入れない条件。",
+      "kind": "number",
+      "expected": "4700"
+    },
+    {
+      "id": "cb-up-matched-revenue-02",
+      "reason": "売上54000−直接14000−9000−番号不明部品2000−共通3000=26000。",
+      "kind": "number",
+      "expected": "26000"
+    },
+    {
+      "id": "cb-up-matched-revenue-03",
+      "reason": "労務2.5×1800=4500、部品6300、差額24000−10800=13200。",
+      "kind": "number",
+      "expected": "13200"
+    },
+    {
+      "id": "cb-up-matched-revenue-04",
+      "reason": "使用月と全体消費が確かなら総額へ一度含め、案件別の割当てだけ保留して確認。",
+      "kind": "choice",
+      "expectedOptionIndex": 1,
+      "expectedOption": "全体の原価には一度含め、案件別の原価は使用先を確認してから確定する"
+    },
+    {
+      "id": "cb-up-profit-boundary-01",
+      "reason": "製造原価66000−広告3000=63000、40個で1575円。販売28原価44100、売上67200、販管12000、利益11100。",
+      "kind": "number",
+      "expected": "11100"
+    },
+    {
+      "id": "cb-up-profit-boundary-02",
+      "reason": "訂正前は8000×.6=4800だけ当期原価。訂正後に販管8000全額で総費用3200増、利益3200減。",
+      "kind": "number",
+      "expected": "3200"
+    },
+    {
+      "id": "cb-up-profit-boundary-03",
+      "reason": "前期に在庫へ誤って残した広告9000×.25=2250が当期原価から消え、当期利益2250増。",
+      "kind": "number",
+      "expected": "2250"
+    },
+    {
+      "id": "cb-up-profit-boundary-04",
+      "reason": "数量・売上・他条件不変の同一原価完成品で分類だけが変わる条件。販売分の額から移動総額を販売割合で戻す。",
+      "kind": "choice",
+      "expectedOptionIndex": 1,
+      "expectedOption": "売上と販売数量などが変わらず、変更が費用の集計先だけで、同じ単位原価の完成品を扱う"
+    },
+    {
+      "id": "cb-up-classification-case-01",
+      "reason": "A(17000+5000)×5/10=11000、B(25000+7000)×7/10=22400、合計33400。",
+      "kind": "number",
+      "expected": "33400"
+    },
+    {
+      "id": "cb-up-classification-case-02",
+      "reason": "B25000+専用6000+残共通3500=34500。",
+      "kind": "number",
+      "expected": "34500"
+    },
+    {
+      "id": "cb-up-classification-case-03",
+      "reason": "A販売原価+4000×.3=1200、B販売原価−4000×.7=−2800。全社費用1600減で利益1600増。",
+      "kind": "number",
+      "expected": "1600"
+    },
+    {
+      "id": "cb-up-classification-case-04",
+      "reason": "製造完了までの包装か、売って届けるための包装かという用途を確認。",
+      "kind": "choice",
+      "expectedOptionIndex": 1,
+      "expectedOption": "製品が完成するまでの包装か、完成品を売って届けるための包装かという用途"
+    },
+    {
+      "id": "cb-up-materials-01",
+      "reason": "材料総額3000+21000−4200=19800、数量50kg、単価396。A消費18kg×396=7128。",
+      "kind": "number",
+      "expected": "7128"
+    },
+    {
+      "id": "cb-up-materials-02",
+      "reason": "単価19800/50=396、残50−18−16−8=8kg×396=3168。",
+      "kind": "number",
+      "expected": "3168"
+    },
+    {
+      "id": "cb-up-materials-03",
+      "reason": "B実際使用=A誤記４kg+B26−共通６=24kg。×500=12000。",
+      "kind": "number",
+      "expected": "12000"
+    },
+    {
+      "id": "cb-up-materials-04",
+      "reason": "全額/全数量で加重平均。未使用倉庫戻りは再購入ではない。",
+      "kind": "choice",
+      "expectedOptionIndex": 1,
+      "expectedOption": "月初額と正味受入額の合計÷対応する総数量"
+    },
+    {
+      "id": "cb-up-labor-expenses-01",
+      "reason": "130分×1680/60=3640。共通点検・販売時間をA直接へ入れない。",
+      "kind": "number",
+      "expected": "3640"
+    },
+    {
+      "id": "cb-up-labor-expenses-02",
+      "reason": "X100/60×1500=2500、Y80/60×1800=2400、計4900。",
+      "kind": "number",
+      "expected": "4900"
+    },
+    {
+      "id": "cb-up-labor-expenses-03",
+      "reason": "工場650−B専用140=共通510kWh。510×22+共通基本4000=15220。店舗分・B専用を重ねない。",
+      "kind": "number",
+      "expected": "15220"
+    },
+    {
+      "id": "cb-up-labor-expenses-04",
+      "reason": "前月支払24000の当月分8000。今月支払27000は翌月以降分。",
+      "kind": "choice",
+      "expectedOptionIndex": 2,
+      "expectedOption": "前払いした24,000円のうち当月分8,000円"
+    },
+    {
+      "id": "cb-up-allocation-01",
+      "reason": "45500/(14+21)=1300円/h、A14×1300=18200。",
+      "kind": "number",
+      "expected": "18200"
+    },
+    {
+      "id": "cb-up-allocation-02",
+      "reason": "設備15000×2/5=6000、家賃21000×4/7=12000、直接17000、合計35000。",
+      "kind": "number",
+      "expected": "35000"
+    },
+    {
+      "id": "cb-up-allocation-03",
+      "reason": "B直接時間30−共通点検10=20。A20/(A20+B20)×36000=18000。共通点検費は既に総額内。",
+      "kind": "number",
+      "expected": "18000"
+    },
+    {
+      "id": "cb-up-allocation-04",
+      "reason": "機械時間０では指定の率を算出できず、追加基準を勝手に作らない。",
+      "kind": "choice",
+      "expectedOptionIndex": 2,
+      "expectedOption": "指定の式では率が求められないため、基準や記録、追加条件を確認する"
+    },
+    {
+      "id": "cb-up-department-cost-route-01",
+      "reason": "家賃800円/㎡。加工24000+固有8000=32000からP6/16で12000。仕上16000+12000=28000からP12/20で16800。計28800。",
+      "kind": "number",
+      "expected": "28800"
+    },
+    {
+      "id": "cb-up-department-cost-route-02",
+      "reason": "P完成60000/40=1500円/個。未販売10個で15000。",
+      "kind": "number",
+      "expected": "15000"
+    },
+    {
+      "id": "cb-up-department-cost-route-03",
+      "reason": "製造原価P1800/Q1200減のうち販売費用は900+1200=2100減。販管費3000増なので利益900減。",
+      "kind": "number",
+      "expected": "900"
+    },
+    {
+      "id": "cb-up-department-cost-route-04",
+      "reason": "部門別の異なる基準と率を使い、円で製品別へ合算。",
+      "kind": "choice",
+      "expectedOptionIndex": 1,
+      "expectedOption": "部門ごとに指定の基準と率を使い、製品別負担を円に直してから足す"
+    },
+    {
+      "id": "cb-up-cost-flow-01",
+      "reason": "完成9000+63000−17000=55000、原価14000+55000−19000=50000。",
+      "kind": "number",
+      "expected": "50000"
+    },
+    {
+      "id": "cb-up-cost-flow-02",
+      "reason": "完成は資産である仕掛品の減少（貸方）と製品の増加（借方）。製品42000/仕掛品42000。",
+      "kind": "journal",
+      "expectedJournal": {
+        "debits": [
+          {
+            "account": "製品",
+            "amount": 42000
+          }
+        ],
+        "credits": [
+          {
+            "account": "仕掛品",
+            "amount": 42000
+          }
+        ]
+      }
+    },
+    {
+      "id": "cb-up-cost-flow-03",
+      "reason": "重複した原価振替一回を逆にする。借方製品4200、貸方売上原価4200。正しい一回と売上記録は残す。",
+      "kind": "journal",
+      "expectedJournal": {
+        "debits": [
+          {
+            "account": "製品",
+            "amount": 4200
+          }
+        ],
+        "credits": [
+          {
+            "account": "売上原価",
+            "amount": 4200
+          }
+        ]
+      }
+    },
+    {
+      "id": "cb-up-cost-flow-04",
+      "reason": "外部投入と内部移動を分ける。材料消費や完成振替を追加購入と重ねない。",
+      "kind": "choice",
+      "expectedOptionIndex": 1,
+      "expectedOption": "材料消費と完成振替は内部移動として二重に加えず、外から新たに加わった原価と在庫・費用の行き先を照合する"
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-01",
+      "reason": "B9200+5400+共通9000×.6=20000。専用外注1200はA分。",
+      "kind": "number",
+      "expected": "20000"
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-02",
+      "reason": "正しいA20000×.4=8000、B30000×.7=21000、合計29000。",
+      "kind": "number",
+      "expected": "29000"
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-03",
+      "reason": "共通重複2000を外し8000。A配賦2000+直接13000=15000。",
+      "kind": "number",
+      "expected": "15000"
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-04",
+      "reason": "全体合計は移し間違いを捉えないので、番号・使用量・基準を照合。",
+      "kind": "choice",
+      "expectedOptionIndex": 1,
+      "expectedOption": "製品番号・使用数量・配賦基準を元の記録へ戻して照合する"
+    },
+    {
+      "id": "cb-up-classification-case-review-u1-01",
+      "reason": "材料2000+6000−2400=5600、作業6000、設備800、計12400。",
+      "kind": "number",
+      "expected": "12400"
+    },
+    {
+      "id": "cb-up-classification-case-review-u1-02",
+      "reason": "製造労務3.5h×1600=5600+材料4200+設備2000=11800。販売・管理を除外。",
+      "kind": "number",
+      "expected": "11800"
+    },
+    {
+      "id": "cb-up-classification-case-review-u1-03",
+      "reason": "共通9000−2000−3000=4000、B配賦4000×2.5/4=2500+専用3000=5500。",
+      "kind": "number",
+      "expected": "5500"
+    },
+    {
+      "id": "cb-up-classification-case-review-u1-04",
+      "reason": "当月A売上30000−原価(4000+8000)−共通5000=13000。前月代金受取は当月収益でなくB未完了は繰越条件。",
+      "kind": "number",
+      "expected": "13000"
+    },
+    {
+      "id": "cb-up-classification-case-review-u1-05",
+      "reason": "製造72000−広告6000=66000、40個で1650。売上81000−原価49500−販管18000=13500。",
+      "kind": "number",
+      "expected": "13500"
+    },
+    {
+      "id": "cb-up-classification-case-review-u1-06",
+      "reason": "X原価18000×.6=10800、Y23000×.8=18400、売上52400−原価29200−販管6200=17000。",
+      "kind": "number",
+      "expected": "17000"
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-review-u2-01",
+      "reason": "総額3200+17600−4400=16400、数量32kg、単価512.5。14kg×512.5=7175。",
+      "kind": "number",
+      "expected": "7175"
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-review-u2-02",
+      "reason": "間接労務50分×30=1500+電力7200+保守8000+材料2300=19000。",
+      "kind": "number",
+      "expected": "19000"
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-review-u2-03",
+      "reason": "A専用6400+共通33000×12/30=19600。",
+      "kind": "number",
+      "expected": "19600"
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-review-u2-04",
+      "reason": "加工家賃16000+固有8000=24000、X4/12で8000。仕上家賃24000+固有6000=30000、X10/15で20000、計28000。",
+      "kind": "number",
+      "expected": "28000"
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-review-u2-05",
+      "reason": "早すぎる完成4000を製品から仕掛へ戻し、販売原価漏れ2000も製品から外す。製品減6000。",
+      "kind": "number",
+      "expected": "6000"
+    },
+    {
+      "id": "cb-up-cost-sheet-audit-review-u2-06",
+      "reason": "材料A6000/B9000/共通2000、労務A2400/B3600/共通1200/販売600。共通製造14000を機械6:8でA6000/B8000配賦。完成A14400/B22600。販売原価11520+11300=22820。売上36700−原価22820−販管(600+2400)=10880。",
+      "kind": "number",
+      "expected": "10880"
+    }
+  ]
+}

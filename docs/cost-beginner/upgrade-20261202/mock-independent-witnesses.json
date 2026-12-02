@@ -1,0 +1,524 @@
+{
+  "reviewedOn": "2026-12-02",
+  "method": "Author keys/explanations stripped into private cb-official-mocks-blind.json before review. Solve all74 from prompts/options/materials; save these witnesses before opening original keys. Root UI/timer/storage testing is separate.",
+  "questions": [
+    {
+      "form": "a",
+      "id": "cb2-mock-a-c01",
+      "expectedOptionIndex": 0,
+      "expectedOption": "集計する対象と、そのために使った資源を決める",
+      "reason": "集計対象に対する資源消費の関係を先に定める。支払日の整理や利益均等化ではない。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-c02",
+      "expectedOptionIndex": 3,
+      "expectedOption": "支出あり・材料の消費なし",
+      "reason": "現金購入で支出はあるが、未使用なので消費はない。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-c03",
+      "expectedOptionIndex": 1,
+      "expectedOption": "材料費",
+      "reason": "消費した塗料は物的資源なので材料費。直接・間接の判定とは別軸。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-c04",
+      "expectedOptionIndex": 0,
+      "expectedOption": "間接材料費",
+      "reason": "製品に追跡できない工場機械油は間接材料費。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-c05",
+      "expectedOptionIndex": 2,
+      "expectedOption": "固定費であり、製品別には間接費",
+      "reason": "月額一定は固定費、複数製品共通は製品別に間接費。二つの軸を区別。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-c06",
+      "expectedOptionIndex": 0,
+      "expectedOption": "活動別に資源の消費を把握し、責任者と改善を検討できる",
+      "reason": "活動別の消費・責任・改善を確認するため。配賦額は変更可能性や過失を直接示さない。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-c07",
+      "expectedOptionIndex": 1,
+      "expectedOption": "未販売分の原価は製品に残し、販売分を売上原価にする",
+      "reason": "未販売分を製品資産に残し、当月販売分だけ売上原価にする。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-application-department",
+      "expectedOptionIndex": 1,
+      "expectedOption": "20,000円",
+      "reason": "工場60,000×10/(10+20)=20,000。営業所30,000は製造費へ戻さない。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-application-inventory",
+      "expectedOptionIndex": 0,
+      "expectedOption": "仕掛品を減らし、製品を増やす",
+      "reason": "完成済みなので仕掛品から製品へ17,000を移す。未販売なので売上原価へは移さない。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-c10",
+      "expectedOptionIndex": 2,
+      "expectedOption": "案件に対応する資源の消費を、同じ案件の収益と比べる",
+      "reason": "案件へ対応する資源消費と収益を比べる。支出・入金の集計だけでは利益にならない。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-c11",
+      "expectedOptionIndex": 1,
+      "expectedOption": "数量と価格の影響に分け、全体の増減の内訳を確認する",
+      "reason": "数量と価格の影響へ分ける。差異計算だけで価格変更の原因まで断定できない。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-c12",
+      "expectedOptionIndex": 3,
+      "expectedOption": "固定費を差し引く",
+      "reason": "営業利益=貢献利益−固定費。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-c13",
+      "expectedOptionIndex": 3,
+      "expectedOption": "1個当たりの貢献利益がゼロなので、固定費は回収できない",
+      "reason": "単価−単位変動費=0なので、どの販売数でも固定費は回収できない。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-c14",
+      "expectedOptionIndex": 3,
+      "expectedOption": "借方：仕掛品52,000円／貸方：材料52,000円",
+      "reason": "直接材料の消費は借方仕掛品52,000/貸方材料52,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-p01",
+      "expectedOptionIndex": 2,
+      "expectedOption": "40％",
+      "reason": "単位変動費560+340=900。貢献利益率=(1,500−900)/1,500=40%。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-p02",
+      "expectedOptionIndex": 0,
+      "expectedOption": "300件",
+      "reason": "固定費72,000+48,000+60,000=180,000。180,000/(1,500−900)=300件。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-p03",
+      "expectedOptionIndex": 1,
+      "expectedOption": "117,000円",
+      "reason": "1,440×550−900×550−180,000=117,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-p04",
+      "expectedOptionIndex": 1,
+      "expectedOption": "334件",
+      "reason": "180,000/(1,440−900)=333.333…なので整数334。333では−180円、334では360円。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-p05",
+      "expectedOptionIndex": 0,
+      "expectedOption": "42,000円",
+      "reason": "1,440×550−1,500×500=792,000−750,000=42,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-p06",
+      "expectedOptionIndex": 1,
+      "expectedOption": "-33,000円",
+      "reason": "(1,440−1,500)×550=−33,000。数量差異75,000との和42,000で照合。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t01",
+      "expectedOptionIndex": 0,
+      "expectedOption": "282,000円",
+      "reason": "材料300×600=180,000、労務180×500=90,000、直接経費12,000、計282,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t02",
+      "expectedOptionIndex": 0,
+      "expectedOption": "198,000円",
+      "reason": "材料200×600=120,000、労務140×500=70,000、経費8,000、計198,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t03",
+      "expectedOptionIndex": 1,
+      "expectedOption": "72,000円",
+      "reason": "配賦率120,000/(300+200)=240円/機械時間、A300×240=72,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t04",
+      "expectedOptionIndex": 1,
+      "expectedOption": "48,000円",
+      "reason": "B200×240=48,000。72,000+48,000=120,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t05",
+      "expectedOptionIndex": 3,
+      "expectedOption": "354,000円",
+      "reason": "直接費282,000+間接費72,000=354,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t06",
+      "expectedOptionIndex": 1,
+      "expectedOption": "246,000円",
+      "reason": "198,000+48,000=246,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t07",
+      "expectedOptionIndex": 2,
+      "expectedOption": "1,000円",
+      "reason": "全部完成し月初なし。同質354個なので354,000/354=1,000円/個。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t08",
+      "expectedOptionIndex": 2,
+      "expectedOption": "36,000円",
+      "reason": "B単価246,000/410=600。未販売410−350=60個×600=36,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t09",
+      "expectedOptionIndex": 2,
+      "expectedOption": "540,000円",
+      "reason": "A300個×1,800=540,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t10",
+      "expectedOptionIndex": 3,
+      "expectedOption": "350,000円",
+      "reason": "B350個×1,000=350,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t11",
+      "expectedOptionIndex": 2,
+      "expectedOption": "300,000円",
+      "reason": "A300個×完成単価1,000=300,000。完成原価との差54,000は製品。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t12",
+      "expectedOptionIndex": 1,
+      "expectedOption": "210,000円",
+      "reason": "B350個×600=210,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t13",
+      "expectedOptionIndex": 2,
+      "expectedOption": "240,000円",
+      "reason": "A売上540,000−売上原価300,000=240,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t14",
+      "expectedOptionIndex": 1,
+      "expectedOption": "140,000円",
+      "reason": "B350,000−210,000=140,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t15",
+      "expectedOptionIndex": 1,
+      "expectedOption": "380,000円",
+      "reason": "240,000+140,000=380,000。売上890,000−原価510,000でも一致。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t16",
+      "expectedOptionIndex": 2,
+      "expectedOption": "90,000円",
+      "reason": "手数料24,000+広告16,000+管理50,000=90,000。"
+    },
+    {
+      "form": "a",
+      "id": "cb2-mock-a-t17",
+      "expectedOptionIndex": 2,
+      "expectedOption": "290,000円",
+      "reason": "粗利380,000−販管費90,000=290,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-c01",
+      "expectedOptionIndex": 3,
+      "expectedOption": "製品1個当たりの円",
+      "reason": "0.4kg/製品個×600円/kg=240円/製品個。kgを約分する。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-c02",
+      "expectedOptionIndex": 2,
+      "expectedOption": "製造分は製造原価、営業分は販管費へ分ける",
+      "reason": "製造分は製造原価、営業分は販管費。建物や固定性が同じでも機能を分ける。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-c03",
+      "expectedOptionIndex": 3,
+      "expectedOption": "製品別の作業時間に賃率を掛け、製品へ直接集計する",
+      "reason": "製品別に記録した時間×賃率を直課する。人数や共通作業者という事実だけで間接費にしない。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-c04",
+      "expectedOptionIndex": 0,
+      "expectedOption": "直接消費と配賦を区別し、どの活動で使ったかも確認する",
+      "reason": "直接消費と配賦を分け、活動の資料へ戻る。原価配賦額は過失の判定ではない。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-c05",
+      "expectedOptionIndex": 2,
+      "expectedOption": "販売量が増えると、手数料の総額も比例して増える",
+      "reason": "個数比例の手数料は総額が販売量とともに比例するので変動費。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-c06",
+      "expectedOptionIndex": 0,
+      "expectedOption": "製品別の作業時間と配賦額の対応を照合する",
+      "reason": "合計だけでなく基準量と製品別配賦の対応を確認。共通率なら長い方の額が多い。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-c07",
+      "expectedOptionIndex": 2,
+      "expectedOption": "円／時間",
+      "reason": "60,000円/300時間=200円/時間。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-c08",
+      "expectedOptionIndex": 0,
+      "expectedOption": "期首材料の使用分と、購入しても期末に残った分",
+      "reason": "月初の使用分と当月購入の未使用分を両方補正する。月初+購入−月末が消費。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-c09",
+      "expectedOptionIndex": 1,
+      "expectedOption": "月末仕掛品原価",
+      "reason": "未完成案件に追跡された原価は月末仕掛品へ残す。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-c10",
+      "expectedOptionIndex": 0,
+      "expectedOption": "販売費及び一般管理費が売上総利益を上回る場合",
+      "reason": "販管費が粗利を超えれば営業損失。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-application-ledger",
+      "expectedOptionIndex": 1,
+      "expectedOption": "数量には返品だけ、売上高には返品と値引き",
+      "reason": "返品は数量と売上、販売後の値引きは売上だけ。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-application-mix",
+      "expectedOptionIndex": 1,
+      "expectedOption": "380円増える",
+      "reason": "同じ11個でA→Bなら700−320=380円増。固定費は変わらない。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-c13",
+      "expectedOptionIndex": 2,
+      "expectedOption": "配賦で製品別利益が動くため、中止を考えるときは実際に変わる費用を確かめる",
+      "reason": "配賦額の移動と会社全体の回避可能な原価を分ける。中止は実際に変わる額を確認。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-c14",
+      "expectedOptionIndex": 0,
+      "expectedOption": "借方：売上原価80,000円／貸方：製品80,000円",
+      "reason": "販売した製品の原価の振替は借方売上原価80,000/貸方製品80,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-p01",
+      "expectedOptionIndex": 3,
+      "expectedOption": "720,000円",
+      "reason": "貢献利益率=(2,400−1,440)/2,400=.4。288,000/.4=720,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-p02",
+      "expectedOptionIndex": 0,
+      "expectedOption": "104,000円",
+      "reason": "2,560×350−1,440×350−288,000=104,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-p03",
+      "expectedOptionIndex": 3,
+      "expectedOption": "2,520円",
+      "reason": "必要貢献利益144,000+288,000=432,000。/400=1,080を単位変動費1,440に加え2,520。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-p04",
+      "expectedOptionIndex": 1,
+      "expectedOption": "-120,000円",
+      "reason": "(350−400)×2,400=−120,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-p05",
+      "expectedOptionIndex": 3,
+      "expectedOption": "56,000円",
+      "reason": "(2,560−2,400)×350=56,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-p06",
+      "expectedOptionIndex": 0,
+      "expectedOption": "-64,000円",
+      "reason": "896,000−960,000=−64,000。−120,000+56,000も一致。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t01",
+      "expectedOptionIndex": 0,
+      "expectedOption": "120,000円",
+      "reason": "20,000+130,000−30,000=120,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t02",
+      "expectedOptionIndex": 3,
+      "expectedOption": "105,000円",
+      "reason": "15,000+100,000−10,000=105,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t03",
+      "expectedOptionIndex": 2,
+      "expectedOption": "120,000円",
+      "reason": "180,000/(400+200)=300円/時間、P400×300=120,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t04",
+      "expectedOptionIndex": 1,
+      "expectedOption": "60,000円",
+      "reason": "Q200×300=60,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t05",
+      "expectedOptionIndex": 2,
+      "expectedOption": "45,000円",
+      "reason": "P当月120,000+400×200+10,000+120,000=330,000。月初25,000+330,000−完成310,000=45,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t06",
+      "expectedOptionIndex": 1,
+      "expectedOption": "25,000円",
+      "reason": "Q当月105,000+200×175+5,000+60,000=205,000。月初=完成210,000+末20,000−205,000=25,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t07",
+      "expectedOptionIndex": 1,
+      "expectedOption": "35,000円",
+      "reason": "P製品末=月初45,000+完成310,000−売上原価320,000=35,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t08",
+      "expectedOptionIndex": 2,
+      "expectedOption": "45,000円",
+      "reason": "Q製品月初=原価240,000+末15,000−完成210,000=45,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t09",
+      "expectedOptionIndex": 0,
+      "expectedOption": "800個",
+      "reason": "売上600,000/単価750=800個。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t10",
+      "expectedOptionIndex": 2,
+      "expectedOption": "800円",
+      "reason": "売上400,000/数量500=800円/個。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t11",
+      "expectedOptionIndex": 2,
+      "expectedOption": "560,000円",
+      "reason": "320,000+240,000=560,000。製品月初90,000+完成520,000−末50,000でも一致。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t12",
+      "expectedOptionIndex": 2,
+      "expectedOption": "280,000円",
+      "reason": "P600,000−320,000=280,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t13",
+      "expectedOptionIndex": 2,
+      "expectedOption": "160,000円",
+      "reason": "Q400,000−240,000=160,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t14",
+      "expectedOptionIndex": 3,
+      "expectedOption": "440,000円",
+      "reason": "280,000+160,000=440,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t15",
+      "expectedOptionIndex": 3,
+      "expectedOption": "20,000円",
+      "reason": "(600,000+400,000)×.02=20,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t16",
+      "expectedOptionIndex": 2,
+      "expectedOption": "200,000円",
+      "reason": "固定販管費180,000+変動販売費20,000=200,000。"
+    },
+    {
+      "form": "b",
+      "id": "cb2-mock-b-t17",
+      "expectedOptionIndex": 0,
+      "expectedOption": "240,000円",
+      "reason": "粗利440,000−販管費200,000=240,000。"
+    }
+  ]
+}

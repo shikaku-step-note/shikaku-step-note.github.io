@@ -172,8 +172,9 @@ ITパスポートの現行シラバスVer.6.5と試験要綱Ver.5.6は2026年11�
 - 学習順と安定IDは `src/data/cost-beginner-plan.json`、本文は `src/content/lessons/cb2-*.md` です。対象・前提・途中計算・検算を教え、目標と例題のアンカーを維持します。
 - 理解度チェックは unit12 / unit3 / unit45 の質問JSON、独立した復習は `cost-beginner-reviews.json`、2回の全量模試は `cost-beginner-mocks.json` にあります。用語問題は本文メタデータから生成し、似た用語の定義と選択肢の重複を確認します。
 - 公式資料・版・確認日は `docs/cost-beginner/source-register.json`、技能対応は `cost-beginner-coverage.json`、検証記録は `docs/cost-beginner/` を参照します。2018年度からの範囲は2027年度も変更なしと確認済みです。新年度に自動で日付だけ更新せず、公式の出題区分・形式を再確認してください。
-- 正解、条件、配点を変える際は `cost-beginner-plan.json` の版を更新します。本文の表題変更ではIDを変えません。旧 cb-* の4ページと旧短縮練習は履歴用に残し、現行課程へ完了を転記しません。
+- 正解、条件、配点や問題集合を変える際は `cost-beginner.ts` の該当する明示的な評価版を更新します。本文の表題変更ではIDを変えません。旧 cb-* の4ページと旧短縮練習は履歴用に残し、現行課程へ完了を転記しません。
 - ビルド時に同じデータからTXT・検索・HTML/XMLサイトマップ・ナビゲーションを更新します。追加時は学習ツリー、全目標の独立練習、出典・対応表、復習・模試、保存互換、AdSense共通設定を一緒に確認します。
+- 2026年12月2日の全課程更新は34章（8・6・8・7・5）、理解度532問、単元確認151問・別の総復習31問、用語161表記。追加問題は `cb-upgrade-unit12.json` / `cb-upgrade-unit34.json` / `cb-upgrade-unit5.json`、段階は `cb-learning-stages.json`。全章に異なる図解と三状態の活動を持ち、元の説明と記録を維持しています。出典確認・保持判断・独立計算・図・検証と編集手順は [今回の更新記録](docs/cost-beginner/upgrade-20261202/release.md) を参照してください。
 
 ## 日商簿記3級の教材更新
 

@@ -1,0 +1,741 @@
+{
+  "lessons": {
+    "cb2-budget": [
+      {
+        "id": "cb-up-cb2-budget-01",
+        "prompt": "15日までの計画は通常営業6日が1日45回、催事営業2日が1日75回で、いずれも1回1,800円です。同じ日までの実績は410回・1回1,750円です。他の売上・調整はありません。売上高差異を実際−予算で円単位、符号付きで答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-38500"
+        ],
+        "field": "cost",
+        "lesson": "cb2-budget",
+        "objectives": [
+          0
+        ],
+        "explanation": "予定回数は6×45＋2×75＝420回で、予算756,000円。実際は410×1,750＝717,500円です。差額は−38,500円。同じ15日までの予定を先に作るので、月全体の日割りは使いません。",
+        "signed": true
+      },
+      {
+        "id": "cb-up-cb2-budget-02",
+        "prompt": "当月の入金は758,000円で、このうち36,500円は翌月提供分の前受けです。他はすべて当月提供したサービス代金で、未入金の当月売上はありません。当月売上の予算750,000円に対する売上高差異を、実際−予算で符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-28500"
+        ],
+        "field": "cost",
+        "lesson": "cb2-budget",
+        "objectives": [
+          1
+        ],
+        "explanation": "実際売上高は758,000−36,500＝721,500円。予算750,000円との差は−28,500円です。入金全額で比べると翌月のサービスを当月の売上へ混ぜてしまいます。",
+        "signed": true
+      },
+      {
+        "id": "cb-up-cb2-budget-03",
+        "prompt": "部門Aは予算480,000円・実績504,000円、部門Bは予算120,000円・実績132,000円です。合計の予算達成率を百分率で答えてください。％記号は不要です。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "106"
+        ],
+        "field": "cost",
+        "lesson": "cb2-budget",
+        "objectives": [
+          1
+        ],
+        "explanation": "合計予算600,000円、合計実績636,000円なので、636,000÷600,000×100＝106％です。A105％とB110％の単純平均107.5％では、予算規模の違いを反映できません。"
+      },
+      {
+        "id": "cb-up-cb2-budget-04",
+        "prompt": "当月の売上高は予算より20,000円多く、同じ月に対応する費用の合計は予算より27,000円多くなりました。他の損益項目はありません。営業利益の実際−予算を、符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-7000"
+        ],
+        "field": "cost",
+        "lesson": "cb2-budget",
+        "objectives": [
+          2
+        ],
+        "explanation": "利益の差は売上の増加20,000円から費用の増加27,000円を引いた−7,000円です。増収20,000円をそのまま利益増とせず、同じ期間の費用も比べます。",
+        "signed": true
+      },
+      {
+        "id": "cb-up-cb2-budget-05",
+        "prompt": "同じ商品の予算は110個を1個800円で販売する計画です。実際には1箱8個入りを12箱、1個930円で販売しました。返品や値引きはありません。売上高差異を実際−予算で円単位、符号付きで答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "1280"
+        ],
+        "field": "cost",
+        "lesson": "cb2-budget",
+        "objectives": [
+          0
+        ],
+        "explanation": "実際数量は12×8＝96個で、売上高89,280円。予算は110×800＝88,000円です。差は＋1,280円。箱数に個単価を直接掛けず、同じ個数単位へ直します。"
+      },
+      {
+        "id": "cb-up-budget-zero",
+        "prompt": "新部門の予算売上高は0円、実際売上高は28,000円です。通常の「実際÷予算」で求める達成率について、適切な説明はどれですか。",
+        "options": [
+          "達成率は0％である",
+          "達成率は100％である",
+          "達成率は算定できないが、金額差は＋28,000円である",
+          "達成率は28,000％である"
+        ],
+        "answer": 2,
+        "field": "cost",
+        "lesson": "cb2-budget",
+        "objectives": [
+          1
+        ],
+        "explanation": "達成率の分母が0なので、通常の割り算では算定できません。実際−予算の金額差は28,000円と求められます。別の管理ルールが指定されていない限り、便宜的な率を補いません。"
+      }
+    ],
+    "cb2-sales-variance": [
+      {
+        "id": "cb-up-cb2-sales-variance-01",
+        "prompt": "予算は760個・単価1,200円、実際は720個・単価1,250円です。数量を先に変える方式で、販売数量差異を符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-48000"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-variance",
+        "objectives": [
+          0
+        ],
+        "explanation": "単価を予算1,200円のままにして数量を40個減らすので、（720−760）×1,200＝−48,000円です。実際の単価を混ぜると価格変更の影響も入ります。",
+        "signed": true
+      },
+      {
+        "id": "cb-up-cb2-sales-variance-02",
+        "prompt": "予算は760個・単価1,200円、実際は720個・単価1,250円です。数量を先に変える方式で、販売価格差異を符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "36000"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-variance",
+        "objectives": [
+          0
+        ],
+        "explanation": "実際に売った720個を固定し、単価だけを50円上げた差は50×720＝＋36,000円です。数量差異−48,000円と足すと全体差異−12,000円になります。"
+      },
+      {
+        "id": "cb-up-cb2-sales-variance-03",
+        "prompt": "予算売上高720,000円、予算単価1,600円です。数量だけを実際へ変え、予算単価で作った比較用売上高は752,000円でした。実際販売数量は何個ですか。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "470"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-variance",
+        "objectives": [
+          1
+        ],
+        "explanation": "比較用売上高は実際数量×予算単価なので、752,000÷1,600＝470個です。予算数量450個から20個増えたため、数量差異32,000円とも照合できます。"
+      },
+      {
+        "id": "cb-up-cb2-sales-variance-04",
+        "prompt": "予算120個・単価850円、実際100個・単価960円です。数量差異に予算単価を使いながら、価格差異には誤って予算数量を掛けた集計表があります。この誤った合計は、正しい売上高差異を何円上回りますか。正の金額で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "2200"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-variance",
+        "objectives": [
+          1
+        ],
+        "explanation": "正しくは数量−17,000円と価格＋11,000円で−6,000円。誤った価格差異は110×120＝13,200円なので合計−3,800円です。誤った合計は2,200円大きく、数量20個と価格差110円の交差部分を混ぜた影響です。"
+      },
+      {
+        "id": "cb-up-cb2-sales-variance-05",
+        "prompt": "予算400個・単価150円、実際360個・単価170円です。この設問は価格を先に実績へ変え、その後数量を変える方式を指定します。数量による差異を符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-6800"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-variance",
+        "objectives": [
+          2
+        ],
+        "explanation": "先に価格を170円へ変えた後なので、数量差−40個も170円で評価します。−40×170＝−6,800円。価格差異＋8,000円と足すと全体＋1,200円へ戻ります。",
+        "signed": true
+      },
+      {
+        "id": "cb-up-variance-zero",
+        "prompt": "予算は80個×250円、当月は一個も販売せず売上高0円です。成立した実際単価の記録はありません。数量を先に変える方式について、適切な説明はどれですか。",
+        "options": [
+          "実際単価を0円と確定し、価格差異だけを−20,000円とする",
+          "数量差異は−20,000円、価格側の金額影響は0円。実際単価を売上高÷数量で求めることはできない",
+          "販売がないので予算売上高も0円へ直す",
+          "数量差異も価格差異も0円である"
+        ],
+        "answer": 1,
+        "field": "cost",
+        "lesson": "cb2-sales-variance",
+        "objectives": [
+          2
+        ],
+        "explanation": "予算20,000円から、実際数量0個を予算単価で評価した0円までが数量差異−20,000円です。その0円から実際売上高0円への金額差は0円。0÷0で実際単価を作ることはできません。"
+      }
+    ],
+    "cb2-variance-cases": [
+      {
+        "id": "cb-up-cb2-variance-cases-01",
+        "prompt": "Aは予算180個・単価600円、実際160個・単価620円。Bは予算40個・単価1,400円、実際55個・単価1,350円です。数量差異に各商品の予算単価を使います。二商品の販売数量差異の合計を、符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "9000"
+        ],
+        "field": "cost",
+        "lesson": "cb2-variance-cases",
+        "objectives": [
+          0
+        ],
+        "explanation": "Aは−20×600＝−12,000円、Bは15×1,400＝＋21,000円です。円に直して足すと＋9,000円。商品の単価が違うため、合計数量の差へ一つの単価を掛ける方法は使えません。"
+      },
+      {
+        "id": "cb-up-cb2-variance-cases-02",
+        "prompt": "Aは予算180個・単価600円、実際160個・単価620円。Bは予算40個・単価1,400円、実際55個・単価1,350円です。価格差異に各商品の実際数量を使います。販売価格差異の合計を、符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "450"
+        ],
+        "field": "cost",
+        "lesson": "cb2-variance-cases",
+        "objectives": [
+          0
+        ],
+        "explanation": "Aは20×160＝＋3,200円、Bは−50×55＝−2,750円です。合計は＋450円。数量差異＋9,000円との合計9,450円が、実際173,450円と予算164,000円との差にも一致します。"
+      },
+      {
+        "id": "cb-up-cb2-variance-cases-03",
+        "prompt": "同じ内容の訪問サービスについて、予算は80回・単価4,500円、実績は72回・単価5,000円です。数量を先に変える方式で、販売価格差異を符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "36000"
+        ],
+        "field": "cost",
+        "lesson": "cb2-variance-cases",
+        "objectives": [
+          1
+        ],
+        "explanation": "実際の72回に対する値上げ500円の影響は＋36,000円です。数量差異は−8×4,500＝−36,000円なので、売上高が同額でも二つの変化が相殺されています。"
+      },
+      {
+        "id": "cb-up-cb2-variance-cases-04",
+        "prompt": "予算は400個・単価950円です。当月は410個を1個920円で販売し、そのうち15個が同月に同じ単価で返品されました。他の調整はありません。数量を先に変える方式の販売価格差異を、符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-11850"
+        ],
+        "field": "cost",
+        "lesson": "cb2-variance-cases",
+        "objectives": [
+          2
+        ],
+        "explanation": "純販売数量は410−15＝395個。販売価格差異は（920−950）×395＝−11,850円です。実際売上高363,400円から比較用375,250円を引いても同じ金額になります。",
+        "signed": true
+      },
+      {
+        "id": "cb-up-cb2-variance-cases-05",
+        "prompt": "Aは1個800円、Bは1個1,200円です。予算は各100個、実績はA60個・B140個で、個別の単価は変更していません。実際の全体平均単価を1個当たりの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "1080"
+        ],
+        "field": "cost",
+        "lesson": "cb2-variance-cases",
+        "objectives": [
+          1
+        ],
+        "explanation": "実際売上高は60×800＋140×1,200＝216,000円、個数は200個なので平均1,080円です。予算平均1,000円から上がっても、各商品の値上げはありません。高単価Bの構成割合が増えた影響です。"
+      },
+      {
+        "id": "cb-up-cases-new-product",
+        "prompt": "予算に含まれず比較用の予算単価もない新商品を18個×2,600円で販売しました。この商品の予算実績差異の説明として適切なのはどれですか。",
+        "options": [
+          "全46,800円を価格差異と確定する",
+          "予算単価を実際単価へ置き換えれば、数量差異だけと公式に確定できる",
+          "実際売上の増加46,800円は把握できるが、指定する比較単価なしに数量・価格の内訳を一意に決めない",
+          "予算になかったので実際売上高にも含めない"
+        ],
+        "answer": 2,
+        "field": "cost",
+        "lesson": "cb2-variance-cases",
+        "objectives": [
+          2
+        ],
+        "explanation": "18×2,600＝46,800円は予算外の売上として全体差額に入ります。予算単価が示されていないことは0円で販売する計画と同じではありません。設問が別の集計ルールを指定すれば、その基準を使います。"
+      }
+    ],
+    "cb2-sales-ledger-reconciliation": [
+      {
+        "id": "cb-up-cb2-sales-ledger-reconciliation-01",
+        "prompt": "通常販売50個を1個1,560円、別会場の販売30個を1個1,440円で記録しました。通常販売分の4個を同じ単価で返品し、返品を伴わない値引き2,160円を反映します。他の調整はありません。純売上高を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "112800"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-ledger-reconciliation",
+        "objectives": [
+          0
+        ],
+        "explanation": "78,000＋43,200−6,240−2,160＝112,800円です。純数量は50＋30−4＝76個。返品は元の通常販売1,560円を使い、値引きは数量を変えません。"
+      },
+      {
+        "id": "cb-up-cb2-sales-ledger-reconciliation-02",
+        "prompt": "通常販売50個×1,560円、別会場30個×1,440円、通常販売分4個を同じ単価で返品、金額だけの値引き2,160円です。予算は75個×1,500円。数量を先に変える方式の販売価格差異を、符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-1200"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-ledger-reconciliation",
+        "objectives": [
+          1
+        ],
+        "explanation": "純数量76個、実際売上高112,800円です。比較用売上高は76×1,500＝114,000円なので、価格差異は−1,200円。平均単価を丸めず、実際売上高と比較用売上高を直接比べます。",
+        "signed": true
+      },
+      {
+        "id": "cb-up-cb2-sales-ledger-reconciliation-03",
+        "prompt": "純販売数量73個、実際売上高91,871円、予算単価1,250円です。数量を先に変える方式の販売価格差異を、符号付きの円で答えてください。平均単価は丸めず、売上高の差で計算します。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "621"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-ledger-reconciliation",
+        "objectives": [
+          1
+        ],
+        "explanation": "比較用売上高は73×1,250＝91,250円。価格差異は91,871−91,250＝＋621円です。平均単価を1,259円に丸めて掛け戻すと91,907円となり、36円の誤差が生じます。"
+      },
+      {
+        "id": "cb-up-cb2-sales-ledger-reconciliation-04",
+        "prompt": "予算は80個×1,200円、実際売上高は96,500円です。純販売数量を誤って80個としましたが、元の出荷票と返品票から83個と判明しました。数量を先に変える方式で価格差異を直すと、何円になりますか。符号付きで答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-3100"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-ledger-reconciliation",
+        "objectives": [
+          2
+        ],
+        "explanation": "正しい比較用売上高は83×1,200＝99,600円で、価格差異は96,500−99,600＝−3,100円です。数量差異＋3,600円と合わせた＋500円は誤った80個でも一致するので、合計の照合だけでは数量誤記を検出できません。",
+        "signed": true
+      },
+      {
+        "id": "cb-up-cb2-sales-ledger-reconciliation-05",
+        "prompt": "同月の通常販売分の返品が、元の販売単価1,350円でさらに2個増えました。予算単価は1,300円です。数量を先に変える方式で、販売価格差異は何円変化しますか。変更後−変更前を符号付きで答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-100"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-ledger-reconciliation",
+        "objectives": [
+          2
+        ],
+        "explanation": "返品で実際売上高は2,700円減り、比較用売上高は2×1,300＝2,600円減ります。価格差異の変化は−2,700−（−2,600）＝−100円。価格差異の符号付き金額が100円下がります。",
+        "signed": true
+      },
+      {
+        "id": "cb-up-ledger-zero",
+        "prompt": "対象月に反映する返品・値引きを集計した結果、純販売数量0個、実際売上高−1,200円と示されています。予算単価は1,100円です。数量を先に変える方式の平均単価と価格側の金額差について、適切なのはどれですか。",
+        "options": [
+          "平均単価を−1,200円/個として使う",
+          "平均単価は0円/個と確定する",
+          "平均単価は算定できない。比較用売上高0円と実際売上高との差−1,200円は計算できる",
+          "純数量が0なら売上の調整も存在しない"
+        ],
+        "answer": 2,
+        "field": "cost",
+        "lesson": "cb2-sales-ledger-reconciliation",
+        "objectives": [
+          2
+        ],
+        "explanation": "実際売上高を純数量0で割れないので平均単価は出せません。一方、比較用売上高は0×1,100＝0円と計算でき、価格側の金額差は−1,200円です。これを一個当たりの値下げ額とは説明できません。"
+      }
+    ],
+    "cb2-integration": [
+      {
+        "id": "cb-up-cb2-integration-01",
+        "prompt": "製品Aに直接集めた材料費75,000円、労務費60,000円、他の直接費0円です。製造間接費54,000円を設備時間A90時間・B60時間で配賦します。Aの当月製造費用を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "167400"
+        ],
+        "field": "cost",
+        "lesson": "cb2-integration",
+        "objectives": [
+          0
+        ],
+        "explanation": "総設備時間150時間、配賦率54,000÷150＝360円/時間です。Aへ32,400円を配賦し、75,000＋60,000＋32,400＝167,400円になります。B21,600円と合わせると間接費54,000円へ戻ります。"
+      },
+      {
+        "id": "cb-up-cb2-integration-02",
+        "prompt": "月初仕掛品12,000円、当月製造費用167,400円、月末仕掛品15,000円です。月初製品18,000円、月末製品24,000円でした。他の原価移動はありません。売上原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "158400"
+        ],
+        "field": "cost",
+        "lesson": "cb2-integration",
+        "objectives": [
+          0
+        ],
+        "explanation": "完成品原価は12,000＋167,400−15,000＝164,400円です。次に製品を調整し、18,000＋164,400−24,000＝158,400円。仕掛品と完成品を二段階に分けて計算します。"
+      },
+      {
+        "id": "cb-up-cb2-integration-03",
+        "prompt": "当月売上高250,000円、売上原価158,400円、販売費および一般管理費32,600円です。他の営業損益項目はありません。営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "59000"
+        ],
+        "field": "cost",
+        "lesson": "cb2-integration",
+        "objectives": [
+          0
+        ],
+        "explanation": "売上総利益は250,000−158,400＝91,600円で、販管費32,600円を引くと59,000円です。売上総利益91,600円を最終的な営業利益と混同しないようにします。"
+      },
+      {
+        "id": "cb-up-cb2-integration-04",
+        "prompt": "翌月は在庫が増減せず、単一製品の売価2,200円、単位変動費1,400円、月固定費168,000円です。目標営業利益72,000円に必要な販売数量を個数で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "300"
+        ],
+        "field": "cost",
+        "lesson": "cb2-integration",
+        "objectives": [
+          1
+        ],
+        "explanation": "単位貢献利益は800円。固定費と目標利益の合計240,000円を回収する数量は240,000÷800＝300個です。300個の売上660,000円から変動費420,000円と固定費168,000円を引くと72,000円になります。"
+      },
+      {
+        "id": "cb-up-cb2-integration-05",
+        "prompt": "予算200個・売価2,400円・単位変動費1,500円・固定費120,000円に対し、実際は220個・売価2,450円・単位変動費1,650円・固定費125,000円でした。両方とも在庫は増減せず、他の費用はありません。実際の営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "51000"
+        ],
+        "field": "cost",
+        "lesson": "cb2-integration",
+        "objectives": [
+          1
+        ],
+        "explanation": "実際の単位貢献利益は800円なので、800×220−125,000＝51,000円です。予算利益60,000円より9,000円減っています。売上高は59,000円増えましたが、費用も68,000円増えたためです。"
+      },
+      {
+        "id": "cb-up-cb2-integration-06",
+        "prompt": "Aは予算250個×1,200円、実際260個×1,150円。Bは予算100個×1,800円、実際105個×1,840円です。二商品の売上高差異を実際−予算で合計し、符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "12200"
+        ],
+        "field": "cost",
+        "lesson": "cb2-integration",
+        "objectives": [
+          2
+        ],
+        "explanation": "Aは299,000−300,000＝−1,000円、Bは193,200−180,000＝＋13,200円で、全体＋12,200円。数量差異合計21,000円と価格差異合計−8,800円からも確認できます。"
+      }
+    ]
+  },
+  "unitReviews": {
+    "5": [
+      {
+        "id": "cb-up-u5-review-01",
+        "prompt": "20日までの予算は140件×2,400円です。同じ日までの入金400,000円のうち48,000円は翌月提供分で、他はすべて当月20日までに完了したサービス代金です。未入金売上はありません。20日までの売上高差異を、実際−予算で符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "16000"
+        ],
+        "field": "cost",
+        "lesson": "cb2-budget",
+        "objectives": [
+          1
+        ],
+        "explanation": "当期の実績は400,000−48,000＝352,000円。予算336,000円との差は＋16,000円です。前受けを除いてから同じ期間の金額を比べます。",
+        "targetObjectives": {
+          "cb2-budget": [
+            1
+          ],
+          "cb2-sales-ledger-reconciliation": [
+            0
+          ]
+        }
+      },
+      {
+        "id": "cb-up-u5-review-02",
+        "prompt": "当月の販売は1箱6個入りを24箱、1箱7,500円。別に30個を1個1,280円で販売しました。箱売り分のうち8個を1個1,250円で返品し、商品を返さない値引き1,400円も反映します。他の調整はありません。当月の実際売上高を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "207000"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-ledger-reconciliation",
+        "objectives": [
+          0
+        ],
+        "explanation": "箱売り180,000円、個売り38,400円、返品10,000円、値引き1,400円なので、207,000円です。箱数と個数を混ぜず、返品8個には個換算単価1,250円を使います。",
+        "targetObjectives": {
+          "cb2-sales-ledger-reconciliation": [
+            0
+          ],
+          "cb2-budget": [
+            0
+          ]
+        }
+      },
+      {
+        "id": "cb-up-u5-review-03",
+        "prompt": "予算は200個・単価1,200円です。販売票と返品票を照合した実際の純販売数量は180個、実際売上高220,500円でした。数量を先に変える方式で、販売数量差異を符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-24000"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-variance",
+        "objectives": [
+          0
+        ],
+        "explanation": "純数量の減少20個を予算単価1,200円で評価して−24,000円です。比較用216,000円から実際220,500円までの＋4,500円は価格側の差で、二つの合計−19,500円が総額差へ戻ります。",
+        "signed": true,
+        "targetObjectives": {
+          "cb2-sales-variance": [
+            0
+          ],
+          "cb2-sales-ledger-reconciliation": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "id": "cb-up-u5-review-04",
+        "prompt": "製品Aは予算100個×850円、実際120個×820円。Bは予算50個×1,400円、実際42個×1,500円です。全体の売上高差異を実際−予算で符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "6400"
+        ],
+        "field": "cost",
+        "lesson": "cb2-variance-cases",
+        "objectives": [
+          0
+        ],
+        "explanation": "Aは98,400−85,000＝＋13,400円、Bは63,000−70,000＝−7,000円。全体は＋6,400円です。数量差異＋5,800円と価格差異＋600円に分けても同じ合計になります。",
+        "targetObjectives": {
+          "cb2-variance-cases": [
+            0
+          ],
+          "cb2-sales-variance": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "cb-up-u5-review-05",
+        "prompt": "月初仕掛品18,000円、当月製造費用225,000円、月末仕掛品30,000円です。月初製品40,000円、月末製品25,000円、当月売上高365,000円、販管費47,000円。他の営業損益はありません。営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "90000"
+        ],
+        "field": "cost",
+        "lesson": "cb2-integration",
+        "objectives": [
+          0
+        ],
+        "explanation": "完成品原価は213,000円、売上原価は40,000＋213,000−25,000＝228,000円です。売上総利益137,000円から販管費47,000円を引いて90,000円。売上高へ逆算しても228,000＋47,000＋90,000＝365,000円です。",
+        "targetObjectives": {
+          "cb2-integration": [
+            0
+          ],
+          "cb2-pnl": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "id": "cb-up-u5-review-06",
+        "prompt": "二商品の合計販売個数は予算と同じ200個ですが、実際の全体平均単価は予算より高くなりました。商品別の数量・単価は未入手です。この資料だけからいえることはどれですか。",
+        "options": [
+          "両方の商品が必ず値上げされた",
+          "価格差異が必ずプラスである",
+          "高単価商品の構成割合が増えた可能性もあるため、個別の値上げや数量・価格差異の内訳は商品別資料を確認する",
+          "数量差異は必ず0円である"
+        ],
+        "answer": 2,
+        "field": "cost",
+        "lesson": "cb2-variance-cases",
+        "objectives": [
+          1
+        ],
+        "explanation": "全体の平均単価は商品構成の変化でも動きます。個数合計が同じでも、商品別に異なる予算単価で評価した数量差異は0円とは限りません。商品別の数量と単価があれば、根拠を分けて確認できます。",
+        "targetObjectives": {
+          "cb2-variance-cases": [
+            1
+          ],
+          "cb2-budget": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "cb-up-u5-review-07",
+        "prompt": "在庫が増減しない同じ製品について、予算150個・売価3,200円・単位変動費2,000円・固定費100,000円。実際160個・売価3,300円・単位変動費2,200円・固定費110,000円でした。営業利益の実際−予算を符号付きの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-14000"
+        ],
+        "field": "cost",
+        "lesson": "cb2-integration",
+        "objectives": [
+          1
+        ],
+        "explanation": "予算利益は（3,200−2,000）×150−100,000＝80,000円。実際利益は（3,300−2,200）×160−110,000＝66,000円なので−14,000円です。売上高は48,000円増えても、費用が62,000円増えています。",
+        "signed": true,
+        "targetObjectives": {
+          "cb2-integration": [
+            1
+          ],
+          "cb2-budget": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "cb-up-u5-review-08",
+        "prompt": "単一商品を全量同じ実際単価で販売し、返品・値引きはありません。予算単価1,300円、実際数量240個で、数量を先に変える方式の販売価格差異は−9,600円でした。実際単価を1個当たりの円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "1260"
+        ],
+        "field": "cost",
+        "lesson": "cb2-sales-variance",
+        "objectives": [
+          2
+        ],
+        "explanation": "比較用売上高は240×1,300＝312,000円。価格差異が−9,600円なので実際売上高は302,400円です。240個で割ると1,260円/個。同じ実際単価で全量販売した条件があるため、単なる平均だけでなく共通の単価を復元できます。",
+        "targetObjectives": {
+          "cb2-sales-variance": [
+            2
+          ],
+          "cb2-sales-ledger-reconciliation": [
+            1
+          ]
+        }
+      }
+    ]
+  }
+}

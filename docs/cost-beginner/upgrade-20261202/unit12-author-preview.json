@@ -1,0 +1,846 @@
+{
+  "checkedOn": "2026-12-02",
+  "site": "Astro development preview",
+  "rows": [
+    {
+      "id": "cb2-purpose",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "a",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 16,
+          "overflow": false
+        },
+        {
+          "active": "used",
+          "summary": "A6時間とB12時間の測定は、計18時間×1,200円＝21,600円です。両案件の部品・作業はこの問いの対象に入りません。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "contract",
+          "summary": "契約30時間分の金額は36,000円です。使用18時間分21,600円と、未使用12時間分14,400円に分かれます。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-material-use",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "base",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "consume",
+          "summary": "現場に残っていた5kgを製造で使用すると、消費が20kgへ増えます。倉庫20kgは変わりません。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "return",
+          "summary": "未使用の5kgを戻すと、倉庫25kg・現場0kgです。消費は15kgのままで、保管場所だけが変わりました。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-elements",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "pending",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "inspect",
+          "summary": "時給1,000円で、検品1,500円を製造、接客500円を販売へ加えます。製造13,500円、販売5,500円、管理3,000円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "demo",
+          "summary": "比較として、未確認の2時間全てが購入希望者への実演だった場合です。工場内でも販売活動なので、2,000円を販売へ加え、製造は12,000円のままです。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-traceability",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "base",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "b",
+          "summary": "先に共通分とした20,000円の内訳からB専用7,000円を直課へ移します。残る共通分は13,000円、明細合計28,000円は変わりません。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "a",
+          "summary": "追加の原票がA専用7,000円を示す比較です。Aへ直課する額は15,000円で、共通分は13,000円。どの製品の証拠かによって明細の行き先が変わります。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-departments",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "equal",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "area",
+          "summary": "使用面積をA60㎡・B40㎡と確認した場合です。負担がA60,000円・B40,000円へ変わり、利益はA100,000円・B80,000円。全社は180,000円のままです。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "rent",
+          "summary": "割合60％・40％のまま家賃総額も20,000円増えた比較です。A72,000円・B48,000円を負担し、全社利益も160,000円へ減ります。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-matched-revenue",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "m",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "both",
+          "summary": "Nも5月に完了し追加原価がない比較です。Nの売上21,000円と原価4,400円が両方加わり、差額は47,000−17,200−3,700＝26,100円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "none",
+          "summary": "両方とも5月末には未完了とする比較です。完了まで直接費を繰り越す指定なので、5月は当月共通費3,700円だけを負担し、差額は−3,700円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-profit-boundary",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "before",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "correct",
+          "summary": "管理分3,000円を製造から外すと単位原価は1,450円。売上原価69,600円と在庫17,400円へ分かれ、販管費19,000円を引いた営業利益は17,000円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "all",
+          "summary": "60個全てを同じ売価2,200円で売る比較です。売上原価87,000円、在庫0円、販管費19,000円なので、営業利益は26,000円。売れ残りの原価はありません。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-classification-case",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "base",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "a",
+          "summary": "Aへ3,000円を直課し、残る共通費9,000円は指定どおりA6,000円・B3,000円です。完成原価A43,000円・B21,000円から、在庫8,600円・営業利益28,600円になります。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "b",
+          "summary": "追加原票がB専用3,000円を示し、残る共通費はA6,000円・B3,000円とする比較です。完成原価A40,000円・B24,000円、売上原価56,000円・在庫8,000円で、営業利益28,000円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-materials",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "before",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "returned",
+          "summary": "返却によりAは22kg、倉庫は16kgへ直します。消費合計は64kgになり、倉庫との照合は取れましたが、使用先の誤りはまだ残っています。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "correct",
+          "summary": "Bから共通へ6kg、AからBへ3kgを付け替えるとA19kg・B31kg・共通14kgです。倉庫16kgは変わらず、消費28,800円と倉庫7,200円に分かれます。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-labor-expenses",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "known",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "missing",
+          "summary": "工場全体の600kWhと基本料金から18,400円までは確定します。ただしB専用と工場共通の内訳は未確定です。Bの金額を0円と決めてはいけません。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "changed",
+          "summary": "親と工場の読みが同じで、Bだけ180kWhになる比較です。B専用4,320円、工場共通14,080円となり、合計25,200円は同じです。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-allocation",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "wrong",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "correct",
+          "summary": "A20・B20時間へ直すと率は750円/時間で、両製品15,000円ずつです。費用総額は変わらず、分ける割合だけを訂正します。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "dedicated",
+          "summary": "明細30,000円のうちA専用6,000円を直課し、共通24,000円を訂正後の40時間で配ります。Aは直課6,000円と配賦12,000円の計18,000円、Bは12,000円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-department-cost-route",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "base",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "selling",
+          "summary": "面積60・20・40㎡では仕上の製造費が6,000円減り、販売費が6,000円増えます。売上原価154,620円・在庫59,380円となり、営業利益は120,380円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "factory",
+          "summary": "面積60・40・20㎡とする比較です。仕上費は66,000円、完成原価A122,400円・B103,600円、売上原価163,380円・在庫62,620円。販管費24,000円を引いた営業利益は123,620円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-cost-flow",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "wrong",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "completion",
+          "summary": "製品から仕掛品へ8,000円を戻すと、仕掛品20,000円、製品12,000円です。売上原価の重複はまだ49,000円に残っています。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "correct",
+          "summary": "売上原価から製品へ5,000円を戻すと、製品17,000円、売上原価44,000円です。完成記録と販売記録の両方へ照合して訂正を終えます。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-cost-sheet-audit",
+      "width": 1440,
+      "cases": [
+        {
+          "active": "duplicate",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "correct",
+          "summary": "共通費を12,000円へ直すと、配賦A4,000円・B8,000円です。A22,000円・B35,000円、合計57,000円が重複を除いた原票総額へ戻ります。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        },
+        {
+          "active": "b",
+          "summary": "加17が実はB専用という比較です。A直接費から3,000円を外しBへ移すと直接費A15,000円・B30,000円。共通12,000円を同じ比率で分け、完成原価A19,000円・B38,000円となります。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 18,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-purpose",
+      "width": 320,
+      "cases": [
+        {
+          "active": "a",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "used",
+          "summary": "A6時間とB12時間の測定は、計18時間×1,200円＝21,600円です。両案件の部品・作業はこの問いの対象に入りません。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "contract",
+          "summary": "契約30時間分の金額は36,000円です。使用18時間分21,600円と、未使用12時間分14,400円に分かれます。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-material-use",
+      "width": 320,
+      "cases": [
+        {
+          "active": "base",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "consume",
+          "summary": "現場に残っていた5kgを製造で使用すると、消費が20kgへ増えます。倉庫20kgは変わりません。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "return",
+          "summary": "未使用の5kgを戻すと、倉庫25kg・現場0kgです。消費は15kgのままで、保管場所だけが変わりました。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-elements",
+      "width": 320,
+      "cases": [
+        {
+          "active": "pending",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "inspect",
+          "summary": "時給1,000円で、検品1,500円を製造、接客500円を販売へ加えます。製造13,500円、販売5,500円、管理3,000円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "demo",
+          "summary": "比較として、未確認の2時間全てが購入希望者への実演だった場合です。工場内でも販売活動なので、2,000円を販売へ加え、製造は12,000円のままです。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-traceability",
+      "width": 320,
+      "cases": [
+        {
+          "active": "base",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "b",
+          "summary": "先に共通分とした20,000円の内訳からB専用7,000円を直課へ移します。残る共通分は13,000円、明細合計28,000円は変わりません。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "a",
+          "summary": "追加の原票がA専用7,000円を示す比較です。Aへ直課する額は15,000円で、共通分は13,000円。どの製品の証拠かによって明細の行き先が変わります。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-departments",
+      "width": 320,
+      "cases": [
+        {
+          "active": "equal",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "area",
+          "summary": "使用面積をA60㎡・B40㎡と確認した場合です。負担がA60,000円・B40,000円へ変わり、利益はA100,000円・B80,000円。全社は180,000円のままです。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "rent",
+          "summary": "割合60％・40％のまま家賃総額も20,000円増えた比較です。A72,000円・B48,000円を負担し、全社利益も160,000円へ減ります。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-matched-revenue",
+      "width": 320,
+      "cases": [
+        {
+          "active": "m",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "both",
+          "summary": "Nも5月に完了し追加原価がない比較です。Nの売上21,000円と原価4,400円が両方加わり、差額は47,000−17,200−3,700＝26,100円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "none",
+          "summary": "両方とも5月末には未完了とする比較です。完了まで直接費を繰り越す指定なので、5月は当月共通費3,700円だけを負担し、差額は−3,700円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-profit-boundary",
+      "width": 320,
+      "cases": [
+        {
+          "active": "before",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "correct",
+          "summary": "管理分3,000円を製造から外すと単位原価は1,450円。売上原価69,600円と在庫17,400円へ分かれ、販管費19,000円を引いた営業利益は17,000円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "all",
+          "summary": "60個全てを同じ売価2,200円で売る比較です。売上原価87,000円、在庫0円、販管費19,000円なので、営業利益は26,000円。売れ残りの原価はありません。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-classification-case",
+      "width": 320,
+      "cases": [
+        {
+          "active": "base",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "a",
+          "summary": "Aへ3,000円を直課し、残る共通費9,000円は指定どおりA6,000円・B3,000円です。完成原価A43,000円・B21,000円から、在庫8,600円・営業利益28,600円になります。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "b",
+          "summary": "追加原票がB専用3,000円を示し、残る共通費はA6,000円・B3,000円とする比較です。完成原価A40,000円・B24,000円、売上原価56,000円・在庫8,000円で、営業利益28,000円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-materials",
+      "width": 320,
+      "cases": [
+        {
+          "active": "before",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "returned",
+          "summary": "返却によりAは22kg、倉庫は16kgへ直します。消費合計は64kgになり、倉庫との照合は取れましたが、使用先の誤りはまだ残っています。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "correct",
+          "summary": "Bから共通へ6kg、AからBへ3kgを付け替えるとA19kg・B31kg・共通14kgです。倉庫16kgは変わらず、消費28,800円と倉庫7,200円に分かれます。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-labor-expenses",
+      "width": 320,
+      "cases": [
+        {
+          "active": "known",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "missing",
+          "summary": "工場全体の600kWhと基本料金から18,400円までは確定します。ただしB専用と工場共通の内訳は未確定です。Bの金額を0円と決めてはいけません。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "changed",
+          "summary": "親と工場の読みが同じで、Bだけ180kWhになる比較です。B専用4,320円、工場共通14,080円となり、合計25,200円は同じです。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-allocation",
+      "width": 320,
+      "cases": [
+        {
+          "active": "wrong",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "correct",
+          "summary": "A20・B20時間へ直すと率は750円/時間で、両製品15,000円ずつです。費用総額は変わらず、分ける割合だけを訂正します。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "dedicated",
+          "summary": "明細30,000円のうちA専用6,000円を直課し、共通24,000円を訂正後の40時間で配ります。Aは直課6,000円と配賦12,000円の計18,000円、Bは12,000円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-department-cost-route",
+      "width": 320,
+      "cases": [
+        {
+          "active": "base",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "selling",
+          "summary": "面積60・20・40㎡では仕上の製造費が6,000円減り、販売費が6,000円増えます。売上原価154,620円・在庫59,380円となり、営業利益は120,380円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "factory",
+          "summary": "面積60・40・20㎡とする比較です。仕上費は66,000円、完成原価A122,400円・B103,600円、売上原価163,380円・在庫62,620円。販管費24,000円を引いた営業利益は123,620円です。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-cost-flow",
+      "width": 320,
+      "cases": [
+        {
+          "active": "wrong",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "completion",
+          "summary": "製品から仕掛品へ8,000円を戻すと、仕掛品20,000円、製品12,000円です。売上原価の重複はまだ49,000円に残っています。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "correct",
+          "summary": "売上原価から製品へ5,000円を戻すと、製品17,000円、売上原価44,000円です。完成記録と販売記録の両方へ照合して訂正を終えます。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "cb2-cost-sheet-audit",
+      "width": 320,
+      "cases": [
+        {
+          "active": "duplicate",
+          "summary": "",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "correct",
+          "summary": "共通費を12,000円へ直すと、配賦A4,000円・B8,000円です。A22,000円・B35,000円、合計57,000円が重複を除いた原票総額へ戻ります。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        },
+        {
+          "active": "b",
+          "summary": "加17が実はB専用という比較です。A直接費から3,000円を外しBへ移すと直接費A15,000円・B30,000円。共通12,000円を同じ比率で分け、完成原価A19,000円・B38,000円となります。",
+          "hiddenStates": 2,
+          "clipping": [],
+          "minTextPx": 10.93359375,
+          "overflow": false
+        }
+      ]
+    }
+  ]
+}

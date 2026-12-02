@@ -1,0 +1,183 @@
+{
+  "verifiedOn": "2026-12-02",
+  "qualification": "日商原価計算初級",
+  "officialGradeDecision": "原価計算初級という一つの公式区分。サイトの５ユニットや段階は独自の教学順。",
+  "current": {
+    "label": "2026年度適用",
+    "validUntil": "2027-03-31",
+    "scopePublished": "2018年度施行開始",
+    "sources": [
+      "S02",
+      "S06"
+    ]
+  },
+  "future": {
+    "label": "2027年度適用",
+    "effectiveFrom": "2027-04-01",
+    "validUntil": "2028-03-31",
+    "sameScope": true,
+    "noticePublished": "2026-07-31",
+    "sources": [
+      "S06"
+    ],
+    "note": "確定案内が2018年度開始の原価計算初級範囲から変更なしと明記。同じPDFにリンク。簿記初級の手形や資本金の改定と混同しない。"
+  },
+  "exam": {
+    "minutes": 40,
+    "maximumScore": 100,
+    "passingThreshold": 70,
+    "selectionOnly": true,
+    "eligibilityRestriction": false,
+    "venue": "認定されたネット試験施行機関",
+    "homeExam": false,
+    "materials": {
+      "calculator": "共通の機能条件に適合する自分の電卓",
+      "venueSupplied": "A4サイズ２枚とボールペン",
+      "personalNotes": false,
+      "abacus": false
+    },
+    "sources": [
+      "S01",
+      "S04",
+      "S07",
+      "NETCALC"
+    ],
+    "notPublished": [
+      "固定の大問・小問数",
+      "各空欄・各小問の固定配点",
+      "部分点や内部採点基準",
+      "難易度校正や得点換算"
+    ]
+  },
+  "sampleObservation": {
+    "pagesReadAndRendered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "groups": 3,
+    "groupScores": [
+      44,
+      24,
+      32
+    ],
+    "firstGroupConcept": 13,
+    "firstGroupJournal": 1,
+    "cvpAnswers": 6,
+    "productCostTableBlanks": 8,
+    "profitTableBlanks": 9,
+    "totalAnswersObserved": 37,
+    "thirdGroupIncludesMonthlyWIP": false,
+    "notFixedSpecification": true,
+    "currentFormatPriority": "2018サンプルの数値入力欄より、2026-04-01ネット案内が明示する選択式を優先する。",
+    "countMethod": "第３問は明細４行の各２空欄で８、損益表は売上２・原価２・粗利３・販管費１・営業利益１で９。全６ページを1300pxへ画像化して目視確認。",
+    "privateOnly": "PDFと画像はwork/cb-official-pdfに置き、公開教材へ転載しない。"
+  },
+  "boundaries": {
+    "requiredMonthlyWIP": true,
+    "requiredSalesPriceAndQuantityVariance": true,
+    "notRequired": [
+      "個別原価計算と総合原価計算の形態の違い",
+      "標準原価計算"
+    ],
+    "teachingRule": "未完成分の追跡原価、与えられた評価額、原価の受払いで月末仕掛品を扱う。完成品換算量や標準原価差異を必修として追加しない。"
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "原価計算初級 趣旨・内容",
+      "url": "https://www.kentei.ne.jp/bookkeeping/ca/effect",
+      "publisher": "日本商工会議所",
+      "verifiedOn": "2026-12-02",
+      "applicability": "現行案内",
+      "checked": "能力、受験資格、40分、100点中70点、認定会場ネット試験。金額・日程の更新負担を避け、教材では不要な受験料を複製しない。"
+    },
+    {
+      "id": "S02",
+      "title": "原価計算初級 出題範囲・内容",
+      "url": "https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf",
+      "publisher": "日本商工会議所",
+      "verifiedOn": "2026-12-02",
+      "applicability": "2018年度からの範囲・2026年度および2027年度も変更なし",
+      "checked": "全1ページの3領域・9小区分。原価の目的/活動/資源、消費、部門と責任、費目、直接間接、損益、CVP、売上差異、直課配賦、仕掛品製品在庫、製品/サービス別損益。"
+    },
+    {
+      "id": "S03",
+      "title": "原価計算初級 サンプル問題",
+      "url": "https://www.kentei.ne.jp/wp/wp-content/uploads/2018/03/SAMPLE_ca2018.pdf",
+      "publisher": "日本商工会議所",
+      "verifiedOn": "2026-12-02",
+      "applicability": "2018年公開サンプル・現在の固定仕様とは区別",
+      "checked": "全6ページの出題構造、44/24/32点、13概念+1仕訳、6CVP、原価明細8空欄と損益表9空欄。現行案内と入力形式の時点差を照合。",
+      "reuse": "著作権は日本商工会議所。無断転載・無断営利利用禁止の明示あり。資料・文面・選択肢・数値を教材に転載せず独自作成する。"
+    },
+    {
+      "id": "S04",
+      "title": "日商簿記検定試験（2級・3級・簿記初級・原価計算初級）ネット試験について",
+      "url": "https://www.kentei.ne.jp/33013",
+      "publisher": "日本商工会議所",
+      "publishedOn": "2026-04-01",
+      "verifiedOn": "2026-12-02",
+      "applicability": "現行ネット試験案内",
+      "checked": "2(2)で原価計算初級は選択式40分と明示。2・3級の5題/3題を初級に転用しない。会場の紙/筆記具・電卓、時間終了、採点基準非公開。"
+    },
+    {
+      "id": "S05",
+      "title": "原価計算初級 上位級とのつながり",
+      "url": "https://www.kentei.ne.jp/bookkeeping/ca/point_ca",
+      "publisher": "日本商工会議所",
+      "verifiedOn": "2026-12-02",
+      "applicability": "公式の内容・除外説明",
+      "checked": "製造業だけでなく飲食/小売を含むサービス、製品/サービス別利益重視、売上高差異の位置付け、個別/総合の計算形態の違いと標準原価計算を範囲に含めない。"
+    },
+    {
+      "id": "S06",
+      "title": "簿記 出題区分表（2026年度および2027年度確定案内）",
+      "url": "https://www.kentei.ne.jp/bookkeeping/exam-list",
+      "publisher": "日本商工会議所",
+      "publishedOn": "2026-07-31",
+      "verifiedOn": "2026-12-02",
+      "applicability": "2026年度〜2027年度の境界",
+      "checked": "(1)※5は2018年度からの原価計算初級範囲を示し2027年度も変更なし。(2)※4は2026年度も変更なし。両方が同じ原価計算初級PDFへリンクする。"
+    },
+    {
+      "id": "S07",
+      "title": "原価計算初級 Q&A",
+      "url": "https://www.kentei.ne.jp/bookkeeping/ca/qa",
+      "publisher": "日本商工会議所",
+      "verifiedOn": "2026-12-02",
+      "applicability": "概念・受験条件の補足。古い運用記述は最新案内を優先",
+      "checked": "簿記未学習でも学べる、自宅受験不可、上位の原価計算中級/上級を設ける予定はなく簿記1・2級へ接続。時間到達で終了。2020年予定など古い文面が残るため現在の形式はS04を優先。"
+    },
+    {
+      "id": "S08",
+      "title": "原価計算初級 ネット試験（操作体験版）",
+      "url": "https://www.kentei.ne.jp/bookkeeping/ca/exercise",
+      "publisher": "日本商工会議所",
+      "verifiedOn": "2026-12-02",
+      "applicability": "体験版の注意事項のみ",
+      "checked": "操作体験用に問題数を限定し実試験の内容・出題数と異なる旨を確認。古いWindows用実行ファイルはダウンロード/実行していない。"
+    },
+    {
+      "id": "S09",
+      "title": "原価計算初級 サンプル問題案内",
+      "url": "https://www.kentei.ne.jp/bookkeeping/ca/sample",
+      "publisher": "日本商工会議所",
+      "verifiedOn": "2026-12-02",
+      "applicability": "公開サンプルへの公式リンク",
+      "checked": "S03が現行の公式掲載ページから直接リンクされていることを確認。"
+    },
+    {
+      "id": "NETCALC",
+      "title": "試験科目・注意事項：電卓の機能（共通案内から参照）",
+      "url": "https://www.kentei.ne.jp/bookkeeping/class2/exam",
+      "publisher": "日本商工会議所",
+      "verifiedOn": "2026-12-02",
+      "checked": "ネット案内が共通の電卓条件へリンク。印刷・音・プログラム・辞書機能を除外し、無音の日数・時間・換算・税・検算は許容。２級ページの90分・５題・そろばん・鉛筆条件を原価計算初級ネット試験へ転用しない。"
+    }
+  ],
+  "reviewLimit": "AIによる公式資料と数値の確認。外部専門家による監修や受験者による試行ではない。"
+}

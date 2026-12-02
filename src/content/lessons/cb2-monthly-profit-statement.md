@@ -1,5 +1,51 @@
 ---
-{"stableId":"cb2-monthly-profit-statement","qualification":"cost-beginner","title":"製品別月次損益計算書｜在庫から営業利益まで","description":"二製品の月初・月末仕掛品と製品在庫を照合し、当月の売上原価、販管費、営業利益を計算します。空欄のある月次損益計算書を完成させ、在庫を訂正した効果も確かめます。","order":20,"minutes":97,"sample":false,"unit":3,"subject":"cost","syllabus":[3],"scopeLabel":"原価計算初級の現行出題範囲に基づく独自教材。2026年度・2027年度とも範囲変更なし。","updated":"2026-11-18","objectives":["二製品への製造間接費を集計し、仕掛品と製品を順に調整する","別の基準で販管費を配賦し、製品別損益表と合計を照合する","月末残高の訂正が完成原価・売上原価と利益にどう波及するか検算する"],"prerequisite":"ユニット2の配賦と原価の振替、ユニット3の仕掛品・製品原価・損益計算の章を確認します。","keywords":["製品別月次損益計算書","製品別損益計算書の作り方","月次損益計算書 原価計算初級","月末在庫 営業利益","原価計算初級 損益計算書 例題"],"glossary":[],"inlineGlossary":[{"id":"current-production","term":"当月製造費用","definition":"その月に製造用に消費した直接費と製造間接費の金額。"},{"id":"finished-cost","term":"完成原価","definition":"当月に完成して製品へ移る原価。月初仕掛品と月末仕掛品を考慮します。"},{"id":"cogs","term":"売上原価","definition":"当月に販売した製品などに対応する原価。"}]}
+{
+  "stableId": "cb2-monthly-profit-statement",
+  "qualification": "cost-beginner",
+  "title": "製品別月次損益計算書｜在庫から営業利益まで",
+  "description": "二製品の月初・月末仕掛品と製品在庫を照合し、当月の売上原価、販管費、営業利益を計算します。空欄のある月次損益計算書を完成させ、在庫を訂正した効果も確かめます。",
+  "order": 20,
+  "minutes": 109,
+  "sample": false,
+  "unit": 3,
+  "subject": "cost",
+  "syllabus": [
+    3
+  ],
+  "scopeLabel": "原価計算初級の現行出題範囲に基づく独自教材。2026年度・2027年度とも範囲変更なし。",
+  "updated": "2026-12-02",
+  "objectives": [
+    "二製品への製造間接費を集計し、仕掛品と製品を順に調整する",
+    "別の基準で販管費を配賦し、製品別損益表と合計を照合する",
+    "月末残高の訂正が完成原価・売上原価と利益にどう波及するか検算する"
+  ],
+  "prerequisite": "ユニット2の配賦と原価の振替、ユニット3の仕掛品・製品原価・損益計算の章を確認します。",
+  "keywords": [
+    "製品別月次損益計算書",
+    "製品別損益計算書の作り方",
+    "月次損益計算書 原価計算初級",
+    "月末在庫 営業利益",
+    "原価計算初級 損益計算書 例題"
+  ],
+  "glossary": [],
+  "inlineGlossary": [
+    {
+      "id": "current-production",
+      "term": "当月製造費用",
+      "definition": "その月に製造用に消費した直接費と製造間接費の金額。"
+    },
+    {
+      "id": "finished-cost",
+      "term": "完成原価",
+      "definition": "当月に完成して製品へ移る原価。月初仕掛品と月末仕掛品を考慮します。"
+    },
+    {
+      "id": "cogs",
+      "term": "売上原価",
+      "definition": "当月に販売した製品などに対応する原価。"
+    }
+  ]
+}
 ---
 
 <span id="first-reading"></span>
@@ -118,6 +164,23 @@ Aの月末仕掛品を再点検すると12,000円でした。当月製造費用�
 
 <span id="monthly-profit-statement-transfer-case"></span>
 
+<!-- cb-upgrade-unit34:start -->
+
+在庫の訂正後に利益が同じだけ増えても、訂正した項目が同じとは限りません。未完成分の額なら完成原価から、完成済みで未販売の額なら売上原価から、変化が伝わります。
+
+<figure id="cb2-monthly-profit-statement-inventory-check" data-cb-visual-type="artifact"><svg viewBox="0 0 440 361" role="img" aria-labelledby="cb2-monthly-profit-statement-inventory-check-title cb2-monthly-profit-statement-inventory-check-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-monthly-profit-statement-inventory-check-title">製品Aの在庫評価表</title><desc id="cb2-monthly-profit-statement-inventory-check-desc">月初仕掛品：8,000円。当月製造費用：48,000円。月初製品：9,000円。月末評価の元の額：仕掛品10,000円／製品15,000円</desc><path d="M25 15 H365 L415 65 V341 H25 Z M365 15 V65 H415" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="45" y="52" font-size="20" text-anchor="start">製品Aの在庫評価表</text><rect x="40" y="71" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="93" font-size="18" text-anchor="start">月初仕掛品</text><text x="392" y="121" font-size="20" text-anchor="end">8,000円</text><rect x="40" y="135" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="157" font-size="18" text-anchor="start">当月製造費用</text><text x="392" y="185" font-size="20" text-anchor="end">48,000円</text><rect x="40" y="199" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="221" font-size="18" text-anchor="start">月初製品</text><text x="392" y="249" font-size="20" text-anchor="end">9,000円</text><rect x="40" y="263" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="285" font-size="18" text-anchor="start">月末評価の元の額</text><text x="392" y="313" font-size="20" text-anchor="end">仕掛品10,000円／製品15,000円</text></svg><figcaption>例題1〜3のAの数字です。増やした残高の種類を確かめ、二段階の式のどちらから直すかを選びます。</figcaption></figure>
+
+<section class="cb-visual-lab" id="cb2-monthly-profit-statement-visual-lab" data-cb-lab aria-labelledby="cb2-monthly-profit-statement-visual-lab-heading">
+<h3 id="cb2-monthly-profit-statement-visual-lab-heading">図・資料の条件を変えて確かめる</h3>
+<p id="cb2-monthly-profit-statement-visual-lab-intro">Aの月末残高の訂正を独立した二つの条件として比べます。他の額は正しく、月末製品の評価と月末仕掛品の評価は別に確定するという設例です。</p>
+<fieldset data-cb-lab-controls hidden><legend>比較する条件</legend><label for="cb2-monthly-profit-statement-cb-choice-original"><input type="radio" id="cb2-monthly-profit-statement-cb-choice-original" name="cb2-monthly-profit-statement-cb-cases" data-cb-lab-choice value="original" aria-describedby="cb2-monthly-profit-statement-visual-lab-intro" checked>Aの元の評価表</label><label for="cb2-monthly-profit-statement-cb-choice-wip"><input type="radio" id="cb2-monthly-profit-statement-cb-choice-wip" name="cb2-monthly-profit-statement-cb-cases" data-cb-lab-choice value="wip" aria-describedby="cb2-monthly-profit-statement-visual-lab-intro">Aの月末仕掛品だけ2,000円増</label><label for="cb2-monthly-profit-statement-cb-choice-fg"><input type="radio" id="cb2-monthly-profit-statement-cb-choice-fg" name="cb2-monthly-profit-statement-cb-cases" data-cb-lab-choice value="fg" aria-describedby="cb2-monthly-profit-statement-visual-lab-intro">Aの月末製品だけ2,000円増</label></fieldset>
+<div data-cb-lab-state="original" data-cb-lab-label="Aの元の評価表" data-cb-lab-summary="Aの完成原価46,000円、売上原価40,000円、営業利益23,500円です。Aの月初仕掛品8,000円、当月製造費48,000円、月初製品9,000円を順に使った元の表です。"><figure id="cb2-monthly-profit-statement-state-original" data-cb-visual-type="graph"><svg viewBox="0 0 440 403" role="img" aria-labelledby="cb2-monthly-profit-statement-state-original-title cb2-monthly-profit-statement-state-original-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-monthly-profit-statement-state-original-title">Aのどの行から金額が動くか</title><desc id="cb2-monthly-profit-statement-state-original-desc">月末仕掛品10,000円。完成原価46,000円。月末製品15,000円。売上原価40,000円。営業利益23,500円</desc><text x="20" y="25" font-size="20" text-anchor="start">Aのどの行から金額が動くか</text><text x="20" y="58" font-size="18" text-anchor="start">月末仕掛品</text><text x="420" y="58" font-size="18" text-anchor="end">10,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="66.6667" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">完成原価</text><text x="420" y="123" font-size="18" text-anchor="end">46,000円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="306.6667" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="188" font-size="18" text-anchor="start">月末製品</text><text x="420" y="188" font-size="18" text-anchor="end">15,000円</text><rect x="20" y="198" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="198" width="100.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="253" font-size="18" text-anchor="start">売上原価</text><text x="420" y="253" font-size="18" text-anchor="end">40,000円</text><rect x="20" y="263" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="263" width="266.6667" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="318" font-size="18" text-anchor="start">営業利益</text><text x="420" y="318" font-size="18" text-anchor="end">23,500円</text><rect x="20" y="328" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="328" width="156.6667" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="391" font-size="18" text-anchor="start">同じ尺度：0〜60,000円</text></svg><figcaption>A売上75,000円、販管費11,500円は共通です。二つの訂正を同時に行った条件ではありません。</figcaption></figure><p>Aの完成原価46,000円、売上原価40,000円、営業利益23,500円です。Aの月初仕掛品8,000円、当月製造費48,000円、月初製品9,000円を順に使った元の表です。</p></div>
+<div data-cb-lab-state="wip" data-cb-lab-label="Aの月末仕掛品だけ2,000円増" data-cb-lab-summary="Aの完成原価44,000円、売上原価38,000円、営業利益25,500円です。仕掛品を増やすと、製品へ移す完成原価から変わります。" hidden><figure id="cb2-monthly-profit-statement-state-wip" data-cb-visual-type="graph"><svg viewBox="0 0 440 403" role="img" aria-labelledby="cb2-monthly-profit-statement-state-wip-title cb2-monthly-profit-statement-state-wip-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-monthly-profit-statement-state-wip-title">Aのどの行から金額が動くか</title><desc id="cb2-monthly-profit-statement-state-wip-desc">月末仕掛品12,000円。完成原価44,000円。月末製品15,000円。売上原価38,000円。営業利益25,500円</desc><text x="20" y="25" font-size="20" text-anchor="start">Aのどの行から金額が動くか</text><text x="20" y="58" font-size="18" text-anchor="start">月末仕掛品</text><text x="420" y="58" font-size="18" text-anchor="end">12,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="80.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">完成原価</text><text x="420" y="123" font-size="18" text-anchor="end">44,000円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="293.3333" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="188" font-size="18" text-anchor="start">月末製品</text><text x="420" y="188" font-size="18" text-anchor="end">15,000円</text><rect x="20" y="198" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="198" width="100.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="253" font-size="18" text-anchor="start">売上原価</text><text x="420" y="253" font-size="18" text-anchor="end">38,000円</text><rect x="20" y="263" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="263" width="253.3333" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="318" font-size="18" text-anchor="start">営業利益</text><text x="420" y="318" font-size="18" text-anchor="end">25,500円</text><rect x="20" y="328" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="328" width="170.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="391" font-size="18" text-anchor="start">同じ尺度：0〜60,000円</text></svg><figcaption>A売上75,000円、販管費11,500円は共通です。二つの訂正を同時に行った条件ではありません。</figcaption></figure><p>Aの完成原価44,000円、売上原価38,000円、営業利益25,500円です。仕掛品を増やすと、製品へ移す完成原価から変わります。</p></div>
+<div data-cb-lab-state="fg" data-cb-lab-label="Aの月末製品だけ2,000円増" data-cb-lab-summary="Aの完成原価46,000円、売上原価38,000円、営業利益25,500円です。製品残高だけの訂正では完成原価は46,000円のままです。売上原価から先の行が変わります。" hidden><figure id="cb2-monthly-profit-statement-state-fg" data-cb-visual-type="graph"><svg viewBox="0 0 440 403" role="img" aria-labelledby="cb2-monthly-profit-statement-state-fg-title cb2-monthly-profit-statement-state-fg-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-monthly-profit-statement-state-fg-title">Aのどの行から金額が動くか</title><desc id="cb2-monthly-profit-statement-state-fg-desc">月末仕掛品10,000円。完成原価46,000円。月末製品17,000円。売上原価38,000円。営業利益25,500円</desc><text x="20" y="25" font-size="20" text-anchor="start">Aのどの行から金額が動くか</text><text x="20" y="58" font-size="18" text-anchor="start">月末仕掛品</text><text x="420" y="58" font-size="18" text-anchor="end">10,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="66.6667" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">完成原価</text><text x="420" y="123" font-size="18" text-anchor="end">46,000円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="306.6667" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="188" font-size="18" text-anchor="start">月末製品</text><text x="420" y="188" font-size="18" text-anchor="end">17,000円</text><rect x="20" y="198" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="198" width="113.3333" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="253" font-size="18" text-anchor="start">売上原価</text><text x="420" y="253" font-size="18" text-anchor="end">38,000円</text><rect x="20" y="263" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="263" width="253.3333" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="318" font-size="18" text-anchor="start">営業利益</text><text x="420" y="318" font-size="18" text-anchor="end">25,500円</text><rect x="20" y="328" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="328" width="170.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="391" font-size="18" text-anchor="start">同じ尺度：0〜60,000円</text></svg><figcaption>A売上75,000円、販管費11,500円は共通です。二つの訂正を同時に行った条件ではありません。</figcaption></figure><p>Aの完成原価46,000円、売上原価38,000円、営業利益25,500円です。製品残高だけの訂正では完成原価は46,000円のままです。売上原価から先の行が変わります。</p></div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算を文章で読む</summary><dl><dt>Aの元の評価表</dt><dd>Aの完成原価46,000円、売上原価40,000円、営業利益23,500円です。Aの月初仕掛品8,000円、当月製造費48,000円、月初製品9,000円を順に使った元の表です。</dd><dt>Aの月末仕掛品だけ2,000円増</dt><dd>Aの完成原価44,000円、売上原価38,000円、営業利益25,500円です。仕掛品を増やすと、製品へ移す完成原価から変わります。</dd><dt>Aの月末製品だけ2,000円増</dt><dd>Aの完成原価46,000円、売上原価38,000円、営業利益25,500円です。製品残高だけの訂正では完成原価は46,000円のままです。売上原価から先の行が変わります。</dd></dl></details></section>
+
+<!-- cb-upgrade-unit34:end -->
+
 ## 売上原価の計算が合っても、在庫の分類は別に照合する
 
 当月の製造費用は80,000円、月初の仕掛品は10,000円、月初の製品は20,000円でした。月末に未完成だった原価9,000円の一組を、完成済みの製品として記録していました。まだ販売されていないため、作業票の状態に合わせて月末の在庫の区分だけを訂正します。
@@ -164,6 +227,8 @@ Aの月末仕掛品を再点検すると12,000円でした。当月製造費用�
 </section>
 
 用語の復習では、当月製造費用、完成原価、売上原価を出来事の順に並べます。損益計算書では、売上総利益の前で売上原価を、営業利益の前で販管費を引きます。続く[ユニットの総合確認](../tests/cost-beginner-unit-3-review/)では、製品と修理サービスを扱う別の事業の資料で、同じ読み方を試します。
+
+空欄の位置が変わった表を読むときは、[損益表から在庫・数量を逆算する章](../cb2-missing-cell-reconciliation/)で、次に求められる欄と追加で必要な資料を選びます。
 
 作りかけや完成品を翌月へ移すときに、どの月の利益が変わるかは[月をまたぐ在庫原価](../cb2-inventory-cutoff/)で確かめます。
 

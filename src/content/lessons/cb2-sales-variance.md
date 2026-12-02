@@ -4,7 +4,7 @@
   "qualification": "cost-beginner",
   "title": "販売数量差異と販売価格差異の計算",
   "description": "売上高差異を販売数量差異と販売価格差異に分けます。比較用の売上高を復元し、合計が同じでも計算の順序が異なる報告書を見分けます。",
-  "order": 30,
+  "order": 31,
   "unit": 5,
   "minutes": 102,
   "sample": false,
@@ -13,7 +13,7 @@
     2
   ],
   "scopeLabel": "原価計算初級の現行出題範囲に基づく独自教材",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "objectives": [
     "販売数量差異と販売価格差異を定義に沿って計算する",
     "比較用売上高を使って二つの差異の合計を検算する",
@@ -81,10 +81,9 @@
   ]
 }
 ---
-
 <span id="first-reading"></span>
 
-予算から実績へ売上高が変わるときは、販売数量と単価のうち、どちらがどれだけ影響したかを調べます。そのために、一度に一つの条件だけを変えます。はじめに、実際に売れた数量を予算単価で売ったものとして<a class="lesson-term" data-lesson-term href="#lesson-term-intermediate">中間の売上高</a>を計算します。
+売上高の予算と実績に差があるときは、販売数量と一個当たりの単価を分け、それぞれが差額にどう影響したかを調べます。そのために、一度に一つの条件だけを変えます。はじめに、実際に売れた数量を予算単価で売ったものとして<a class="lesson-term" data-lesson-term href="#lesson-term-intermediate">中間の売上高</a>を計算します。
 
 予算と中間の売上高は単価が同じなので、その差は数量だけで生じた<a class="lesson-term" data-lesson-term href="#lesson-term-quantity-variance">販売数量差異</a>です。一方、中間と実際の売上高は数量が同じです。この差を<a class="lesson-term" data-lesson-term href="#lesson-term-price-variance">販売価格差異</a>と呼びます。二つの差を足せば、中間の金額が打ち消され、実際と予算を直接引き算した差に戻ります。
 
@@ -121,6 +120,11 @@
 | 単価も実際へ | 650個 | 820円 | 533,000円 |
 
 </div>
+</figure>
+
+<figure id="cb2-sales-variance-comparison-slip" data-cb-visual-type="artifact">
+<svg viewBox="0 0 400 272" role="img" aria-labelledby="cb2-sales-variance-comparison-slip-title cb2-sales-variance-comparison-slip-desc"><title id="cb2-sales-variance-comparison-slip-title">比較条件の計算票</title><desc id="cb2-sales-variance-comparison-slip-desc">出発点の予算：600個 × 800円。数量だけを変えた欄：650個 × 800円。単価も実績へ変えた欄：650個 × 820円</desc><path d="M16 12H344L384 52V260H16Z M344 12V52H384" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/><text x="34" y="46" font-size="19" text-anchor="start" fill="var(--ink)">比較条件の計算票</text><text x="34" y="73" font-size="18" text-anchor="start" fill="var(--muted)">学習用の架空資料</text><text x="34" y="103" font-size="17" text-anchor="start" fill="var(--ink)">出発点の予算</text><text x="366" y="128" font-size="19" text-anchor="end" fill="var(--ink)">600個 × 800円</text><path d="M32 137H368" stroke="var(--line)"/><text x="34" y="157" font-size="17" text-anchor="start" fill="var(--ink)">数量だけを変えた欄</text><text x="366" y="182" font-size="19" text-anchor="end" fill="var(--ink)">650個 × 800円</text><path d="M32 191H368" stroke="var(--line)"/><text x="34" y="211" font-size="17" text-anchor="start" fill="var(--ink)">単価も実績へ変えた欄</text><text x="366" y="236" font-size="19" text-anchor="end" fill="var(--ink)">650個 × 820円</text><path d="M32 245H368" stroke="var(--line)"/></svg>
+<figcaption>隣り合う二つの欄で、変わらなかった条件を確かめます。先に数量を変える欄では、単価800円を動かしません。</figcaption>
 </figure>
 
 <span id="objective-2"></span>
@@ -168,7 +172,7 @@
 <rect x="10" y="195" width="360" height="45" rx="8"/>
 <path d="M32 55v35m-6-8 6 8 6-8 M32 150v35m-6-8 6 8 6-8"/>
 </g>
-<g fill="currentColor" font-family="sans-serif" font-size="16">
+<g fill="currentColor" font-family="sans-serif" font-size="18">
 <text x="26" y="33">予算　500,000円</text>
 <text x="48" y="79">数量差異　＋50,000円</text>
 <text x="26" y="128">数量のみ実績　550,000円</text>
@@ -279,6 +283,33 @@
 
 本教材の方式で数量差異200円を求めながら、別方式の価格差異100円を選ぶと合計300円で、20円が抜けます。逆に220円と120円を混ぜれば340円で二重になります。式が一組であることを理解すると、合計が合わない場合にどこを点検すべきか分かります。
 
+<section class="cb-visual-lab" id="cb2-sales-variance-visual-lab" data-cb-lab aria-labelledby="cb2-sales-variance-visual-title">
+<h3 id="cb2-sales-variance-visual-title">長方形のどの部分が変わったかを確かめる</h3>
+<p>上の小さな例と同じ予算10個・単価100円を基準にします。数量と単価の組合せを切り替え、全体差異が0円でも形が変わる場合まで確認します。</p>
+<fieldset data-cb-lab-controls hidden><legend>条件を比べる</legend><label for="cb2-sales-variance-choice">実際の数量と単価の組合せ</label><input id="cb2-sales-variance-choice" data-cb-lab-choice type="range" min="0" max="2" step="1" value="0"><output data-cb-lab-value for="cb2-sales-variance-choice">12個・110円</output></fieldset>
+<div data-cb-lab-state="0" data-cb-lab-label="12個・110円" data-cb-lab-summary="数量差異は（12−10）×100＝+200円、価格差異は（110−100）×12＝+120円です。合計+320円が、実際売上高1,320円と予算1,000円との差に戻ります。" >
+<figure id="cb2-sales-variance-area-0" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 395" role="img" aria-labelledby="cb2-sales-variance-area-0-title cb2-sales-variance-area-0-desc"><title id="cb2-sales-variance-area-0-title">数量と価格が作る売上高の面積</title><desc id="cb2-sales-variance-area-0-desc">点線が予算10個100円、実線が実際12個110円。数量差異200円、価格差異120円。</desc><path d="M54 35V225H330" fill="none" stroke="var(--ink)"/><text x="54" y="22" font-size="18" text-anchor="start" fill="var(--ink)">単価（円/個）</text><text x="330" y="260" font-size="18" text-anchor="end" fill="var(--ink)">販売数量（個）</text><rect x="54" y="90" width="200" height="135" fill="var(--mint)" stroke="var(--ink)" stroke-dasharray="5 3"/><rect x="254" y="90" width="40" height="135" fill="var(--amber-tint)" stroke="var(--ink)" stroke-dasharray="2 3"/><rect x="54" y="76.5" width="240" height="13.5" fill="var(--blue-tint)" stroke="var(--ink)"/><rect x="54" y="76.5" width="240" height="148.5" fill="none" stroke="var(--teal)" stroke-width="3"/><text x="44" y="95" font-size="18" text-anchor="end" fill="var(--ink)">100</text><text x="44" y="225" font-size="18" text-anchor="end" fill="var(--ink)">0</text><text x="254" y="245" font-size="18" text-anchor="middle" fill="var(--ink)">10</text><text x="294" y="245" font-size="18" text-anchor="middle" fill="var(--ink)">12</text><text x="54" y="290" font-size="17" text-anchor="start" fill="var(--ink)">予算 10個×100円＝1,000円</text><text x="54" y="317" font-size="17" text-anchor="start" fill="var(--ink)">実際 12個×110円＝1,320円</text><text x="54" y="347" font-size="17" text-anchor="start" fill="var(--ink)">数量 +200円／価格 +120円</text><text x="54" y="374" font-size="18" text-anchor="start" fill="var(--ink)">全体差異 +320円</text></svg>
+<figcaption>横の長さは個数、縦の長さは一個当たり単価です。大きな破線の枠は予算、太い実線の枠は実績です。横に増減する部分が数量差、上下の帯が価格差を表し、長方形の面積が売上高になります。色だけでなく線と数値でも比較します。</figcaption>
+</figure>
+<p>数量差異は（12−10）×100＝+200円、価格差異は（110−100）×12＝+120円です。合計+320円が、実際売上高1,320円と予算1,000円との差に戻ります。</p>
+</div>
+<div data-cb-lab-state="1" data-cb-lab-label="12個・90円" data-cb-lab-summary="数量差異は（12−10）×100＝+200円、価格差異は（90−100）×12＝-120円です。合計+80円が、実際売上高1,080円と予算1,000円との差に戻ります。" hidden>
+<figure id="cb2-sales-variance-area-1" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 395" role="img" aria-labelledby="cb2-sales-variance-area-1-title cb2-sales-variance-area-1-desc"><title id="cb2-sales-variance-area-1-title">数量と価格が作る売上高の面積</title><desc id="cb2-sales-variance-area-1-desc">点線が予算10個100円、実線が実際12個90円。数量差異200円、価格差異-120円。</desc><path d="M54 35V225H330" fill="none" stroke="var(--ink)"/><text x="54" y="22" font-size="18" text-anchor="start" fill="var(--ink)">単価（円/個）</text><text x="330" y="260" font-size="18" text-anchor="end" fill="var(--ink)">販売数量（個）</text><rect x="54" y="90" width="200" height="135" fill="var(--mint)" stroke="var(--ink)" stroke-dasharray="5 3"/><rect x="254" y="90" width="40" height="135" fill="var(--amber-tint)" stroke="var(--ink)" stroke-dasharray="2 3"/><rect x="54" y="90" width="240" height="13.499999999999986" fill="var(--blue-tint)" stroke="var(--ink)"/><rect x="54" y="103.49999999999999" width="240" height="121.50000000000001" fill="none" stroke="var(--teal)" stroke-width="3"/><text x="44" y="95" font-size="18" text-anchor="end" fill="var(--ink)">100</text><text x="44" y="225" font-size="18" text-anchor="end" fill="var(--ink)">0</text><text x="254" y="245" font-size="18" text-anchor="middle" fill="var(--ink)">10</text><text x="294" y="245" font-size="18" text-anchor="middle" fill="var(--ink)">12</text><text x="54" y="290" font-size="17" text-anchor="start" fill="var(--ink)">予算 10個×100円＝1,000円</text><text x="54" y="317" font-size="17" text-anchor="start" fill="var(--ink)">実際 12個×90円＝1,080円</text><text x="54" y="347" font-size="17" text-anchor="start" fill="var(--ink)">数量 +200円／価格 -120円</text><text x="54" y="374" font-size="18" text-anchor="start" fill="var(--ink)">全体差異 +80円</text></svg>
+<figcaption>横の長さは個数、縦の長さは一個当たり単価です。大きな破線の枠は予算、太い実線の枠は実績です。横に増減する部分が数量差、上下の帯が価格差を表し、長方形の面積が売上高になります。色だけでなく線と数値でも比較します。</figcaption>
+</figure>
+<p>数量差異は（12−10）×100＝+200円、価格差異は（90−100）×12＝-120円です。合計+80円が、実際売上高1,080円と予算1,000円との差に戻ります。</p>
+</div>
+<div data-cb-lab-state="2" data-cb-lab-label="8個・125円" data-cb-lab-summary="数量差異は（8−10）×100＝-200円、価格差異は（125−100）×8＝+200円です。合計+0円が、実際売上高1,000円と予算1,000円との差に戻ります。" hidden>
+<figure id="cb2-sales-variance-area-2" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 395" role="img" aria-labelledby="cb2-sales-variance-area-2-title cb2-sales-variance-area-2-desc"><title id="cb2-sales-variance-area-2-title">数量と価格が作る売上高の面積</title><desc id="cb2-sales-variance-area-2-desc">点線が予算10個100円、実線が実際8個125円。数量差異-200円、価格差異200円。</desc><path d="M54 35V225H330" fill="none" stroke="var(--ink)"/><text x="54" y="22" font-size="18" text-anchor="start" fill="var(--ink)">単価（円/個）</text><text x="330" y="260" font-size="18" text-anchor="end" fill="var(--ink)">販売数量（個）</text><rect x="54" y="90" width="200" height="135" fill="var(--mint)" stroke="var(--ink)" stroke-dasharray="5 3"/><rect x="214" y="90" width="40" height="135" fill="var(--amber-tint)" stroke="var(--ink)" stroke-dasharray="2 3"/><rect x="54" y="56.25" width="160" height="33.75" fill="var(--blue-tint)" stroke="var(--ink)"/><rect x="54" y="56.25" width="160" height="168.75" fill="none" stroke="var(--teal)" stroke-width="3"/><text x="44" y="95" font-size="18" text-anchor="end" fill="var(--ink)">100</text><text x="44" y="225" font-size="18" text-anchor="end" fill="var(--ink)">0</text><text x="254" y="245" font-size="18" text-anchor="middle" fill="var(--ink)">10</text><text x="214" y="245" font-size="18" text-anchor="middle" fill="var(--ink)">8</text><text x="54" y="290" font-size="17" text-anchor="start" fill="var(--ink)">予算 10個×100円＝1,000円</text><text x="54" y="317" font-size="17" text-anchor="start" fill="var(--ink)">実際 8個×125円＝1,000円</text><text x="54" y="347" font-size="17" text-anchor="start" fill="var(--ink)">数量 -200円／価格 +200円</text><text x="54" y="374" font-size="18" text-anchor="start" fill="var(--ink)">全体差異 +0円</text></svg>
+<figcaption>横の長さは個数、縦の長さは一個当たり単価です。大きな破線の枠は予算、太い実線の枠は実績です。横に増減する部分が数量差、上下の帯が価格差を表し、長方形の面積が売上高になります。色だけでなく線と数値でも比較します。</figcaption>
+</figure>
+<p>数量差異は（8−10）×100＝-200円、価格差異は（125−100）×8＝+200円です。合計+0円が、実際売上高1,000円と予算1,000円との差に戻ります。</p>
+</div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算と理由を読む</summary><dl><dt>12個・110円</dt><dd>数量差異は（12−10）×100＝+200円、価格差異は（110−100）×12＝+120円です。合計+320円が、実際売上高1,320円と予算1,000円との差に戻ります。</dd><dt>12個・90円</dt><dd>数量差異は（12−10）×100＝+200円、価格差異は（90−100）×12＝-120円です。合計+80円が、実際売上高1,080円と予算1,000円との差に戻ります。</dd><dt>8個・125円</dt><dd>数量差異は（8−10）×100＝-200円、価格差異は（125−100）×8＝+200円です。合計+0円が、実際売上高1,000円と予算1,000円との差に戻ります。</dd></dl></details></section>
+
 ## 変化しなかった条件を使って検算する
 
 予算と実際で数量が同じなら数量差は0なので数量差異0円、全体差異は価格差異だけになります。単価が同じなら価格差異0円で、全体差異は数量差異だけです。片方が0になる例は式の意味を確かめる簡単な検算になります。
@@ -293,4 +324,4 @@
 
 ## 公式資料
 
-日本商工会議所の[原価計算初級・出題範囲](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)と[出題内容の説明](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)を2026年10月28日に確認しています。例題と練習問題の数値・文章は本教材の独自作成です。
+日本商工会議所の[原価計算初級・出題範囲](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)と[出題内容の説明](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)を2026年12月2日に再確認しています。例題と練習問題の数値・文章は本教材の独自作成です。

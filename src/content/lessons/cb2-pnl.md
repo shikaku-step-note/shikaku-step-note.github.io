@@ -1,19 +1,63 @@
 ---
 {
-  "stableId":"cb2-pnl","qualification":"cost-beginner","title":"損益計算書の作り方｜売上総利益と営業利益",
-  "description":"売上原価と販管費をどの行で引くかを学びます。費用の集計先と期間を訂正し、売上総利益・営業利益がどう変わるかを確かめます。",
-  "order":17,"minutes":92,"sample":false,"unit":3,"subject":"cost","syllabus":[3],"scopeLabel":"原価計算初級の現行出題範囲に基づく独自教材。2026年度・2027年度とも範囲変更なし。","updated":"2026-11-18",
-  "objectives":["製造原価・売上原価・販売費及び一般管理費を活動と期間から区別する","売上高から売上総利益と営業利益の表を順に完成し、逆算する","利益の額と利益率、営業損失の意味を読み、二重控除や集計漏れを検算する"],
-  "prerequisite":"仕掛品・製品の原価計算、材料費・労務費・経費の分類、割合の小数と百分率を確認してください。",
-  "keywords":["損益計算書","売上総利益","営業利益","販売費及び一般管理費","売上総利益率","営業損失","損益計算書の作り方"],
-  "glossary":[
-    {"term":"損益計算書","definition":"対象期間の収益と、それに対応する費用を並べて利益または損失を示す表。"},
-    {"term":"売上高","definition":"対象期間に製品やサービスを販売して得た収益の金額。"},
-    {"term":"売上総利益","definition":"売上高から売上原価を差し引いた利益。販売費及び一般管理費を引く前の額。"},
-    {"term":"販売費及び一般管理費","definition":"販売活動と会社全体の管理活動のために発生した、その期間の費用。"},
-    {"term":"営業利益","definition":"売上総利益から販売費及び一般管理費を差し引いた利益。"},
-    {"term":"売上総利益率","definition":"売上高に対して売上総利益が占める割合。"},
-    {"term":"営業損失","definition":"売上総利益より販売費及び一般管理費が大きい場合の不足額。営業利益を符号付きで表すとマイナスになる。"}
+  "stableId": "cb2-pnl",
+  "qualification": "cost-beginner",
+  "title": "損益計算書の作り方｜売上総利益と営業利益",
+  "description": "売上原価と販管費をどの行で引くかを学びます。費用の集計先と期間を訂正し、売上総利益・営業利益がどう変わるかを確かめます。",
+  "order": 17,
+  "minutes": 104,
+  "sample": false,
+  "unit": 3,
+  "subject": "cost",
+  "syllabus": [
+    3
+  ],
+  "scopeLabel": "原価計算初級の現行出題範囲に基づく独自教材。2026年度・2027年度とも範囲変更なし。",
+  "updated": "2026-12-02",
+  "objectives": [
+    "製造原価・売上原価・販売費及び一般管理費を活動と期間から区別する",
+    "売上高から売上総利益と営業利益の表を順に完成し、逆算する",
+    "利益の額と利益率、営業損失の意味を読み、二重控除や集計漏れを検算する"
+  ],
+  "prerequisite": "仕掛品・製品の原価計算、材料費・労務費・経費の分類、割合の小数と百分率を確認してください。",
+  "keywords": [
+    "損益計算書",
+    "売上総利益",
+    "営業利益",
+    "販売費及び一般管理費",
+    "売上総利益率",
+    "営業損失",
+    "損益計算書の作り方"
+  ],
+  "glossary": [
+    {
+      "term": "損益計算書",
+      "definition": "対象期間の収益と、それに対応する費用を並べて利益または損失を示す表。"
+    },
+    {
+      "term": "売上高",
+      "definition": "対象期間に製品やサービスを販売して得た収益の金額。"
+    },
+    {
+      "term": "売上総利益",
+      "definition": "売上高から売上原価を差し引いた利益。販売費及び一般管理費を引く前の額。"
+    },
+    {
+      "term": "販売費及び一般管理費",
+      "definition": "販売活動と会社全体の管理活動のために発生した、その期間の費用。"
+    },
+    {
+      "term": "営業利益",
+      "definition": "売上総利益から販売費及び一般管理費を差し引いた利益。"
+    },
+    {
+      "term": "売上総利益率",
+      "definition": "売上高に対して売上総利益が占める割合。"
+    },
+    {
+      "term": "営業損失",
+      "definition": "売上総利益より販売費及び一般管理費が大きい場合の不足額。営業利益を符号付きで表すとマイナスになる。"
+    }
   ],
   "inlineGlossary": [
     {
@@ -169,6 +213,23 @@ Aの売上総利益率は40％、営業利益率10％です。Bは45％、20％�
 
 <span id="pnl-transfer-case"></span>
 
+<!-- cb-upgrade-unit34:start -->
+
+訂正には、同じ月の費用の集計先を変えるものと、当月が負担する費用額を変えるものがあります。原価と販管費の欄を直した後、費用合計と営業利益のどちらが変わったかを確かめます。
+
+<figure id="cb2-pnl-expense-slip" data-cb-visual-type="artifact"><svg viewBox="0 0 440 297" role="img" aria-labelledby="cb2-pnl-expense-slip-title cb2-pnl-expense-slip-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-pnl-expense-slip-title">販管費明細の確認票</title><desc id="cb2-pnl-expense-slip-desc">外注加工費5,000円：対象品は当月に全量販売。広告費2,500円：翌月分として計上する条件。その他の訂正：なし</desc><path d="M25 15 H365 L415 65 V277 H25 Z M365 15 V65 H415" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="45" y="52" font-size="20" text-anchor="start">販管費明細の確認票</text><rect x="40" y="71" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="93" font-size="18" text-anchor="start">外注加工費5,000円</text><text x="392" y="121" font-size="20" text-anchor="end">対象品は当月に全量販売</text><rect x="40" y="135" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="157" font-size="18" text-anchor="start">広告費2,500円</text><text x="392" y="185" font-size="20" text-anchor="end">翌月分として計上する条件</text><rect x="40" y="199" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="221" font-size="18" text-anchor="start">その他の訂正</text><text x="392" y="249" font-size="20" text-anchor="end">なし</text></svg><figcaption>直前の売上100,000円の例の学習用見本です。同額を二つの費用へ重ねず、使った活動と対象月を別々に確認します。</figcaption></figure>
+
+<section class="cb-visual-lab" id="cb2-pnl-visual-lab" data-cb-lab aria-labelledby="cb2-pnl-visual-lab-heading">
+<h3 id="cb2-pnl-visual-lab-heading">図・資料の条件を変えて確かめる</h3>
+<p id="cb2-pnl-visual-lab-intro">直前の売上100,000円・原価55,000円・販管費20,000円の例です。外注分は当月に全量販売した製品の原価、広告分は翌月費用という条件を使います。</p>
+<fieldset data-cb-lab-controls hidden><legend>比較する条件</legend><label for="cb2-pnl-cb-choice-draft"><input type="radio" id="cb2-pnl-cb-choice-draft" name="cb2-pnl-cb-cases" data-cb-lab-choice value="draft" aria-describedby="cb2-pnl-visual-lab-intro" checked>集計途中</label><label for="cb2-pnl-cb-choice-reclass"><input type="radio" id="cb2-pnl-cb-choice-reclass" name="cb2-pnl-cb-cases" data-cb-lab-choice value="reclass" aria-describedby="cb2-pnl-visual-lab-intro">外注加工費5,000円の組替え</label><label for="cb2-pnl-cb-choice-period"><input type="radio" id="cb2-pnl-cb-choice-period" name="cb2-pnl-cb-cases" data-cb-lab-choice value="period" aria-describedby="cb2-pnl-visual-lab-intro">翌月広告費2,500円も外す</label></fieldset>
+<div data-cb-lab-state="draft" data-cb-lab-label="集計途中" data-cb-lab-summary="売上総利益は45,000円、販管費は20,000円、営業利益は25,000円です。売上原価55,000円と販管費20,000円を引いた状態です。明細の内容と対象月をまだ直していません。"><figure id="cb2-pnl-state-draft" data-cb-visual-type="graph"><svg viewBox="0 0 440 272" role="img" aria-labelledby="cb2-pnl-state-draft-title cb2-pnl-state-draft-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-pnl-state-draft-title">売上100,000円の内訳</title><desc id="cb2-pnl-state-draft-desc">売上原価55,000円。販管費20,000円。営業利益25,000円</desc><text x="20" y="28" font-size="20" text-anchor="start">売上100,000円の内訳</text><rect x="20.0000" y="52" width="220.0000" height="42" fill="var(--navy)" stroke="var(--paper)" stroke-width="2"/><rect x="240.0000" y="52" width="80.0000" height="42" fill="var(--teal)" stroke="var(--paper)" stroke-width="2"/><rect x="320.0000" y="52" width="100.0000" height="42" fill="var(--muted)" stroke="var(--paper)" stroke-width="2"/><rect x="22" y="115" width="16" height="16" fill="var(--navy)"/><text x="50" y="130" font-size="18" text-anchor="start">売上原価</text><text x="420" y="130" font-size="18" text-anchor="end">55,000円</text><rect x="22" y="154" width="16" height="16" fill="var(--teal)"/><text x="50" y="169" font-size="18" text-anchor="start">販管費</text><text x="420" y="169" font-size="18" text-anchor="end">20,000円</text><rect x="22" y="193" width="16" height="16" fill="var(--muted)"/><text x="50" y="208" font-size="18" text-anchor="start">営業利益</text><text x="420" y="208" font-size="18" text-anchor="end">25,000円</text><text x="20" y="260" font-size="18" text-anchor="start">全体 100,000円を同じ尺度で分ける</text></svg><figcaption>中間の売上総利益を、費用としてもう一度引かないようにします。</figcaption></figure><p>売上総利益は45,000円、販管費は20,000円、営業利益は25,000円です。売上原価55,000円と販管費20,000円を引いた状態です。明細の内容と対象月をまだ直していません。</p></div>
+<div data-cb-lab-state="reclass" data-cb-lab-label="外注加工費5,000円の組替え" data-cb-lab-summary="売上総利益は40,000円、販管費は15,000円、営業利益は25,000円です。組替えだけでは同じ月の総費用は変わらず、営業利益25,000円を保ちます。" hidden><figure id="cb2-pnl-state-reclass" data-cb-visual-type="graph"><svg viewBox="0 0 440 272" role="img" aria-labelledby="cb2-pnl-state-reclass-title cb2-pnl-state-reclass-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-pnl-state-reclass-title">売上100,000円の内訳</title><desc id="cb2-pnl-state-reclass-desc">売上原価60,000円。販管費15,000円。営業利益25,000円</desc><text x="20" y="28" font-size="20" text-anchor="start">売上100,000円の内訳</text><rect x="20.0000" y="52" width="240.0000" height="42" fill="var(--navy)" stroke="var(--paper)" stroke-width="2"/><rect x="260.0000" y="52" width="60.0000" height="42" fill="var(--teal)" stroke="var(--paper)" stroke-width="2"/><rect x="320.0000" y="52" width="100.0000" height="42" fill="var(--muted)" stroke="var(--paper)" stroke-width="2"/><rect x="22" y="115" width="16" height="16" fill="var(--navy)"/><text x="50" y="130" font-size="18" text-anchor="start">売上原価</text><text x="420" y="130" font-size="18" text-anchor="end">60,000円</text><rect x="22" y="154" width="16" height="16" fill="var(--teal)"/><text x="50" y="169" font-size="18" text-anchor="start">販管費</text><text x="420" y="169" font-size="18" text-anchor="end">15,000円</text><rect x="22" y="193" width="16" height="16" fill="var(--muted)"/><text x="50" y="208" font-size="18" text-anchor="start">営業利益</text><text x="420" y="208" font-size="18" text-anchor="end">25,000円</text><text x="20" y="260" font-size="18" text-anchor="start">全体 100,000円を同じ尺度で分ける</text></svg><figcaption>中間の売上総利益を、費用としてもう一度引かないようにします。</figcaption></figure><p>売上総利益は40,000円、販管費は15,000円、営業利益は25,000円です。組替えだけでは同じ月の総費用は変わらず、営業利益25,000円を保ちます。</p></div>
+<div data-cb-lab-state="period" data-cb-lab-label="翌月広告費2,500円も外す" data-cb-lab-summary="売上総利益は40,000円、販管費は12,500円、営業利益は27,500円です。翌月広告費を当月から外すため、当月の総費用が2,500円減り、営業利益が同額増えます。" hidden><figure id="cb2-pnl-state-period" data-cb-visual-type="graph"><svg viewBox="0 0 440 272" role="img" aria-labelledby="cb2-pnl-state-period-title cb2-pnl-state-period-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-pnl-state-period-title">売上100,000円の内訳</title><desc id="cb2-pnl-state-period-desc">売上原価60,000円。販管費12,500円。営業利益27,500円</desc><text x="20" y="28" font-size="20" text-anchor="start">売上100,000円の内訳</text><rect x="20.0000" y="52" width="240.0000" height="42" fill="var(--navy)" stroke="var(--paper)" stroke-width="2"/><rect x="260.0000" y="52" width="50.0000" height="42" fill="var(--teal)" stroke="var(--paper)" stroke-width="2"/><rect x="310.0000" y="52" width="110.0000" height="42" fill="var(--muted)" stroke="var(--paper)" stroke-width="2"/><rect x="22" y="115" width="16" height="16" fill="var(--navy)"/><text x="50" y="130" font-size="18" text-anchor="start">売上原価</text><text x="420" y="130" font-size="18" text-anchor="end">60,000円</text><rect x="22" y="154" width="16" height="16" fill="var(--teal)"/><text x="50" y="169" font-size="18" text-anchor="start">販管費</text><text x="420" y="169" font-size="18" text-anchor="end">12,500円</text><rect x="22" y="193" width="16" height="16" fill="var(--muted)"/><text x="50" y="208" font-size="18" text-anchor="start">営業利益</text><text x="420" y="208" font-size="18" text-anchor="end">27,500円</text><text x="20" y="260" font-size="18" text-anchor="start">全体 100,000円を同じ尺度で分ける</text></svg><figcaption>中間の売上総利益を、費用としてもう一度引かないようにします。</figcaption></figure><p>売上総利益は40,000円、販管費は12,500円、営業利益は27,500円です。翌月広告費を当月から外すため、当月の総費用が2,500円減り、営業利益が同額増えます。</p></div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算を文章で読む</summary><dl><dt>集計途中</dt><dd>売上総利益は45,000円、販管費は20,000円、営業利益は25,000円です。売上原価55,000円と販管費20,000円を引いた状態です。明細の内容と対象月をまだ直していません。</dd><dt>外注加工費5,000円の組替え</dt><dd>売上総利益は40,000円、販管費は15,000円、営業利益は25,000円です。組替えだけでは同じ月の総費用は変わらず、営業利益25,000円を保ちます。</dd><dt>翌月広告費2,500円も外す</dt><dd>売上総利益は40,000円、販管費は12,500円、営業利益は27,500円です。翌月広告費を当月から外すため、当月の総費用が2,500円減り、営業利益が同額増えます。</dd></dl></details></section>
+
+<!-- cb-upgrade-unit34:end -->
+
 ## 費用の集計先と、費用を負担する月を別々に直す
 
 月の売上高は150,000円、訂正前の売上原価は89,000円、販管費は30,000円でした。販管費に集まった明細から、同じ月に売れた製品の検査に要した外注費6,000円と、翌月実施分として計上する広告費4,000円が見つかりました。ほかに訂正はなく、外注費の対象品はすべて当月に販売しています。
@@ -227,4 +288,4 @@ Aの売上総利益率は40％、営業利益率10％です。Bは45％、20％�
 - [日本商工会議所：原価計算初級 出題範囲・内容](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)：製造原価、販管費、売上総利益・営業利益、損益計算書。
 - [日本商工会議所：上位級とのつながり](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)：原価と収益を対応させ、製品・サービス別の利益を明らかにする目的。
 
-資料確認日：2026年10月28日。数値例と練習問題は独自に作成しています。
+資料確認日：2026年12月2日。数値例と練習問題は独自に作成しています。

@@ -9,6 +9,7 @@ import '../../../styles/lesson-print.css';
 import '../../../styles/takken-visual-labs.css';
 import '../../../styles/ip-visual-labs.css';
 import '../../../styles/bb-visual-labs.css';
+import '../../../styles/cb-visual-labs.css';
 import LessonTermHelp from '../../../components/LessonTermHelp.astro';
 import IpWorkbench from '../../../components/IpWorkbench.astro';
 import IpControlChart from '../../../components/IpControlChart.astro';
@@ -473,6 +474,9 @@ const reviewId = deepUnit?.assessments.find((a) => a.kind === 'review')?.id ?? `
 
 <script>
   import '../../../scripts/guided-lesson';
+  if (document.querySelector('[data-cb-lab]')) {
+    import('../../../scripts/cb-visual-labs');
+  }
   if (document.querySelector('[data-bb-lab]')) {
     import('../../../scripts/bb-visual-labs');
   }

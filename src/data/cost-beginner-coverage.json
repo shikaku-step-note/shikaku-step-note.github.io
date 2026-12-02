@@ -885,7 +885,8 @@
     "officialSection": "3(2)",
     "competency": "仕掛品の月初＋当月増加＝完成振替＋月末を使う",
     "proposedLessons": [
-      "cb2-wip"
+      "cb2-wip",
+      "cb2-missing-cell-reconciliation"
     ],
     "existingLessons": [
       "cb-inventory"
@@ -899,12 +900,14 @@
     "teachingAnchors": [
       "cb2-wip#objective-1",
       "cb2-monthly-profit-statement#objective-1",
-      "cb2-inventory-cutoff#objective-1"
+      "cb2-inventory-cutoff#objective-1",
+      "cb2-missing-cell-reconciliation#objective-1"
     ],
     "workedExamples": [
       "cb2-wip#worked-1",
       "cb2-wip#worked-wip-completion-evidence",
-      "cb2-inventory-cutoff#worked-1"
+      "cb2-inventory-cutoff#worked-1",
+      "cb2-missing-cell-reconciliation#worked-1"
     ],
     "independentQuestionIds": [
       "cb2-wip-q01",
@@ -912,18 +915,22 @@
       "cb2-wip-q03",
       "cb2-wip-q04",
       "cb2-monthly-profit-statement-q01",
-      "cb2-cutoff-q1"
+      "cb2-cutoff-q1",
+      "cb-up34-missing-manufacturing",
+      "cb-up34-missing-next-cell"
     ],
     "unitReviewQuestionIds": [
       "cb2-unit-3-r01",
       "cb2-unit-3-r17",
       "cb2-all-r25",
-      "cb2-u3-application-inventory-1"
+      "cb2-u3-application-inventory-1",
+      "cb-up34-review-3-missing-order"
     ],
     "lessons": [
       "cb2-wip",
       "cb2-monthly-profit-statement",
-      "cb2-inventory-cutoff"
+      "cb2-inventory-cutoff",
+      "cb2-missing-cell-reconciliation"
     ]
   },
   {
@@ -967,7 +974,8 @@
     "officialSection": "3(2)",
     "competency": "製品の完成・販売・月末在庫の数量を区別する",
     "proposedLessons": [
-      "cb2-finished"
+      "cb2-finished",
+      "cb2-missing-cell-reconciliation"
     ],
     "existingLessons": [
       "cb-inventory"
@@ -979,23 +987,29 @@
     ],
     "evidenceStatus": "implemented-and-independently-reviewed",
     "teachingAnchors": [
-      "cb2-finished#objective-3"
+      "cb2-finished#objective-3",
+      "cb2-missing-cell-reconciliation#objective-2"
     ],
     "workedExamples": [
-      "cb2-finished#worked-3"
+      "cb2-finished#worked-3",
+      "cb2-missing-cell-reconciliation#worked-2"
     ],
     "independentQuestionIds": [
       "cb2-finished-q09",
       "cb2-finished-q10",
       "cb2-finished-q11",
       "cb2-finished-q12",
-      "cb2-finished-q13"
+      "cb2-finished-q13",
+      "cb-up34-missing-negative-stock",
+      "cb-up34-missing-ending-quantity"
     ],
     "unitReviewQuestionIds": [
-      "cb2-unit-3-r06"
+      "cb2-unit-3-r06",
+      "cb-up34-review-3-missing-reverse-product"
     ],
     "lessons": [
-      "cb2-finished"
+      "cb2-finished",
+      "cb2-missing-cell-reconciliation"
     ]
   },
   {
@@ -1003,7 +1017,8 @@
     "officialSection": "3(2)",
     "competency": "与えられた均一原価・評価条件で月末製品原価を求める",
     "proposedLessons": [
-      "cb2-finished"
+      "cb2-finished",
+      "cb2-missing-cell-reconciliation"
     ],
     "existingLessons": [
       "cb-allocate",
@@ -1017,27 +1032,33 @@
     "evidenceStatus": "implemented-and-independently-reviewed",
     "teachingAnchors": [
       "cb2-finished#objective-2",
-      "cb2-inventory-cutoff#objective-2"
+      "cb2-inventory-cutoff#objective-2",
+      "cb2-missing-cell-reconciliation#objective-2"
     ],
     "workedExamples": [
       "cb2-finished#worked-2",
       "cb2-finished#worked-finished-lot-reconciliation",
-      "cb2-inventory-cutoff#worked-2"
+      "cb2-inventory-cutoff#worked-2",
+      "cb2-missing-cell-reconciliation#worked-2"
     ],
     "independentQuestionIds": [
       "cb2-finished-q05",
       "cb2-finished-q06",
       "cb2-finished-q07",
       "cb2-finished-q08",
-      "cb2-cutoff-q4"
+      "cb2-cutoff-q4",
+      "cb-up34-missing-product-cogs",
+      "cb-up34-missing-ending-quantity"
     ],
     "unitReviewQuestionIds": [
       "cb2-unit-3-r05",
-      "cb2-u3-application-inventory-2"
+      "cb2-u3-application-inventory-2",
+      "cb-up34-review-3-missing-reverse-product"
     ],
     "lessons": [
       "cb2-finished",
-      "cb2-inventory-cutoff"
+      "cb2-inventory-cutoff",
+      "cb2-missing-cell-reconciliation"
     ]
   },
   {
@@ -1046,7 +1067,8 @@
     "competency": "月初製品・完成原価・月末製品から売上原価を求める",
     "proposedLessons": [
       "cb2-finished",
-      "cb2-pnl"
+      "cb2-pnl",
+      "cb2-missing-cell-reconciliation"
     ],
     "existingLessons": [
       "cb-inventory"
@@ -1061,12 +1083,14 @@
     "teachingAnchors": [
       "cb2-finished#objective-1",
       "cb2-monthly-profit-statement#objective-1",
-      "cb2-inventory-cutoff#objective-1"
+      "cb2-inventory-cutoff#objective-1",
+      "cb2-missing-cell-reconciliation#objective-2"
     ],
     "workedExamples": [
       "cb2-finished#worked-1",
       "cb2-monthly-profit-statement#worked-1",
-      "cb2-inventory-cutoff#worked-1"
+      "cb2-inventory-cutoff#worked-1",
+      "cb2-missing-cell-reconciliation#worked-2"
     ],
     "independentQuestionIds": [
       "cb2-finished-q01",
@@ -1074,20 +1098,24 @@
       "cb2-finished-q03",
       "cb2-finished-q04",
       "cb2-monthly-profit-statement-q02",
-      "cb2-cutoff-q2"
+      "cb2-cutoff-q2",
+      "cb-up34-missing-all-cogs",
+      "cb-up34-missing-product-cogs"
     ],
     "unitReviewQuestionIds": [
       "cb2-unit-3-r04",
       "cb2-unit-3-r17",
       "cb2-all-r25",
       "cb2-all-r26",
-      "cb2-u3-application-inventory-1"
+      "cb2-u3-application-inventory-1",
+      "cb-up34-review-3-missing-reverse-product"
     ],
     "lessons": [
       "cb2-finished",
       "cb2-pnl",
       "cb2-monthly-profit-statement",
-      "cb2-inventory-cutoff"
+      "cb2-inventory-cutoff",
+      "cb2-missing-cell-reconciliation"
     ]
   },
   {
@@ -1095,7 +1123,8 @@
     "officialSection": "3(3)",
     "competency": "売上原価・販管費から売上総利益・営業利益の表を完成する",
     "proposedLessons": [
-      "cb2-pnl"
+      "cb2-pnl",
+      "cb2-missing-cell-reconciliation"
     ],
     "existingLessons": [
       "cb-inventory"
@@ -1110,13 +1139,15 @@
     "teachingAnchors": [
       "cb2-pnl#objective-2",
       "cb2-monthly-profit-statement#objective-2",
-      "cb2-inventory-cutoff#objective-3"
+      "cb2-inventory-cutoff#objective-3",
+      "cb2-missing-cell-reconciliation#objective-2"
     ],
     "workedExamples": [
       "cb2-pnl#worked-2",
       "cb2-pnl#worked-profit-statement-two-adjustments",
       "cb2-monthly-profit-statement#worked-2",
-      "cb2-inventory-cutoff#worked-3"
+      "cb2-inventory-cutoff#worked-3",
+      "cb2-missing-cell-reconciliation#worked-2"
     ],
     "independentQuestionIds": [
       "cb2-pnl-q05",
@@ -1124,18 +1155,21 @@
       "cb2-pnl-q07",
       "cb2-pnl-q08",
       "cb2-monthly-profit-statement-q03",
-      "cb2-cutoff-q5"
+      "cb2-cutoff-q5",
+      "cb-up34-missing-all-cogs"
     ],
     "unitReviewQuestionIds": [
       "cb2-unit-3-r08",
       "cb2-unit-3-r19",
       "cb2-all-r26",
-      "cb2-u3-application-inventory-3"
+      "cb2-u3-application-inventory-3",
+      "cb-up34-review-3-missing-order"
     ],
     "lessons": [
       "cb2-pnl",
       "cb2-monthly-profit-statement",
-      "cb2-inventory-cutoff"
+      "cb2-inventory-cutoff",
+      "cb2-missing-cell-reconciliation"
     ]
   },
   {
@@ -1862,14 +1896,16 @@
     "teachingAnchors": [
       "cb2-integration#objective-1",
       "cb2-integration#objective-2",
-      "cb2-integration#objective-3", "cb2-integration#worked-integration-physical-records"
+      "cb2-integration#objective-3",
+      "cb2-integration#worked-integration-physical-records"
     ],
     "workedExamples": [
       "cb2-integration#worked-1",
       "cb2-integration#worked-2",
       "cb2-integration#worked-3",
       "cb2-integration#worked-4",
-      "cb2-integration#worked-integration-cvp-profit-reconciliation", "cb2-integration#practice-integration-physical-records"
+      "cb2-integration#worked-integration-cvp-profit-reconciliation",
+      "cb2-integration#practice-integration-physical-records"
     ],
     "independentQuestionIds": [
       "cb2-integration-q01",

@@ -1,4 +1,5 @@
-import { costGroups, costVersion, costUnitOneAssessmentVersion, costUnitOneExpandedVersion, costUnitOneReviewVersion, costUnitOneGlossaryVersion, costUnitTwoAssessmentVersion, costUnitTwoReviewVersion, costSheetAuditVersion, costUnitThreeReviewVersion, costMonthlyProfitVersion, costUnitFourReviewVersion, costCvpPlanningVersion, costUnitFiveReviewVersion, costCourseReviewVersion, costApplicationVersion, costMockVersions, costReviewed, costBank, costReviewBank, costSources, costWorkload } from '../src/data/cost-beginner.ts';
+import { readFileSync } from 'node:fs';
+import { costGroups, costVersion, costUpgradeVersion, costUpgradeReviewVersion, costLessonVersion, costLearningStages, costCourseReviewVersion, costMockVersions, costReviewed, costBank, costReviewBank, costSources, costWorkload } from '../src/data/cost-beginner.ts';
 import coverage from '../src/data/cost-beginner-coverage.json' with {type:'json'};
 
 export function costCurriculum(rows) {
@@ -7,13 +8,7 @@ export function costCurriculum(rows) {
     '日商原価計算初級 学習ツリー・スケジュール',
     '対象：原価計算初級の現行公式範囲の全3領域。簿記初級・簿記1〜3級は別の試験区分。',
     `範囲：2018年度からの現行版。2026年度と、公表済み2027年度の案内でも変更なし。公式資料確認：${costReviewed}`,
-    `教材・評価版：${costVersion}／ユニット1の既存章の理解度：${costUnitOneAssessmentVersion}／ユニット1の追加章の理解度：${costUnitOneExpandedVersion}／総合確認：${costUnitOneReviewVersion}`,
-    `ユニット2の既存章の理解度：${costUnitTwoAssessmentVersion}／原価表の照合：${costSheetAuditVersion}／総合確認：${costUnitTwoReviewVersion}`,
-    `ユニット3の月次損益計算書：${costMonthlyProfitVersion}／総合確認：${costUnitThreeReviewVersion}`,
-    `ユニット4のCVP営業計画：${costCvpPlanningVersion}／総合確認：${costUnitFourReviewVersion}`,
-    `ユニット5の総合確認：${costUnitFiveReviewVersion}`,
-    `ユニット1の用語確認と用語総復習：${costUnitOneGlossaryVersion}`,
-    `追加の応用4章の理解度：${costApplicationVersion}`,
+    `教材・評価版：${costVersion}／現行の理解度・用語確認：${costUpgradeVersion}／ユニット総合確認：${costUpgradeReviewVersion}`,
     '前提：割合と四則計算。会計の専門知識は必要なところで補い、紙と電卓を使います。',
     '', '学習時間の目安（当サイトの見積り。実測や公式の推奨時間ではありません）',
     `本文・例題・理解度チェック：${workload.lessonMinutes}分`,
@@ -28,11 +23,15 @@ export function costCurriculum(rows) {
     lines.push(`  ユニット${unit} ${title}`);
     for(const lesson of rows.filter(entry=>entry.data.unit===unit)){
       const next=rows[rows.indexOf(lesson)+1];const data=lesson.data;
+      const activity=data.stableId+'-visual-lab';
+      if(!readFileSync('src/content/lessons/'+data.stableId+'.md','utf8').includes('id="'+activity+'"'))throw Error('Missing cost visual activity '+data.stableId);
       lines.push(`    ${data.order}. [${data.stableId}] ${data.title}／${data.minutes}分`,
+        `      学習段階：${costLearningStages[data.stableId]}`,
         `      目標：${data.objectives.join('／')}`,
         `      前提：${data.prerequisite}`,
         `      本文：/qualifications/cost-beginner/${data.stableId}/`,
-        `      理解度チェック：[${data.stableId}-check] ${costBank[data.stableId]?.length??0}問`,
+        `      図・資料で確かめる練習：${data.stableId}#${activity}（一時的な操作。得点・完了とは別）`,
+        `      理解度チェック：[${data.stableId}-check] ${costBank[data.stableId]?.length??0}問（${costLessonVersion(data.stableId,data.unit)}）`,
         `      用語：${(data.inlineGlossary?.length ? data.inlineGlossary : data.glossary).map(term=>term.term).join('・') || '本文の用語整理とユニットの用語確認へ'}`,
         `      次：${next?.data.stableId??'cost-beginner-review-all'}`,
         '      翌日：例題の条件と計算の理由を、解説を見ずに説明する。1週間後：誤った問題を解き直す。');
@@ -42,7 +41,7 @@ export function costCurriculum(rows) {
       '    復習の節目：正答だけでなく、資料の読み方・計算の意味・検算を説明できるか確認。');
     if(unit===1)lines.push('    練習順：原価対象と材料消費 → 費目・直間・責任 → 収益との対応・二段階の利益 → 工房の複合問題と総合確認。');
     if(unit===2)lines.push('    練習順：基本は材料の受払と作業時間の読み方 → 標準は直課・配賦、部門から製品への集計、原価の振替 → 応用は原票で製品別原価表を復元し、在庫と売上原価の訂正へ。ユニット総合確認で別の資料を解く。');
-    if(unit===3)lines.push('    練習順：仕掛品と製品在庫 → 段階利益 → 製品別・サービス別の集計 → 製品別月次損益計算書を完成 → 月またぎの残高を照合 → 別の工房の総合確認。');
+    if(unit===3)lines.push('    練習順：仕掛品と製品在庫 → 段階利益 → 製品別・サービス別の集計 → 製品別月次損益計算書を完成 → 空欄から数量・在庫を逆算し資料の不足や矛盾を確認 → 月またぎの残高を照合 → 別の工房の総合確認。');
     if(unit===4)lines.push('    練習順：変動費と固定費 → 貢献利益と分岐点 → 目標利益と安全余裕（応用） → CVP表で値上げ案を比較 → 販売構成と上限から判断 → 予約計画を使った総合確認。');
     if(unit===5)lines.push('    練習順：同じ期間・単位で予算と実績を比較 → 販売数量差異・販売価格差異を計算 → 返品・値引きと販売明細を照合 → 売上と利益を分けて説明 → 全範囲の復習と模試。');
   }

@@ -1,0 +1,62 @@
+{
+  "verifiedOn": "2026-12-02",
+  "method": "Independent calculations from raw-document task, then reading every worked solution.",
+  "material": {
+    "A": 8400,
+    "B": 12000,
+    "common": 3600,
+    "remaining": 6000,
+    "available": 30000
+  },
+  "wages": {
+    "A": 2700,
+    "B": 4500,
+    "common": 1800,
+    "selling": 900,
+    "minutes": 330,
+    "total": 9900
+  },
+  "overhead": 15400,
+  "machineRate": 1100,
+  "allocations": [
+    8800,
+    6600
+  ],
+  "completed": [
+    19900,
+    30100
+  ],
+  "unitCost": [
+    1990,
+    3010
+  ],
+  "cogs": [
+    11940,
+    24080
+  ],
+  "closingFG": [
+    7960,
+    6020
+  ],
+  "sales": 61000,
+  "sga": 2900,
+  "operatingProfit": 22080,
+  "sourceAmount": 58900,
+  "wrongLaborBasis": {
+    "allocations": [
+      5775,
+      9625
+    ],
+    "completed": [
+      16875,
+      33125
+    ],
+    "cogs": [
+      10125,
+      26500
+    ],
+    "operatingProfit": 21475,
+    "profitDifference": -605
+  },
+  "outcome": "All worked calculations and explanations match; no requested correction."
+}

@@ -1,0 +1,44 @@
+.cb-visual-lab { margin-block:2rem; padding:clamp(.8rem,3vw,1.4rem); border-block:2px solid var(--teal); background:var(--background); container:cb-lab/inline-size; }
+.cb-visual-lab h3 { margin-block:0 .8rem; }
+.cb-visual-lab [hidden] { display:none !important; }
+.cb-visual-lab [data-cb-lab-controls] { display:flex; flex-wrap:wrap; gap:.7rem 1rem; margin-block:1rem; padding:.8rem; background:var(--paper); border:1px solid var(--line); border-radius:.5rem; min-inline-size:0; }
+.cb-visual-lab legend { padding-inline:.25rem; }
+.cb-visual-lab label { display:block; max-inline-size:100%; }
+.cb-visual-lab select { inline-size:100%; min-inline-size:0; max-inline-size:100%; padding:.6rem; background:var(--paper); color:var(--ink); border:1px solid var(--muted); border-radius:.35rem; }
+.cb-visual-lab input[type=range] { inline-size:min(100%,24rem); min-block-size:2.75rem; accent-color:var(--teal); }
+.cb-visual-lab input[type=radio] { accent-color:var(--teal); margin-inline-end:.45rem; }
+.cb-visual-lab label:has(input[type=radio]) { padding:.6rem; min-block-size:2.75rem; }
+.cb-visual-lab [data-cb-lab-status]:empty { display:none; }
+.cb-visual-lab [data-cb-lab-status] { color:var(--teal); margin-block:1rem 0; }
+.cb-visual-lab .cb-lab-static { margin-block:1.3rem .5rem; }
+.cb-visual-lab .cb-lab-static summary { padding:.6rem 0; }
+.cb-visual-lab .cb-lab-static dd { margin-inline-start:1rem; margin-block-end:1rem; }
+.lesson-content figure[data-cb-visual-type] { margin-block:1.5rem; }
+.lesson-content figure[data-cb-visual-type] svg { display:block; max-inline-size:100%; block-size:auto; margin-inline:auto; }
+.lesson-content figure[data-cb-visual-type] figcaption { margin-block:.7rem; color:var(--muted); }
+.cb-worked-artifact { padding:1rem; border:1px solid var(--muted); background:var(--paper); min-inline-size:0; }
+.cb-generated-illustration img { inline-size:100%; block-size:auto; border-radius:.5rem; }
+.cb-worked-artifact mark { color:var(--ink); background:var(--mint); padding:.1rem .25rem; }
+.cb-visual-lab .cb-compare-grid { display:grid; grid-template-columns:minmax(0,1fr); gap:1rem; }
+@container cb-lab (inline-size > 34rem) { .cb-visual-lab .cb-compare-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media print {
+  .cb-visual-lab { background:none; border:1px solid var(--line); padding:.8rem; container-type:normal; }
+  .cb-visual-lab [data-cb-lab-controls], .cb-visual-lab [data-cb-lab-status], .cb-visual-lab .cb-lab-note { display:none !important; }
+  .cb-visual-lab [data-cb-lab-state], .cb-visual-lab [data-cb-lab-state][hidden] { display:block !important; break-inside:avoid; }
+  .cb-generated-illustration { break-inside:avoid; }
+}
+
+.cb-visual-lab :is(input, select) { font:inherit; font-size:max(1rem,1em); }
+.cb-visual-lab label { min-block-size:3rem; padding:.45rem; }
+.lesson-content figure[data-cb-visual-type] { margin-inline:0; }
+.cb-visual-lab [data-cb-lab-state] { min-inline-size:0; }
+.cb-visual-lab .cb-worked-artifact { overflow-wrap:break-word; }
+.cb-worked-artifact .table-scroll { overflow:auto; max-inline-size:100%; }
+.cb-worked-artifact th { background:var(--paper); }
+.cb-worked-artifact th[scope=row] { position:sticky; inset-inline-start:0; }
+@media print { .cb-visual-lab .cb-lab-static { display:none !important; } .cb-worked-artifact th[scope=row] { position:static; } }
+@media print {
+  /* The printed questions follow the glossary; web-only navigation can orphan a page. */
+  .lesson-layout:has([data-cb-lab]) .lesson-glossary > p { display:none !important; }
+  .lesson-layout:has([data-cb-lab]) .lesson-glossary { break-inside:avoid; }
+}

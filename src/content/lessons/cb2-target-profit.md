@@ -4,16 +4,16 @@
   "qualification": "cost-beginner",
   "title": "目標利益を達成する販売数量と必要売価",
   "description": "目標利益に必要な数量・売価・費用上限を逆算します。売価に連動する手数料がある場合も、求めたい金額に合わせて式を立てます。",
-  "order": 25,
+  "order": 26,
   "unit": 4,
-  "minutes": 97,
+  "minutes": 109,
   "sample": false,
   "subject": "cost",
   "syllabus": [
     2
   ],
   "scopeLabel": "原価計算初級の現行出題範囲に基づく独自教材",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "objectives": [
     "目標営業利益を達成する販売数量・売上高を求める",
     "数量を固定したときの必要売価や費用上限を逆算する",
@@ -242,6 +242,23 @@
 </details>
 </section>
 
+<!-- cb-upgrade-unit34:start -->
+
+最小の売価は、その価格で足りることと、一円安ければ足りないことの両方で確かめます。手数料が売価に連動する場合は、比較する候補ごとに手数料も求め直します。
+
+<figure id="cb2-target-profit-fee-contract" data-cb-visual-type="artifact"><svg viewBox="0 0 440 361" role="img" aria-labelledby="cb2-target-profit-fee-contract-title cb2-target-profit-fee-contract-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-target-profit-fee-contract-title">販売契約と目標の確認</title><desc id="cb2-target-profit-fee-contract-desc">予定件数：月80件。材料費：一件370円。販売手数料：売価の20％。月固定費／目標利益：54,000円／18,000円</desc><path d="M25 15 H365 L415 65 V341 H25 Z M365 15 V65 H415" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="45" y="52" font-size="20" text-anchor="start">販売契約と目標の確認</text><rect x="40" y="71" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="93" font-size="18" text-anchor="start">予定件数</text><text x="392" y="121" font-size="20" text-anchor="end">月80件</text><rect x="40" y="135" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="157" font-size="18" text-anchor="start">材料費</text><text x="392" y="185" font-size="20" text-anchor="end">一件370円</text><rect x="40" y="199" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="221" font-size="18" text-anchor="start">販売手数料</text><text x="392" y="249" font-size="20" text-anchor="end">売価の20％</text><rect x="40" y="263" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="285" font-size="18" text-anchor="start">月固定費／目標利益</text><text x="392" y="313" font-size="20" text-anchor="end">54,000円／18,000円</text></svg><figcaption>直前の80件の設例です。20％の手数料と一件200円の手数料は、同時にかかる条件ではありません。</figcaption></figure>
+
+<section class="cb-visual-lab" id="cb2-target-profit-visual-lab" data-cb-lab aria-labelledby="cb2-target-profit-visual-lab-heading">
+<h3 id="cb2-target-profit-visual-lab-heading">図・資料の条件を変えて確かめる</h3>
+<p id="cb2-target-profit-visual-lab-intro">固定費と目標利益の合計72,000円を80件で負担する例です。売価だけを一円刻みとし、途中の金額は丸めずに比べてください。</p>
+<fieldset data-cb-lab-controls hidden><legend>比較する条件</legend><label for="cb2-target-profit-cb-choice-p1587"><input type="radio" id="cb2-target-profit-cb-choice-p1587" name="cb2-target-profit-cb-cases" data-cb-lab-choice value="p1587" aria-describedby="cb2-target-profit-visual-lab-intro" checked>20％手数料・売価1,587円</label><label for="cb2-target-profit-cb-choice-p1588"><input type="radio" id="cb2-target-profit-cb-choice-p1588" name="cb2-target-profit-cb-cases" data-cb-lab-choice value="p1588" aria-describedby="cb2-target-profit-visual-lab-intro">20％手数料・売価1,588円</label><label for="cb2-target-profit-cb-choice-fixed-fee"><input type="radio" id="cb2-target-profit-cb-choice-fixed-fee" name="cb2-target-profit-cb-cases" data-cb-lab-choice value="fixed-fee" aria-describedby="cb2-target-profit-visual-lab-intro">別条件：一件200円・売価1,470円</label></fieldset>
+<div data-cb-lab-state="p1587" data-cb-lab-label="20％手数料・売価1,587円" data-cb-lab-summary="一件当たりの貢献利益は899.6円、80件で71,968円です。固定費54,000円を引くと営業利益17,968円。目標18,000円を32円下回るため、この売価では足りません。"><figure id="cb2-target-profit-state-p1587" data-cb-visual-type="graph"><svg viewBox="0 0 440 208" role="img" aria-labelledby="cb2-target-profit-state-p1587-title cb2-target-profit-state-p1587-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-target-profit-state-p1587-title">必要な総額と貢献利益を比べる</title><desc id="cb2-target-profit-state-p1587-desc">固定費＋目標利益72,000円。80件の貢献利益71,968円</desc><text x="20" y="25" font-size="20" text-anchor="start">必要な総額と貢献利益を比べる</text><text x="20" y="58" font-size="18" text-anchor="start">固定費＋目標利益</text><text x="420" y="58" font-size="18" text-anchor="end">72,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="360.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">80件の貢献利益</text><text x="420" y="123" font-size="18" text-anchor="end">71,968円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="359.8400" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="196" font-size="18" text-anchor="start">同じ尺度：0〜80,000円</text></svg><figcaption>必要な貢献利益総額72,000円に届くかを共通の尺度で示します。途中の手数料を丸めない条件です。</figcaption></figure><p>一件当たりの貢献利益は899.6円、80件で71,968円です。固定費54,000円を引くと営業利益17,968円。目標18,000円を32円下回るため、この売価では足りません。</p></div>
+<div data-cb-lab-state="p1588" data-cb-lab-label="20％手数料・売価1,588円" data-cb-lab-summary="一件当たりの貢献利益は900.4円、80件で72,032円です。固定費54,000円を引くと営業利益18,032円。目標18,000円を満たします。20％の条件では一円安い候補が届かないことも確かめます。" hidden><figure id="cb2-target-profit-state-p1588" data-cb-visual-type="graph"><svg viewBox="0 0 440 208" role="img" aria-labelledby="cb2-target-profit-state-p1588-title cb2-target-profit-state-p1588-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-target-profit-state-p1588-title">必要な総額と貢献利益を比べる</title><desc id="cb2-target-profit-state-p1588-desc">固定費＋目標利益72,000円。80件の貢献利益72,032円</desc><text x="20" y="25" font-size="20" text-anchor="start">必要な総額と貢献利益を比べる</text><text x="20" y="58" font-size="18" text-anchor="start">固定費＋目標利益</text><text x="420" y="58" font-size="18" text-anchor="end">72,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="360.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">80件の貢献利益</text><text x="420" y="123" font-size="18" text-anchor="end">72,032円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="360.1600" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="196" font-size="18" text-anchor="start">同じ尺度：0〜80,000円</text></svg><figcaption>必要な貢献利益総額72,000円に届くかを共通の尺度で示します。途中の手数料を丸めない条件です。</figcaption></figure><p>一件当たりの貢献利益は900.4円、80件で72,032円です。固定費54,000円を引くと営業利益18,032円。目標18,000円を満たします。20％の条件では一円安い候補が届かないことも確かめます。</p></div>
+<div data-cb-lab-state="fixed-fee" data-cb-lab-label="別条件：一件200円・売価1,470円" data-cb-lab-summary="一件当たりの貢献利益は900円、80件で72,000円です。固定費54,000円を引くと営業利益18,000円。手数料が円額で一定なら、売価を変えても200円のままです。20％の式とは別の契約なので、同じ割り算を使いません。" hidden><figure id="cb2-target-profit-state-fixed-fee" data-cb-visual-type="graph"><svg viewBox="0 0 440 208" role="img" aria-labelledby="cb2-target-profit-state-fixed-fee-title cb2-target-profit-state-fixed-fee-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-target-profit-state-fixed-fee-title">必要な総額と貢献利益を比べる</title><desc id="cb2-target-profit-state-fixed-fee-desc">固定費＋目標利益72,000円。80件の貢献利益72,000円</desc><text x="20" y="25" font-size="20" text-anchor="start">必要な総額と貢献利益を比べる</text><text x="20" y="58" font-size="18" text-anchor="start">固定費＋目標利益</text><text x="420" y="58" font-size="18" text-anchor="end">72,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="360.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">80件の貢献利益</text><text x="420" y="123" font-size="18" text-anchor="end">72,000円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="360.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="196" font-size="18" text-anchor="start">同じ尺度：0〜80,000円</text></svg><figcaption>必要な貢献利益総額72,000円に届くかを共通の尺度で示します。途中の手数料を丸めない条件です。</figcaption></figure><p>一件当たりの貢献利益は900円、80件で72,000円です。固定費54,000円を引くと営業利益18,000円。手数料が円額で一定なら、売価を変えても200円のままです。20％の式とは別の契約なので、同じ割り算を使いません。</p></div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算を文章で読む</summary><dl><dt>20％手数料・売価1,587円</dt><dd>一件当たりの貢献利益は899.6円、80件で71,968円です。固定費54,000円を引くと営業利益17,968円。目標18,000円を32円下回るため、この売価では足りません。</dd><dt>20％手数料・売価1,588円</dt><dd>一件当たりの貢献利益は900.4円、80件で72,032円です。固定費54,000円を引くと営業利益18,032円。目標18,000円を満たします。20％の条件では一円安い候補が届かないことも確かめます。</dd><dt>別条件：一件200円・売価1,470円</dt><dd>一件当たりの貢献利益は900円、80件で72,000円です。固定費54,000円を引くと営業利益18,000円。手数料が円額で一定なら、売価を変えても200円のままです。20％の式とは別の契約なので、同じ割り算を使いません。</dd></dl></details></section>
+
+<!-- cb-upgrade-unit34:end -->
+
 ## ガイドを外して計画を立てる練習
 
 一回3,000円の講習で、変動費率は40％、月の固定費は360,000円です。目標営業利益180,000円を得る売上高と実施回数を求めます。まず変動費率から貢献利益率60％を求めます。必要売上高は540,000÷0.6＝900,000円、回数は900,000÷3,000＝300回です。
@@ -268,4 +285,4 @@
 
 ## 公式資料
 
-日本商工会議所の[原価計算初級・出題範囲](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)と[出題内容の説明](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)を2026年10月28日に確認しています。例題と練習問題の数値・文章は本教材の独自作成です。
+日本商工会議所の[原価計算初級・出題範囲](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)と[出題内容の説明](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)を2026年12月2日に確認しています。例題と練習問題の数値・文章は本教材の独自作成です。

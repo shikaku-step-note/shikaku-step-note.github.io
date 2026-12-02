@@ -1,0 +1,239 @@
+{
+  "reviewedOn": "2026-12-02",
+  "method": "Author keys and explanations stripped before reading. Solve38 then save witnesses beforecomparison.",
+  "questions": [
+    {
+      "id": "cb-up-cb2-budget-01",
+      "reason": "計画6×45+2×75=420回、売上756000円。実際410×1750=717500。差−38500。",
+      "kind": "number",
+      "expected": "-38500"
+    },
+    {
+      "id": "cb-up-cb2-budget-02",
+      "reason": "当月提供売上758000−36500=721500。予算750000との差−28500。",
+      "kind": "number",
+      "expected": "-28500"
+    },
+    {
+      "id": "cb-up-cb2-budget-03",
+      "reason": "合計実績636000/合計予算600000×100=106%。個別105%と110%の単純平均ではない。",
+      "kind": "number",
+      "expected": "106"
+    },
+    {
+      "id": "cb-up-cb2-budget-04",
+      "reason": "利益差=売上差20000−費用差27000=−7000。",
+      "kind": "number",
+      "expected": "-7000"
+    },
+    {
+      "id": "cb-up-cb2-budget-05",
+      "reason": "実績12箱×8個×930=89280、予算110×800=88000、差1280。",
+      "kind": "number",
+      "expected": "1280"
+    },
+    {
+      "id": "cb-up-budget-zero",
+      "reason": "通常の達成率は0除算で定義できない。売上差28000は算定可能。",
+      "kind": "choice",
+      "expectedOptionIndex": 2,
+      "expectedOption": "達成率は算定できないが、金額差は＋28,000円である"
+    },
+    {
+      "id": "cb-up-cb2-sales-variance-01",
+      "reason": "(720−760)×1200=−48000。",
+      "kind": "number",
+      "expected": "-48000"
+    },
+    {
+      "id": "cb-up-cb2-sales-variance-02",
+      "reason": "(1250−1200)×720=36000。",
+      "kind": "number",
+      "expected": "36000"
+    },
+    {
+      "id": "cb-up-cb2-sales-variance-03",
+      "reason": "数量のみ実績の金額752000/予算単価1600=470個。予算720000から出す450個ではない。",
+      "kind": "number",
+      "expected": "470"
+    },
+    {
+      "id": "cb-up-cb2-sales-variance-04",
+      "reason": "誤った価格差110×120=13200、正しい110×100=11000。数量差は同じ−17000なので合計は2200過大。",
+      "kind": "number",
+      "expected": "2200"
+    },
+    {
+      "id": "cb-up-cb2-sales-variance-05",
+      "reason": "価格先行方式なので数量差−40に実際単価170を掛け−6800。",
+      "kind": "number",
+      "expected": "-6800"
+    },
+    {
+      "id": "cb-up-variance-zero",
+      "reason": "数量先行は数量差−80×250=−20000。実際数量0なので価格側影響0、実際単価自体は0除算で求めない。",
+      "kind": "choice",
+      "expectedOptionIndex": 1,
+      "expectedOption": "数量差異は−20,000円、価格側の金額影響は0円。実際単価を売上高÷数量で求めることはできない"
+    },
+    {
+      "id": "cb-up-cb2-variance-cases-01",
+      "reason": "A−20×600=−12000、B15×1400=21000、計9000。",
+      "kind": "number",
+      "expected": "9000"
+    },
+    {
+      "id": "cb-up-cb2-variance-cases-02",
+      "reason": "A20×160=3200、B−50×55=−2750、計450。",
+      "kind": "number",
+      "expected": "450"
+    },
+    {
+      "id": "cb-up-cb2-variance-cases-03",
+      "reason": "数量は72回、価格差500円なので価格差異36000。回数が変わっても同じ内容という条件。",
+      "kind": "number",
+      "expected": "36000"
+    },
+    {
+      "id": "cb-up-cb2-variance-cases-04",
+      "reason": "正味数量410−15=395。単価差−30×395=−11850。",
+      "kind": "number",
+      "expected": "-11850"
+    },
+    {
+      "id": "cb-up-cb2-variance-cases-05",
+      "reason": "売上48000+168000=216000/200個=1080。個別単価不変なので平均の変化を値上げとはしない。",
+      "kind": "number",
+      "expected": "1080"
+    },
+    {
+      "id": "cb-up-cases-new-product",
+      "reason": "売上46800円の増加は分かるが、予算単価がないので内訳の比較基準を創作しない。",
+      "kind": "choice",
+      "expectedOptionIndex": 2,
+      "expectedOption": "実際売上の増加46,800円は把握できるが、指定する比較単価なしに数量・価格の内訳を一意に決めない"
+    },
+    {
+      "id": "cb-up-cb2-sales-ledger-reconciliation-01",
+      "reason": "78000+43200−6240−2160=112800。",
+      "kind": "number",
+      "expected": "112800"
+    },
+    {
+      "id": "cb-up-cb2-sales-ledger-reconciliation-02",
+      "reason": "正味76個×予算1500=比較用114000。実際112800−比較用114000=−1200。",
+      "kind": "number",
+      "expected": "-1200"
+    },
+    {
+      "id": "cb-up-cb2-sales-ledger-reconciliation-03",
+      "reason": "比較用73×1250=91250。91871−91250=621。平均単価を先に丸めない。",
+      "kind": "number",
+      "expected": "621"
+    },
+    {
+      "id": "cb-up-cb2-sales-ledger-reconciliation-04",
+      "reason": "正味83×1200=99600。96500−99600=−3100。",
+      "kind": "number",
+      "expected": "-3100"
+    },
+    {
+      "id": "cb-up-cb2-sales-ledger-reconciliation-05",
+      "reason": "返品２個の売上減2700と比較用減2600の差。価格差異は変更後−前で−100。",
+      "kind": "number",
+      "expected": "-100"
+    },
+    {
+      "id": "cb-up-ledger-zero",
+      "reason": "平均単価は定義不可。比較用0に対する価格側の金額差は−1200と計算可能で、一個の値下げ額ではない。",
+      "kind": "choice",
+      "expectedOptionIndex": 2,
+      "expectedOption": "平均単価は算定できない。比較用売上高0円と実際売上高との差−1,200円は計算できる"
+    },
+    {
+      "id": "cb-up-cb2-integration-01",
+      "reason": "設備率54000/150=360円/時間、A32400。材料75000+労務60000+配賦32400=167400。",
+      "kind": "number",
+      "expected": "167400"
+    },
+    {
+      "id": "cb-up-cb2-integration-02",
+      "reason": "完成12000+167400−15000=164400、売上原価18000+164400−24000=158400。",
+      "kind": "number",
+      "expected": "158400"
+    },
+    {
+      "id": "cb-up-cb2-integration-03",
+      "reason": "250000−158400−32600=59000。",
+      "kind": "number",
+      "expected": "59000"
+    },
+    {
+      "id": "cb-up-cb2-integration-04",
+      "reason": "在庫一定の別月計画で必要CM168000+72000=240000、単位CM800。300個。",
+      "kind": "number",
+      "expected": "300"
+    },
+    {
+      "id": "cb-up-cb2-integration-05",
+      "reason": "実際単位CM2450−1650=800、×220=176000、固定125000を引き51000。",
+      "kind": "number",
+      "expected": "51000"
+    },
+    {
+      "id": "cb-up-cb2-integration-06",
+      "reason": "A299000−300000=−1000、B193200−180000=13200、全体12200。",
+      "kind": "number",
+      "expected": "12200"
+    },
+    {
+      "id": "cb-up-u5-review-01",
+      "reason": "実際提供売上400000−48000=352000、予算336000との差16000。",
+      "kind": "number",
+      "expected": "16000"
+    },
+    {
+      "id": "cb-up-u5-review-02",
+      "reason": "箱販売180000+個販売38400−返品10000−値引1400=207000。",
+      "kind": "number",
+      "expected": "207000"
+    },
+    {
+      "id": "cb-up-u5-review-03",
+      "reason": "(180−200)×1200=−24000。価格側は別に4500で、総差−19500。",
+      "kind": "number",
+      "expected": "-24000"
+    },
+    {
+      "id": "cb-up-u5-review-04",
+      "reason": "A98400−85000=13400、B63000−70000=−7000、計6400。",
+      "kind": "number",
+      "expected": "6400"
+    },
+    {
+      "id": "cb-up-u5-review-05",
+      "reason": "完成18000+225000−30000=213000、原価40000+213000−25000=228000、利益365000−228000−47000=90000。",
+      "kind": "number",
+      "expected": "90000"
+    },
+    {
+      "id": "cb-up-u5-review-06",
+      "reason": "構成変化だけでも平均価格は上がり得る。個別資料なしでは両商品の価格差や数量差を確定できない。",
+      "kind": "choice",
+      "expectedOptionIndex": 2,
+      "expectedOption": "高単価商品の構成割合が増えた可能性もあるため、個別の値上げや数量・価格差異の内訳は商品別資料を確認する"
+    },
+    {
+      "id": "cb-up-u5-review-07",
+      "reason": "予算利益1200×150−100000=80000、実際1100×160−110000=66000。差−14000。",
+      "kind": "number",
+      "expected": "-14000"
+    },
+    {
+      "id": "cb-up-u5-review-08",
+      "reason": "単価差−9600/240=−40。実際単価1300−40=1260。",
+      "kind": "number",
+      "expected": "1260"
+    }
+  ]
+}

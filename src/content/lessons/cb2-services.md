@@ -1,19 +1,63 @@
 ---
 {
-  "stableId":"cb2-services","qualification":"cost-beginner","title":"サービス別の利益計算｜修理・役務・小売",
-  "description":"修理や役務をサービス別に集計します。完了した仕事の売上と原価を対応させ、共通費の配賦で各サービスの利益がどう変わるかを学びます。",
-  "order":19,"minutes":102,"sample":false,"unit":3,"subject":"cost","syllabus":[3],"scopeLabel":"原価計算初級の現行出題範囲に基づく独自教材。2026年度・2027年度とも範囲変更なし。","updated":"2026-11-18",
-  "objectives":["顧客・作業・案件など原価を計算する単位を決め、直接費と共通費を整理する","サービス別の作業時間・消費額・配賦条件から原価と利益を計算する","完了と未完了の指定条件や小売の在庫を区別し、サービスの違いに応じた原価の流れを説明する"],
-  "prerequisite":"製品別の直課・配賦、数量と原価、売上総利益と営業利益の計算を復習してください。",
-  "keywords":["サービス別原価","原価計算の対象","作業時間","共通費","案件別損益","小売業","サービス別利益の計算"],
-  "glossary":[
-    {"term":"サービス別原価","definition":"修理や相談など、区別したサービスへ対応させて集計する資源消費の金額。"},
-    {"term":"原価計算の単位","definition":"製品1個、顧客1人、作業1件など、原価を求めたり比較したりする際の対象の大きさ。"},
-    {"term":"直接作業時間","definition":"対象の製品やサービスに直接対応させて記録した作業の時間。"},
-    {"term":"案件別原価","definition":"個別の仕事や契約上の案件など、定めた対象へ集計する原価。"},
-    {"term":"完了した役務の原価","definition":"この課の学習条件で、完了して売上を計上したサービスへ対応させる原価。"},
-    {"term":"未完了案件の原価","definition":"この課の学習条件で、まだ完了していない案件に集め、次の期間へ引き継ぐと指定された原価。"},
-    {"term":"商品売上原価","definition":"小売などで販売した商品に対応する仕入原価等の金額。未販売の在庫原価と区別する。"}
+  "stableId": "cb2-services",
+  "qualification": "cost-beginner",
+  "title": "サービス別の利益計算｜修理・役務・小売",
+  "description": "修理や役務をサービス別に集計します。完了した仕事の売上と原価を対応させ、共通費の配賦で各サービスの利益がどう変わるかを学びます。",
+  "order": 19,
+  "minutes": 114,
+  "sample": false,
+  "unit": 3,
+  "subject": "cost",
+  "syllabus": [
+    3
+  ],
+  "scopeLabel": "原価計算初級の現行出題範囲に基づく独自教材。2026年度・2027年度とも範囲変更なし。",
+  "updated": "2026-12-02",
+  "objectives": [
+    "顧客・作業・案件など原価を計算する単位を決め、直接費と共通費を整理する",
+    "サービス別の作業時間・消費額・配賦条件から原価と利益を計算する",
+    "完了と未完了の指定条件や小売の在庫を区別し、サービスの違いに応じた原価の流れを説明する"
+  ],
+  "prerequisite": "製品別の直課・配賦、数量と原価、売上総利益と営業利益の計算を復習してください。",
+  "keywords": [
+    "サービス別原価",
+    "原価計算の対象",
+    "作業時間",
+    "共通費",
+    "案件別損益",
+    "小売業",
+    "サービス別利益の計算"
+  ],
+  "glossary": [
+    {
+      "term": "サービス別原価",
+      "definition": "修理や相談など、区別したサービスへ対応させて集計する資源消費の金額。"
+    },
+    {
+      "term": "原価計算の単位",
+      "definition": "製品1個、顧客1人、作業1件など、原価を求めたり比較したりする際の対象の大きさ。"
+    },
+    {
+      "term": "直接作業時間",
+      "definition": "対象の製品やサービスに直接対応させて記録した作業の時間。"
+    },
+    {
+      "term": "案件別原価",
+      "definition": "個別の仕事や契約上の案件など、定めた対象へ集計する原価。"
+    },
+    {
+      "term": "完了した役務の原価",
+      "definition": "この課の学習条件で、完了して売上を計上したサービスへ対応させる原価。"
+    },
+    {
+      "term": "未完了案件の原価",
+      "definition": "この課の学習条件で、まだ完了していない案件に集め、次の期間へ引き継ぐと指定された原価。"
+    },
+    {
+      "term": "商品売上原価",
+      "definition": "小売などで販売した商品に対応する仕入原価等の金額。未販売の在庫原価と区別する。"
+    }
   ],
   "inlineGlossary": [
     {
@@ -236,6 +280,23 @@ Bの作業は二時間ありましたが、資料が「設備を使った時間�
 </details>
 </section>
 
+<!-- cb-upgrade-unit34:start -->
+
+配賦率の分母には、その設備を使った仕事の時間を集めます。売上を計上する仕事だけを先に選んでしまうと、未完了の仕事が使った設備費まで完了分へ押し付けることになります。
+
+<figure id="cb2-services-repair-order" data-cb-visual-type="artifact"><svg viewBox="0 0 440 361" role="img" aria-labelledby="cb2-services-repair-order-title cb2-services-repair-order-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-services-repair-order-title">未完了Bの修理受付票</title><desc id="cb2-services-repair-order-desc">月末の状態：未完了。部品と作業の直接費：11,000円。受け取った代金：前受金8,000円。当月の売上：完了まで計上しない条件</desc><path d="M25 15 H365 L415 65 V341 H25 Z M365 15 V65 H415" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="45" y="52" font-size="20" text-anchor="start">未完了Bの修理受付票</text><rect x="40" y="71" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="93" font-size="18" text-anchor="start">月末の状態</text><text x="392" y="121" font-size="20" text-anchor="end">未完了</text><rect x="40" y="135" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="157" font-size="18" text-anchor="start">部品と作業の直接費</text><text x="392" y="185" font-size="20" text-anchor="end">11,000円</text><rect x="40" y="199" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="221" font-size="18" text-anchor="start">受け取った代金</text><text x="392" y="249" font-size="20" text-anchor="end">前受金8,000円</text><rect x="40" y="263" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="285" font-size="18" text-anchor="start">当月の売上</text><text x="392" y="313" font-size="20" text-anchor="end">完了まで計上しない条件</text></svg><figcaption>直前の修理A・Bの例の見本です。前受金の有無だけで完了や原価の負担を決めません。</figcaption></figure>
+
+<section class="cb-visual-lab" id="cb2-services-visual-lab" data-cb-lab aria-labelledby="cb2-services-visual-lab-heading">
+<h3 id="cb2-services-visual-lab-heading">図・資料の条件を変えて確かめる</h3>
+<p id="cb2-services-visual-lab-intro">直前のA4時間・B2時間、設備費9,000円の例です。Bの設備使用の条件だけを変え、数値が同じでも判断根拠が違う場合を確かめます。</p>
+<fieldset data-cb-lab-controls hidden><legend>比較する条件</legend><label for="cb2-services-cb-choice-all-use"><input type="radio" id="cb2-services-cb-choice-all-use" name="cb2-services-cb-cases" data-cb-lab-choice value="all-use" aria-describedby="cb2-services-visual-lab-intro" checked>Bも設備を2時間使用</label><label for="cb2-services-cb-choice-only-a"><input type="radio" id="cb2-services-cb-choice-only-a" name="cb2-services-cb-cases" data-cb-lab-choice value="only-a" aria-describedby="cb2-services-visual-lab-intro">別条件：Bは設備を使わない</label><label for="cb2-services-cb-choice-ignored-b"><input type="radio" id="cb2-services-cb-choice-ignored-b" name="cb2-services-cb-cases" data-cb-lab-choice value="ignored-b" aria-describedby="cb2-services-visual-lab-intro">Bも使ったのにAだけで割る誤り</label></fieldset>
+<div data-cb-lab-state="all-use" data-cb-lab-label="Bも設備を2時間使用" data-cb-lab-summary="Aの完了原価28,000円、Bの繰越原価14,000円、営業利益18,000円です。配賦は設備を使った時間で行い、その後に完了した原価と未完了で残す原価を分けます。"><figure id="cb2-services-state-all-use" data-cb-visual-type="graph"><svg viewBox="0 0 440 273" role="img" aria-labelledby="cb2-services-state-all-use-title cb2-services-state-all-use-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-services-state-all-use-title">完了原価・繰越原価・営業利益</title><desc id="cb2-services-state-all-use-desc">完了Aの原価28,000円。未完了Bの原価14,000円。当月営業利益18,000円</desc><text x="20" y="25" font-size="20" text-anchor="start">完了原価・繰越原価・営業利益</text><text x="20" y="58" font-size="18" text-anchor="start">完了Aの原価</text><text x="420" y="58" font-size="18" text-anchor="end">28,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="280.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">未完了Bの原価</text><text x="420" y="123" font-size="18" text-anchor="end">14,000円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="140.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="188" font-size="18" text-anchor="start">当月営業利益</text><text x="420" y="188" font-size="18" text-anchor="end">18,000円</text><rect x="20" y="198" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="198" width="180.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="261" font-size="18" text-anchor="start">同じ尺度：0〜40,000円</text></svg><figcaption>A売上51,000円、販管費5,000円は共通です。Bの前受金8,000円は当月売上へ加えない条件です。</figcaption></figure><figure id="cb2-services-equipment-all-use" data-cb-visual-type="artifact"><svg viewBox="0 0 440 297" role="img" aria-labelledby="cb2-services-equipment-all-use-title cb2-services-equipment-all-use-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-services-equipment-all-use-title">設備使用の記録</title><desc id="cb2-services-equipment-all-use-desc">A：完了した修理：4時間。B：未完了の修理：2時間使用。設備費の合計：9,000円</desc><path d="M25 15 H365 L415 65 V277 H25 Z M365 15 V65 H415" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="45" y="52" font-size="20" text-anchor="start">設備使用の記録</text><rect x="40" y="71" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="93" font-size="18" text-anchor="start">A：完了した修理</text><text x="392" y="121" font-size="20" text-anchor="end">4時間</text><rect x="40" y="135" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="157" font-size="18" text-anchor="start">B：未完了の修理</text><text x="392" y="185" font-size="20" text-anchor="end">2時間使用</text><rect x="40" y="199" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="221" font-size="18" text-anchor="start">設備費の合計</text><text x="392" y="249" font-size="20" text-anchor="end">9,000円</text></svg><figcaption>設備を使った範囲を先に確かめます。未完了であることと、設備を使用したことを混同しません。</figcaption></figure><p>Aの完了原価28,000円、Bの繰越原価14,000円、営業利益18,000円です。配賦は設備を使った時間で行い、その後に完了した原価と未完了で残す原価を分けます。</p></div>
+<div data-cb-lab-state="only-a" data-cb-lab-label="別条件：Bは設備を使わない" data-cb-lab-summary="Aの完了原価31,000円、Bの繰越原価11,000円、営業利益15,000円です。配賦は設備を使った時間で行い、その後に完了した原価と未完了で残す原価を分けます。" hidden><figure id="cb2-services-state-only-a" data-cb-visual-type="graph"><svg viewBox="0 0 440 273" role="img" aria-labelledby="cb2-services-state-only-a-title cb2-services-state-only-a-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-services-state-only-a-title">完了原価・繰越原価・営業利益</title><desc id="cb2-services-state-only-a-desc">完了Aの原価31,000円。未完了Bの原価11,000円。当月営業利益15,000円</desc><text x="20" y="25" font-size="20" text-anchor="start">完了原価・繰越原価・営業利益</text><text x="20" y="58" font-size="18" text-anchor="start">完了Aの原価</text><text x="420" y="58" font-size="18" text-anchor="end">31,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="310.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">未完了Bの原価</text><text x="420" y="123" font-size="18" text-anchor="end">11,000円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="110.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="188" font-size="18" text-anchor="start">当月営業利益</text><text x="420" y="188" font-size="18" text-anchor="end">15,000円</text><rect x="20" y="198" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="198" width="150.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="261" font-size="18" text-anchor="start">同じ尺度：0〜40,000円</text></svg><figcaption>A売上51,000円、販管費5,000円は共通です。Bの前受金8,000円は当月売上へ加えない条件です。</figcaption></figure><figure id="cb2-services-equipment-only-a" data-cb-visual-type="artifact"><svg viewBox="0 0 440 297" role="img" aria-labelledby="cb2-services-equipment-only-a-title cb2-services-equipment-only-a-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-services-equipment-only-a-title">設備使用の記録</title><desc id="cb2-services-equipment-only-a-desc">A：完了した修理：4時間。B：未完了の修理：設備使用なし。設備費の合計：9,000円</desc><path d="M25 15 H365 L415 65 V277 H25 Z M365 15 V65 H415" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="45" y="52" font-size="20" text-anchor="start">設備使用の記録</text><rect x="40" y="71" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="93" font-size="18" text-anchor="start">A：完了した修理</text><text x="392" y="121" font-size="20" text-anchor="end">4時間</text><rect x="40" y="135" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="157" font-size="18" text-anchor="start">B：未完了の修理</text><text x="392" y="185" font-size="20" text-anchor="end">設備使用なし</text><rect x="40" y="199" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="221" font-size="18" text-anchor="start">設備費の合計</text><text x="392" y="249" font-size="20" text-anchor="end">9,000円</text></svg><figcaption>設備を使った範囲を先に確かめます。未完了であることと、設備を使用したことを混同しません。</figcaption></figure><p>Aの完了原価31,000円、Bの繰越原価11,000円、営業利益15,000円です。配賦は設備を使った時間で行い、その後に完了した原価と未完了で残す原価を分けます。</p></div>
+<div data-cb-lab-state="ignored-b" data-cb-lab-label="Bも使ったのにAだけで割る誤り" data-cb-lab-summary="Aの完了原価31,000円、Bの繰越原価11,000円、営業利益15,000円です。Bが設備を使った時間を除くと、Aへ3,000円を余分に負担させます。計算額が「Bは使わない」条件と同じでも、資料の事実に反するので誤りです。" hidden><figure id="cb2-services-state-ignored-b" data-cb-visual-type="graph"><svg viewBox="0 0 440 273" role="img" aria-labelledby="cb2-services-state-ignored-b-title cb2-services-state-ignored-b-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-services-state-ignored-b-title">完了原価・繰越原価・営業利益</title><desc id="cb2-services-state-ignored-b-desc">完了Aの原価31,000円。未完了Bの原価11,000円。当月営業利益15,000円</desc><text x="20" y="25" font-size="20" text-anchor="start">完了原価・繰越原価・営業利益</text><text x="20" y="58" font-size="18" text-anchor="start">完了Aの原価</text><text x="420" y="58" font-size="18" text-anchor="end">31,000円</text><rect x="20" y="68" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="68" width="310.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="123" font-size="18" text-anchor="start">未完了Bの原価</text><text x="420" y="123" font-size="18" text-anchor="end">11,000円</text><rect x="20" y="133" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="133" width="110.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="188" font-size="18" text-anchor="start">当月営業利益</text><text x="420" y="188" font-size="18" text-anchor="end">15,000円</text><rect x="20" y="198" width="400" height="22" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="198" width="150.0000" height="22" fill="var(--teal)" stroke="currentColor" stroke-width="1"/><text x="20" y="261" font-size="18" text-anchor="start">同じ尺度：0〜40,000円</text></svg><figcaption>A売上51,000円、販管費5,000円は共通です。Bの前受金8,000円は当月売上へ加えない条件です。</figcaption></figure><figure id="cb2-services-equipment-ignored-b" data-cb-visual-type="artifact"><svg viewBox="0 0 440 297" role="img" aria-labelledby="cb2-services-equipment-ignored-b-title cb2-services-equipment-ignored-b-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-services-equipment-ignored-b-title">設備使用の記録</title><desc id="cb2-services-equipment-ignored-b-desc">A：完了した修理：4時間。B：未完了の修理：2時間使用。設備費の合計：9,000円</desc><path d="M25 15 H365 L415 65 V277 H25 Z M365 15 V65 H415" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="45" y="52" font-size="20" text-anchor="start">設備使用の記録</text><rect x="40" y="71" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="93" font-size="18" text-anchor="start">A：完了した修理</text><text x="392" y="121" font-size="20" text-anchor="end">4時間</text><rect x="40" y="135" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="157" font-size="18" text-anchor="start">B：未完了の修理</text><text x="392" y="185" font-size="20" text-anchor="end">2時間使用</text><rect x="40" y="199" width="360" height="58" fill="var(--mint)" opacity=".55"/><text x="48" y="221" font-size="18" text-anchor="start">設備費の合計</text><text x="392" y="249" font-size="20" text-anchor="end">9,000円</text></svg><figcaption>設備を使った範囲を先に確かめます。未完了であることと、設備を使用したことを混同しません。</figcaption></figure><p>Aの完了原価31,000円、Bの繰越原価11,000円、営業利益15,000円です。Bが設備を使った時間を除くと、Aへ3,000円を余分に負担させます。計算額が「Bは使わない」条件と同じでも、資料の事実に反するので誤りです。</p></div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算を文章で読む</summary><dl><dt>Bも設備を2時間使用</dt><dd>Aの完了原価28,000円、Bの繰越原価14,000円、営業利益18,000円です。配賦は設備を使った時間で行い、その後に完了した原価と未完了で残す原価を分けます。</dd><dt>別条件：Bは設備を使わない</dt><dd>Aの完了原価31,000円、Bの繰越原価11,000円、営業利益15,000円です。配賦は設備を使った時間で行い、その後に完了した原価と未完了で残す原価を分けます。</dd><dt>Bも使ったのにAだけで割る誤り</dt><dd>Aの完了原価31,000円、Bの繰越原価11,000円、営業利益15,000円です。Bが設備を使った時間を除くと、Aへ3,000円を余分に負担させます。計算額が「Bは使わない」条件と同じでも、資料の事実に反するので誤りです。</dd></dl></details></section>
+
+<!-- cb-upgrade-unit34:end -->
+
 ### 自分で対象と単位を決める練習
 
 練習A：清掃サービスを当月18件完了しました。1件料金12,000円、直接材料1,000円、直接作業2時間、賃率2,000円/時間です。サービス共通費は1作業時間500円を配賦し、ほかに販管費36,000円があるとします。未完了案件はありません。
@@ -251,4 +312,4 @@ Bの作業は二時間ありましたが、資料が「設備を使った時間�
 - [日本商工会議所：原価計算初級 出題範囲・内容](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)：サービス別原価、原価集計、サービス別の期間損益。
 - [日本商工会議所：上位級とのつながり](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)：製造業に限らず飲食店・小売等を例として学ぶ趣旨。
 
-資料確認日：2026年10月28日。数値例と練習問題は独自に作成しています。
+資料確認日：2026年12月2日。数値例と練習問題は独自に作成しています。

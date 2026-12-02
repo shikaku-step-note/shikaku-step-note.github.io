@@ -1,0 +1,2401 @@
+{
+  "lessons": 34,
+  "states": 102,
+  "images": 4,
+  "issues": [],
+  "smallLabelLessons": [
+    {
+      "id": "cb2-sales-ledger-reconciliation",
+      "small": [
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-base",
+          "text": "112,500",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-base",
+          "text": "122,500",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-base",
+          "text": "114,230",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-lessreturn",
+          "text": "112,500",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-lessreturn",
+          "text": "125,000",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-lessreturn",
+          "text": "116,790",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-nocredit",
+          "text": "112,500",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-nocredit",
+          "text": "122,500",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-nocredit",
+          "text": "119,980",
+          "size": 10.5
+        }
+      ]
+    },
+    {
+      "id": "cb2-budget",
+      "small": [
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-same",
+          "text": "同じ尺度で比較する（金額：円）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-same",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-same",
+          "text": "上限 1,200,000円",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-month",
+          "text": "同じ尺度で比較する（金額：円）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-month",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-month",
+          "text": "上限 1,200,000円",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-receipt",
+          "text": "同じ尺度で比較する（金額：円）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-receipt",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-receipt",
+          "text": "上限 1,200,000円",
+          "size": 9.8
+        }
+      ]
+    },
+    {
+      "id": "cb2-sales-variance",
+      "small": [
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-0",
+          "text": "単価（円/個）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-0",
+          "text": "販売数量（個）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-0",
+          "text": "100",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-0",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-0",
+          "text": "10",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-0",
+          "text": "12",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-1",
+          "text": "単価（円/個）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-1",
+          "text": "販売数量（個）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-1",
+          "text": "100",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-1",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-1",
+          "text": "10",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-1",
+          "text": "12",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-2",
+          "text": "単価（円/個）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-2",
+          "text": "販売数量（個）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-2",
+          "text": "100",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-2",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-2",
+          "text": "10",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-2",
+          "text": "8",
+          "size": 9.8
+        }
+      ]
+    },
+    {
+      "id": "cb2-variance-cases",
+      "small": [
+        {
+          "device": "phone",
+          "figid": "cb2-variance-cases-mix-high",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-variance-cases-mix-high",
+          "text": "上限400,000円",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-variance-cases-mix-low",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-variance-cases-mix-low",
+          "text": "上限400,000円",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-variance-cases-mix-same",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-variance-cases-mix-same",
+          "text": "上限400,000円",
+          "size": 9.8
+        }
+      ]
+    }
+  ],
+  "applicationErrors": [],
+  "rows": [
+    {
+      "id": "cb2-purpose",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-purpose-resource-scene",
+          "kind": "scene"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-purpose-repair-ticket",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-purpose-case-a",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-purpose-case-used",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-purpose-case-contract",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-purpose-resource-scene",
+          "kind": "scene"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-purpose-repair-ticket",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-purpose-case-a",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-purpose-case-used",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-purpose-case-contract",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [
+        "/images/cost-beginner/bakery-resources-600.webp"
+      ],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-department-cost-route",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-department-cost-route-building-plan",
+          "kind": "spatial"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-department-cost-route-case-base",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-department-cost-route-case-selling",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-department-cost-route-case-factory",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-department-cost-route-building-plan",
+          "kind": "spatial"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-department-cost-route-case-base",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-department-cost-route-case-selling",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-department-cost-route-case-factory",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-inventory-cutoff",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-inventory-cutoff-event-timeline",
+          "kind": "timeline"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-inventory-cutoff-state-draft",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-inventory-cutoff-state-completion",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-inventory-cutoff-state-delivery",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-inventory-cutoff-event-timeline",
+          "kind": "timeline"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-inventory-cutoff-state-draft",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-inventory-cutoff-state-completion",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-inventory-cutoff-state-delivery",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-mix-planning",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-mix-planning-composition",
+          "kind": "spatial"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-mix-planning-state-base",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-mix-planning-state-limit",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-mix-planning-state-different",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-mix-planning-composition",
+          "kind": "spatial"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-mix-planning-state-base",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-mix-planning-state-limit",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-mix-planning-state-different",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-sales-ledger-reconciliation",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-sales-ledger-reconciliation-credit-slip",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-sales-ledger-reconciliation-bridge-base",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-sales-ledger-reconciliation-bridge-lessreturn",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-sales-ledger-reconciliation-bridge-nocredit",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-sales-ledger-reconciliation-credit-slip",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-sales-ledger-reconciliation-bridge-base",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-sales-ledger-reconciliation-bridge-lessreturn",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-sales-ledger-reconciliation-bridge-nocredit",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-base",
+          "text": "112,500",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-base",
+          "text": "122,500",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-base",
+          "text": "114,230",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-lessreturn",
+          "text": "112,500",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-lessreturn",
+          "text": "125,000",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-lessreturn",
+          "text": "116,790",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-nocredit",
+          "text": "112,500",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-nocredit",
+          "text": "122,500",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-ledger-reconciliation-bridge-nocredit",
+          "text": "119,980",
+          "size": 10.5
+        }
+      ],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-integration",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-integration-production-slip",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-integration-stock-70",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-integration-stock-75",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-integration-stock-80",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-integration-production-slip",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-integration-stock-70",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-integration-stock-75",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-integration-stock-80",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-material-use",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-material-use-resource-scene",
+          "kind": "scene"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-material-use-stock-locations",
+          "kind": "spatial"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-material-use-case-base",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-material-use-case-consume",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-material-use-case-return",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-material-use-resource-scene",
+          "kind": "scene"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-material-use-stock-locations",
+          "kind": "spatial"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-material-use-case-base",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-material-use-case-consume",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-material-use-case-return",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [
+        "/images/cost-beginner/warehouse-materials-600.webp"
+      ],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-elements",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-elements-payroll-record",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-elements-case-pending",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-elements-case-inspect",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-elements-case-demo",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-elements-payroll-record",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-elements-case-pending",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-elements-case-inspect",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-elements-case-demo",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-traceability",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-traceability-equipment-evidence",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-traceability-case-base",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-traceability-case-b",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-traceability-case-a",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-traceability-equipment-evidence",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-traceability-case-base",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-traceability-case-b",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-traceability-case-a",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-departments",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-departments-department-plan",
+          "kind": "spatial"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-departments-case-equal",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-departments-case-area",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-departments-case-rent",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-departments-department-plan",
+          "kind": "spatial"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-departments-case-equal",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-departments-case-area",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-departments-case-rent",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-matched-revenue",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-matched-revenue-completion-timeline",
+          "kind": "timeline"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-matched-revenue-case-m",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-matched-revenue-case-both",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-matched-revenue-case-none",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-matched-revenue-completion-timeline",
+          "kind": "timeline"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-matched-revenue-case-m",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-matched-revenue-case-both",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-matched-revenue-case-none",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-profit-boundary",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-profit-boundary-profit-statement",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-profit-boundary-case-before",
+          "kind": "spatial"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-profit-boundary-case-correct",
+          "kind": "spatial"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-profit-boundary-case-all",
+          "kind": "spatial"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-profit-boundary-profit-statement",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-profit-boundary-case-before",
+          "kind": "spatial"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-profit-boundary-case-correct",
+          "kind": "spatial"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-profit-boundary-case-all",
+          "kind": "spatial"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-classification-case",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-classification-case-electricity-source",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-classification-case-case-base",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-classification-case-case-a",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-classification-case-case-b",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-classification-case-electricity-source",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-classification-case-case-base",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-classification-case-case-a",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-classification-case-case-b",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-materials",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-materials-return-ticket",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-materials-case-before",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-materials-case-returned",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-materials-case-correct",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-materials-return-ticket",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-materials-case-before",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-materials-case-returned",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-materials-case-correct",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-labor-expenses",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-labor-expenses-resource-scene",
+          "kind": "scene"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-labor-expenses-meter-objects",
+          "kind": "spatial"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-labor-expenses-case-known",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-labor-expenses-case-missing",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-labor-expenses-case-changed",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-labor-expenses-resource-scene",
+          "kind": "scene"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-labor-expenses-meter-objects",
+          "kind": "spatial"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-labor-expenses-case-known",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-labor-expenses-case-missing",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-labor-expenses-case-changed",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [
+        "/images/cost-beginner/work-time-records-600.webp"
+      ],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-allocation",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-allocation-time-evidence",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-allocation-case-wrong",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-allocation-case-correct",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-allocation-case-dedicated",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-allocation-time-evidence",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-allocation-case-wrong",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-allocation-case-correct",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-allocation-case-dedicated",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-cost-flow",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-cost-flow-product-ledger",
+          "kind": "ledger"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-cost-flow-case-wrong",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-cost-flow-case-completion",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-cost-flow-case-correct",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-cost-flow-product-ledger",
+          "kind": "ledger"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-cost-flow-case-wrong",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-cost-flow-case-completion",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-cost-flow-case-correct",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-cost-sheet-audit",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-cost-sheet-audit-original-document",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-cost-sheet-audit-case-duplicate",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-cost-sheet-audit-case-correct",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-cost-sheet-audit-case-b",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-cost-sheet-audit-original-document",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-cost-sheet-audit-case-duplicate",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-cost-sheet-audit-case-correct",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-cost-sheet-audit-case-b",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-wip",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-wip-inventory-scene",
+          "kind": "scene"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-wip-state-baseline",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-wip-record-baseline",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-wip-state-all-finished",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-wip-record-all-finished",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-wip-state-wrong-input",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-wip-record-wrong-input",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-wip-inventory-scene",
+          "kind": "scene"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-wip-state-baseline",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-wip-record-baseline",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-wip-state-all-finished",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-wip-record-all-finished",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-wip-state-wrong-input",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-wip-record-wrong-input",
+          "kind": "artifact"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [
+        "/images/cost-beginner/inventory-stages-600.webp"
+      ],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-finished",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-finished-lot-rack",
+          "kind": "spatial"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-finished-state-original",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-finished-state-corrected",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-finished-state-wrong-price",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-finished-lot-rack",
+          "kind": "spatial"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-finished-state-original",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-finished-state-corrected",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-finished-state-wrong-price",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-pnl",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-pnl-expense-slip",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-pnl-state-draft",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-pnl-state-reclass",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-pnl-state-period",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-pnl-expense-slip",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-pnl-state-draft",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-pnl-state-reclass",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-pnl-state-period",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-product-profit",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-product-profit-sga-order",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-product-profit-state-sales",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-product-profit-state-hours",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-product-profit-state-all-a",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-product-profit-sga-order",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-product-profit-state-sales",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-product-profit-state-hours",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-product-profit-state-all-a",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-services",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-services-repair-order",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-services-state-all-use",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-services-equipment-all-use",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-services-state-only-a",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-services-equipment-only-a",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-services-state-ignored-b",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-services-equipment-ignored-b",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-services-repair-order",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-services-state-all-use",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-services-equipment-all-use",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-services-state-only-a",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-services-equipment-only-a",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-services-state-ignored-b",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-services-equipment-ignored-b",
+          "kind": "artifact"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-monthly-profit-statement",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-monthly-profit-statement-inventory-check",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-monthly-profit-statement-state-original",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-monthly-profit-statement-state-wip",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-monthly-profit-statement-state-fg",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-monthly-profit-statement-inventory-check",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-monthly-profit-statement-state-original",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-monthly-profit-statement-state-wip",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-monthly-profit-statement-state-fg",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-missing-cell-reconciliation",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-missing-cell-reconciliation-source-record",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-missing-cell-reconciliation-state-profit",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-missing-cell-reconciliation-proof-profit",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-missing-cell-reconciliation-state-records",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-missing-cell-reconciliation-proof-records",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-missing-cell-reconciliation-state-conflict",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-missing-cell-reconciliation-proof-conflict",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-missing-cell-reconciliation-source-record",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-missing-cell-reconciliation-state-profit",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-missing-cell-reconciliation-proof-profit",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-missing-cell-reconciliation-state-records",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-missing-cell-reconciliation-proof-records",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-missing-cell-reconciliation-state-conflict",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-missing-cell-reconciliation-proof-conflict",
+          "kind": "artifact"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-behavior",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-behavior-equipment-capacity",
+          "kind": "spatial"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-behavior-state-q430",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-behavior-state-q500",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-behavior-state-q501",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-behavior-equipment-capacity",
+          "kind": "spatial"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-behavior-state-q430",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-behavior-state-q500",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-behavior-state-q501",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-contribution",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-contribution-sale-statement",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-contribution-state-shop",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-contribution-state-web",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-contribution-state-fee20",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-contribution-sale-statement",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-contribution-state-shop",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-contribution-state-web",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-contribution-state-fee20",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-break-even",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-break-even-contract",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-break-even-state-q500",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-break-even-state-q501",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-break-even-state-q734",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-break-even-contract",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-break-even-state-q500",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-break-even-state-q501",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-break-even-state-q734",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-target-profit",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-target-profit-fee-contract",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-target-profit-state-p1587",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-target-profit-state-p1588",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-target-profit-state-fixed-fee",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-target-profit-fee-contract",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-target-profit-state-p1587",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-target-profit-state-p1588",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-target-profit-state-fixed-fee",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-safety-changes",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-safety-changes-plan-evidence",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-safety-changes-state-s400000",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-safety-changes-state-s350000",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-safety-changes-state-s300000",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-safety-changes-plan-evidence",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-safety-changes-state-s400000",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-safety-changes-state-s350000",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-safety-changes-state-s300000",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-cvp-planning-case",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-cvp-planning-case-reservation-sheet",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-cvp-planning-case-state-current",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-cvp-planning-case-state-proposal",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-cvp-planning-case-state-maintain",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-cvp-planning-case-reservation-sheet",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-cvp-planning-case-state-current",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-cvp-planning-case-state-proposal",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-cvp-planning-case-state-maintain",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-budget",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-budget-closing-slip",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-budget-case-same",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-budget-case-month",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-budget-case-receipt",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-budget-closing-slip",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-budget-case-same",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-budget-case-month",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-budget-case-receipt",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-same",
+          "text": "同じ尺度で比較する（金額：円）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-same",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-same",
+          "text": "上限 1,200,000円",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-month",
+          "text": "同じ尺度で比較する（金額：円）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-month",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-month",
+          "text": "上限 1,200,000円",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-receipt",
+          "text": "同じ尺度で比較する（金額：円）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-receipt",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-budget-case-receipt",
+          "text": "上限 1,200,000円",
+          "size": 9.8
+        }
+      ],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-sales-variance",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-sales-variance-comparison-slip",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-sales-variance-area-0",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-sales-variance-area-1",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-sales-variance-area-2",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-sales-variance-comparison-slip",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-sales-variance-area-0",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-sales-variance-area-1",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-sales-variance-area-2",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-0",
+          "text": "単価（円/個）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-0",
+          "text": "販売数量（個）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-0",
+          "text": "100",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-0",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-0",
+          "text": "10",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-0",
+          "text": "12",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-1",
+          "text": "単価（円/個）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-1",
+          "text": "販売数量（個）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-1",
+          "text": "100",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-1",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-1",
+          "text": "10",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-1",
+          "text": "12",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-2",
+          "text": "単価（円/個）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-2",
+          "text": "販売数量（個）",
+          "size": 10.5
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-2",
+          "text": "100",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-2",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-2",
+          "text": "10",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-sales-variance-area-2",
+          "text": "8",
+          "size": 9.8
+        }
+      ],
+      "imageFiles": [],
+      "termLinksValid": true
+    },
+    {
+      "id": "cb2-variance-cases",
+      "states": 3,
+      "figures": [
+        {
+          "device": "desktop",
+          "id": "cb2-variance-cases-mix-high",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-variance-cases-return-slip",
+          "kind": "artifact"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-variance-cases-mix-low",
+          "kind": "graph"
+        },
+        {
+          "device": "desktop",
+          "id": "cb2-variance-cases-mix-same",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-variance-cases-mix-high",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-variance-cases-return-slip",
+          "kind": "artifact"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-variance-cases-mix-low",
+          "kind": "graph"
+        },
+        {
+          "device": "phone",
+          "id": "cb2-variance-cases-mix-same",
+          "kind": "graph"
+        }
+      ],
+      "overflow": [],
+      "clipped": [],
+      "small": [
+        {
+          "device": "phone",
+          "figid": "cb2-variance-cases-mix-high",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-variance-cases-mix-high",
+          "text": "上限400,000円",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-variance-cases-mix-low",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-variance-cases-mix-low",
+          "text": "上限400,000円",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-variance-cases-mix-same",
+          "text": "0",
+          "size": 9.8
+        },
+        {
+          "device": "phone",
+          "figid": "cb2-variance-cases-mix-same",
+          "text": "上限400,000円",
+          "size": 9.8
+        }
+      ],
+      "imageFiles": [],
+      "termLinksValid": true
+    }
+  ]
+}

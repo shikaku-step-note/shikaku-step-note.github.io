@@ -4,7 +4,7 @@
   "qualification": "cost-beginner",
   "title": "原価計算初級の総合例題｜在庫・CVP・売上高差異",
   "description": "材料の消費量と作業時間から製品別原価を求め、完成数と販売数から月末在庫と営業利益を計算します。別の資料でCVPと売上高差異も練習できます。",
-  "order": 33,
+  "order": 34,
   "unit": 5,
   "minutes": 122,
   "sample": false,
@@ -14,7 +14,7 @@
     3
   ],
   "scopeLabel": "原価計算初級の現行出題範囲に基づく独自教材",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "objectives": [
     "二製品の直接費・配賦費と在庫から営業利益を計算する",
     "在庫が変わる損益と在庫一定のCVPを区別して計画する",
@@ -82,14 +82,13 @@
   ]
 }
 ---
-
 <span id="first-reading"></span>
 
 製品別の利益を求めるときは、まず材料と作業の記録を製品ごとに集めて<a class="lesson-term" data-lesson-term href="#lesson-term-cost-of-production">製品別原価</a>を計算します。その月に完成していないものと、完成しても売れなかったものにかかった額は、翌月へ引き継ぐ<a class="lesson-term" data-lesson-term href="#lesson-term-finished-ledger">在庫原価</a>です。販売した数量に対応する原価を売上高から引き、販売と管理の費用を引くと、当月の営業利益が分かります。
 
 利益を計画する問いでは、翌月の予定数量や、数量が変わると動く費用を使います。その後に予定と実績を比較する問いがあれば、<a class="lesson-term" data-lesson-term href="#lesson-term-revenue-variance">売上高差異</a>を数量と価格の影響に分けます。同じ表に数字が並んでいても、当月実績の集計、翌月の計画、予算との比較では期間と条件が違うため、どの問いに答えるかを確認してから値を選びます。
 
-この課の前半では、二製品A・Bの当月実績から製品別の損益を作ります。その後のCVPは「翌月は在庫を変えない」という別の計画条件です。実績の在庫が変わった月と、在庫一定で単位変動費を使う月を同じものとして照合しないよう、対象期間と条件を明示します。
+この課の前半では、二製品A・Bの当月実績から製品別の損益を作ります。その後のCVP（原価・営業量・利益の関係を使う分析）は、「翌月は在庫を変えない」という別の計画条件です。実績の在庫が変わった月と、在庫一定で単位変動費を使う月を同じものとして照合しないよう、対象期間と条件を明示します。
 
 <span id="objective-1"></span>
 
@@ -136,7 +135,7 @@ Bは120,000＋70,000＋10,000＋48,000＝248,000円の当月製造費用、完�
 
 ## 製品別の利益を計算し、全体の損益と照合する
 
-当月売上はAが400個×1,200円＝480,000円、Bが250個×1,600円＝400,000円です。製品別の販売費および一般管理費はA30,000円、B20,000円です。さらに共通分50,000円を、問題で指定したA：B＝4：1の基準で配賦します。この課では売上高の比率による配賦ではありません。
+当月売上はAが400個×1,200円＝480,000円、Bが250個×1,600円＝400,000円です。製品別の販売費および一般管理費（以下、販管費）はA30,000円、B20,000円です。さらに共通分50,000円を、問題で指定したA：B＝4：1の基準で配賦します。この課では売上高の比率による配賦ではありません。
 
 共通分の配賦額はA50,000×4÷5＝40,000円、B50,000×1÷5＝10,000円です。合計50,000円へ戻ります。製造間接費の作業時間基準と、共通販売費等の4：1基準は別の指示です。それぞれの費用に対応した基準を使います。
 
@@ -281,6 +280,11 @@ Aの数量差異は（400−380）×1,250＝＋25,000円、価格差異は（1,2
 
 Aの材料費、労務費、配賦額は24,000円ずつで、製造原価は72,000円です。Bは材料費18,000円、労務費18,000円、配賦額16,000円で、製造原価は52,000円になります。仕掛品による月をまたぐ調整がないので、この金額が当月の完成原価です。完成品一個当たりでは、Aは72,000÷120＝600円、Bは52,000÷80＝650円になります。原価を分ける相手は完成した製品すべてなので、この計算には完成数を使います。
 
+<figure id="cb2-integration-production-slip" data-cb-visual-type="artifact">
+<svg viewBox="0 0 400 326" role="img" aria-labelledby="cb2-integration-production-slip-title cb2-integration-production-slip-desc"><title id="cb2-integration-production-slip-title">製品Aの製造原価集計票</title><desc id="cb2-integration-production-slip-desc">材料120m × 200円/m：24,000円。作業40時間 × 600円/時間：24,000円。設備60時間 × 400円/時間：24,000円。完成120個へ集める原価：合計72,000円</desc><path d="M16 12H344L384 52V314H16Z M344 12V52H384" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/><text x="34" y="46" font-size="19" text-anchor="start" fill="var(--ink)">製品Aの製造原価集計票</text><text x="34" y="73" font-size="18" text-anchor="start" fill="var(--muted)">学習用の架空資料</text><text x="34" y="103" font-size="17" text-anchor="start" fill="var(--ink)">材料120m × 200円/m</text><text x="366" y="128" font-size="19" text-anchor="end" fill="var(--ink)">24,000円</text><path d="M32 137H368" stroke="var(--line)"/><text x="34" y="157" font-size="17" text-anchor="start" fill="var(--ink)">作業40時間 × 600円/時間</text><text x="366" y="182" font-size="19" text-anchor="end" fill="var(--ink)">24,000円</text><path d="M32 191H368" stroke="var(--line)"/><text x="34" y="211" font-size="17" text-anchor="start" fill="var(--ink)">設備60時間 × 400円/時間</text><text x="366" y="236" font-size="19" text-anchor="end" fill="var(--ink)">24,000円</text><path d="M32 245H368" stroke="var(--line)"/><text x="34" y="265" font-size="17" text-anchor="start" fill="var(--ink)">完成120個へ集める原価</text><text x="366" y="290" font-size="19" text-anchor="end" fill="var(--ink)">合計72,000円</text><path d="M32 299H368" stroke="var(--line)"/></svg>
+<figcaption>材料量、作業時間、設備時間には別の単価・率を使います。機械使用時間の配賦率400円は、間接費40,000円を総設備時間100時間で割った額です。</figcaption>
+</figure>
+
 ### 販売分と残りを分け、帳票の合計で確かめる
 
 | 照合する金額（円） | 製品A | 製品B |
@@ -315,6 +319,33 @@ Aの完成品120個を販売100個と在庫20個に分け、両方に600円を�
 <summary>営業利益まで求め、別の方法でも検算する</summary>
 <p>販管費が変わらなければ、Bの売上高は75個×1,300円＝97,500円、売上総利益は48,750円で、営業利益は38,750円です。追加で販売した5個について、1個当たりの売上1,300円から売上原価650円を引いた650円が増えると考えても、利益の増加は3,250円になります。</p>
 </details>
+
+<section class="cb-visual-lab" id="cb2-integration-visual-lab" data-cb-lab aria-labelledby="cb2-integration-visual-title">
+<h3 id="cb2-integration-visual-title">販売数だけを変え、在庫と利益を同時に確かめる</h3>
+<p>直前の工場の例を使います。製品Bの完成80個・売価1,300円・一個原価650円を据え置き、販売数だけを変えます。製品Aの条件は変更しません。</p>
+<fieldset data-cb-lab-controls hidden><legend>条件を比べる</legend><label for="cb2-integration-choice">変える条件</label><select id="cb2-integration-choice" data-cb-lab-choice><option value="70">Bを70個販売</option><option value="75">Bを75個販売</option><option value="80">Bを80個販売</option></select></fieldset>
+<div data-cb-lab-state="70" data-cb-lab-label="Bを70個販売" data-cb-lab-summary="Bの完成原価52,000円は変わりません。販売70個の原価45,500円と、残り10個の原価6,500円へ分かれます。Bの営業利益は35,500円、Aの38,000円との合計は73,500円です。販管費は変わらない条件です。" >
+<figure id="cb2-integration-stock-70" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 310" role="img" aria-labelledby="cb2-integration-stock-70-title cb2-integration-stock-70-desc"><title id="cb2-integration-stock-70-title">売れた分と残った分に完成原価を分ける</title><desc id="cb2-integration-stock-70-desc">製品Bの売上原価45500円と月末製品6500円、営業利益35500円。</desc><text x="20" y="27" font-size="17" text-anchor="start" fill="var(--ink)">製品B：完成80個・一個原価650円</text><text x="20" y="66" font-size="18" text-anchor="start" fill="var(--ink)">販売70個／残り10個</text><rect x="40" y="85" width="300" height="28" fill="var(--paper)" stroke="var(--ink)"/><rect x="40" y="85" width="262.5" height="28" fill="var(--teal)"/><text x="20" y="150" font-size="18" text-anchor="start" fill="var(--ink)">売上原価 45,500円</text><text x="20" y="180" font-size="18" text-anchor="start" fill="var(--ink)">月末製品 6,500円</text><text x="20" y="217" font-size="17" text-anchor="start" fill="var(--ink)">二つの合計は完成原価52,000円</text><text x="20" y="255" font-size="18" text-anchor="start" fill="var(--ink)">Bの営業利益 35,500円</text><text x="20" y="285" font-size="19" text-anchor="start" fill="var(--ink)">Aと合計 73,500円</text></svg>
+<figcaption>帯全体が製品Bの完成原価です。塗った部分は販売分、残る部分は月末製品で、どちらも同じ一個原価650円を使います。</figcaption>
+</figure>
+<p>Bの完成原価52,000円は変わりません。販売70個の原価45,500円と、残り10個の原価6,500円へ分かれます。Bの営業利益は35,500円、Aの38,000円との合計は73,500円です。販管費は変わらない条件です。</p>
+</div>
+<div data-cb-lab-state="75" data-cb-lab-label="Bを75個販売" data-cb-lab-summary="Bの完成原価52,000円は変わりません。販売75個の原価48,750円と、残り5個の原価3,250円へ分かれます。Bの営業利益は38,750円、Aの38,000円との合計は76,750円です。販管費は変わらない条件です。" hidden>
+<figure id="cb2-integration-stock-75" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 310" role="img" aria-labelledby="cb2-integration-stock-75-title cb2-integration-stock-75-desc"><title id="cb2-integration-stock-75-title">売れた分と残った分に完成原価を分ける</title><desc id="cb2-integration-stock-75-desc">製品Bの売上原価48750円と月末製品3250円、営業利益38750円。</desc><text x="20" y="27" font-size="17" text-anchor="start" fill="var(--ink)">製品B：完成80個・一個原価650円</text><text x="20" y="66" font-size="18" text-anchor="start" fill="var(--ink)">販売75個／残り5個</text><rect x="40" y="85" width="300" height="28" fill="var(--paper)" stroke="var(--ink)"/><rect x="40" y="85" width="281.25" height="28" fill="var(--teal)"/><text x="20" y="150" font-size="18" text-anchor="start" fill="var(--ink)">売上原価 48,750円</text><text x="20" y="180" font-size="18" text-anchor="start" fill="var(--ink)">月末製品 3,250円</text><text x="20" y="217" font-size="17" text-anchor="start" fill="var(--ink)">二つの合計は完成原価52,000円</text><text x="20" y="255" font-size="18" text-anchor="start" fill="var(--ink)">Bの営業利益 38,750円</text><text x="20" y="285" font-size="19" text-anchor="start" fill="var(--ink)">Aと合計 76,750円</text></svg>
+<figcaption>帯全体が製品Bの完成原価です。塗った部分は販売分、残る部分は月末製品で、どちらも同じ一個原価650円を使います。</figcaption>
+</figure>
+<p>Bの完成原価52,000円は変わりません。販売75個の原価48,750円と、残り5個の原価3,250円へ分かれます。Bの営業利益は38,750円、Aの38,000円との合計は76,750円です。販管費は変わらない条件です。</p>
+</div>
+<div data-cb-lab-state="80" data-cb-lab-label="Bを80個販売" data-cb-lab-summary="Bの完成原価52,000円は変わりません。販売80個の原価52,000円と、残り0個の原価0円へ分かれます。Bの営業利益は42,000円、Aの38,000円との合計は80,000円です。販管費は変わらない条件です。" hidden>
+<figure id="cb2-integration-stock-80" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 310" role="img" aria-labelledby="cb2-integration-stock-80-title cb2-integration-stock-80-desc"><title id="cb2-integration-stock-80-title">売れた分と残った分に完成原価を分ける</title><desc id="cb2-integration-stock-80-desc">製品Bの売上原価52000円と月末製品0円、営業利益42000円。</desc><text x="20" y="27" font-size="17" text-anchor="start" fill="var(--ink)">製品B：完成80個・一個原価650円</text><text x="20" y="66" font-size="18" text-anchor="start" fill="var(--ink)">販売80個／残り0個</text><rect x="40" y="85" width="300" height="28" fill="var(--paper)" stroke="var(--ink)"/><rect x="40" y="85" width="300.0" height="28" fill="var(--teal)"/><text x="20" y="150" font-size="18" text-anchor="start" fill="var(--ink)">売上原価 52,000円</text><text x="20" y="180" font-size="18" text-anchor="start" fill="var(--ink)">月末製品 0円</text><text x="20" y="217" font-size="17" text-anchor="start" fill="var(--ink)">二つの合計は完成原価52,000円</text><text x="20" y="255" font-size="18" text-anchor="start" fill="var(--ink)">Bの営業利益 42,000円</text><text x="20" y="285" font-size="19" text-anchor="start" fill="var(--ink)">Aと合計 80,000円</text></svg>
+<figcaption>帯全体が製品Bの完成原価です。塗った部分は販売分、残る部分は月末製品で、どちらも同じ一個原価650円を使います。</figcaption>
+</figure>
+<p>Bの完成原価52,000円は変わりません。販売80個の原価52,000円と、残り0個の原価0円へ分かれます。Bの営業利益は42,000円、Aの38,000円との合計は80,000円です。販管費は変わらない条件です。</p>
+</div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算と理由を読む</summary><dl><dt>Bを70個販売</dt><dd>Bの完成原価52,000円は変わりません。販売70個の原価45,500円と、残り10個の原価6,500円へ分かれます。Bの営業利益は35,500円、Aの38,000円との合計は73,500円です。販管費は変わらない条件です。</dd><dt>Bを75個販売</dt><dd>Bの完成原価52,000円は変わりません。販売75個の原価48,750円と、残り5個の原価3,250円へ分かれます。Bの営業利益は38,750円、Aの38,000円との合計は76,750円です。販管費は変わらない条件です。</dd><dt>Bを80個販売</dt><dd>Bの完成原価52,000円は変わりません。販売80個の原価52,000円と、残り0個の原価0円へ分かれます。Bの営業利益は42,000円、Aの38,000円との合計は80,000円です。販管費は変わらない条件です。</dd></dl></details></section>
 
 <span id="practice-integration-physical-records"></span>
 
@@ -388,4 +419,4 @@ CVPで貢献利益を答えるときも同じです。固定費を引く前の�
 
 ## 公式資料
 
-日本商工会議所の[原価計算初級・出題範囲](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)と[出題内容の説明](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)を2026年10月28日に確認しています。例題と練習問題の数値・文章は本教材の独自作成です。
+日本商工会議所の[原価計算初級・出題範囲](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)と[出題内容の説明](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)を2026年12月2日に再確認しています。例題と練習問題の数値・文章は本教材の独自作成です。

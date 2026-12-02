@@ -1,0 +1,82 @@
+{
+  "reviewer": "cb_official_review",
+  "verifiedOn": "2026-12-02",
+  "method": "Solved from key-stripped prompts before stored keys or author witnesses were opened. Choices use zero-based option indices.",
+  "questions": [
+    {
+      "id": "cb-up34-missing-manufacturing",
+      "independentAnswer": 197000,
+      "reason": "188000+26000−17000=197000"
+    },
+    {
+      "id": "cb-up34-missing-ending-wip",
+      "independentAnswer": 32000,
+      "reason": "21000+179000−168000=32000"
+    },
+    {
+      "id": "cb-up34-missing-expense-part",
+      "independentAnswer": 36000,
+      "reason": "216000−104000−76000=36000"
+    },
+    {
+      "id": "cb-up34-missing-all-cogs",
+      "independentAnswer": 242000,
+      "reason": "395000−62000−91000=242000"
+    },
+    {
+      "id": "cb-up34-missing-product-cogs",
+      "independentAnswer": 128000,
+      "reason": "368000−54000−82000−104000=128000"
+    },
+    {
+      "id": "cb-up34-missing-ending-quantity",
+      "independentAnswer": 30,
+      "reason": "(176000−128000)/1600=30"
+    },
+    {
+      "id": "cb-up34-missing-independent-check",
+      "independentAnswer": 60000,
+      "reason": "270000−54000−78000−65×1200=60000; unconfirmed57000 cannotoverrideverifiedsource"
+    },
+    {
+      "id": "cb-up34-missing-combined-inventory",
+      "independentAnswer": 55000,
+      "reason": "12000+22000+194000−173000=55000"
+    },
+    {
+      "id": "cb-up34-missing-insufficient",
+      "independentAnswer": 2,
+      "reason": "Onlytotalknown; oneindependentbalance/additionalrecordneeded"
+    },
+    {
+      "id": "cb-up34-missing-negative-stock",
+      "independentAnswer": 3,
+      "reason": "Negativestockcontradictsprovidedphysicalconditions; verifydata notforcezero"
+    },
+    {
+      "id": "cb-up34-missing-next-cell",
+      "independentAnswer": 1,
+      "reason": "ConfirmedS,SGA,OPdetermineoverallCOGS only"
+    },
+    {
+      "id": "cb-up34-missing-conflicting-records",
+      "independentAnswer": 2,
+      "reason": "Unverifiedinconsistencyrequiresoriginalrecordreconciliation"
+    },
+    {
+      "id": "cb-up34-review-3-missing-order",
+      "independentAnswer": 39000,
+      "reason": "234000+39000−25000=248000;248000−118000−91000=39000"
+    },
+    {
+      "id": "cb-up34-review-3-missing-reverse-product",
+      "independentAnswer": 40,
+      "reason": "COGS=420000−68000−94000=258000; B=144000;closing=(192000−144000)/1200=40"
+    },
+    {
+      "id": "cb-up34-review-3-missing-evidence",
+      "independentAnswer": 2,
+      "reason": "UnverifiedP&L andphysicalrecordconflict; sourcecutoffverificationbeforeadjustment"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cb2-budget",
+    "stage": "標準の処理",
+    "action": "retain and deepen",
+    "reason": "Existing multiple fully worked cases and independent transfer exercises cover the distinct method; preserve the five substantial chapters and add first-use bridges, original specimens, accurate graphs and three-state visual practice.",
+    "visuals": [
+      {
+        "anchor": "cb2-budget-closing-slip",
+        "family": "artifact"
+      },
+      {
+        "anchor": "cb2-budget-case-same",
+        "family": "graph"
+      },
+      {
+        "anchor": "cb2-budget-case-month",
+        "family": "graph"
+      },
+      {
+        "anchor": "cb2-budget-case-receipt",
+        "family": "graph"
+      }
+    ],
+    "activity": "cb2-budget-visual-lab",
+    "states": [
+      {
+        "key": "same",
+        "label": "同じ20日まで",
+        "reason": "予定と実績を20日までにそろえると、897,000−912,000＝−15,000円です。翌日以降分の前受けは売上に含めません。"
+      },
+      {
+        "key": "month",
+        "label": "全月の目標と比較",
+        "reason": "1,200,000−897,000＝303,000円は全月の目標までの残額です。20日までの計画からいくら遅れたかを示す15,000円とは、比較している期間が違います。"
+      },
+      {
+        "key": "receipt",
+        "label": "前受けも混ぜた誤り",
+        "reason": "入金全額927,000円を売上にすると、差額が＋15,000円に見えます。提供前の30,000円を外すと−15,000円へ戻り、結論も逆転します。"
+      }
+    ]
+  },
+  {
+    "id": "cb2-sales-variance",
+    "stage": "条件を変える応用",
+    "action": "retain and deepen",
+    "reason": "Existing multiple fully worked cases and independent transfer exercises cover the distinct method; preserve the five substantial chapters and add first-use bridges, original specimens, accurate graphs and three-state visual practice.",
+    "visuals": [
+      {
+        "anchor": "cb2-sales-variance-comparison-slip",
+        "family": "artifact"
+      },
+      {
+        "anchor": "cb2-sales-variance-area-0",
+        "family": "graph"
+      },
+      {
+        "anchor": "cb2-sales-variance-area-1",
+        "family": "graph"
+      },
+      {
+        "anchor": "cb2-sales-variance-area-2",
+        "family": "graph"
+      }
+    ],
+    "activity": "cb2-sales-variance-visual-lab",
+    "states": [
+      {
+        "key": "0",
+        "label": "12個・110円",
+        "reason": "数量差異は（12−10）×100＝+200円、価格差異は（110−100）×12＝+120円です。合計+320円が、実際売上高1,320円と予算1,000円との差に戻ります。"
+      },
+      {
+        "key": "1",
+        "label": "12個・90円",
+        "reason": "数量差異は（12−10）×100＝+200円、価格差異は（90−100）×12＝-120円です。合計+80円が、実際売上高1,080円と予算1,000円との差に戻ります。"
+      },
+      {
+        "key": "2",
+        "label": "8個・125円",
+        "reason": "数量差異は（8−10）×100＝-200円、価格差異は（125−100）×8＝+200円です。合計+0円が、実際売上高1,000円と予算1,000円との差に戻ります。"
+      }
+    ]
+  },
+  {
+    "id": "cb2-variance-cases",
+    "stage": "条件を変える応用",
+    "action": "retain and deepen",
+    "reason": "Existing multiple fully worked cases and independent transfer exercises cover the distinct method; preserve the five substantial chapters and add first-use bridges, original specimens, accurate graphs and three-state visual practice.",
+    "visuals": [
+      {
+        "anchor": "cb2-variance-cases-mix-high",
+        "family": "graph"
+      },
+      {
+        "anchor": "cb2-variance-cases-mix-low",
+        "family": "graph"
+      },
+      {
+        "anchor": "cb2-variance-cases-mix-same",
+        "family": "graph"
+      },
+      {
+        "anchor": "cb2-variance-cases-return-slip",
+        "family": "artifact"
+      }
+    ],
+    "activity": "cb2-variance-cases-visual-lab",
+    "states": [
+      {
+        "key": "high",
+        "label": "Bを多く販売",
+        "reason": "合計個数はどれも200個です。Aの数量差異は-50,000円、Bは+100,000円で、合計+50,000円。個別単価は変わっていないので価格差異は0円です。"
+      },
+      {
+        "key": "low",
+        "label": "Aを多く販売",
+        "reason": "合計個数はどれも200個です。Aの数量差異は+50,000円、Bは-100,000円で、合計-50,000円。個別単価は変わっていないので価格差異は0円です。"
+      },
+      {
+        "key": "same",
+        "label": "構成も予算どおり",
+        "reason": "合計個数はどれも200個です。Aの数量差異は+0円、Bは+0円で、合計+0円。個別単価は変わっていないので価格差異は0円です。"
+      }
+    ]
+  },
+  {
+    "id": "cb2-sales-ledger-reconciliation",
+    "stage": "資料を組み合わせる",
+    "action": "retain and deepen",
+    "reason": "Existing multiple fully worked cases and independent transfer exercises cover the distinct method; preserve the five substantial chapters and add first-use bridges, original specimens, accurate graphs and three-state visual practice.",
+    "visuals": [
+      {
+        "anchor": "cb2-sales-ledger-reconciliation-credit-slip",
+        "family": "artifact"
+      },
+      {
+        "anchor": "cb2-sales-ledger-reconciliation-bridge-base",
+        "family": "graph"
+      },
+      {
+        "anchor": "cb2-sales-ledger-reconciliation-bridge-lessreturn",
+        "family": "graph"
+      },
+      {
+        "anchor": "cb2-sales-ledger-reconciliation-bridge-nocredit",
+        "family": "graph"
+      }
+    ],
+    "activity": "cb2-sales-ledger-reconciliation-visual-lab",
+    "states": [
+      {
+        "key": "base",
+        "label": "返品5個・値引きあり",
+        "reason": "純販売数量は98個、実際売上高は114,230円です。比較用売上高98×1,250＝122,500円を挟むと、数量差異+10,000円と価格差異-8,270円に分かれます。表示用の平均単価を丸めて掛け戻す必要はありません。"
+      },
+      {
+        "key": "lessreturn",
+        "label": "返品3個へ変更",
+        "reason": "純販売数量は100個、実際売上高は116,790円です。比較用売上高100×1,250＝125,000円を挟むと、数量差異+12,500円と価格差異-8,210円に分かれます。表示用の平均単価を丸めて掛け戻す必要はありません。"
+      },
+      {
+        "key": "nocredit",
+        "label": "値引きなしへ変更",
+        "reason": "純販売数量は98個、実際売上高は119,980円です。比較用売上高98×1,250＝122,500円を挟むと、数量差異+10,000円と価格差異-2,520円に分かれます。表示用の平均単価を丸めて掛け戻す必要はありません。"
+      }
+    ]
+  },
+  {
+    "id": "cb2-integration",
+    "stage": "資料を組み合わせる",
+    "action": "retain and deepen",
+    "reason": "Existing multiple fully worked cases and independent transfer exercises cover the distinct method; preserve the five substantial chapters and add first-use bridges, original specimens, accurate graphs and three-state visual practice.",
+    "visuals": [
+      {
+        "anchor": "cb2-integration-production-slip",
+        "family": "artifact"
+      },
+      {
+        "anchor": "cb2-integration-stock-70",
+        "family": "graph"
+      },
+      {
+        "anchor": "cb2-integration-stock-75",
+        "family": "graph"
+      },
+      {
+        "anchor": "cb2-integration-stock-80",
+        "family": "graph"
+      }
+    ],
+    "activity": "cb2-integration-visual-lab",
+    "states": [
+      {
+        "key": "70",
+        "label": "Bを70個販売",
+        "reason": "Bの完成原価52,000円は変わりません。販売70個の原価45,500円と、残り10個の原価6,500円へ分かれます。Bの営業利益は35,500円、Aの38,000円との合計は73,500円です。販管費は変わらない条件です。"
+      },
+      {
+        "key": "75",
+        "label": "Bを75個販売",
+        "reason": "Bの完成原価52,000円は変わりません。販売75個の原価48,750円と、残り5個の原価3,250円へ分かれます。Bの営業利益は38,750円、Aの38,000円との合計は76,750円です。販管費は変わらない条件です。"
+      },
+      {
+        "key": "80",
+        "label": "Bを80個販売",
+        "reason": "Bの完成原価52,000円は変わりません。販売80個の原価52,000円と、残り0個の原価0円へ分かれます。Bの営業利益は42,000円、Aの38,000円との合計は80,000円です。販管費は変わらない条件です。"
+      }
+    ]
+  }
+]

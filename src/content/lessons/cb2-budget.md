@@ -4,7 +4,7 @@
   "qualification": "cost-beginner",
   "title": "売上高の予算と実績の比較｜差額と達成率",
   "description": "予算と実績の売上高を同じ期間・単位でそろえ、売上高差異と達成率を計算します。月途中の比較で、予定に沿った予算を見つける方法も学びます。",
-  "order": 29,
+  "order": 30,
   "unit": 5,
   "minutes": 82,
   "sample": false,
@@ -13,7 +13,7 @@
     2
   ],
   "scopeLabel": "原価計算初級の現行出題範囲に基づく独自教材",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "objectives": [
     "数量と単価から予算売上高・実際売上高を求める",
     "同じ期間・単位の差額と達成率を計算する",
@@ -81,12 +81,11 @@
   ]
 }
 ---
-
 <span id="first-reading"></span>
 
 計画した数量と単価を掛けると、予定していた売上高が分かります。この金額が<a class="lesson-term" data-lesson-term href="#lesson-term-sales-budget">予算売上高</a>です。同じ期間の取引を集計した<a class="lesson-term" data-lesson-term href="#lesson-term-actual-sales">実際売上高</a>から引けば、予定を何円上回ったか、または下回ったかを確かめられます。規模の違う売上を比較するときは、実際売上高を予算売上高で割った<a class="lesson-term" data-lesson-term href="#lesson-term-budget-attainment">達成率</a>も使います。
 
-差額を求める前に、期間と数量の単位をそろえます。月の途中で実績を集める場合、実績と比べる相手は、通常は同じ日までに予定していた売上です。月全体の予算しか示されていなければ、日割りが妥当かどうかを確かめます。注文が月末に集中する商品では、半月分の予定が月全体の半分になるとは限りません。
+差額を求める前に、期間と数量の単位をそろえます。月の途中で実績を集める場合、実績と比べる相手は、通常は同じ日までに予定していた売上です。月全体の予算しか示されていなければ、日数の割合で分ける日割りが妥当かどうかを確かめます。注文が月末に集中する商品では、半月分の予定が月全体の半分になるとは限りません。
 
 この課では販売数量×販売単価で売上高を求め、返品や消費税などの特別な調整は、指示がない限り考えません。売上高差異の符号は一貫して「実際−予算」とします。他の資料が逆の符号を使うこともあるため、プラスという表示だけで意味を判断せず、定義を確認してください。
 
@@ -143,7 +142,7 @@
 
 資料の金額が千円表示なら、600は600円でなく600,000円を意味します。数量が箱で、一箱に10個入っているなら、個数に直して一個単価を掛けるか、一箱単価に直して箱数を掛けます。どちらでも同じ売上高になりますが、途中で単位を混ぜると10倍や1,000倍の誤りになります。
 
-月の予算と四半期の実績を比較するには、対象期間をそろえる資料が必要です。月額予算が毎月同じと明示されていれば3か月分にできますが、繁閑があるのに機械的に3倍するとは限りません。問題が与える条件だけでそろえられるかを確認します。
+月の予算と四半期（3か月の期間）の実績を比較するには、対象期間をそろえる資料が必要です。月額予算が毎月同じと明示されていれば3か月分にできますが、繁閑があるのに機械的に3倍するとは限りません。問題が与える条件だけでそろえられるかを確認します。
 
 <span id="worked-3"></span>
 
@@ -181,11 +180,43 @@
 
 予算売上高は、20日までの予定760回×1,200円＝912,000円です。7月は31日間なので、全月予算1,200,000円を20日分に均等配分すると約774,194円となります。この計画では催事日に通常営業日より多くの体験を予定しており、均等配分した額を使うと、20日までに予定した売上高を約137,806円少なく見積もってしまいます。
 
+<figure id="cb2-budget-closing-slip" data-cb-visual-type="artifact">
+<svg viewBox="0 0 400 326" role="img" aria-labelledby="cb2-budget-closing-slip-title cb2-budget-closing-slip-desc"><title id="cb2-budget-closing-slip-title">20日締めの売上照合票</title><desc id="cb2-budget-closing-slip-desc">同じ日までの予定：760回 × 1,200円。提供済みの実績：780回 × 1,150円。入金一覧の合計：927,000円。翌日以降分の前受け：30,000円</desc><path d="M16 12H344L384 52V314H16Z M344 12V52H384" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/><text x="34" y="46" font-size="19" text-anchor="start" fill="var(--ink)">20日締めの売上照合票</text><text x="34" y="73" font-size="18" text-anchor="start" fill="var(--muted)">学習用の架空資料</text><text x="34" y="103" font-size="17" text-anchor="start" fill="var(--ink)">同じ日までの予定</text><text x="366" y="128" font-size="19" text-anchor="end" fill="var(--ink)">760回 × 1,200円</text><path d="M32 137H368" stroke="var(--line)"/><text x="34" y="157" font-size="17" text-anchor="start" fill="var(--ink)">提供済みの実績</text><text x="366" y="182" font-size="19" text-anchor="end" fill="var(--ink)">780回 × 1,150円</text><path d="M32 191H368" stroke="var(--line)"/><text x="34" y="211" font-size="17" text-anchor="start" fill="var(--ink)">入金一覧の合計</text><text x="366" y="236" font-size="19" text-anchor="end" fill="var(--ink)">927,000円</text><path d="M32 245H368" stroke="var(--line)"/><text x="34" y="265" font-size="17" text-anchor="start" fill="var(--ink)">翌日以降分の前受け</text><text x="366" y="290" font-size="19" text-anchor="end" fill="var(--ink)">30,000円</text><path d="M32 299H368" stroke="var(--line)"/></svg>
+<figcaption>入金一覧と売上の対象期間を照合します。下の30,000円は20日までに提供した体験の代金ではありません。</figcaption>
+</figure>
+
 実績は、提供済みの780回×1,150円＝897,000円です。入金一覧からも927,000−30,000＝897,000円と確かめられます。21日以降の体験の前受けを混ぜると、20日までの実績を30,000円多く集計し、予算を上回ったという結論になります。
 
 正しい期間で比べると、売上高差異は897,000−912,000＝−15,000円です。達成率は897,000÷912,000×100で、約98.36％となります。体験回数は予定より20回多く、1回当たりの価格は50円低いことまで説明できます。単価の変化を生んだ事情や、利益も増減したかの判断には、価格を決めた経緯や費用の資料が必要です。
 
 月末目標の1,200,000円を達成するために、21日以降に必要な売上高は1,200,000−897,000＝303,000円です。もともとの21日以降の予算は288,000円だったので、残りの目標を達成するには、残り期間の計画を15,000円上回る必要があります。20日までの未達額と、残り期間の追加必要額が同じ15,000円になることも照合できます。
+
+<section class="cb-visual-lab" id="cb2-budget-visual-lab" data-cb-lab aria-labelledby="cb2-budget-visual-title">
+<h3 id="cb2-budget-visual-title">期間と資料を変えると、差額の意味はどう変わるか</h3>
+<p>上の20日締めの例題を使います。期間を変えた比較と、売上に入れる資料を取り違えた比較を分けて確認してください。</p>
+<fieldset data-cb-lab-controls hidden><legend>条件を比べる</legend><label for="cb2-budget-choice-0"><input id="cb2-budget-choice-0" name="cb2-budget-case" type="radio" data-cb-lab-choice value="same" checked>同じ20日まで</label><label for="cb2-budget-choice-1"><input id="cb2-budget-choice-1" name="cb2-budget-case" type="radio" data-cb-lab-choice value="month" >全月の目標と比較</label><label for="cb2-budget-choice-2"><input id="cb2-budget-choice-2" name="cb2-budget-case" type="radio" data-cb-lab-choice value="receipt" >前受けも混ぜた誤り</label></fieldset>
+<div data-cb-lab-state="same" data-cb-lab-label="同じ20日まで" data-cb-lab-summary="予定と実績を20日までにそろえると、897,000−912,000＝−15,000円です。翌日以降分の前受けは売上に含めません。" >
+<figure id="cb2-budget-case-same" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 212" role="img" aria-labelledby="cb2-budget-case-same-title cb2-budget-case-same-desc"><title id="cb2-budget-case-same-title">比較する期間と金額を選ぶ</title><desc id="cb2-budget-case-same-desc">比較する予定額912,000円。比較する実績額897,000円</desc><text x="20" y="25" font-size="18" text-anchor="start" fill="var(--ink)">同じ尺度で比較する（金額：円）</text><text x="20" y="58" font-size="18" text-anchor="start" fill="var(--ink)">比較する予定額</text><text x="380" y="58" font-size="18" text-anchor="end" fill="var(--ink)">912,000円</text><rect x="40" y="70" width="300" height="18" fill="var(--paper)" stroke="var(--muted)"/><rect x="40" y="70" width="228.00000" height="18" fill="var(--teal)"/><text x="20" y="125" font-size="18" text-anchor="start" fill="var(--ink)">比較する実績額</text><text x="380" y="125" font-size="18" text-anchor="end" fill="var(--ink)">897,000円</text><rect x="40" y="137" width="300" height="18" fill="var(--paper)" stroke="var(--muted)"/><rect x="40" y="137" width="224.25000" height="18" fill="var(--teal)"/><text x="40" y="204" font-size="18" text-anchor="start" fill="var(--ink)">0</text><text x="340" y="204" font-size="18" text-anchor="end" fill="var(--ink)">上限 1,200,000円</text></svg>
+<figcaption>棒の長さは円に比例します。前受けを含む状態は、誤った集計を診断するための比較です。</figcaption>
+</figure>
+<p>予定と実績を20日までにそろえると、897,000−912,000＝−15,000円です。翌日以降分の前受けは売上に含めません。</p>
+</div>
+<div data-cb-lab-state="month" data-cb-lab-label="全月の目標と比較" data-cb-lab-summary="1,200,000−897,000＝303,000円は全月の目標までの残額です。20日までの計画からいくら遅れたかを示す15,000円とは、比較している期間が違います。" hidden>
+<figure id="cb2-budget-case-month" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 212" role="img" aria-labelledby="cb2-budget-case-month-title cb2-budget-case-month-desc"><title id="cb2-budget-case-month-title">比較する期間と金額を選ぶ</title><desc id="cb2-budget-case-month-desc">比較する予定額1,200,000円。比較する実績額897,000円</desc><text x="20" y="25" font-size="18" text-anchor="start" fill="var(--ink)">同じ尺度で比較する（金額：円）</text><text x="20" y="58" font-size="18" text-anchor="start" fill="var(--ink)">比較する予定額</text><text x="380" y="58" font-size="18" text-anchor="end" fill="var(--ink)">1,200,000円</text><rect x="40" y="70" width="300" height="18" fill="var(--paper)" stroke="var(--muted)"/><rect x="40" y="70" width="300.00000" height="18" fill="var(--teal)"/><text x="20" y="125" font-size="18" text-anchor="start" fill="var(--ink)">比較する実績額</text><text x="380" y="125" font-size="18" text-anchor="end" fill="var(--ink)">897,000円</text><rect x="40" y="137" width="300" height="18" fill="var(--paper)" stroke="var(--muted)"/><rect x="40" y="137" width="224.25000" height="18" fill="var(--teal)"/><text x="40" y="204" font-size="18" text-anchor="start" fill="var(--ink)">0</text><text x="340" y="204" font-size="18" text-anchor="end" fill="var(--ink)">上限 1,200,000円</text></svg>
+<figcaption>棒の長さは円に比例します。前受けを含む状態は、誤った集計を診断するための比較です。</figcaption>
+</figure>
+<p>1,200,000−897,000＝303,000円は全月の目標までの残額です。20日までの計画からいくら遅れたかを示す15,000円とは、比較している期間が違います。</p>
+</div>
+<div data-cb-lab-state="receipt" data-cb-lab-label="前受けも混ぜた誤り" data-cb-lab-summary="入金全額927,000円を売上にすると、差額が＋15,000円に見えます。提供前の30,000円を外すと−15,000円へ戻り、結論も逆転します。" hidden>
+<figure id="cb2-budget-case-receipt" data-cb-visual-type="graph">
+<svg viewBox="0 0 400 212" role="img" aria-labelledby="cb2-budget-case-receipt-title cb2-budget-case-receipt-desc"><title id="cb2-budget-case-receipt-title">比較する期間と金額を選ぶ</title><desc id="cb2-budget-case-receipt-desc">比較する予定額912,000円。比較する実績額927,000円</desc><text x="20" y="25" font-size="18" text-anchor="start" fill="var(--ink)">同じ尺度で比較する（金額：円）</text><text x="20" y="58" font-size="18" text-anchor="start" fill="var(--ink)">比較する予定額</text><text x="380" y="58" font-size="18" text-anchor="end" fill="var(--ink)">912,000円</text><rect x="40" y="70" width="300" height="18" fill="var(--paper)" stroke="var(--muted)"/><rect x="40" y="70" width="228.00000" height="18" fill="var(--teal)"/><text x="20" y="125" font-size="18" text-anchor="start" fill="var(--ink)">比較する実績額</text><text x="380" y="125" font-size="18" text-anchor="end" fill="var(--ink)">927,000円</text><rect x="40" y="137" width="300" height="18" fill="var(--paper)" stroke="var(--muted)"/><rect x="40" y="137" width="231.75000" height="18" fill="var(--teal)"/><text x="40" y="204" font-size="18" text-anchor="start" fill="var(--ink)">0</text><text x="340" y="204" font-size="18" text-anchor="end" fill="var(--ink)">上限 1,200,000円</text></svg>
+<figcaption>棒の長さは円に比例します。前受けを含む状態は、誤った集計を診断するための比較です。</figcaption>
+</figure>
+<p>入金全額927,000円を売上にすると、差額が＋15,000円に見えます。提供前の30,000円を外すと−15,000円へ戻り、結論も逆転します。</p>
+</div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算と理由を読む</summary><dl><dt>同じ20日まで</dt><dd>予定と実績を20日までにそろえると、897,000−912,000＝−15,000円です。翌日以降分の前受けは売上に含めません。</dd><dt>全月の目標と比較</dt><dd>1,200,000−897,000＝303,000円は全月の目標までの残額です。20日までの計画からいくら遅れたかを示す15,000円とは、比較している期間が違います。</dd><dt>前受けも混ぜた誤り</dt><dd>入金全額927,000円を売上にすると、差額が＋15,000円に見えます。提供前の30,000円を外すと−15,000円へ戻り、結論も逆転します。</dd></dl></details></section>
 
 <span id="objective-3"></span>
 
@@ -275,4 +306,4 @@
 
 ## 公式資料
 
-日本商工会議所の[原価計算初級・出題範囲](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)と[出題内容の説明](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)を2026年10月28日に確認しています。例題と練習問題の数値・文章は本教材の独自作成です。
+日本商工会議所の[原価計算初級・出題範囲](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)と[出題内容の説明](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)を2026年12月2日に再確認しています。例題と練習問題の数値・文章は本教材の独自作成です。

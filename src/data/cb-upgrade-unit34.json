@@ -1,0 +1,1572 @@
+{
+  "lessons": {
+    "cb2-wip": [
+      {
+        "id": "cb-up34-wip-completion",
+        "lesson": "cb2-wip",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "prompt": "月初仕掛品23,000円、当月製造費用184,000円、月末仕掛品41,000円です。完成と月末残存以外の原価移動はありません。当月完成原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "166000"
+        ],
+        "explanation": "23,000＋184,000＝207,000円を管理し、未完成の41,000円を残すので完成原価166,000円です。166,000＋41,000＝207,000円と戻して確認します。"
+      },
+      {
+        "id": "cb-up34-wip-unfinished",
+        "lesson": "cb2-wip",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "月末に残る未完成の仕事はKだけです。直接材料9個×単価900円、直接作業6時間×賃率1,700円、同じ作業時間に対して間接費550円/時間を配賦します。いずれもKの未完成部分に対応し、ほかの原価はありません。月末仕掛品原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "21600"
+        ],
+        "explanation": "材料8,100円、労務10,200円、間接費3,300円の合計21,600円です。6時間を二つの率に使うのは、異なる費用をそれぞれ計算するためです。"
+      },
+      {
+        "id": "cb-up34-wip-proof",
+        "lesson": "cb2-wip",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "必要な最終検査への合格を製造完了の条件とします。月末に「完了」と入力された仕事が、必要な検査に合格したのは翌月1日でした。月末の扱いはどれですか。",
+        "options": [
+          "入力済みなので当月完成にする",
+          "翌月の売上にするため当月原価を消す",
+          "月末は仕掛品に残し、検査合格後に完成へ移す",
+          "保管場所へ運んだ月だけで決める"
+        ],
+        "answer": 2,
+        "explanation": "指定された完了の事実は検査合格です。入力名だけで完成とせず、月末は仕掛品へ残します。原価が失われるわけではなく、翌月へ引き継ぎます。"
+      },
+      {
+        "id": "cb-up34-wip-reverse",
+        "lesson": "cb2-wip",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "月初仕掛品19,000円、完成原価173,000円、月末仕掛品34,000円です。完成と残存以外に原価移動はありません。当月製造費用を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "188000"
+        ],
+        "explanation": "完成173,000＋月末34,000＝207,000円が全体です。月初19,000円を除いた188,000円が当月の追加額です。19,000＋188,000＝173,000＋34,000を確認します。"
+      }
+    ],
+    "cb2-finished": [
+      {
+        "id": "cb-up34-finished-lot",
+        "lesson": "cb2-finished",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "月初ロットが24個・原価750円/個、当月完成ロットが60個・原価920円/個あります。出荷票で前者18個、後者43個の販売を確認しました。番号ごとの原価を使い、他の増減はありません。売上原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "53060"
+        ],
+        "explanation": "月初ロット18×750＝13,500円と当月ロット43×920＝39,560円を足し、53,060円です。残る6×750＋17×920＝20,140円と合わせて販売可能原価73,200円へ戻ります。"
+      },
+      {
+        "id": "cb-up34-finished-correction",
+        "lesson": "cb2-finished",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "月初ロットは原価800円/個、当月ロットは1,050円/個です。出荷票の訂正で、販売済みの当月ロット6個は実際には月初ロットだったと判明しました。販売数は同じです。訂正で売上原価が減る額を、正の円数で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "1500"
+        ],
+        "explanation": "1個の原価が1,050円から800円へ250円減るので、6個分で1,500円減ります。その分、原価の高い当月ロットが残り、月末製品は1,500円増えます。"
+      },
+      {
+        "id": "cb-up34-finished-two-stages",
+        "lesson": "cb2-finished",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "月初仕掛品27,000円、当月製造費用162,000円、月末仕掛品39,000円。月初製品22,000円、月末製品31,000円です。ほかの原価増減はありません。売上原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "141000"
+        ],
+        "explanation": "完成原価は27,000＋162,000−39,000＝150,000円です。製品へ進み22,000＋150,000−31,000＝141,000円。月末仕掛品をもう一度引かないようにします。"
+      },
+      {
+        "id": "cb-up34-finished-need-condition",
+        "lesson": "cb2-finished",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "月初製品と当月完成品は同じ品名ですが、1個当たり原価が異なります。販売した個数だけが分かり、どのロットを売ったかも評価条件も分かりません。売上原価について適切なのはどれですか。",
+        "options": [
+          "当月の単位原価をすべてに掛ければ必ず決まる",
+          "売価を販売数に掛ければ原価になる",
+          "両ロットの単価を単純平均することが公式に決まっている",
+          "ロット別の販売内訳または原価を割り当てる条件が必要である"
+        ],
+        "answer": 3,
+        "explanation": "単価が異なるため、同じ販売数でも内訳により原価が変わります。与件にない平均方法を選ばず、販売したロットか指定された評価条件を確認します。"
+      }
+    ],
+    "cb2-pnl": [
+      {
+        "id": "cb-up34-pnl-operating",
+        "lesson": "cb2-pnl",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "prompt": "当月製造費用246,000円、月初仕掛品18,000円、月末仕掛品27,000円、月初製品31,000円、月末製品43,000円です。当月売上高420,000円、当月販管費71,000円。他の増減はありません。営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "124000"
+        ],
+        "explanation": "完成原価237,000円、売上原価225,000円を順に求めます。売上総利益195,000円から販管費71,000円を引き、営業利益124,000円です。"
+      },
+      {
+        "id": "cb-up34-pnl-reclass-and-period",
+        "lesson": "cb2-pnl",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "売上高180,000円、訂正前の売上原価106,000円、販管費42,000円です。販管費には当月に全量販売した製品の外注加工費7,000円と、翌月の費用として扱う広告費5,000円が含まれます。他の訂正はありません。訂正後の営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "37000"
+        ],
+        "explanation": "売上原価は113,000円、販管費は30,000円です。営業利益37,000円。組替えの7,000円は当月の総費用を変えず、翌月広告費5,000円を外すため訂正前32,000円から5,000円増えます。"
+      },
+      {
+        "id": "cb-up34-pnl-signed-loss",
+        "lesson": "cb2-pnl",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "当月売上高245,000円、売上原価167,000円、販管費96,000円です。営業利益を符号付きの円数で答えてください。赤字の場合はマイナスを付けます。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-18000"
+        ],
+        "explanation": "売上総利益は78,000円で、販管費96,000円に18,000円足りません。営業利益は−18,000円です。損失の額だけを問う場合の正数と区別します。",
+        "signed": true
+      },
+      {
+        "id": "cb-up34-pnl-classification",
+        "lesson": "cb2-pnl",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "prompt": "工場機械の減価償却費はすでに当月の製品原価へ配賦され、その一部が売上原価に含まれています。同じ金額を営業利益の計算で改めて販管費として引くとどうなりますか。",
+        "options": [
+          "販売数量を変えずに売上高だけが増える",
+          "同じ費用を重ねて控除し、利益を過小にする",
+          "製品在庫の数量が必ず増える",
+          "売上総利益だけが必ず増える"
+        ],
+        "answer": 1,
+        "explanation": "製造に使った減価償却費は製品の原価に集計済みです。同じ額を販管費にも追加すれば二重控除になり、利益を少なく計算します。"
+      }
+    ],
+    "cb2-product-profit": [
+      {
+        "id": "cb-up34-product-profit-cost-to-profit",
+        "lesson": "cb2-product-profit",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "prompt": "製品Aは直接材料48,000円、直接労務36,000円、直接経費6,000円。製造間接費全体40,000円のうち作業時間比でAに25％を配賦します。月初在庫・月末仕掛品なし、同じ原価の製品100個を完成し80個販売しました。売価1,800円/個、Aの当月販管費18,000円。他の増減はありません。Aの営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "46000"
+        ],
+        "explanation": "製造原価は48,000＋36,000＋6,000＋10,000＝100,000円、1個1,000円です。80個の売上原価80,000円、売上144,000円から売上総利益64,000円、販管費控除後46,000円となります。"
+      },
+      {
+        "id": "cb-up34-product-profit-sga-base",
+        "lesson": "cb2-product-profit",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "製品Aの売上総利益は56,000円、Bは42,000円です。直接販管費はA8,000円、B6,000円。共通販管費25,000円を売上高A90,000円・B60,000円の比で配ります。Aの営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "33000"
+        ],
+        "explanation": "売上高比は3：2なので、Aの共通費負担15,000円。直接販管費8,000円も引き、56,000−8,000−15,000＝33,000円です。共通費と直接費を混ぜてもう一度配りません。"
+      },
+      {
+        "id": "cb-up34-product-profit-manufacturing-allocation",
+        "lesson": "cb2-product-profit",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "製造間接費の配り直しで、当月完成品Aの原価が8,000円増え、Bが8,000円減りました。月初・月末仕掛品と月初製品はなく、Aは全量、Bは均一原価の完成数量の4分の1を販売しています。売上と販管費は同じです。全体の当月営業利益が減る額を正の円数で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "6000"
+        ],
+        "explanation": "Aの売上原価は8,000円増えます。Bは販売分4分の1の2,000円だけ売上原価が減るため、全体の売上原価は6,000円増えます。未販売分へ残る額が変わり、営業利益は6,000円減ります。"
+      },
+      {
+        "id": "cb-up34-product-profit-unallocated-loss",
+        "lesson": "cb2-product-profit",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "共通費の配賦後に一つの製品が赤字でした。その製品をやめれば共通費が残るか、ほかの製品へ影響するかは不明です。この結果だけから言えることはどれですか。",
+        "options": [
+          "配賦後赤字の額だけ全体利益が改善する",
+          "製品をやめれば共通費も必ず同額減る",
+          "配賦条件と中止で変わる収益・費用を追加確認する必要がある",
+          "売上総利益があるなら共通費は計上しなくてよい"
+        ],
+        "answer": 2,
+        "explanation": "配賦後の赤字は、一定の基準で共通費を負担した結果です。中止後も費用が残るなら全体利益が下がることもあるため、変化する収益・費用の条件を調べます。"
+      }
+    ],
+    "cb2-services": [
+      {
+        "id": "cb-up34-services-unfinished-share",
+        "lesson": "cb2-services",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "当月の修理は完了Aと未完了Bだけで、月初未完了はありません。直接原価A26,000円・B14,000円、設備使用A5時間・B3時間。設備共通費16,000円を両方の使用時間比で配り、Bの原価は翌月へ繰り越す条件です。Aの売上68,000円、当月販管費9,000円。他の売上・費用なし。営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "23000"
+        ],
+        "explanation": "設備費は1時間2,000円、Aに10,000円、Bに6,000円を配ります。Aの完了原価36,000円だけを当月売上へ対応させるので、68,000−36,000−9,000＝23,000円です。"
+      },
+      {
+        "id": "cb-up34-services-two-bases",
+        "lesson": "cb2-services",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "prompt": "完了サービスAの直接原価は42,000円。共通機器費24,000円は利用時間A10時間・B5時間で、訪問共通費18,000円は訪問A2回・B4回で配賦します。他の原価はなく、AもBもすべて完了。Aのサービス原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "64000"
+        ],
+        "explanation": "機器費はAに16,000円、訪問費はAに6,000円です。直接原価42,000円と合わせ64,000円。費用ごとに異なる分母を使います。"
+      },
+      {
+        "id": "cb-up34-services-completed-cost",
+        "lesson": "cb2-services",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "月初未完了原価8,000円、当月作業原価64,000円、月末未完了原価17,000円です。未完了分は翌月へ繰り越すと指定されています。当月完了売上98,000円、別に来月完了分の前受金12,000円、当月販管費19,000円。他の増減なし。当月営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "24000"
+        ],
+        "explanation": "完了原価は8,000＋64,000−17,000＝55,000円です。前受金は指定条件では当月売上に加えず、98,000−55,000−19,000＝24,000円となります。"
+      },
+      {
+        "id": "cb-up34-services-rate-denominator",
+        "lesson": "cb2-services",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "共通設備は当月の完了案件にも未完了案件にも使いました。共通費は実際の設備使用時間で全額配賦し、未完了分は翌月へ残すという条件です。配賦率の分母はどれですか。",
+        "options": [
+          "売上を計上した案件の時間だけ",
+          "完了・未完了の両方の設備使用時間",
+          "受け取った代金の合計",
+          "月末未完了案件の予定完成数"
+        ],
+        "answer": 1,
+        "explanation": "設備を使った範囲の時間を分母にします。その後で完了分と未完了分を分けます。完了した案件だけで率を出すと、未完了の仕事が使った設備費も完了分へ負担させてしまいます。"
+      }
+    ],
+    "cb2-monthly-profit-statement": [
+      {
+        "id": "cb-up34-monthly-profit-statement-monthly-sheet",
+        "lesson": "cb2-monthly-profit-statement",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "prompt": "製品Aの月初仕掛品12,000円、当月直接費54,000円。製造間接費30,000円を機械時間A20時間・B30時間で配ります。Aの月末仕掛品15,000円、月初製品9,000円、月末製品18,000円。完成と販売以外の減少はありません。Aの売上原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "54000"
+        ],
+        "explanation": "Aの配賦額12,000円を直接費へ加え、当月製造費66,000円です。完成63,000円を製品へ移し、9,000＋63,000−18,000＝54,000円が売上原価になります。"
+      },
+      {
+        "id": "cb-up34-monthly-profit-statement-wrong-base",
+        "lesson": "cb2-monthly-profit-statement",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "製品Aの売上総利益39,000円、直接販売費6,000円です。共通管理費20,000円は売上高A120,000円・B80,000円の比で配る指定でしたが、誤って機械時間比A1：B3を使用していました。指定どおりにしたAの営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "21000"
+        ],
+        "explanation": "指定された売上高比3：2でAの配賦額は12,000円です。営業利益は39,000−6,000−12,000＝21,000円。機械時間は製造費の条件と混ぜません。"
+      },
+      {
+        "id": "cb-up34-monthly-profit-statement-independent-corrections",
+        "lesson": "cb2-monthly-profit-statement",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "訂正前の売上原価は86,000円です。月末仕掛品は5,000円過小、月末製品は3,000円過大と判明しました。二つは別の訂正で、他の数値は同じです。訂正後の売上原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "84000"
+        ],
+        "explanation": "月末仕掛品を5,000円増やすと完成原価が5,000円減ります。月末製品を3,000円減らすと売上原価が3,000円増えます。差引84,000円です。"
+      },
+      {
+        "id": "cb-up34-monthly-profit-statement-classification-only",
+        "lesson": "cb2-monthly-profit-statement",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "原価7,000円の未完成品を誤って月末製品に含めました。販売しておらず、原価総額と売上・販管費に誤りはありません。月末仕掛品へ7,000円移す訂正の影響はどれですか。",
+        "options": [
+          "売上原価が7,000円増える",
+          "営業利益が7,000円増える",
+          "売上が7,000円減る",
+          "完成原価と月末製品がそれぞれ7,000円減り、売上原価は変わらない"
+        ],
+        "answer": 3,
+        "explanation": "完成原価を7,000円減らし、月末製品も7,000円減らします。製品の式では両方の変化が打ち消し合い、販売分の売上原価は同じです。在庫の区分は直す必要があります。"
+      }
+    ],
+    "cb2-inventory-cutoff": [
+      {
+        "id": "cb-up34-inventory-cutoff-delivery-shift",
+        "lesson": "cb2-inventory-cutoff",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "原価9,500円・売価16,000円の製品を7月販売と記録していましたが、売上計上の条件である顧客への引渡しは6月30日と確認しました。完成日は正しく、ほかの条件は同じです。訂正で6月営業利益が増える額を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "6500"
+        ],
+        "explanation": "6月へ売上16,000円と対応原価9,500円を一緒に移すので、営業利益は6,500円増えます。7月は同額減り、二か月合計は同じです。"
+      },
+      {
+        "id": "cb-up34-inventory-cutoff-two-months",
+        "lesson": "cb2-inventory-cutoff",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "prompt": "6月初仕掛品16,000円、6月製造費用94,000円、7月製造費用108,000円、7月末仕掛品21,000円です。6月末仕掛品はそのまま7月初へ引き継ぎ、完成と残存以外の原価移動はありません。6・7月合計の完成原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "197000"
+        ],
+        "explanation": "二か月の途中の仕掛品は、6月末で残し7月初に加えるので合計では打ち消し合います。16,000＋94,000＋108,000−21,000＝197,000円です。"
+      },
+      {
+        "id": "cb-up34-inventory-cutoff-cost-period",
+        "lesson": "cb2-inventory-cutoff",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "当月に使って完成・販売した製品の材料費4,800円だけが、誤って翌月の製造費用へ記録されていました。月末に当該製品の在庫はなく、売上と他の費用・在庫額は正しいものとします。材料の計上月を直した後、当月営業利益が減る額を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "4800"
+        ],
+        "explanation": "当月の製造費用・完成原価・売上原価が各4,800円増えます。すでに当月に販売した分なので在庫に残さず、当月営業利益は4,800円減ります。"
+      },
+      {
+        "id": "cb-up34-inventory-cutoff-completion-only",
+        "lesson": "cb2-inventory-cutoff",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "月末完成・翌月販売の製品について、完成入力だけが翌月になっていました。実際の完成日を基準とする条件で、完成日の記録だけを訂正します。正しい説明はどれですか。",
+        "options": [
+          "当月の売上高が原価分増える",
+          "当月末の仕掛品が減り製品が増えるが、未販売なので当月売上原価は変わらない",
+          "販売日も自動的に当月へ移す",
+          "当月製造費用へ同じ原価をもう一度足す"
+        ],
+        "answer": 1,
+        "explanation": "すでに集まっていた原価を仕掛品から製品へ移す訂正です。販売日は翌月のままなので当月の販売原価にはせず、費用を新たに投入したものとして重ねません。"
+      }
+    ],
+    "cb2-behavior": [
+      {
+        "id": "cb-up34-behavior-step",
+        "lesson": "cb2-behavior",
+        "field": "cvp",
+        "objectives": [
+          1
+        ],
+        "prompt": "変動費は1個160円、固定費は月600個まで58,000円、601個以上は追加22,000円です。今月750個を製造します。変動費単価は全数量で同じです。総費用を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "200000"
+        ],
+        "explanation": "750個の変動費120,000円と、この数量での固定費80,000円の合計200,000円です。追加22,000円は月額で、超過150個へ掛ける単価ではありません。"
+      },
+      {
+        "id": "cb-up34-behavior-inverse-unit",
+        "lesson": "cb2-behavior",
+        "field": "cvp",
+        "objectives": [
+          1
+        ],
+        "prompt": "同じ単位変動費・同じ固定費で表せる範囲です。月300個の総費用は139,000円、月550個では181,500円でした。一個当たり変動費を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "170"
+        ],
+        "explanation": "固定費が同じなので費用差42,500円は250個分の変動費です。42,500÷250＝170円/個。300個の資料から固定費88,000円を求め、550個でも同額になることを確認できます。"
+      },
+      {
+        "id": "cb-up34-behavior-average",
+        "lesson": "cb2-behavior",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "prompt": "単位変動費210円、固定費月84,000円、製造数700個です。固定費が変わらない範囲で、一個当たりの総費用を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "330"
+        ],
+        "explanation": "変動費は一個210円、固定費負担は84,000÷700＝120円です。合わせ330円/個。330×700＝231,000円が総費用に戻ります。"
+      },
+      {
+        "id": "cb-up34-behavior-two-axes",
+        "lesson": "cb2-behavior",
+        "field": "cvp",
+        "objectives": [
+          2
+        ],
+        "prompt": "製品Aだけに使う型を月36,000円で借りています。Aへの対応を直接確認でき、月200〜400個では月額が同じです。原価の分類の組合せはどれですか。",
+        "options": [
+          "直接費・変動費",
+          "間接費・固定費",
+          "直接費・固定費",
+          "間接費・変動費"
+        ],
+        "answer": 2,
+        "explanation": "Aに直接対応するかが直接・間接の基準、数量で総額が変わるかが固定・変動の基準です。A専用なので直接費、この範囲で月額一定なので固定費です。"
+      }
+    ],
+    "cb2-contribution": [
+      {
+        "id": "cb-up34-contribution-fee",
+        "lesson": "cb2-contribution",
+        "field": "cvp",
+        "objectives": [
+          1
+        ],
+        "prompt": "売価2,400円、製造の変動費1個900円、発送の変動費1個180円、売上高の15％の販売手数料で、100個販売しました。固定費は月62,000円、在庫増減なし。この月の営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "34000"
+        ],
+        "explanation": "手数料は1個360円なので単位変動費1,440円、単位貢献利益960円です。100個で96,000円となり、固定費を引いて34,000円です。"
+      },
+      {
+        "id": "cb-up34-contribution-channel-rate",
+        "lesson": "cb2-contribution",
+        "field": "cvp",
+        "objectives": [
+          2
+        ],
+        "prompt": "窓口売上120,000円の貢献利益率は45％、通販売上80,000円の貢献利益率は30％です。全体の貢献利益率を百分率の数値で答えてください。例：25％なら25と入力します。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "39"
+        ],
+        "explanation": "窓口54,000円と通販24,000円で、合計78,000円の貢献利益です。全体売上200,000円で割ると39％。率の単純平均37.5％では売上構成を反映できません。"
+      },
+      {
+        "id": "cb-up34-contribution-extra",
+        "lesson": "cb2-contribution",
+        "field": "cvp",
+        "objectives": [
+          2
+        ],
+        "prompt": "一個当たりの貢献利益は680円です。単価・費用条件と固定費が同じまま、販売が45個増えます。営業利益の増加額を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "30600"
+        ],
+        "explanation": "増える販売45個×単位貢献利益680円＝30,600円です。固定費は同額なので増加額の比較では打ち消し合います。"
+      },
+      {
+        "id": "cb-up34-contribution-gross-vs-contribution",
+        "lesson": "cb2-contribution",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "prompt": "在庫増減のない同じ月について、売上総利益と貢献利益が違っても、すべての費用を一回ずつ引いた営業利益が一致することがあります。その理由として適切なのはどれですか。",
+        "options": [
+          "売上総利益では変動販売費を先に引き、貢献利益では製造固定費を先に引くから",
+          "製造・販売という役割と、固定・変動という反応では、中間利益までに引く費用の集め方が違うから",
+          "貢献利益を使えば固定費を引く必要がないから",
+          "売上高と現金回収額が必ず等しいから"
+        ],
+        "answer": 1,
+        "explanation": "売上総利益は売上原価を引いた額、貢献利益は変動費を引いた額です。中間の段階が違っても、同じ期間の費用を重複なくすべて引けば営業利益は一致します。"
+      }
+    ],
+    "cb2-break-even": [
+      {
+        "id": "cb-up34-break-even-integer",
+        "lesson": "cb2-break-even",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "prompt": "売価1,700円、単位変動費1,050円、固定費月147,000円です。価格・費用条件が変わらない範囲で、整数個の販売により営業利益を0円以上にする最小個数を答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "227"
+        ],
+        "explanation": "単位貢献利益650円で固定費を回収します。理論値は226.1538…個。226個は100円の赤字、227個は550円の黒字なので最小227個です。"
+      },
+      {
+        "id": "cb-up34-break-even-strict-positive",
+        "lesson": "cb2-break-even",
+        "field": "cvp",
+        "objectives": [
+          1
+        ],
+        "prompt": "単位貢献利益480円、固定費月115,200円です。整数個で販売するとき、営業利益を0円より大きくする最小個数を答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "241"
+        ],
+        "explanation": "240個で貢献利益115,200円となり利益0円です。正の利益を求めるので、さらに一個多い241個が最小です。"
+      },
+      {
+        "id": "cb-up34-break-even-from-results",
+        "lesson": "cb2-break-even",
+        "field": "cvp",
+        "objectives": [
+          2
+        ],
+        "prompt": "売価と単位変動費、月固定費が同じ範囲で、月200個の営業利益は−18,000円、月350個では42,000円でした。理論上の損益分岐点数量を個数で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "245"
+        ],
+        "explanation": "利益差60,000円÷数量差150個＝400円/個が単位貢献利益です。固定費は80,000−（−18,000）＝98,000円。98,000÷400＝245個です。"
+      },
+      {
+        "id": "cb-up34-break-even-capacity",
+        "lesson": "cb2-break-even",
+        "field": "cvp",
+        "objectives": [
+          2
+        ],
+        "prompt": "単位貢献利益400円、固定費月170,000円で、現在の設備の上限は月400個です。条件を変えず、この設備だけで赤字を避ける計画について適切なのはどれですか。",
+        "options": [
+          "170,000÷400＝425個なので上限に関係なく達成できる",
+          "上限400個では貢献利益160,000円で10,000円足りず、達成できない",
+          "売上高が不明でも固定費をゼロにすればよい",
+          "理論値425個を400個へ切り捨てれば非赤字になる"
+        ],
+        "answer": 1,
+        "explanation": "必要425個は計算できますが、実行できる最大400個では利益−10,000円です。必要条件と設備の上限を両方満たせるかを確認します。"
+      }
+    ],
+    "cb2-target-profit": [
+      {
+        "id": "cb-up34-target-profit-target-count",
+        "lesson": "cb2-target-profit",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "prompt": "売価1,900円、単位変動費1,150円、固定費月186,000円、目標営業利益54,000円です。単価と費用は一定で、在庫増減なし。目標以上にする最小販売個数を答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "320"
+        ],
+        "explanation": "必要な貢献利益240,000円を単位貢献利益750円で割り320個です。320×750−186,000＝54,000円と戻します。"
+      },
+      {
+        "id": "cb-up34-target-profit-price-fee",
+        "lesson": "cb2-target-profit",
+        "field": "cvp",
+        "objectives": [
+          1
+        ],
+        "prompt": "月120件、材料等1件540円、売上高の10％の手数料、固定費月48,000円で、営業利益24,000円以上を目指します。手数料の途中額は丸めず、売価だけを一円刻みで設定します。最小売価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "1267"
+        ],
+        "explanation": "1件600円の貢献利益が必要です。売価の90％から540円を引いて600円残すので、売価は1,140÷0.9＝1,266.666…円以上、最小1,267円。1,266円では目標に届きません。"
+      },
+      {
+        "id": "cb-up34-target-profit-variable-limit",
+        "lesson": "cb2-target-profit",
+        "field": "cvp",
+        "objectives": [
+          1
+        ],
+        "prompt": "売価2,200円、月販売400個、固定費240,000円、目標営業利益120,000円です。他の条件は同じとして、一個当たり変動費の上限を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "1300"
+        ],
+        "explanation": "必要な貢献利益は月360,000円、一個900円です。売価2,200円から900円を残すため、変動費は1,300円/個以下である必要があります。"
+      },
+      {
+        "id": "cb-up34-target-profit-rate-vs-amount",
+        "lesson": "cb2-target-profit",
+        "field": "cvp",
+        "objectives": [
+          2
+        ],
+        "prompt": "値上げ前の売価1,000円に対し変動費400円でした。値上げ後を計算する際、追加確認が必要な条件はどれですか。",
+        "options": [
+          "固定費は計算から消してよいかだけ",
+          "変動費が1件400円のままなのか、売上高の40％のままなのか",
+          "売価を変えれば販売数量も必ず同率で増えるか",
+          "営業利益を必ず0円としてよいか"
+        ],
+        "answer": 1,
+        "explanation": "一件額が一定なら値上げ分はそのまま貢献利益へ回りますが、変動費率が一定なら変動費も増えます。どちらの契約・前提かを確認してから必要売価や利益を計算します。"
+      }
+    ],
+    "cb2-safety-changes": [
+      {
+        "id": "cb-up34-safety-changes-margin",
+        "lesson": "cb2-safety-changes",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "prompt": "CVPの応用です。月の予定売上高540,000円、貢献利益率40％、固定費156,000円です。率と固定費は同じ範囲とします。安全余裕額を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "150000"
+        ],
+        "explanation": "分岐点売上高は156,000÷0.4＝390,000円です。予定との差150,000円が安全余裕額。利益60,000円は、この余裕額に40％を掛けた値です。"
+      },
+      {
+        "id": "cb-up34-safety-changes-price-reduction",
+        "lesson": "cb2-safety-changes",
+        "field": "cvp",
+        "objectives": [
+          1
+        ],
+        "prompt": "基準は売価1,200円、単位変動費700円、月固定費150,000円、販売400個です。独立した値下げ案は売価1,100円、販売480個で、単位変動費と固定費は同じです。値下げ案の営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "42000"
+        ],
+        "explanation": "新しい単位貢献利益は400円です。480個で192,000円となり、営業利益42,000円。基準50,000円より8,000円減るため、売上増だけでは有利と決められません。"
+      },
+      {
+        "id": "cb-up34-safety-changes-extra-fixed",
+        "lesson": "cb2-safety-changes",
+        "field": "cvp",
+        "objectives": [
+          1
+        ],
+        "prompt": "単位貢献利益900円で条件が変わらない事業です。月27,000円の追加広告費だけを回収するには、基準より何個多く売ればよいですか。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "30"
+        ],
+        "explanation": "追加の固定費27,000円を、追加販売一個が残す900円で回収するので30個です。売上単価で割ると追加の変動費を無視します。"
+      },
+      {
+        "id": "cb-up34-safety-changes-same-sales",
+        "lesson": "cb2-safety-changes",
+        "field": "cvp",
+        "objectives": [
+          2
+        ],
+        "prompt": "異なる商品の構成を変えた案を比較します。売上高合計は同じですが、商品ごとの貢献利益率は異なります。適切な計算はどれですか。",
+        "options": [
+          "前の全体貢献利益率を無条件に使う",
+          "商品別の率を単純平均し、売上構成を無視する",
+          "新しい商品別の売上高と率から貢献利益を合計し、全体率を求め直す",
+          "売上高が同じなので固定費以外の費用も同額とみなす"
+        ],
+        "answer": 2,
+        "explanation": "商品別の貢献利益を金額で合計してから、全体売上高で割ります。同じ売上高でも構成により変動費と貢献利益が変わるためです。安全余裕の比較もその前提をそろえます。"
+      }
+    ],
+    "cb2-cvp-planning-case": [
+      {
+        "id": "cb-up34-cvp-planning-case-planning",
+        "lesson": "cb2-cvp-planning-case",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "prompt": "体験会の売価は1人3,000円、材料1人800円、使用量に応じる道具代1人400円です。会場と講師の固定費は月144,000円、見込みは150人で、追加費用なし。予定営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "126000"
+        ],
+        "explanation": "一人の変動費1,200円、貢献利益1,800円です。150人で270,000円の貢献利益から月固定費144,000円を引き、126,000円になります。"
+      },
+      {
+        "id": "cb-up34-cvp-planning-case-maintain-profit",
+        "lesson": "cb2-cvp-planning-case",
+        "field": "cvp",
+        "objectives": [
+          2
+        ],
+        "prompt": "現行の営業利益は月54,000円です。新料金案では1人当たり貢献利益1,600円、固定費174,000円で、この条件を保てます。現行利益以上を残す最小の整数人数を答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "143"
+        ],
+        "explanation": "必要貢献利益は228,000円で、142.5人分です。142人では53,200円、143人なら54,800円なので、最小143人です。単なる非赤字人数とは違います。"
+      },
+      {
+        "id": "cb-up34-cvp-planning-case-capacity-price",
+        "lesson": "cb2-cvp-planning-case",
+        "field": "cvp",
+        "objectives": [
+          2
+        ],
+        "prompt": "月の受入上限は120人で、120人が申し込むという条件です。一人当たり変動費1,100円、固定費月138,000円。営業利益42,000円以上を残す最小料金を円で答えてください。売価は一円刻みで、販売に連動する他の費用はありません。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "2600"
+        ],
+        "explanation": "一人当たり必要な貢献利益は180,000÷120＝1,500円です。変動費1,100円を回収する売価は2,600円。上限人数が売れるという条件下の必要価格であり、需要を予測した結果ではありません。"
+      },
+      {
+        "id": "cb-up34-cvp-planning-case-different-target",
+        "lesson": "cb2-cvp-planning-case",
+        "field": "cvp",
+        "objectives": [
+          1
+        ],
+        "prompt": "値上げ案は損益分岐点人数が現行より少なくなりました。見込み人数での営業利益が現行以上かを判断するには、何をしますか。",
+        "options": [
+          "分岐点が下がった時点で現行以上と決める",
+          "値上げ率を現行利益へそのまま掛ける",
+          "見込み人数を新しい貢献利益・固定費の条件へ入れ、現行の利益額と比較する",
+          "予定売上高を分岐点売上高に置き換える"
+        ],
+        "answer": 2,
+        "explanation": "分岐点は利益0の条件です。現行利益を保つという別の目標については、新しい人数で残る利益を計算して比較し、必要なら目標利益から人数を逆算します。"
+      }
+    ],
+    "cb2-mix-planning": [
+      {
+        "id": "cb-up34-mix-planning-ratio-integer",
+        "lesson": "cb2-mix-planning",
+        "field": "cvp",
+        "objectives": [
+          1
+        ],
+        "prompt": "商品Aの単位貢献利益は450円、Bは900円です。A2個・B1個の構成を守り、整数の組数で販売します。月固定費100,000円を回収し、営業利益0円以上にする最小組数を答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "56"
+        ],
+        "explanation": "一組1,800円の貢献利益。理論上55.555…組なので最小56組です。55組は1,000円の赤字、56組は800円の黒字となります。"
+      },
+      {
+        "id": "cb-up34-mix-planning-capacity",
+        "lesson": "cb2-mix-planning",
+        "field": "cvp",
+        "objectives": [
+          2
+        ],
+        "prompt": "A2個・B1個の構成で販売します。Aは最大65個、Bは最大31個です。この構成を守って販売できる最大の整数組数を答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "31"
+        ],
+        "explanation": "Aからは32組、Bからは31組です。両方を満たす31組が上限で、A62個とB31個を使います。残りA3個だけを売るのは構成を変える別の条件です。"
+      },
+      {
+        "id": "cb-up34-mix-planning-changed-mix",
+        "lesson": "cb2-mix-planning",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "prompt": "Aは売価1,000円・単位変動費600円、Bは売価2,000円・単位変動費900円です。月固定費90,000円、実績はA100個・B40個で、在庫増減や他の費用はありません。営業利益を符号付きの円数で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-6000"
+        ],
+        "explanation": "Aの貢献利益40,000円とB44,000円を合わせ84,000円です。固定費90,000円に6,000円不足し、営業利益は−6,000円となります。別構成の全体率は使いません。",
+        "signed": true
+      },
+      {
+        "id": "cb-up34-mix-planning-weights",
+        "lesson": "cb2-mix-planning",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "prompt": "商品AとBを2個対1個で売ります。Aの売価は1,000円、Bは2,000円です。全体の貢献利益率を商品別の率から求めるとき、売上高に対する重みはどれですか。",
+        "options": [
+          "Aが3分の2、Bが3分の1",
+          "AとBがそれぞれ2分の1",
+          "Aが1、Bが2",
+          "単価が違うと率は計算できない"
+        ],
+        "answer": 1,
+        "explanation": "Aは2個×1,000円、Bは1個×2,000円で、売上高はどちらも2,000円です。売上高の重みは各50％。数量の2対1を率へそのまま掛けません。"
+      }
+    ],
+    "cb2-missing-cell-reconciliation": [
+      {
+        "id": "cb-up34-missing-manufacturing",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "prompt": "月初仕掛品17,000円、当月完成原価188,000円、月末仕掛品26,000円です。完成と残存以外の原価移動はありません。空欄の当月製造費用を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "197000"
+        ],
+        "explanation": "完成188,000円と月末26,000円を合わせた214,000円が全体です。月初からあった17,000円を除き、当月に加えた197,000円を求めます。17,000＋197,000＝188,000＋26,000を確かめます。"
+      },
+      {
+        "id": "cb-up34-missing-ending-wip",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "prompt": "月初仕掛品21,000円、当月製造費用179,000円、当月完成原価168,000円が確定しています。ほかの原価移動はありません。空欄の月末仕掛品原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "32000"
+        ],
+        "explanation": "月内全体200,000円から完成168,000円を除き、未完成に残る32,000円です。原価が減った理由が完成だけという条件で、残りを月末仕掛品と判断できます。"
+      },
+      {
+        "id": "cb-up34-missing-expense-part",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "prompt": "同じ月の当月製造費用は216,000円と復元できました。材料費104,000円、労務費76,000円が確認済みで、残りはすべて製造経費です。経費の空欄を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "36000"
+        ],
+        "explanation": "全体216,000円から既知の材料104,000円と労務76,000円を引き、経費36,000円です。製造費全体を確認してから費目の内訳へ進みます。"
+      },
+      {
+        "id": "cb-up34-missing-all-cogs",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "当月の売上高395,000円、販管費62,000円、営業利益91,000円が正しいと確認できています。ほかの損益項目はありません。空欄の売上原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "242000"
+        ],
+        "explanation": "営業利益91,000円へ販管費62,000円を戻すと売上総利益153,000円です。売上高395,000円との差242,000円が売上原価です。"
+      },
+      {
+        "id": "cb-up34-missing-product-cogs",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "全体の売上高368,000円、販管費54,000円、営業利益82,000円です。原価台帳で製品Aの売上原価104,000円を確認しました。ほかの損益や製品はありません。製品Bの売上原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "128000"
+        ],
+        "explanation": "全体の売上原価は368,000−54,000−82,000＝232,000円。A104,000円を除いた128,000円がBです。利益額をそのまま製品原価へ写さず、全体から製品別へ分けます。"
+      },
+      {
+        "id": "cb-up34-missing-ending-quantity",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "prompt": "製品Yの販売可能原価は176,000円、損益の検算から確定した売上原価は128,000円です。月初分と当月完成分はどちらも原価1,600円/個、製品の増減は販売だけです。月末に残るYの数量を個数で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "30"
+        ],
+        "explanation": "月末製品原価は176,000−128,000＝48,000円です。同じ原価の単価1,600円で割り30個。販売可能110個が販売80個と残り30個へ分かれることも確認できます。"
+      },
+      {
+        "id": "cb-up34-missing-independent-check",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "原票で確認した売上高270,000円、販管費54,000円、Xの売上原価78,000円です。Yは当月65個を販売し、月初・完成分とも原価1,200円/個と確認しました。ほかの損益はありません。集計途中の営業利益57,000円に対し、原票に従う正しい営業利益は何円ですか。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "60000"
+        ],
+        "explanation": "Yの売上原価78,000円をXと合わせ、全体156,000円です。営業利益は270,000−156,000−54,000＝60,000円。原票の各条件が正しいと確認済みなので、途中表57,000円を直せます。"
+      },
+      {
+        "id": "cb-up34-missing-combined-inventory",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "月初仕掛品12,000円、月初製品22,000円、当月製造費用194,000円、売上原価173,000円です。他の原価移動はありません。月末仕掛品と月末製品の合計を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "55000"
+        ],
+        "explanation": "原価の全体228,000円から販売へ移った173,000円を引くと、月末在庫の合計55,000円です。この値だけでは仕掛品と製品の内訳は決まりません。"
+      },
+      {
+        "id": "cb-up34-missing-insufficient",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "月末仕掛品と月末製品の合計が50,000円とだけ分かります。完成原価や在庫数量など、内訳を分ける資料はありません。適切な判断はどれですか。",
+        "options": [
+          "それぞれ25,000円と必ず決まる",
+          "仕掛品を0円、製品を50,000円と必ず決める",
+          "作業票と原価記録など、片方を別に確定できる資料が必要",
+          "合計が分かるのでどちらの資料も確認しなくてよい"
+        ],
+        "answer": 2,
+        "explanation": "合計50,000円を満たす内訳は複数あります。均等とする根拠はなく、片方の評価額が別に分かれば差で他方を求められます。"
+      },
+      {
+        "id": "cb-up34-missing-negative-stock",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "完成と販売以外の製品増減がない条件で、販売可能原価120,000円に対し、復元した売上原価が150,000円でした。月末製品が−30,000円になったとき、どうしますか。",
+        "options": [
+          "負の在庫を通常の残高として確定する",
+          "月末製品を0円に置き換えて検算を省く",
+          "売上原価を自動的に30,000円減らす",
+          "資料の対象・期間・費用や在庫の転記を追加確認し、原因を確かめる"
+        ],
+        "answer": 3,
+        "explanation": "この条件では販売分が販売可能原価を超えており、何かの前提や資料が一致していません。負の値をゼロへ置き換えるだけでは元の原価を説明できず、原因の確認が必要です。"
+      },
+      {
+        "id": "cb-up34-missing-next-cell",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "prompt": "表には、確定した全体の売上高・販管費・営業利益があります。製品別の売上原価と月末製品はまだ空欄です。まずこの三つの確定値だけから求められるものはどれですか。",
+        "options": [
+          "各製品の販売数量",
+          "全体の売上原価",
+          "各製品の月末数量",
+          "月末仕掛品の内訳"
+        ],
+        "answer": 1,
+        "explanation": "売上高から販管費と営業利益を引けば全体の売上原価を出せます。製品別や数量へ分けるには、さらに特定の製品原価や単位原価などの条件を使います。"
+      },
+      {
+        "id": "cb-up34-missing-conflicting-records",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "prompt": "損益の集計途中表からYの販売数量60個と逆算できましたが、未確認の販売明細には58個とあります。どちらの元資料が正しいか、まだ確かめていません。この段階で適切なのはどれですか。",
+        "options": [
+          "60個が計算で出たので必ず販売明細が誤り",
+          "58個と書かれた方を必ず正しいとする",
+          "二つの資料に不一致があると記録し、対象・日付・単価などを原票へ戻って照合する",
+          "間を取って59個とする"
+        ],
+        "answer": 2,
+        "explanation": "数値の不一致は確認すべき合図ですが、差だけで原因や正しい資料を特定したわけではありません。独立した根拠を確認してから訂正します。"
+      }
+    ]
+  },
+  "unitReviews": {
+    "3": [
+      {
+        "id": "cb-up34-review-3-whole",
+        "lesson": "cb2-monthly-profit-statement",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-monthly-profit-statement": [
+            0
+          ],
+          "cb2-finished": [
+            2
+          ]
+        },
+        "prompt": "当月直接費は製品A52,000円、B38,000円。共通製造費30,000円は機械時間A40時間・B20時間で全額配賦します。月初仕掛品合計18,000円、月末仕掛品合計25,000円、月初製品合計21,000円、月末製品合計29,000円。他の原価移動はありません。全体の売上原価を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "105000"
+        ],
+        "explanation": "当月製造費全体120,000円、完成113,000円、売上原価105,000円です。全体の計算では共通費30,000円を一回だけ含め、製品別の配賦額をさらに足しません。"
+      },
+      {
+        "id": "cb-up34-review-3-specific-profit",
+        "lesson": "cb2-product-profit",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-product-profit": [
+            0,
+            1
+          ],
+          "cb2-finished": [
+            1
+          ]
+        },
+        "prompt": "製品Aの完成原価は126,000円で、原価が均一な180個に対応します。月初製品なし、144個販売、売価1,250円/個です。Aの直接販売費12,000円、共通管理費40,000円は売上高比A3：B2で配賦します。他の費用なし。Aの営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "43200"
+        ],
+        "explanation": "単位原価700円、売上原価100,800円、売上180,000円です。管理費24,000円と直接販売費12,000円を引き、営業利益43,200円となります。"
+      },
+      {
+        "id": "cb-up34-review-3-correct-classification",
+        "lesson": "cb2-monthly-profit-statement",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-monthly-profit-statement": [
+            2
+          ],
+          "cb2-wip": [
+            1
+          ]
+        },
+        "prompt": "訂正前の月末仕掛品は28,000円、月末製品は46,000円でした。完成していない原価8,000円分を月末製品に含めていたため、仕掛品へ移します。売上とその他の原価に誤りはありません。訂正後の二つの月末在庫の合計を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "74000"
+        ],
+        "explanation": "仕掛品36,000円、製品38,000円となり、合計74,000円は変わりません。個別の区分を直すことと、在庫総額を増やすことを区別します。"
+      },
+      {
+        "id": "cb-up34-review-3-service-share",
+        "lesson": "cb2-services",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-services": [
+            1,
+            2
+          ],
+          "cb2-wip": [
+            0
+          ]
+        },
+        "prompt": "未完了の繰越原価は月初5,000円、月末13,000円。当月サービス直接費は全案件で56,000円、共通設備費18,000円も完了・未完了へ配賦済みです。未完了分は翌月へ繰り越す条件。完了売上115,000円、販管費22,000円、他の増減なし。営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "27000"
+        ],
+        "explanation": "当月原価74,000円に月初5,000円を加え、月末13,000円を残すと完了原価66,000円です。115,000−66,000−22,000＝27,000円。設備費をもう一度差し引きません。"
+      },
+      {
+        "id": "cb-up34-review-3-cutoff",
+        "lesson": "cb2-inventory-cutoff",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-inventory-cutoff": [
+            1,
+            2
+          ],
+          "cb2-pnl": [
+            0
+          ]
+        },
+        "prompt": "二つの独立した訂正を行います。原価6,000円の組の完成日だけを前月へ直し、販売日は翌月のままです。別の製品は売価14,500円・原価8,200円で、引渡日を基準に販売日を翌月から前月へ直します。他の条件は同じです。前月の営業利益の増加額を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "6300"
+        ],
+        "explanation": "完成日の訂正だけなら原価が仕掛品から製品へ移り、未販売なので利益は変わりません。販売の訂正では14,500−8,200＝6,300円の利益を前月へ移します。"
+      },
+      {
+        "id": "cb-up34-review-3-reverse",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-missing-cell-reconciliation": [
+            1
+          ],
+          "cb2-product-profit": [
+            1
+          ]
+        },
+        "prompt": "工房全体の売上高310,000円、販管費45,000円、営業利益72,000円です。製品Aの売上原価は88,000円。製品Bは販売可能原価125,000円で、月初分も完成分も原価1,000円/個です。他の損益や製品の増減はありません。Bの月末製品数量を個数で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "20"
+        ],
+        "explanation": "全体の売上原価は310,000−45,000−72,000＝193,000円。Bは193,000−88,000＝105,000円を販売したので、月末原価20,000円、数量20個です。"
+      },
+      {
+        "id": "cb-up34-review-3-missing-order",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-missing-cell-reconciliation": [
+            0
+          ]
+        },
+        "prompt": "月初仕掛品25,000円、当月完成原価234,000円、月末仕掛品39,000円が確定しています。完成と残存以外の原価移動なし。当月材料費118,000円、労務費91,000円で、残りが製造経費です。経費の空欄を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "39000"
+        ],
+        "explanation": "完成と月末から全体273,000円を作り、月初25,000円を除くと当月製造費248,000円。材料118,000円と労務91,000円を除いて経費39,000円です。二つの関係を順に使います。"
+      },
+      {
+        "id": "cb-up34-review-3-missing-reverse-product",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          1
+        ],
+        "targetObjectives": {
+          "cb2-missing-cell-reconciliation": [
+            1
+          ]
+        },
+        "prompt": "当月の全体売上高420,000円、販管費68,000円、営業利益94,000円です。Aの売上原価は114,000円。Bの販売可能原価は192,000円で、月初分も完成分も同じ原価1,200円/個です。他の損益や製品の増減はありません。Bの月末製品数量を個数で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "40"
+        ],
+        "explanation": "全体売上原価258,000円からA114,000円を除き、B144,000円です。販売可能原価192,000円との差48,000円が月末。原価1,200円で割ると40個です。"
+      },
+      {
+        "id": "cb-up34-review-3-missing-evidence",
+        "lesson": "cb2-missing-cell-reconciliation",
+        "field": "cost",
+        "objectives": [
+          2
+        ],
+        "targetObjectives": {
+          "cb2-missing-cell-reconciliation": [
+            2
+          ],
+          "cb2-inventory-cutoff": [
+            1
+          ]
+        },
+        "prompt": "未確認の損益表を使うと、月末の製品原価48,000円と計算できました。棚卸票と指定単価を使うと45,000円です。さらに、完成日と販売日の両方に月をまたぐ記録が見つかりました。この時点での判断として適切なのはどれですか。",
+        "options": [
+          "差3,000円をそのまま当月の損失と確定する",
+          "損益表の値を45,000円へ変え、どの記録が違うかは確認しない",
+          "どちらかの数値を正しいと決めず、完了・引渡し・原価明細の対象月を個別に照合する",
+          "二つの原価を平均した46,500円へ確定する"
+        ],
+        "answer": 2,
+        "explanation": "未確認の表と別資料が一致していないため、まず何がいつ完了・販売されたか、どの原価がどの月へ集まるかを確認します。差だけで損失や正しい在庫額を決めず、根拠をそろえて訂正する課題です。"
+      }
+    ],
+    "4": [
+      {
+        "id": "cb-up34-review-4-combined-fee",
+        "lesson": "cb2-contribution",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-contribution": [
+            1
+          ],
+          "cb2-cvp-planning-case": [
+            0
+          ]
+        },
+        "prompt": "月200件を1件2,800円で販売します。材料等1件1,000円、発送1件180円、売上高の15％の手数料、固定費月144,000円で、他の費用や在庫増減はありません。営業利益を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "96000"
+        ],
+        "explanation": "手数料420円を含め単位変動費1,600円、貢献利益1,200円/件です。200件の240,000円から固定費144,000円を引き96,000円。"
+      },
+      {
+        "id": "cb-up34-review-4-capacity",
+        "lesson": "cb2-target-profit",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-target-profit": [
+            2
+          ],
+          "cb2-behavior": [
+            1
+          ]
+        },
+        "prompt": "単位貢献利益は700円、固定費は月180,000円、目標営業利益70,000円です。月350個を超えると固定費が28,000円増えます。単位貢献利益は変わらず、月450個まで販売できます。目標以上にする最小の整数販売個数を答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "398"
+        ],
+        "explanation": "旧固定費で必要357.14…個となり350個の範囲を超えます。増加後の固定費208,000円で278,000÷700＝397.14…個、最小398個です。450個の上限以内でもあります。"
+      },
+      {
+        "id": "cb-up34-review-4-comparison",
+        "lesson": "cb2-safety-changes",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-safety-changes": [
+            1
+          ],
+          "cb2-contribution": [
+            2
+          ]
+        },
+        "prompt": "基準は売価1,600円・単位変動費1,000円・固定費180,000円・月400個です。独立した設備案では固定費が24,000円増え、販売が450個となり、単価は同じです。設備案による営業利益の増加額を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "6000"
+        ],
+        "explanation": "追加50個の貢献利益30,000円から追加固定費24,000円を引き、増加額6,000円です。基準60,000円、設備案66,000円を比べても一致します。"
+      },
+      {
+        "id": "cb-up34-review-4-new-price",
+        "lesson": "cb2-cvp-planning-case",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-cvp-planning-case": [
+            2
+          ],
+          "cb2-target-profit": [
+            1
+          ]
+        },
+        "prompt": "現行の営業利益48,000円を保つ計画です。新しい月固定費は132,000円、受入可能な100人が申し込むという条件で、一人の材料費は900円、手数料は売上高の10％。途中額を丸めず、料金を一円刻みで設定します。必要な最小料金を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "3000"
+        ],
+        "explanation": "一人当たり必要貢献利益1,800円です。売価の90％から材料900円を引いて1,800円残すため、0.9×料金＝2,700円、料金は3,000円となります。"
+      },
+      {
+        "id": "cb-up34-review-4-mix",
+        "lesson": "cb2-mix-planning",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-mix-planning": [
+            1,
+            2
+          ],
+          "cb2-break-even": [
+            2
+          ]
+        },
+        "prompt": "Aの売価1,500円・単位変動費900円、Bの売価2,200円・単位変動費1,300円です。A1個とB2個の構成を保ちます。固定費月122,000円で、Aは60個、Bは100個が販売上限。他の費用なし。この構成で最大数を売ったときの営業利益を符号付き円数で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "-2000"
+        ],
+        "explanation": "Aから60組、Bから50組が上限なので50組です。一組の貢献利益2,400円×50＝120,000円。固定費に2,000円不足し営業利益−2,000円です。",
+        "signed": true
+      },
+      {
+        "id": "cb-up34-review-4-from-two-records",
+        "lesson": "cb2-break-even",
+        "field": "cvp",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "cb2-break-even": [
+            2
+          ],
+          "cb2-behavior": [
+            1
+          ]
+        },
+        "prompt": "同じ売価・単位変動費・固定費の条件で、月250個の営業利益は15,000円、月400個では82,500円でした。固定費を円で答えてください。",
+        "options": [],
+        "answer": 0,
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "97500"
+        ],
+        "explanation": "数量差150個に対し利益が67,500円増えるので単位貢献利益450円です。250個の貢献利益112,500円から営業利益15,000円を除き固定費97,500円。400個でも180,000−82,500＝97,500円です。"
+      }
+    ]
+  }
+}

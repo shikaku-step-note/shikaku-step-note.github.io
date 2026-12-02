@@ -4,16 +4,16 @@
   "qualification": "cost-beginner",
   "title": "変動費と固定費の違い｜費用の計算と条件の変化",
   "description": "費用を変動費と固定費に分け、販売数量から総額を計算します。契約の料金が変わる数量をまたぐときは、使える範囲と新しい条件を確かめます。",
-  "order": 22,
+  "order": 23,
   "unit": 4,
-  "minutes": 82,
+  "minutes": 94,
   "sample": false,
   "subject": "cost",
   "syllabus": [
     2
   ],
   "scopeLabel": "原価計算初級の現行出題範囲に基づく独自教材",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "objectives": [
     "活動量と費用の関係から変動費・固定費を区別する",
     "総額と単位当たりの費用を数量に合わせて計算する",
@@ -218,6 +218,23 @@
 </details>
 </section>
 
+<!-- cb-upgrade-unit34:start -->
+
+関連範囲は、同じ単価や固定費を使える数量の範囲です。月額契約が切り替わる境目では、変動費の増分だけで総費用の差を説明できません。まずその月に当てはまる契約を選びます。
+
+<figure id="cb2-behavior-equipment-capacity" data-cb-visual-type="spatial"><svg viewBox="0 0 440 350" role="img" aria-labelledby="cb2-behavior-equipment-capacity-title cb2-behavior-equipment-capacity-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-behavior-equipment-capacity-title">数量と設備契約</title><desc id="cb2-behavior-equipment-capacity-desc">基本設備の横に追加設備を配置。月500個の範囲を超えた月に固定費の月額が増える。</desc><text x="20" y="28" font-size="20" text-anchor="start">契約の境目で設備が一台増える</text><path d="M35 115 h155 v125 h-155 Z M55 115 V82 h105 v33 M53 240 v18 M172 240 v18" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="60" y="140" width="105" height="55" fill="var(--mint)" stroke="currentColor"/><circle cx="79" cy="167" r="11" fill="var(--paper)" stroke="currentColor"/><circle cx="114" cy="167" r="11" fill="var(--paper)" stroke="currentColor"/><circle cx="149" cy="167" r="11" fill="var(--paper)" stroke="currentColor"/><text x="35" y="285" font-size="18" text-anchor="start">基本の設備</text><path d="M245 115 h155 v125 h-155 Z M265 115 V82 h105 v33 M263 240 v18 M382 240 v18" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><rect x="270" y="140" width="105" height="55" fill="var(--mint)" stroke="currentColor"/><circle cx="289" cy="167" r="11" fill="var(--paper)" stroke="currentColor"/><circle cx="324" cy="167" r="11" fill="var(--paper)" stroke="currentColor"/><circle cx="359" cy="167" r="11" fill="var(--paper)" stroke="currentColor"/><text x="245" y="285" font-size="18" text-anchor="start">追加する設備</text><text x="20" y="65" font-size="18" text-anchor="start">月500個までは基本契約だけ</text><text x="20" y="322" font-size="18" text-anchor="start">501個以上は月額18,000円を追加</text></svg><figcaption>設備の形と配置は模式図です。材料の単価140円と、月の契約額を別に読みます。</figcaption></figure>
+
+<section class="cb-visual-lab" id="cb2-behavior-visual-lab" data-cb-lab aria-labelledby="cb2-behavior-visual-lab-heading">
+<h3 id="cb2-behavior-visual-lab-heading">図・資料の条件を変えて確かめる</h3>
+<p id="cb2-behavior-visual-lab-intro">直前の基本固定費54,000円、501個以上の追加18,000円、材料140円/個の例です。500個と501個の差を、固定費と変動費に分けて読んでください。</p>
+<fieldset data-cb-lab-controls hidden><legend>比較する条件</legend><label for="cb2-behavior-cb-choice-q430"><input type="radio" id="cb2-behavior-cb-choice-q430" name="cb2-behavior-cb-cases" data-cb-lab-choice value="q430" aria-describedby="cb2-behavior-visual-lab-intro" checked>430個を製造する月</label><label for="cb2-behavior-cb-choice-q500"><input type="radio" id="cb2-behavior-cb-choice-q500" name="cb2-behavior-cb-cases" data-cb-lab-choice value="q500" aria-describedby="cb2-behavior-visual-lab-intro">500個を製造する月</label><label for="cb2-behavior-cb-choice-q501"><input type="radio" id="cb2-behavior-cb-choice-q501" name="cb2-behavior-cb-cases" data-cb-lab-choice value="q501" aria-describedby="cb2-behavior-visual-lab-intro">501個を製造する月</label></fieldset>
+<div data-cb-lab-state="q430" data-cb-lab-label="430個を製造する月" data-cb-lab-summary="430個の変動費は60,200円、固定費は54,000円、総費用は114,200円です。この範囲では基本固定費54,000円が同じです。数量を掛けるのは一個当たりの変動費140円です。"><figure id="cb2-behavior-state-q430" data-cb-visual-type="graph"><svg viewBox="0 0 440 233" role="img" aria-labelledby="cb2-behavior-state-q430-title cb2-behavior-state-q430-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-behavior-state-q430-title">数量と契約に対応する総費用</title><desc id="cb2-behavior-state-q430-desc">変動費60,200円。固定費54,000円</desc><text x="20" y="28" font-size="20" text-anchor="start">数量と契約に対応する総費用</text><rect x="20" y="52" width="400" height="42" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="52" width="150.5000" height="42" fill="var(--navy)" stroke="var(--paper)" stroke-width="2"/><rect x="170.5000" y="52" width="135.0000" height="42" fill="var(--teal)" stroke="var(--paper)" stroke-width="2"/><rect x="22" y="115" width="16" height="16" fill="var(--navy)"/><text x="50" y="130" font-size="18" text-anchor="start">変動費</text><text x="420" y="130" font-size="18" text-anchor="end">60,200円</text><rect x="22" y="154" width="16" height="16" fill="var(--teal)"/><text x="50" y="169" font-size="18" text-anchor="start">固定費</text><text x="420" y="169" font-size="18" text-anchor="end">54,000円</text><text x="20" y="221" font-size="18" text-anchor="start">棒の上限160,000円で比較する</text></svg><figcaption>全状態で0〜160,000円の同じ尺度です。棒の全長は総費用、色の内訳は変動費と固定費を示します。</figcaption></figure><p>430個の変動費は60,200円、固定費は54,000円、総費用は114,200円です。この範囲では基本固定費54,000円が同じです。数量を掛けるのは一個当たりの変動費140円です。</p></div>
+<div data-cb-lab-state="q500" data-cb-lab-label="500個を製造する月" data-cb-lab-summary="500個の変動費は70,000円、固定費は54,000円、総費用は124,000円です。この範囲では基本固定費54,000円が同じです。数量を掛けるのは一個当たりの変動費140円です。" hidden><figure id="cb2-behavior-state-q500" data-cb-visual-type="graph"><svg viewBox="0 0 440 233" role="img" aria-labelledby="cb2-behavior-state-q500-title cb2-behavior-state-q500-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-behavior-state-q500-title">数量と契約に対応する総費用</title><desc id="cb2-behavior-state-q500-desc">変動費70,000円。固定費54,000円</desc><text x="20" y="28" font-size="20" text-anchor="start">数量と契約に対応する総費用</text><rect x="20" y="52" width="400" height="42" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="52" width="175.0000" height="42" fill="var(--navy)" stroke="var(--paper)" stroke-width="2"/><rect x="195.0000" y="52" width="135.0000" height="42" fill="var(--teal)" stroke="var(--paper)" stroke-width="2"/><rect x="22" y="115" width="16" height="16" fill="var(--navy)"/><text x="50" y="130" font-size="18" text-anchor="start">変動費</text><text x="420" y="130" font-size="18" text-anchor="end">70,000円</text><rect x="22" y="154" width="16" height="16" fill="var(--teal)"/><text x="50" y="169" font-size="18" text-anchor="start">固定費</text><text x="420" y="169" font-size="18" text-anchor="end">54,000円</text><text x="20" y="221" font-size="18" text-anchor="start">棒の上限160,000円で比較する</text></svg><figcaption>全状態で0〜160,000円の同じ尺度です。棒の全長は総費用、色の内訳は変動費と固定費を示します。</figcaption></figure><p>500個の変動費は70,000円、固定費は54,000円、総費用は124,000円です。この範囲では基本固定費54,000円が同じです。数量を掛けるのは一個当たりの変動費140円です。</p></div>
+<div data-cb-lab-state="q501" data-cb-lab-label="501個を製造する月" data-cb-lab-summary="501個の変動費は70,140円、固定費は72,000円、総費用は142,140円です。501個で契約の範囲が変わるため、一個増やす影響は材料140円と追加固定費18,000円の合計18,140円です。" hidden><figure id="cb2-behavior-state-q501" data-cb-visual-type="graph"><svg viewBox="0 0 440 233" role="img" aria-labelledby="cb2-behavior-state-q501-title cb2-behavior-state-q501-desc" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;fill:var(--ink)"><title id="cb2-behavior-state-q501-title">数量と契約に対応する総費用</title><desc id="cb2-behavior-state-q501-desc">変動費70,140円。固定費72,000円</desc><text x="20" y="28" font-size="20" text-anchor="start">数量と契約に対応する総費用</text><rect x="20" y="52" width="400" height="42" fill="none" stroke="var(--muted)"/><rect x="20.0000" y="52" width="175.3500" height="42" fill="var(--navy)" stroke="var(--paper)" stroke-width="2"/><rect x="195.3500" y="52" width="180.0000" height="42" fill="var(--teal)" stroke="var(--paper)" stroke-width="2"/><rect x="22" y="115" width="16" height="16" fill="var(--navy)"/><text x="50" y="130" font-size="18" text-anchor="start">変動費</text><text x="420" y="130" font-size="18" text-anchor="end">70,140円</text><rect x="22" y="154" width="16" height="16" fill="var(--teal)"/><text x="50" y="169" font-size="18" text-anchor="start">固定費</text><text x="420" y="169" font-size="18" text-anchor="end">72,000円</text><text x="20" y="221" font-size="18" text-anchor="start">棒の上限160,000円で比較する</text></svg><figcaption>全状態で0〜160,000円の同じ尺度です。棒の全長は総費用、色の内訳は変動費と固定費を示します。</figcaption></figure><p>501個の変動費は70,140円、固定費は72,000円、総費用は142,140円です。501個で契約の範囲が変わるため、一個増やす影響は材料140円と追加固定費18,000円の合計18,140円です。</p></div>
+<p class="sr-only" role="status" data-cb-lab-status></p><details class="cb-lab-static"><summary>各条件の計算を文章で読む</summary><dl><dt>430個を製造する月</dt><dd>430個の変動費は60,200円、固定費は54,000円、総費用は114,200円です。この範囲では基本固定費54,000円が同じです。数量を掛けるのは一個当たりの変動費140円です。</dd><dt>500個を製造する月</dt><dd>500個の変動費は70,000円、固定費は54,000円、総費用は124,000円です。この範囲では基本固定費54,000円が同じです。数量を掛けるのは一個当たりの変動費140円です。</dd><dt>501個を製造する月</dt><dd>501個の変動費は70,140円、固定費は72,000円、総費用は142,140円です。501個で契約の範囲が変わるため、一個増やす影響は材料140円と追加固定費18,000円の合計18,140円です。</dd></dl></details></section>
+
+<!-- cb-upgrade-unit34:end -->
+
 ## 自分で計算してから、総額と単位を照合する
 
 練習として、単位変動費150円、固定費72,000円、数量600個の総費用と一個当たり総費用を求めてください。まず変動費は90,000円、総費用は162,000円です。これを600個で割ると270円／個になります。数量900個では総費用207,000円、一個当たり230円です。固定費総額を変えなかったか、一個当たり固定費だけが120円から80円へ下がったかを確かめます。
@@ -274,4 +291,4 @@
 
 ## 公式資料
 
-日本商工会議所の[原価計算初級・出題範囲](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)と[出題内容の説明](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)を2026年10月28日に確認しています。例題と練習問題の数値・文章は本教材の独自作成です。
+日本商工会議所の[原価計算初級・出題範囲](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30genkashokyu.pdf)と[出題内容の説明](https://www.kentei.ne.jp/bookkeeping/ca/point_ca)を2026年12月2日に確認しています。例題と練習問題の数値・文章は本教材の独自作成です。

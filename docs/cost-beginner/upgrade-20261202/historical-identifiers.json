@@ -1,0 +1,1222 @@
+{
+  "base": "73b3d4b99f0b0db7c99e799be7fc7d8ad1a00164",
+  "oldLessonIds": [
+    "cb2-purpose",
+    "cb2-material-use",
+    "cb2-elements",
+    "cb2-traceability",
+    "cb2-departments",
+    "cb2-matched-revenue",
+    "cb2-profit-boundary",
+    "cb2-classification-case",
+    "cb2-materials",
+    "cb2-labor-expenses",
+    "cb2-allocation",
+    "cb2-department-cost-route",
+    "cb2-cost-flow",
+    "cb2-cost-sheet-audit",
+    "cb2-wip",
+    "cb2-finished",
+    "cb2-pnl",
+    "cb2-product-profit",
+    "cb2-services",
+    "cb2-monthly-profit-statement",
+    "cb2-inventory-cutoff",
+    "cb2-behavior",
+    "cb2-contribution",
+    "cb2-break-even",
+    "cb2-target-profit",
+    "cb2-safety-changes",
+    "cb2-cvp-planning-case",
+    "cb2-mix-planning",
+    "cb2-budget",
+    "cb2-sales-variance",
+    "cb2-variance-cases",
+    "cb2-sales-ledger-reconciliation",
+    "cb2-integration"
+  ],
+  "oldTerms": [
+    {
+      "id": "cb2-term-8775f9d",
+      "term": "原価"
+    },
+    {
+      "id": "cb2-term-52739682",
+      "term": "資源"
+    },
+    {
+      "id": "cb2-term-919606d9",
+      "term": "原価計算対象"
+    },
+    {
+      "id": "cb2-term-b2e7eb31",
+      "term": "消費量"
+    },
+    {
+      "id": "cb2-term-534a2a4f",
+      "term": "消費単価"
+    },
+    {
+      "id": "cb2-term-8700f916",
+      "term": "総原価"
+    },
+    {
+      "id": "cb2-term-e224d95e",
+      "term": "単位当たり原価"
+    },
+    {
+      "id": "cb2-term-ec11c65b",
+      "term": "材料費"
+    },
+    {
+      "id": "cb2-term-5d09aaf",
+      "term": "労務費"
+    },
+    {
+      "id": "cb2-term-34ba3a30",
+      "term": "経費"
+    },
+    {
+      "id": "cb2-term-2c8a0c2c",
+      "term": "製造原価"
+    },
+    {
+      "id": "cb2-term-5c4ae1fb",
+      "term": "販売費"
+    },
+    {
+      "id": "cb2-term-9fc6b7f3",
+      "term": "一般管理費"
+    },
+    {
+      "id": "cb2-term-5da1234d",
+      "term": "形態別分類"
+    },
+    {
+      "id": "cb2-term-8f7c61eb",
+      "term": "直接費"
+    },
+    {
+      "id": "cb2-term-5d78c2da",
+      "term": "間接費"
+    },
+    {
+      "id": "cb2-term-480e4043",
+      "term": "直課"
+    },
+    {
+      "id": "cb2-term-80bb91da",
+      "term": "配賦"
+    },
+    {
+      "id": "cb2-term-b6f1a942",
+      "term": "直接材料費"
+    },
+    {
+      "id": "cb2-term-f241522f",
+      "term": "間接労務費"
+    },
+    {
+      "id": "cb2-term-57e538e5",
+      "term": "製造間接費"
+    },
+    {
+      "id": "cb2-term-9a3780f5",
+      "term": "部門"
+    },
+    {
+      "id": "cb2-term-e55d460f",
+      "term": "責任者"
+    },
+    {
+      "id": "cb2-term-748d2c94",
+      "term": "部門別原価"
+    },
+    {
+      "id": "cb2-term-f97e5a1b",
+      "term": "部門共通費"
+    },
+    {
+      "id": "cb2-term-d7d0bf77",
+      "term": "部門別損益"
+    },
+    {
+      "id": "cb2-term-2f7696e0",
+      "term": "予算"
+    },
+    {
+      "id": "cb2-term-760b35b0",
+      "term": "実績"
+    },
+    {
+      "id": "cb2-term-1deb0e9c",
+      "term": "受入数量"
+    },
+    {
+      "id": "cb2-term-cb6c381f",
+      "term": "払出数量"
+    },
+    {
+      "id": "cb2-term-816bfff6",
+      "term": "材料消費額"
+    },
+    {
+      "id": "cb2-term-480f1c00",
+      "term": "材料元帳"
+    },
+    {
+      "id": "cb2-term-68dfc529",
+      "term": "月初材料"
+    },
+    {
+      "id": "cb2-term-54a90b0f",
+      "term": "月末材料"
+    },
+    {
+      "id": "cb2-term-b3262c29",
+      "term": "作業時間"
+    },
+    {
+      "id": "cb2-term-7da5729a",
+      "term": "時間当たり原価"
+    },
+    {
+      "id": "cb2-term-796e40e2",
+      "term": "直接作業時間"
+    },
+    {
+      "id": "cb2-term-7e81b6a9",
+      "term": "間接作業時間"
+    },
+    {
+      "id": "cb2-term-6053607e",
+      "term": "直接労務費"
+    },
+    {
+      "id": "cb2-term-1198a205",
+      "term": "製造経費"
+    },
+    {
+      "id": "cb2-term-4c6c4a3",
+      "term": "減価償却費"
+    },
+    {
+      "id": "cb2-term-2b22c142",
+      "term": "配賦基準"
+    },
+    {
+      "id": "cb2-term-4c55867",
+      "term": "配賦率"
+    },
+    {
+      "id": "cb2-term-b847083f",
+      "term": "基準総量"
+    },
+    {
+      "id": "cb2-term-43f8b270",
+      "term": "機械運転時間"
+    },
+    {
+      "id": "cb2-term-56bd07dc",
+      "term": "製品別配賦額"
+    },
+    {
+      "id": "cb2-term-bf104bae",
+      "term": "直接労務費基準"
+    },
+    {
+      "id": "cb2-term-ca0e2b21",
+      "term": "端数調整"
+    },
+    {
+      "id": "cb2-term-322de307",
+      "term": "勘定"
+    },
+    {
+      "id": "cb2-term-10315eb5",
+      "term": "借方"
+    },
+    {
+      "id": "cb2-term-bd618c5a",
+      "term": "貸方"
+    },
+    {
+      "id": "cb2-term-8b5adcb9",
+      "term": "仕訳"
+    },
+    {
+      "id": "cb2-term-2c54b5d0",
+      "term": "仕掛品"
+    },
+    {
+      "id": "cb2-term-91c0b7cb",
+      "term": "製品"
+    },
+    {
+      "id": "cb2-term-7f8f2d95",
+      "term": "売上原価"
+    },
+    {
+      "id": "cb2-term-9ed77ef5",
+      "term": "月初仕掛品原価"
+    },
+    {
+      "id": "cb2-term-7cff56b8",
+      "term": "当月製造費用"
+    },
+    {
+      "id": "cb2-term-d2d2bed7",
+      "term": "月末仕掛品原価"
+    },
+    {
+      "id": "cb2-term-96b1b8c5",
+      "term": "当月製品製造原価"
+    },
+    {
+      "id": "cb2-term-fbea2418",
+      "term": "原価の保存関係"
+    },
+    {
+      "id": "cb2-term-d193513c",
+      "term": "月初製品原価"
+    },
+    {
+      "id": "cb2-term-4a2a19a4",
+      "term": "完成数量"
+    },
+    {
+      "id": "cb2-term-bac9947b",
+      "term": "販売数量"
+    },
+    {
+      "id": "cb2-term-8b934cf6",
+      "term": "単位原価"
+    },
+    {
+      "id": "cb2-term-c3bfa396",
+      "term": "月末製品原価"
+    },
+    {
+      "id": "cb2-term-215c6417",
+      "term": "数量の保存関係"
+    },
+    {
+      "id": "cb2-term-4b6f2cbd",
+      "term": "損益計算書"
+    },
+    {
+      "id": "cb2-term-a6283d8f",
+      "term": "売上高"
+    },
+    {
+      "id": "cb2-term-2506db75",
+      "term": "売上総利益"
+    },
+    {
+      "id": "cb2-term-c88c97b0",
+      "term": "販売費及び一般管理費"
+    },
+    {
+      "id": "cb2-term-860ec6cf",
+      "term": "営業利益"
+    },
+    {
+      "id": "cb2-term-3b7bf4f6",
+      "term": "売上総利益率"
+    },
+    {
+      "id": "cb2-term-f4170ea6",
+      "term": "営業損失"
+    },
+    {
+      "id": "cb2-term-7fdc991b",
+      "term": "原価明細"
+    },
+    {
+      "id": "cb2-term-ac3376fd",
+      "term": "製品別損益"
+    },
+    {
+      "id": "cb2-term-33664641",
+      "term": "共通販管費"
+    },
+    {
+      "id": "cb2-term-78acbdbc",
+      "term": "売上高比による配賦"
+    },
+    {
+      "id": "cb2-term-e405f8fa",
+      "term": "配賦前利益"
+    },
+    {
+      "id": "cb2-term-9f683254",
+      "term": "製品別営業利益"
+    },
+    {
+      "id": "cb2-term-b3c41833",
+      "term": "行列の検算"
+    },
+    {
+      "id": "cb2-term-d837315f",
+      "term": "サービス別原価"
+    },
+    {
+      "id": "cb2-term-fcbe2189",
+      "term": "原価計算の単位"
+    },
+    {
+      "id": "cb2-term-1c994172",
+      "term": "案件別原価"
+    },
+    {
+      "id": "cb2-term-bd722fcf",
+      "term": "完了した役務の原価"
+    },
+    {
+      "id": "cb2-term-c63c030d",
+      "term": "未完了案件の原価"
+    },
+    {
+      "id": "cb2-term-c1abd3f8",
+      "term": "商品売上原価"
+    },
+    {
+      "id": "cb2-term-9a7e6008",
+      "term": "変動費"
+    },
+    {
+      "id": "cb2-term-3ca2d4ea",
+      "term": "固定費"
+    },
+    {
+      "id": "cb2-term-37604b41",
+      "term": "単位変動費"
+    },
+    {
+      "id": "cb2-term-d3401f3b",
+      "term": "単位固定費"
+    },
+    {
+      "id": "cb2-term-dd544e16",
+      "term": "活動量"
+    },
+    {
+      "id": "cb2-term-f4a85c50",
+      "term": "関連範囲"
+    },
+    {
+      "id": "cb2-term-697765c7",
+      "term": "固変分解"
+    },
+    {
+      "id": "cb2-term-89ee1086",
+      "term": "貢献利益"
+    },
+    {
+      "id": "cb2-term-4296681d",
+      "term": "単位貢献利益"
+    },
+    {
+      "id": "cb2-term-2345da93",
+      "term": "貢献利益率"
+    },
+    {
+      "id": "cb2-term-c378ca1d",
+      "term": "変動費率"
+    },
+    {
+      "id": "cb2-term-1828b08d",
+      "term": "変動販売費"
+    },
+    {
+      "id": "cb2-term-42984856",
+      "term": "固定費回収"
+    },
+    {
+      "id": "cb2-term-c0c0e3db",
+      "term": "損益分岐点"
+    },
+    {
+      "id": "cb2-term-a97b9da",
+      "term": "損益分岐点数量"
+    },
+    {
+      "id": "cb2-term-4e381591",
+      "term": "損益分岐点売上高"
+    },
+    {
+      "id": "cb2-term-ea9b8c46",
+      "term": "黒字"
+    },
+    {
+      "id": "cb2-term-d23faac",
+      "term": "赤字"
+    },
+    {
+      "id": "cb2-term-ca5bcef5",
+      "term": "非赤字数量"
+    },
+    {
+      "id": "cb2-term-4ee03562",
+      "term": "切上げ"
+    },
+    {
+      "id": "cb2-term-7a08032a",
+      "term": "目標営業利益"
+    },
+    {
+      "id": "cb2-term-15bfc839",
+      "term": "必要販売数量"
+    },
+    {
+      "id": "cb2-term-27ad84c",
+      "term": "目標売上高"
+    },
+    {
+      "id": "cb2-term-cdf38cd6",
+      "term": "必要売価"
+    },
+    {
+      "id": "cb2-term-e041a56c",
+      "term": "費用上限"
+    },
+    {
+      "id": "cb2-term-c815988b",
+      "term": "計画条件"
+    },
+    {
+      "id": "cb2-term-c71e208e",
+      "term": "達成可能性"
+    },
+    {
+      "id": "cb2-term-b23c3481",
+      "term": "安全余裕額"
+    },
+    {
+      "id": "cb2-term-698fc803",
+      "term": "安全余裕率"
+    },
+    {
+      "id": "cb2-term-810b2d43",
+      "term": "条件変更"
+    },
+    {
+      "id": "cb2-term-2b504c43",
+      "term": "増分利益"
+    },
+    {
+      "id": "cb2-term-c95df6bd",
+      "term": "追加固定費"
+    },
+    {
+      "id": "cb2-term-b3185973",
+      "term": "感度の比較"
+    },
+    {
+      "id": "cb2-term-fb7af461",
+      "term": "販売構成"
+    },
+    {
+      "id": "cb2-term-fbbf68e4",
+      "term": "予算売上高"
+    },
+    {
+      "id": "cb2-term-39683a9d",
+      "term": "実際売上高"
+    },
+    {
+      "id": "cb2-term-9b60e9f9",
+      "term": "売上高差異"
+    },
+    {
+      "id": "cb2-term-1dcd7c19",
+      "term": "予算達成率"
+    },
+    {
+      "id": "cb2-term-faf69cc5",
+      "term": "予算差額"
+    },
+    {
+      "id": "cb2-term-8dc627a",
+      "term": "対象期間"
+    },
+    {
+      "id": "cb2-term-e5c0fedf",
+      "term": "比較条件"
+    },
+    {
+      "id": "cb2-term-e7abf16d",
+      "term": "販売数量差異"
+    },
+    {
+      "id": "cb2-term-8cb947c9",
+      "term": "販売価格差異"
+    },
+    {
+      "id": "cb2-term-b0c93c0c",
+      "term": "比較用売上高"
+    },
+    {
+      "id": "cb2-term-4e12ab2b",
+      "term": "予算単価"
+    },
+    {
+      "id": "cb2-term-2fa6f7dc",
+      "term": "実際単価"
+    },
+    {
+      "id": "cb2-term-d52b4178",
+      "term": "差異の照合"
+    },
+    {
+      "id": "cb2-term-3dcdb446",
+      "term": "交差項"
+    },
+    {
+      "id": "cb2-term-57d5e534",
+      "term": "製品別差異"
+    },
+    {
+      "id": "cb2-term-5d185941",
+      "term": "差異の集計"
+    },
+    {
+      "id": "cb2-term-574e7787",
+      "term": "相殺"
+    },
+    {
+      "id": "cb2-term-93a37bbb",
+      "term": "平均販売単価"
+    },
+    {
+      "id": "cb2-term-55416ea9",
+      "term": "純販売数量"
+    },
+    {
+      "id": "cb2-term-ddebccbb",
+      "term": "サービス単位"
+    },
+    {
+      "id": "cb2-term-9594a8fb",
+      "term": "分析方式"
+    },
+    {
+      "id": "cb2-term-cd1aeb39",
+      "term": "当月完成品原価"
+    },
+    {
+      "id": "cb2-term-3d7018b5",
+      "term": "配賦額"
+    },
+    {
+      "id": "cb2-term-a34f87a0",
+      "term": "在庫の増減"
+    },
+    {
+      "id": "cb2-term-cb76df16",
+      "term": "損益計算の前提"
+    },
+    {
+      "id": "cb2-term-c8f1e0ab",
+      "term": "CVPの前提"
+    },
+    {
+      "id": "cb2-term-a9b439d7",
+      "term": "総合検算"
+    },
+    {
+      "id": "cb2-term-4cca851f",
+      "term": "受入れ"
+    },
+    {
+      "id": "cb2-term-a20bfa8b",
+      "term": "払出し"
+    },
+    {
+      "id": "cb2-term-6927d6f3",
+      "term": "正味消費量"
+    },
+    {
+      "id": "cb2-term-75d99c0f",
+      "term": "月末残高"
+    },
+    {
+      "id": "cb2-term-92919ce4",
+      "term": "案件番号"
+    },
+    {
+      "id": "cb2-term-40b074fd",
+      "term": "完了記録"
+    },
+    {
+      "id": "cb2-term-b65fd646",
+      "term": "共通費控除前の差額"
+    },
+    {
+      "id": "cb2-term-776cfc5",
+      "term": "期末製品"
+    },
+    {
+      "id": "cb2-term-bf9b21b2",
+      "term": "原票"
+    },
+    {
+      "id": "cb2-term-9211a2ac",
+      "term": "二重計上"
+    }
+  ],
+  "oldChecks": {
+    "cb2-purpose-check": {
+      "version": "cost-2026-unit-1-v3",
+      "questionIds": [
+        "cb2-purpose-q01",
+        "cb2-purpose-q02",
+        "cb2-purpose-q03",
+        "cb2-purpose-q04",
+        "cb2-purpose-q05",
+        "cb2-purpose-q06",
+        "cb2-purpose-q07",
+        "cb2-purpose-q08",
+        "cb2-purpose-q09",
+        "cb2-purpose-q10",
+        "cb2-purpose-q11",
+        "cb2-purpose-q12",
+        "cb2-purpose-q13"
+      ]
+    },
+    "cb2-material-use-check": {
+      "version": "cost-2026-unit-1-v4",
+      "questionIds": [
+        "cb2-material-use-q01",
+        "cb2-material-use-q02",
+        "cb2-material-use-q03",
+        "cb2-material-use-q04",
+        "cb2-material-use-q05",
+        "cb2-material-use-q06"
+      ]
+    },
+    "cb2-elements-check": {
+      "version": "cost-2026-unit-1-v3",
+      "questionIds": [
+        "cb2-elements-q01",
+        "cb2-elements-q02",
+        "cb2-elements-q03",
+        "cb2-elements-q04",
+        "cb2-elements-q05",
+        "cb2-elements-q06",
+        "cb2-elements-q07",
+        "cb2-elements-q08",
+        "cb2-elements-q09",
+        "cb2-elements-q10",
+        "cb2-elements-q11",
+        "cb2-elements-q12",
+        "cb2-elements-q13"
+      ]
+    },
+    "cb2-traceability-check": {
+      "version": "cost-2026-unit-1-v3",
+      "questionIds": [
+        "cb2-traceability-q01",
+        "cb2-traceability-q02",
+        "cb2-traceability-q03",
+        "cb2-traceability-q04",
+        "cb2-traceability-q05",
+        "cb2-traceability-q06",
+        "cb2-traceability-q07",
+        "cb2-traceability-q08",
+        "cb2-traceability-q09",
+        "cb2-traceability-q10",
+        "cb2-traceability-q11",
+        "cb2-traceability-q12",
+        "cb2-traceability-q13"
+      ]
+    },
+    "cb2-departments-check": {
+      "version": "cost-2026-unit-1-v3",
+      "questionIds": [
+        "cb2-departments-q01",
+        "cb2-departments-q02",
+        "cb2-departments-q03",
+        "cb2-departments-q04",
+        "cb2-departments-q05",
+        "cb2-departments-q06",
+        "cb2-departments-q07",
+        "cb2-departments-q08",
+        "cb2-departments-q09",
+        "cb2-departments-q10",
+        "cb2-departments-q11",
+        "cb2-departments-q12",
+        "cb2-departments-q13"
+      ]
+    },
+    "cb2-matched-revenue-check": {
+      "version": "cost-2026-unit-1-v4",
+      "questionIds": [
+        "cb2-matched-revenue-q01",
+        "cb2-matched-revenue-q02",
+        "cb2-matched-revenue-q03",
+        "cb2-matched-revenue-q04",
+        "cb2-matched-revenue-q05",
+        "cb2-matched-revenue-q06"
+      ]
+    },
+    "cb2-profit-boundary-check": {
+      "version": "cost-2026-unit-1-v4",
+      "questionIds": [
+        "cb2-profit-boundary-q01",
+        "cb2-profit-boundary-q02",
+        "cb2-profit-boundary-q03",
+        "cb2-profit-boundary-q04",
+        "cb2-profit-boundary-q05",
+        "cb2-profit-boundary-q06"
+      ]
+    },
+    "cb2-classification-case-check": {
+      "version": "cost-2026-unit-1-v4",
+      "questionIds": [
+        "cb2-classification-case-q01",
+        "cb2-classification-case-q02",
+        "cb2-classification-case-q03",
+        "cb2-classification-case-q04",
+        "cb2-classification-case-q05",
+        "cb2-classification-case-q06"
+      ]
+    },
+    "cb2-materials-check": {
+      "version": "cost-2026-unit-2-v3",
+      "questionIds": [
+        "cb2-materials-q01",
+        "cb2-materials-q02",
+        "cb2-materials-q03",
+        "cb2-materials-q04",
+        "cb2-materials-q05",
+        "cb2-materials-q06",
+        "cb2-materials-q07",
+        "cb2-materials-q08",
+        "cb2-materials-q09",
+        "cb2-materials-q10",
+        "cb2-materials-q11",
+        "cb2-materials-q12",
+        "cb2-materials-q13",
+        "cb2-materials-q14"
+      ]
+    },
+    "cb2-labor-expenses-check": {
+      "version": "cost-2026-unit-2-v3",
+      "questionIds": [
+        "cb2-labor-expenses-q01",
+        "cb2-labor-expenses-q02",
+        "cb2-labor-expenses-q03",
+        "cb2-labor-expenses-q04",
+        "cb2-labor-expenses-q05",
+        "cb2-labor-expenses-q06",
+        "cb2-labor-expenses-q07",
+        "cb2-labor-expenses-q08",
+        "cb2-labor-expenses-q09",
+        "cb2-labor-expenses-q10",
+        "cb2-labor-expenses-q11",
+        "cb2-labor-expenses-q12",
+        "cb2-labor-expenses-q13",
+        "cb2-labor-expenses-q14"
+      ]
+    },
+    "cb2-allocation-check": {
+      "version": "cost-2026-unit-2-v3",
+      "questionIds": [
+        "cb2-allocation-q01",
+        "cb2-allocation-q02",
+        "cb2-allocation-q03",
+        "cb2-allocation-q04",
+        "cb2-allocation-q05",
+        "cb2-allocation-q06",
+        "cb2-allocation-q07",
+        "cb2-allocation-q08",
+        "cb2-allocation-q09",
+        "cb2-allocation-q10",
+        "cb2-allocation-q11",
+        "cb2-allocation-q12",
+        "cb2-allocation-q13",
+        "cb2-allocation-q14"
+      ]
+    },
+    "cb2-department-cost-route-check": {
+      "version": "cost-2026-application-v1",
+      "questionIds": [
+        "cb2-department-cost-route-q01",
+        "cb2-department-cost-route-q02",
+        "cb2-department-cost-route-q03",
+        "cb2-department-cost-route-q04",
+        "cb2-department-cost-route-q05",
+        "cb2-department-cost-route-q06",
+        "cb2-department-cost-route-q07",
+        "cb2-department-cost-route-q08",
+        "cb2-department-cost-route-q09",
+        "cb2-department-cost-route-q10"
+      ]
+    },
+    "cb2-cost-flow-check": {
+      "version": "cost-2026-unit-2-v3",
+      "questionIds": [
+        "cb2-cost-flow-q01",
+        "cb2-cost-flow-q02",
+        "cb2-cost-flow-q03",
+        "cb2-cost-flow-q04",
+        "cb2-cost-flow-q05",
+        "cb2-cost-flow-q06",
+        "cb2-cost-flow-q07",
+        "cb2-cost-flow-q08",
+        "cb2-cost-flow-q09",
+        "cb2-cost-flow-q10",
+        "cb2-cost-flow-q11",
+        "cb2-cost-flow-q12",
+        "cb2-cost-flow-q13",
+        "cb2-cost-flow-q14"
+      ]
+    },
+    "cb2-cost-sheet-audit-check": {
+      "version": "cost-2026-cost-sheet-audit-v1",
+      "questionIds": [
+        "cb2-cost-sheet-audit-q01",
+        "cb2-cost-sheet-audit-q02",
+        "cb2-cost-sheet-audit-q03",
+        "cb2-cost-sheet-audit-q04",
+        "cb2-cost-sheet-audit-q05",
+        "cb2-cost-sheet-audit-q06"
+      ]
+    },
+    "cb2-wip-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-wip-q01",
+        "cb2-wip-q02",
+        "cb2-wip-q03",
+        "cb2-wip-q04",
+        "cb2-wip-q05",
+        "cb2-wip-q06",
+        "cb2-wip-q07",
+        "cb2-wip-q08",
+        "cb2-wip-q09",
+        "cb2-wip-q10",
+        "cb2-wip-q11",
+        "cb2-wip-q12",
+        "cb2-wip-q13"
+      ]
+    },
+    "cb2-finished-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-finished-q01",
+        "cb2-finished-q02",
+        "cb2-finished-q03",
+        "cb2-finished-q04",
+        "cb2-finished-q05",
+        "cb2-finished-q06",
+        "cb2-finished-q07",
+        "cb2-finished-q08",
+        "cb2-finished-q09",
+        "cb2-finished-q10",
+        "cb2-finished-q11",
+        "cb2-finished-q12",
+        "cb2-finished-q13"
+      ]
+    },
+    "cb2-pnl-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-pnl-q01",
+        "cb2-pnl-q02",
+        "cb2-pnl-q03",
+        "cb2-pnl-q04",
+        "cb2-pnl-q05",
+        "cb2-pnl-q06",
+        "cb2-pnl-q07",
+        "cb2-pnl-q08",
+        "cb2-pnl-q09",
+        "cb2-pnl-q10",
+        "cb2-pnl-q11",
+        "cb2-pnl-q12",
+        "cb2-pnl-q13"
+      ]
+    },
+    "cb2-product-profit-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-product-profit-q01",
+        "cb2-product-profit-q02",
+        "cb2-product-profit-q03",
+        "cb2-product-profit-q04",
+        "cb2-product-profit-q05",
+        "cb2-product-profit-q06",
+        "cb2-product-profit-q07",
+        "cb2-product-profit-q08",
+        "cb2-product-profit-q09",
+        "cb2-product-profit-q10",
+        "cb2-product-profit-q11",
+        "cb2-product-profit-q12",
+        "cb2-product-profit-q13"
+      ]
+    },
+    "cb2-services-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-services-q01",
+        "cb2-services-q02",
+        "cb2-services-q03",
+        "cb2-services-q04",
+        "cb2-services-q05",
+        "cb2-services-q06",
+        "cb2-services-q07",
+        "cb2-services-q08",
+        "cb2-services-q09",
+        "cb2-services-q10",
+        "cb2-services-q11",
+        "cb2-services-q12",
+        "cb2-services-q13"
+      ]
+    },
+    "cb2-monthly-profit-statement-check": {
+      "version": "cost-2026-monthly-profit-v1",
+      "questionIds": [
+        "cb2-monthly-profit-statement-q01",
+        "cb2-monthly-profit-statement-q02",
+        "cb2-monthly-profit-statement-q03",
+        "cb2-monthly-profit-statement-q04",
+        "cb2-monthly-profit-statement-q05",
+        "cb2-monthly-profit-statement-q06"
+      ]
+    },
+    "cb2-inventory-cutoff-check": {
+      "version": "cost-2026-application-v1",
+      "questionIds": [
+        "cb2-cutoff-q1",
+        "cb2-cutoff-q2",
+        "cb2-cutoff-q3",
+        "cb2-cutoff-q4",
+        "cb2-cutoff-q5",
+        "cb2-cutoff-q6",
+        "cb2-cutoff-q7",
+        "cb2-cutoff-q8"
+      ]
+    },
+    "cb2-behavior-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-behavior-q01",
+        "cb2-behavior-q02",
+        "cb2-behavior-q03",
+        "cb2-behavior-q04",
+        "cb2-behavior-q05",
+        "cb2-behavior-q06",
+        "cb2-behavior-q07",
+        "cb2-behavior-q08",
+        "cb2-behavior-q09",
+        "cb2-behavior-q10",
+        "cb2-behavior-q11",
+        "cb2-behavior-q12",
+        "cb2-behavior-q13",
+        "cb2-behavior-q14"
+      ]
+    },
+    "cb2-contribution-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-contribution-q01",
+        "cb2-contribution-q02",
+        "cb2-contribution-q03",
+        "cb2-contribution-q04",
+        "cb2-contribution-q05",
+        "cb2-contribution-q06",
+        "cb2-contribution-q07",
+        "cb2-contribution-q08",
+        "cb2-contribution-q09",
+        "cb2-contribution-q10",
+        "cb2-contribution-q11",
+        "cb2-contribution-q12",
+        "cb2-contribution-q13",
+        "cb2-contribution-q14"
+      ]
+    },
+    "cb2-break-even-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-break-even-q01",
+        "cb2-break-even-q02",
+        "cb2-break-even-q03",
+        "cb2-break-even-q04",
+        "cb2-break-even-q05",
+        "cb2-break-even-q06",
+        "cb2-break-even-q07",
+        "cb2-break-even-q08",
+        "cb2-break-even-q09",
+        "cb2-break-even-q10",
+        "cb2-break-even-q11",
+        "cb2-break-even-q12",
+        "cb2-break-even-q13",
+        "cb2-break-even-q14"
+      ]
+    },
+    "cb2-target-profit-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-target-profit-q01",
+        "cb2-target-profit-q02",
+        "cb2-target-profit-q03",
+        "cb2-target-profit-q04",
+        "cb2-target-profit-q05",
+        "cb2-target-profit-q06",
+        "cb2-target-profit-q07",
+        "cb2-target-profit-q08",
+        "cb2-target-profit-q09",
+        "cb2-target-profit-q10",
+        "cb2-target-profit-q11",
+        "cb2-target-profit-q12",
+        "cb2-target-profit-q13",
+        "cb2-target-profit-q14"
+      ]
+    },
+    "cb2-safety-changes-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-safety-changes-q01",
+        "cb2-safety-changes-q02",
+        "cb2-safety-changes-q03",
+        "cb2-safety-changes-q04",
+        "cb2-safety-changes-q05",
+        "cb2-safety-changes-q06",
+        "cb2-safety-changes-q07",
+        "cb2-safety-changes-q08",
+        "cb2-safety-changes-q09",
+        "cb2-safety-changes-q10",
+        "cb2-safety-changes-q11",
+        "cb2-safety-changes-q12",
+        "cb2-safety-changes-q13",
+        "cb2-safety-changes-q14"
+      ]
+    },
+    "cb2-cvp-planning-case-check": {
+      "version": "cost-2026-cvp-planning-v1",
+      "questionIds": [
+        "cb2-cvp-planning-case-q01",
+        "cb2-cvp-planning-case-q02",
+        "cb2-cvp-planning-case-q03",
+        "cb2-cvp-planning-case-q04",
+        "cb2-cvp-planning-case-q05",
+        "cb2-cvp-planning-case-q06"
+      ]
+    },
+    "cb2-mix-planning-check": {
+      "version": "cost-2026-application-v1",
+      "questionIds": [
+        "cb2-mix-planning-q01",
+        "cb2-mix-planning-q02",
+        "cb2-mix-planning-q03",
+        "cb2-mix-planning-q04",
+        "cb2-mix-planning-q05",
+        "cb2-mix-planning-q06",
+        "cb2-mix-planning-q07",
+        "cb2-mix-planning-q08",
+        "cb2-mix-planning-q09",
+        "cb2-mix-planning-q10"
+      ]
+    },
+    "cb2-budget-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-budget-q01",
+        "cb2-budget-q02",
+        "cb2-budget-q03",
+        "cb2-budget-q04",
+        "cb2-budget-q05",
+        "cb2-budget-q06",
+        "cb2-budget-q07",
+        "cb2-budget-q08",
+        "cb2-budget-q09",
+        "cb2-budget-q10",
+        "cb2-budget-q11",
+        "cb2-budget-q12",
+        "cb2-budget-q13",
+        "cb2-budget-q14"
+      ]
+    },
+    "cb2-sales-variance-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-sales-variance-q01",
+        "cb2-sales-variance-q02",
+        "cb2-sales-variance-q03",
+        "cb2-sales-variance-q04",
+        "cb2-sales-variance-q05",
+        "cb2-sales-variance-q06",
+        "cb2-sales-variance-q07",
+        "cb2-sales-variance-q08",
+        "cb2-sales-variance-q09",
+        "cb2-sales-variance-q10",
+        "cb2-sales-variance-q11",
+        "cb2-sales-variance-q12",
+        "cb2-sales-variance-q13",
+        "cb2-sales-variance-q14"
+      ]
+    },
+    "cb2-variance-cases-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-variance-cases-q01",
+        "cb2-variance-cases-q02",
+        "cb2-variance-cases-q03",
+        "cb2-variance-cases-q04",
+        "cb2-variance-cases-q05",
+        "cb2-variance-cases-q06",
+        "cb2-variance-cases-q07",
+        "cb2-variance-cases-q08",
+        "cb2-variance-cases-q09",
+        "cb2-variance-cases-q10",
+        "cb2-variance-cases-q11",
+        "cb2-variance-cases-q12",
+        "cb2-variance-cases-q13",
+        "cb2-variance-cases-q14"
+      ]
+    },
+    "cb2-sales-ledger-reconciliation-check": {
+      "version": "cost-2026-application-v1",
+      "questionIds": [
+        "cb2-sales-ledger-reconciliation-q01",
+        "cb2-sales-ledger-reconciliation-q02",
+        "cb2-sales-ledger-reconciliation-q03",
+        "cb2-sales-ledger-reconciliation-q04",
+        "cb2-sales-ledger-reconciliation-q05",
+        "cb2-sales-ledger-reconciliation-q06",
+        "cb2-sales-ledger-reconciliation-q07",
+        "cb2-sales-ledger-reconciliation-q08",
+        "cb2-sales-ledger-reconciliation-q09"
+      ]
+    },
+    "cb2-integration-check": {
+      "version": "cost-2026-v2",
+      "questionIds": [
+        "cb2-integration-q01",
+        "cb2-integration-q02",
+        "cb2-integration-q03",
+        "cb2-integration-q04",
+        "cb2-integration-q05",
+        "cb2-integration-q06",
+        "cb2-integration-q07",
+        "cb2-integration-q08",
+        "cb2-integration-q09",
+        "cb2-integration-q10",
+        "cb2-integration-q11",
+        "cb2-integration-q12",
+        "cb2-integration-q13",
+        "cb2-integration-q14"
+      ]
+    }
+  },
+  "oldReviewCounts": {
+    "unit-1": 22,
+    "unit-2": 23,
+    "unit-3": 23,
+    "unit-4": 24,
+    "unit-5": 24,
+    "all": 31
+  },
+  "oldLessonQuestions": 378
+}

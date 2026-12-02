@@ -51,7 +51,7 @@ export async function GET() {
         url: href(`qualifications/${l.data.qualification}/${l.data.stableId}/`),
         keywords: [...new Set([
           ...l.data.keywords,
-          ...(['it-passport', 'boki-beginner'].includes(l.data.qualification)
+          ...(['it-passport', 'boki-beginner', 'cost-beginner'].includes(l.data.qualification)
             ? [...l.data.glossary.map((term) => term.term), ...l.data.inlineGlossary.map((term) => term.term)]
             : []),
           qualifications.find((q) => q.id === l.data.qualification)!.name,

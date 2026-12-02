@@ -1,0 +1,270 @@
+{
+  "checkedOn": "2026-12-02",
+  "productionBuild": true,
+  "typeCheck": {
+    "errors": 0,
+    "warnings": 0,
+    "hints": 0
+  },
+  "regressionTests": {
+    "passed": 110,
+    "failed": 0
+  },
+  "indexNowUnitTests": {
+    "passed": 3,
+    "failed": 0
+  },
+  "staticVerification": {
+    "htmlPages": 1258,
+    "sitemapURLs": 439,
+    "localReferences": 35861,
+    "publishedLessons": 373,
+    "intentionalNoindexSamples": 17,
+    "eligibleAdSensePages": 417
+  },
+  "visualSweep": {
+    "lessons": 34,
+    "states": 102,
+    "viewports": [
+      1365,
+      320
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "reducedMotion": true,
+    "applicationErrors": [],
+    "overflowOrClipping": [],
+    "generatedScenesLoaded": 4
+  },
+  "functional": {
+    "lessonQuestions": 30,
+    "journalQuestions": 2,
+    "numericQuestions": 14,
+    "fullwidthInputs": true,
+    "partialAnswerReload": true,
+    "bookmarkReload": true,
+    "hoverTouchAndPinnedTerms": true,
+    "canonicalSharing": true,
+    "copy": true,
+    "noJS": true,
+    "twoTimedMocks": true,
+    "expiryAfterBackgroundAndReopening": true,
+    "invalidBackupRejected": true,
+    "mergeReplaceRoundtrip": true,
+    "resetCancel": true,
+    "backupFormat": 5,
+    "errors": []
+  },
+  "migrationAndAccessibility": {
+    "oldVersion4MigratedTo5": true,
+    "all33OldCompletionsRetained": true,
+    "newChapterNotAutoCompleted": true,
+    "archivedUnknownRecordRetained": true,
+    "glossaryAndReviewSeparateResultsAfterReload": true,
+    "newLessonSearchAndEmptyState": true,
+    "keyboardActivity": true,
+    "axe": [
+      {
+        "path": "",
+        "violations": []
+      },
+      {
+        "path": "cb2-missing-cell-reconciliation/",
+        "violations": []
+      },
+      {
+        "path": "tests/cb2-mock-a/",
+        "violations": []
+      }
+    ]
+  },
+  "browserRestart": {
+    "bookmarkAndStudyingStatusAndPartialAnswerSurviveFullBrowserRestart": true
+  },
+  "unavailableStorage": {
+    "unavailableStorageExplained": true,
+    "backupAdvice": true
+  },
+  "printStates": [
+    {
+      "id": "cb2-missing-cell-reconciliation",
+      "allStatesPrinted": true
+    },
+    {
+      "id": "cb2-material-use",
+      "allStatesPrinted": true
+    },
+    {
+      "id": "cb2-break-even",
+      "allStatesPrinted": true
+    },
+    {
+      "id": "cb2-integration",
+      "allStatesPrinted": true
+    }
+  ],
+  "notes": [
+    "Third-party ad requests were blocked only in isolated test browsers.",
+    "Deadline expiry used an absolute deadline plus controlled41minutes and reopening; physical OS sleep was not tested.",
+    "NLP lint unavailable because sudachipy was missing; manual full-prose editorial and separate review used.",
+    "Final affected-figure sweep has no labels below the10.5CSSpx diagnostic threshold at320px. SVG zoom and static text remain available."
+  ],
+  "tabletWideAndLargeText": [
+    {
+      "id": "cb2-allocation",
+      "width": 768,
+      "theme": "dark"
+    },
+    {
+      "id": "cb2-allocation",
+      "width": 1920,
+      "theme": "dark"
+    },
+    {
+      "id": "cb2-allocation",
+      "textScale": "200%",
+      "focus": {
+        "tag": "SUMMARY",
+        "outline": "solid"
+      }
+    },
+    {
+      "id": "cb2-missing-cell-reconciliation",
+      "width": 768,
+      "theme": "dark"
+    },
+    {
+      "id": "cb2-missing-cell-reconciliation",
+      "width": 1920,
+      "theme": "dark"
+    },
+    {
+      "id": "cb2-missing-cell-reconciliation",
+      "textScale": "200%",
+      "focus": {
+        "tag": "SUMMARY",
+        "outline": "solid"
+      }
+    },
+    {
+      "id": "cb2-sales-variance",
+      "width": 768,
+      "theme": "dark"
+    },
+    {
+      "id": "cb2-sales-variance",
+      "width": 1920,
+      "theme": "dark"
+    },
+    {
+      "id": "cb2-sales-variance",
+      "textScale": "200%",
+      "focus": {
+        "tag": "SUMMARY",
+        "outline": "solid"
+      }
+    }
+  ],
+  "pdfPages": [
+    {
+      "id": "cb2-break-even",
+      "pages": 16,
+      "blankPages": [],
+      "japanesePages": 16,
+      "renderedPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "cb2-integration",
+      "pages": 20,
+      "blankPages": [],
+      "japanesePages": 20,
+      "renderedPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "cb2-material-use",
+      "pages": 14,
+      "blankPages": [],
+      "japanesePages": 14,
+      "renderedPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "cb2-missing-cell-reconciliation",
+      "pages": 16,
+      "blankPages": [],
+      "japanesePages": 16,
+      "renderedPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  ]
+}

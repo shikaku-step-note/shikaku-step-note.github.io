@@ -1,0 +1,824 @@
+{
+  "checkedAt": "2026-12-02",
+  "environment": "Astro dev http://127.0.0.1:4899/; isolated CLI browser cb-author34; third-party ad requests deliberately blocked",
+  "chapters": 15,
+  "viewports": [
+    320,
+    1280
+  ],
+  "stateChecks": 90,
+  "issues": [],
+  "note": "Initial live region intentionally empty to avoid unsolicited announcement; changed states announce Japanese reasoning. Every checked radio matches sole visible state. Download originally captured through local preview. Production/theme/print/no-JS checks remain root integration responsibility.",
+  "results": [
+    {
+      "id": "cb2-wip",
+      "width": 320,
+      "states": [
+        {
+          "key": "baseline",
+          "status": "",
+          "checked": "baseline",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "all-finished",
+          "status": "Rも月内に必要な検査に合格していたと条件を変えると、51,000円も完成へ移ります。完成原価159,000円、月末仕掛品0円です。原価の総額を新たに増やす処理ではありません。",
+          "checked": "all-finished",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "wrong-input",
+          "status": "元の条件ではRの検査合格は翌月です。入力名だけで完成へ移すと、完成159,000円・仕掛品0円と合計は合いますが、R51,000円の置き場所を誤ります。検査記録へ戻って108,000円・51,000円へ直します。",
+          "checked": "wrong-input",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-finished",
+      "width": 320,
+      "states": [
+        {
+          "key": "original",
+          "status": "",
+          "checked": "original",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "corrected",
+          "status": "売上原価は74,720円、月末製品は24,480円です。販売は計76個で変わりません。残るX3個とY21個を、それぞれ880円と1,040円で評価し、合計99,200円を照合します。",
+          "checked": "corrected",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "wrong-price",
+          "status": "売上原価は74,240円、月末製品は24,960円です。24個へ一律1,040円を掛けると、Xの8個まで高い単価になります。合計99,200円に戻っても、ロット別の対応が違うため正しい評価ではありません。",
+          "checked": "wrong-price",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-pnl",
+      "width": 320,
+      "states": [
+        {
+          "key": "draft",
+          "status": "",
+          "checked": "draft",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "reclass",
+          "status": "売上総利益は40,000円、販管費は15,000円、営業利益は25,000円です。組替えだけでは同じ月の総費用は変わらず、営業利益25,000円を保ちます。",
+          "checked": "reclass",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "period",
+          "status": "売上総利益は40,000円、販管費は12,500円、営業利益は27,500円です。翌月広告費を当月から外すため、当月の総費用が2,500円減り、営業利益が同額増えます。",
+          "checked": "period",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-product-profit",
+      "width": 320,
+      "states": [
+        {
+          "key": "sales",
+          "status": "",
+          "checked": "sales",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "hours",
+          "status": "Aの営業利益55,800円、B46,000円、合計101,800円です。指定する基準が変わると、製品別の負担額と利益が変わります。この共通販管費は当月全額を引く条件なので、合計利益は同じです。",
+          "checked": "hours",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "all-a",
+          "status": "Aの営業利益41,000円、B60,800円、合計101,800円です。共通費37,000円を配り切っても、売上高比という指定に反しています。全体の利益だけでは検出できない誤りです。",
+          "checked": "all-a",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-services",
+      "width": 320,
+      "states": [
+        {
+          "key": "all-use",
+          "status": "",
+          "checked": "all-use",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "only-a",
+          "status": "Aの完了原価31,000円、Bの繰越原価11,000円、営業利益15,000円です。配賦は設備を使った時間で行い、その後に完了した原価と未完了で残す原価を分けます。",
+          "checked": "only-a",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "ignored-b",
+          "status": "Aの完了原価31,000円、Bの繰越原価11,000円、営業利益15,000円です。Bが設備を使った時間を除くと、Aへ3,000円を余分に負担させます。計算額が「Bは使わない」条件と同じでも、資料の事実に反するので誤りです。",
+          "checked": "ignored-b",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-monthly-profit-statement",
+      "width": 320,
+      "states": [
+        {
+          "key": "original",
+          "status": "",
+          "checked": "original",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "wip",
+          "status": "Aの完成原価44,000円、売上原価38,000円、営業利益25,500円です。仕掛品を増やすと、製品へ移す完成原価から変わります。",
+          "checked": "wip",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "fg",
+          "status": "Aの完成原価46,000円、売上原価38,000円、営業利益25,500円です。製品残高だけの訂正では完成原価は46,000円のままです。売上原価から先の行が変わります。",
+          "checked": "fg",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-missing-cell-reconciliation",
+      "width": 320,
+      "states": [
+        {
+          "key": "profit",
+          "status": "",
+          "checked": "profit",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "records",
+          "status": "Yの月末製品は63,000円・42個、全体の営業利益は89,000円です。独立した記録でYの販売58個と他の条件が正しいと確認したため、集計途中の営業利益を89,000円へ直せます。",
+          "checked": "records",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "conflict",
+          "status": "利益86,000円からはYの月末40個、販売58個の記録からは月末42個になります。どちらも未確認なので、この時点で一方へ決めません。対象月や引渡記録・原価明細を照合し、どの条件を確定できるかを調べます。",
+          "checked": "conflict",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-inventory-cutoff",
+      "width": 320,
+      "states": [
+        {
+          "key": "draft",
+          "status": "",
+          "checked": "draft",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "completion",
+          "status": "原価12,000円を仕掛品から製品へ移します。引渡日は7月10日のままなので、6月の売上原価120,000円と営業利益66,000円は変わりません。",
+          "checked": "completion",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "delivery",
+          "status": "この条件では同じ一組の売価18,000円も7月に記録していたとします。売上18,000円と対応原価12,000円を6月へ移し、営業利益は6,000円増え72,000円です。完成日だけの訂正と区別します。",
+          "checked": "delivery",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-behavior",
+      "width": 320,
+      "states": [
+        {
+          "key": "q430",
+          "status": "",
+          "checked": "q430",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "q500",
+          "status": "500個の変動費は70,000円、固定費は54,000円、総費用は124,000円です。この範囲では基本固定費54,000円が同じです。数量を掛けるのは一個当たりの変動費140円です。",
+          "checked": "q500",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "q501",
+          "status": "501個の変動費は70,140円、固定費は72,000円、総費用は142,140円です。501個で契約の範囲が変わるため、一個増やす影響は材料140円と追加固定費18,000円の合計18,140円です。",
+          "checked": "q501",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-contribution",
+      "width": 320,
+      "states": [
+        {
+          "key": "shop",
+          "status": "",
+          "checked": "shop",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "web",
+          "status": "1個の売上1,800円から材料700円と手数料180円を引き、貢献利益は920円です。ここでは固定費をまだ引いていません。月の販売数を掛けた後で、月額の固定費を一回だけ引きます。",
+          "checked": "web",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "fee20",
+          "status": "1個の売上1,800円から材料700円と手数料360円を引き、貢献利益は740円です。売価が店頭より高くても、20％の手数料なら残る額は店頭800円を下回ります。経路の名前や売価だけで判断しません。",
+          "checked": "fee20",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-break-even",
+      "width": 320,
+      "states": [
+        {
+          "key": "q500",
+          "status": "",
+          "checked": "q500",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "q501",
+          "status": "501個では固定費330,000円、営業利益-104,550円です。固定費を選ぶ根拠は販売数量です。旧契約で計算した約533.33個は500個以下の範囲に入らず、採用できません。",
+          "checked": "q501",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "q734",
+          "status": "734個では固定費330,000円、営業利益300円です。733個なら150円の赤字ですが、734個なら300円の黒字です。501個以上の契約範囲で赤字を避ける最小の整数になります。",
+          "checked": "q734",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-target-profit",
+      "width": 320,
+      "states": [
+        {
+          "key": "p1587",
+          "status": "",
+          "checked": "p1587",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "p1588",
+          "status": "一件当たりの貢献利益は900.4円、80件で72,032円です。固定費54,000円を引くと営業利益18,032円。目標18,000円を満たします。20％の条件では一円安い候補が届かないことも確かめます。",
+          "checked": "p1588",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "fixed-fee",
+          "status": "一件当たりの貢献利益は900円、80件で72,000円です。固定費54,000円を引くと営業利益18,000円。手数料が円額で一定なら、売価を変えても200円のままです。20％の式とは別の契約なので、同じ割り算を使いません。",
+          "checked": "fixed-fee",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-safety-changes",
+      "width": 320,
+      "states": [
+        {
+          "key": "s400000",
+          "status": "",
+          "checked": "s400000",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "s350000",
+          "status": "売上高350,000円で、案Aの営業利益は12,000円、案Bは18,000円です。両案の分岐点は320,000円ですが、売上の変化に対する利益の傾きは同じではありません。安全余裕率だけで損益の変化額を決めません。",
+          "checked": "s350000",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "s300000",
+          "status": "売上高300,000円で、案Aの営業利益は-8,000円、案Bは-12,000円です。共通の分岐点320,000円を下回るため両案とも赤字です。案Bは売上1円当たりの利益変化が大きく、損失も大きくなります。",
+          "checked": "s300000",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-cvp-planning-case",
+      "width": 320,
+      "states": [
+        {
+          "key": "current",
+          "status": "",
+          "checked": "current",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "proposal",
+          "status": "55人なら一人当たり貢献利益1,800円、営業利益21,000円です。現行より分岐点が低くなっても、この見込み人数で同じ利益を残せるかは別に計算します。",
+          "checked": "proposal",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "maintain",
+          "status": "62人なら一人当たり貢献利益1,800円、営業利益33,600円です。現行の33,000円を超えます。ただし値上げ案の受入上限60人という条件では実行できない人数です。利益式と人数の制約を両方満たす必要があります。",
+          "checked": "maintain",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-mix-planning",
+      "width": 320,
+      "states": [
+        {
+          "key": "base",
+          "status": "",
+          "checked": "base",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "limit",
+          "status": "A180個とB90個から貢献利益171,000円が得られ、固定費180,500円を引くと営業利益-9,500円です。Bの上限90個がある条件では90組までです。Aに余りがあっても、2対1の構成のままBを追加することはできません。",
+          "checked": "limit",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "different",
+          "status": "A70個とB140個から貢献利益182,000円が得られ、固定費180,500円を引くと営業利益1,500円です。構成が変わるので、一組の売上高も貢献利益も別に計算します。最初の47.5％を使い続けません。",
+          "checked": "different",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-wip",
+      "width": 1280,
+      "states": [
+        {
+          "key": "baseline",
+          "status": "",
+          "checked": "baseline",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "all-finished",
+          "status": "Rも月内に必要な検査に合格していたと条件を変えると、51,000円も完成へ移ります。完成原価159,000円、月末仕掛品0円です。原価の総額を新たに増やす処理ではありません。",
+          "checked": "all-finished",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "wrong-input",
+          "status": "元の条件ではRの検査合格は翌月です。入力名だけで完成へ移すと、完成159,000円・仕掛品0円と合計は合いますが、R51,000円の置き場所を誤ります。検査記録へ戻って108,000円・51,000円へ直します。",
+          "checked": "wrong-input",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-finished",
+      "width": 1280,
+      "states": [
+        {
+          "key": "original",
+          "status": "",
+          "checked": "original",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "corrected",
+          "status": "売上原価は74,720円、月末製品は24,480円です。販売は計76個で変わりません。残るX3個とY21個を、それぞれ880円と1,040円で評価し、合計99,200円を照合します。",
+          "checked": "corrected",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "wrong-price",
+          "status": "売上原価は74,240円、月末製品は24,960円です。24個へ一律1,040円を掛けると、Xの8個まで高い単価になります。合計99,200円に戻っても、ロット別の対応が違うため正しい評価ではありません。",
+          "checked": "wrong-price",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-pnl",
+      "width": 1280,
+      "states": [
+        {
+          "key": "draft",
+          "status": "",
+          "checked": "draft",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "reclass",
+          "status": "売上総利益は40,000円、販管費は15,000円、営業利益は25,000円です。組替えだけでは同じ月の総費用は変わらず、営業利益25,000円を保ちます。",
+          "checked": "reclass",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "period",
+          "status": "売上総利益は40,000円、販管費は12,500円、営業利益は27,500円です。翌月広告費を当月から外すため、当月の総費用が2,500円減り、営業利益が同額増えます。",
+          "checked": "period",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-product-profit",
+      "width": 1280,
+      "states": [
+        {
+          "key": "sales",
+          "status": "",
+          "checked": "sales",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "hours",
+          "status": "Aの営業利益55,800円、B46,000円、合計101,800円です。指定する基準が変わると、製品別の負担額と利益が変わります。この共通販管費は当月全額を引く条件なので、合計利益は同じです。",
+          "checked": "hours",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "all-a",
+          "status": "Aの営業利益41,000円、B60,800円、合計101,800円です。共通費37,000円を配り切っても、売上高比という指定に反しています。全体の利益だけでは検出できない誤りです。",
+          "checked": "all-a",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-services",
+      "width": 1280,
+      "states": [
+        {
+          "key": "all-use",
+          "status": "",
+          "checked": "all-use",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "only-a",
+          "status": "Aの完了原価31,000円、Bの繰越原価11,000円、営業利益15,000円です。配賦は設備を使った時間で行い、その後に完了した原価と未完了で残す原価を分けます。",
+          "checked": "only-a",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "ignored-b",
+          "status": "Aの完了原価31,000円、Bの繰越原価11,000円、営業利益15,000円です。Bが設備を使った時間を除くと、Aへ3,000円を余分に負担させます。計算額が「Bは使わない」条件と同じでも、資料の事実に反するので誤りです。",
+          "checked": "ignored-b",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-monthly-profit-statement",
+      "width": 1280,
+      "states": [
+        {
+          "key": "original",
+          "status": "",
+          "checked": "original",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "wip",
+          "status": "Aの完成原価44,000円、売上原価38,000円、営業利益25,500円です。仕掛品を増やすと、製品へ移す完成原価から変わります。",
+          "checked": "wip",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "fg",
+          "status": "Aの完成原価46,000円、売上原価38,000円、営業利益25,500円です。製品残高だけの訂正では完成原価は46,000円のままです。売上原価から先の行が変わります。",
+          "checked": "fg",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-missing-cell-reconciliation",
+      "width": 1280,
+      "states": [
+        {
+          "key": "profit",
+          "status": "",
+          "checked": "profit",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "records",
+          "status": "Yの月末製品は63,000円・42個、全体の営業利益は89,000円です。独立した記録でYの販売58個と他の条件が正しいと確認したため、集計途中の営業利益を89,000円へ直せます。",
+          "checked": "records",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "conflict",
+          "status": "利益86,000円からはYの月末40個、販売58個の記録からは月末42個になります。どちらも未確認なので、この時点で一方へ決めません。対象月や引渡記録・原価明細を照合し、どの条件を確定できるかを調べます。",
+          "checked": "conflict",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-inventory-cutoff",
+      "width": 1280,
+      "states": [
+        {
+          "key": "draft",
+          "status": "",
+          "checked": "draft",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "completion",
+          "status": "原価12,000円を仕掛品から製品へ移します。引渡日は7月10日のままなので、6月の売上原価120,000円と営業利益66,000円は変わりません。",
+          "checked": "completion",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "delivery",
+          "status": "この条件では同じ一組の売価18,000円も7月に記録していたとします。売上18,000円と対応原価12,000円を6月へ移し、営業利益は6,000円増え72,000円です。完成日だけの訂正と区別します。",
+          "checked": "delivery",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-behavior",
+      "width": 1280,
+      "states": [
+        {
+          "key": "q430",
+          "status": "",
+          "checked": "q430",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "q500",
+          "status": "500個の変動費は70,000円、固定費は54,000円、総費用は124,000円です。この範囲では基本固定費54,000円が同じです。数量を掛けるのは一個当たりの変動費140円です。",
+          "checked": "q500",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "q501",
+          "status": "501個の変動費は70,140円、固定費は72,000円、総費用は142,140円です。501個で契約の範囲が変わるため、一個増やす影響は材料140円と追加固定費18,000円の合計18,140円です。",
+          "checked": "q501",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-contribution",
+      "width": 1280,
+      "states": [
+        {
+          "key": "shop",
+          "status": "",
+          "checked": "shop",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "web",
+          "status": "1個の売上1,800円から材料700円と手数料180円を引き、貢献利益は920円です。ここでは固定費をまだ引いていません。月の販売数を掛けた後で、月額の固定費を一回だけ引きます。",
+          "checked": "web",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "fee20",
+          "status": "1個の売上1,800円から材料700円と手数料360円を引き、貢献利益は740円です。売価が店頭より高くても、20％の手数料なら残る額は店頭800円を下回ります。経路の名前や売価だけで判断しません。",
+          "checked": "fee20",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-break-even",
+      "width": 1280,
+      "states": [
+        {
+          "key": "q500",
+          "status": "",
+          "checked": "q500",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "q501",
+          "status": "501個では固定費330,000円、営業利益-104,550円です。固定費を選ぶ根拠は販売数量です。旧契約で計算した約533.33個は500個以下の範囲に入らず、採用できません。",
+          "checked": "q501",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "q734",
+          "status": "734個では固定費330,000円、営業利益300円です。733個なら150円の赤字ですが、734個なら300円の黒字です。501個以上の契約範囲で赤字を避ける最小の整数になります。",
+          "checked": "q734",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-target-profit",
+      "width": 1280,
+      "states": [
+        {
+          "key": "p1587",
+          "status": "",
+          "checked": "p1587",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "p1588",
+          "status": "一件当たりの貢献利益は900.4円、80件で72,032円です。固定費54,000円を引くと営業利益18,032円。目標18,000円を満たします。20％の条件では一円安い候補が届かないことも確かめます。",
+          "checked": "p1588",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "fixed-fee",
+          "status": "一件当たりの貢献利益は900円、80件で72,000円です。固定費54,000円を引くと営業利益18,000円。手数料が円額で一定なら、売価を変えても200円のままです。20％の式とは別の契約なので、同じ割り算を使いません。",
+          "checked": "fixed-fee",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-safety-changes",
+      "width": 1280,
+      "states": [
+        {
+          "key": "s400000",
+          "status": "",
+          "checked": "s400000",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "s350000",
+          "status": "売上高350,000円で、案Aの営業利益は12,000円、案Bは18,000円です。両案の分岐点は320,000円ですが、売上の変化に対する利益の傾きは同じではありません。安全余裕率だけで損益の変化額を決めません。",
+          "checked": "s350000",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "s300000",
+          "status": "売上高300,000円で、案Aの営業利益は-8,000円、案Bは-12,000円です。共通の分岐点320,000円を下回るため両案とも赤字です。案Bは売上1円当たりの利益変化が大きく、損失も大きくなります。",
+          "checked": "s300000",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-cvp-planning-case",
+      "width": 1280,
+      "states": [
+        {
+          "key": "current",
+          "status": "",
+          "checked": "current",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "proposal",
+          "status": "55人なら一人当たり貢献利益1,800円、営業利益21,000円です。現行より分岐点が低くなっても、この見込み人数で同じ利益を残せるかは別に計算します。",
+          "checked": "proposal",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "maintain",
+          "status": "62人なら一人当たり貢献利益1,800円、営業利益33,600円です。現行の33,000円を超えます。ただし値上げ案の受入上限60人という条件では実行できない人数です。利益式と人数の制約を両方満たす必要があります。",
+          "checked": "maintain",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    },
+    {
+      "id": "cb2-mix-planning",
+      "width": 1280,
+      "states": [
+        {
+          "key": "base",
+          "status": "",
+          "checked": "base",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "limit",
+          "status": "A180個とB90個から貢献利益171,000円が得られ、固定費180,500円を引くと営業利益-9,500円です。Bの上限90個がある条件では90組までです。Aに余りがあっても、2対1の構成のままBを追加することはできません。",
+          "checked": "limit",
+          "overflow": false,
+          "svgTextOutside": []
+        },
+        {
+          "key": "different",
+          "status": "A70個とB140個から貢献利益182,000円が得られ、固定費180,500円を引くと営業利益1,500円です。構成が変わるので、一組の売上高も貢献利益も別に計算します。最初の47.5％を使い続けません。",
+          "checked": "different",
+          "overflow": false,
+          "svgTextOutside": []
+        }
+      ]
+    }
+  ]
+}
