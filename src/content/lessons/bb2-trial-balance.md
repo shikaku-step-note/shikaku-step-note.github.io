@@ -1,24 +1,87 @@
 ---
 {
-  "stableId":"bb2-trial-balance","qualification":"boki-beginner","title":"合計・残高・合計残高試算表を作って照合する",
-  "description":"合計試算表・残高試算表・合計残高試算表の違いを、同じ元帳から作って学びます。残高がゼロでも合計に出る理由や、貸借の一致では見つからない誤りも確かめます。",
-  "order": 25,"minutes":85,"sample":false,"unit":6,"subject":"basics","syllabus":[3],"scopeLabel":"2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）","updated":"2026-11-18",
-  "objectives":["勘定の借方合計・貸方合計から残高の金額と側を判断する","三種類の試算表を同じ資料から作成する","貸借一致で見つかる誤りと見つからない誤りを区別する"],
-  "prerequisite":"仕訳から総勘定元帳への転記と、資産・負債・純資産・収益・費用の勘定記入法則を復習してください。",
-  "keywords":["合計試算表","残高試算表","合計残高試算表","貸借平均","借方残高","貸方残高"],
-  "glossary":[
-    {"term":"合計試算表","definition":"各勘定の借方合計と貸方合計を並べ、差額である残高の欄は設けない試算表"},
-    {"term":"残高試算表","definition":"各勘定の差額である借方残高または貸方残高を並べ、借方・貸方の合計欄は設けない試算表"},
-    {"term":"合計残高試算表","definition":"各勘定の借方・貸方の合計と、それらの差額である残高を、同じ表で示す試算表。"},
-    {"term":"借方残高","definition":"ある勘定の借方合計が貸方合計を上回るとき、その差額が借方に残っている状態。"},
-    {"term":"貸方残高","definition":"ある勘定の貸方合計が借方合計を上回るとき、その差額が貸方に残っている状態。"},
-    {"term":"貸借平均の原理","definition":"各取引を同額の借方と貸方で記録するため、全勘定を正しく集計すれば左右の合計が一致する原理。"},
-    {"term":"転記漏れ","definition":"仕訳の金額を対応する元帳へ移す際、一部または全部を記入し忘れること。"}
+  "stableId": "bb2-trial-balance",
+  "qualification": "boki-beginner",
+  "title": "合計・残高・合計残高試算表を作って照合する",
+  "description": "合計試算表・残高試算表・合計残高試算表の違いを、同じ元帳から作って学びます。残高がゼロでも合計に出る理由や、貸借の一致では見つからない誤りも確かめます。",
+  "order": 29,
+  "minutes": 100,
+  "sample": false,
+  "unit": 6,
+  "subject": "basics",
+  "syllabus": [
+    3
   ],
-  "inlineGlossary": [{"id": "glossary-c977a964aa", "term": "合計残高試算表"}, {"id": "glossary-d847544c52", "term": "合計試算表"}, {"id": "glossary-b6de5349eb", "term": "残高試算表"}, {"id": "glossary-6e92b18d3c", "term": "借方残高"}, {"id": "glossary-bfed7bdad2", "term": "貸方残高"}]
+  "scopeLabel": "2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）",
+  "updated": "2026-12-02",
+  "objectives": [
+    "勘定の借方合計・貸方合計から残高の金額と側を判断する",
+    "三種類の試算表を同じ資料から作成する",
+    "貸借一致で見つかる誤りと見つからない誤りを区別する"
+  ],
+  "prerequisite": "仕訳から総勘定元帳への転記と、資産・負債・純資産・収益・費用の勘定記入法則を復習してください。",
+  "keywords": [
+    "合計試算表",
+    "残高試算表",
+    "合計残高試算表",
+    "貸借平均",
+    "借方残高",
+    "貸方残高"
+  ],
+  "glossary": [
+    {
+      "term": "合計試算表",
+      "definition": "各勘定の借方合計と貸方合計を並べ、差額である残高の欄は設けない試算表"
+    },
+    {
+      "term": "残高試算表",
+      "definition": "各勘定の差額である借方残高または貸方残高を並べ、借方・貸方の合計欄は設けない試算表"
+    },
+    {
+      "term": "合計残高試算表",
+      "definition": "各勘定の借方・貸方の合計と、それらの差額である残高を、同じ表で示す試算表。"
+    },
+    {
+      "term": "借方残高",
+      "definition": "ある勘定の借方合計が貸方合計を上回るとき、その差額が借方に残っている状態。"
+    },
+    {
+      "term": "貸方残高",
+      "definition": "ある勘定の貸方合計が借方合計を上回るとき、その差額が貸方に残っている状態。"
+    },
+    {
+      "term": "貸借平均の原理",
+      "definition": "各取引を同額の借方と貸方で記録するため、全勘定を正しく集計すれば左右の合計が一致する原理。"
+    },
+    {
+      "term": "転記漏れ",
+      "definition": "仕訳の金額を対応する元帳へ移す際、一部または全部を記入し忘れること。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-c977a964aa",
+      "term": "合計残高試算表"
+    },
+    {
+      "id": "glossary-d847544c52",
+      "term": "合計試算表"
+    },
+    {
+      "id": "glossary-b6de5349eb",
+      "term": "残高試算表"
+    },
+    {
+      "id": "glossary-6e92b18d3c",
+      "term": "借方残高"
+    },
+    {
+      "id": "glossary-bfed7bdad2",
+      "term": "貸方残高"
+    }
+  ]
 }
 ---
-
 取引を帳簿に記録すると、現金や売掛金など、科目ごとに記入が集まります。そのままでは、別々のページにある記録をまとめて確かめるのに手間がかかります。そこで、元帳の各科目について、左側の借方と右側の貸方の金額を一か所に並べます。この一覧が**試算表**です。一件の仕訳を借方・貸方に同じ金額で記録したなら、科目別に集め直しても、全科目の借方と貸方の合計は同じになるはずです。
 
 科目の左右に書いた金額のすべてを集めたものが**合計**で、一方から他方を差し引いた後に残る額が**残高**です。元帳に借方120,000円と貸方30,000円があれば、合計はそれぞれの額を示し、残高は借方90,000円と示します。<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-d847544c52">合計試算表</a>は左右の合計、<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-b6de5349eb">残高試算表</a>は差を取った残高、<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-c977a964aa">合計残高試算表</a>はその両方を並べます。月初残高を左右の合計に含めるかは、資料や設問で示された表の作り方に従います。
@@ -74,6 +137,12 @@
 
 この資料では、月初残高を含む勘定合計を示すことを明記しています。当月の入出金だけを問う別問題では、月初現金100,000円を入金に含めません。合計欄の対象範囲は、どの問題でも同じとは限らないため、表示条件を必ず読みます。
 
+
+
+三つの試算表を覚える前に、一つの元帳の左右をそのまま見ます。独立例として、月初の現金30,000円、当月の現金売上20,000円、当月費用の現金支払い12,000円だけが現金を動かしたとします。
+
+<figure id="bb2-trial-balance-cash-account" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" width="540" height="321" role="img" aria-label="現金"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="180" y="26" font-size="18" text-anchor="middle">現金</text><path d="M12 40H348 M180 40V179" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="65" font-size="17" text-anchor="start">借方</text><text x="196" y="65" font-size="17" text-anchor="start">貸方</text><text x="22" y="94" font-size="16" text-anchor="start">月初</text><text x="22" y="115" font-size="17" text-anchor="start">30,000円</text><text x="22" y="145" font-size="16" text-anchor="start">現金売上</text><text x="22" y="166" font-size="17" text-anchor="start">20,000円</text><text x="196" y="94" font-size="16" text-anchor="start">当月費用の支払</text><text x="196" y="115" font-size="17" text-anchor="start">12,000円</text><text x="180" y="206" font-size="17" text-anchor="middle">借方残高38,000円</text></g></svg><figcaption>この例の合計欄には月初残高を含める条件です。</figcaption></figure>
+
 <span id="objective-2"></span>
 
 ## 同じ元帳から、三種類の表示へ変換する
@@ -123,6 +192,12 @@
 合計残高試算表は、例題2の左右合計と、この残高の二列を同じ科目行で並べます。例えば現金の行は、借方合計200,000円、貸方合計100,000円、借方残高100,000円、貸方残高0円です。買掛金の行は、借方合計20,000円、貸方合計30,000円、借方残高0円、貸方残高10,000円となります。
 
 合計欄400,000円と残高欄230,000円が違っていても誤りではありません。残高欄では、同じ勘定の借方・貸方のうち重なる部分を差し引いているためです。合計欄の左右どうし、残高欄の左右どうしを比較します。合計と残高が同額になるように帳尻を合わせないでください。
+
+
+
+先の独立例（月初現金30,000円、現金売上20,000円、支払い12,000円）の元帳では、借方50,000円と貸方12,000円が、差を取る前の額です。残高38,000円を棒で比べると、合計欄と残高欄が同じ意味でないことを確認できます。
+
+<figure id="bb2-trial-balance-totals-versus-balance" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="現金一行で意味を比べる"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">現金一行で意味を比べる</text><text x="16" y="52" font-size="17" text-anchor="start">借方合計</text><text x="344" y="52" font-size="17" text-anchor="end">50,000円</text><rect x="16" y="64" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">貸方合計</text><text x="344" y="121" font-size="17" text-anchor="end">12,000円</text><rect x="16" y="133" width="72.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">借方残高</text><text x="344" y="190" font-size="17" text-anchor="end">38,000円</text><rect x="16" y="202" width="228.000" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>50,000−12,000＝38,000円。月初30,000円を、当月の現金収入には数えません。</figcaption></figure>
 
 <span id="objective-3"></span>
 
@@ -179,6 +254,10 @@
 <p data-guided-solution>借方が8,400円増え、本来ある貸方が8,400円減るため、差は16,800円です。</p>
 </details>
 </section>
+
+
+<section class="bb-visual-lab" id="bb2-trial-balance-visual-lab" data-bb-lab aria-labelledby="bb2-trial-balance-visual-heading"><h3 id="bb2-trial-balance-visual-heading">同じ元帳を、三種類の表示へ写す</h3><p>上の独立例の現金行だけを表示します。借方は月初30,000円と売上20,000円、貸方は支払い12,000円です。表示を切り替えても、実際の現金や取引は変わりません。</p><p>どの欄が差し引く前の額で、どの欄が差し引いた残りか、先に確かめてください。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-trial-balance-case-0"><input type="radio" id="bb2-trial-balance-case-0" name="bb2-trial-balance-case" data-bb-lab-choice value="0" checked>合計試算表</label><label for="bb2-trial-balance-case-1"><input type="radio" id="bb2-trial-balance-case-1" name="bb2-trial-balance-case" data-bb-lab-choice value="1">残高試算表</label><label for="bb2-trial-balance-case-2"><input type="radio" id="bb2-trial-balance-case-2" name="bb2-trial-balance-case" data-bb-lab-choice value="2">合計残高試算表</label></fieldset><div data-bb-lab-state="0" data-bb-lab-label="合計試算表" data-bb-lab-summary="現金の借方合計50,000円、貸方合計12,000円、借方残高38,000円。"><figure id="bb2-trial-balance-state-0" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 196" width="540" height="294" role="img" aria-label="合計試算表の現金行"><g font-family="sans-serif" font-size="17" fill="currentColor"><rect x="12" y="4" width="336" height="182" rx="3" fill="var(--paper)" stroke="currentColor"/><text x="30" y="34" font-size="18" text-anchor="start">合計試算表の現金行</text><text x="30" y="67" font-size="16" text-anchor="start">借方合計</text><text x="330" y="67" font-size="17" text-anchor="end">50,000円</text><path d="M30 77H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="109" font-size="16" text-anchor="start">貸方合計</text><text x="330" y="109" font-size="17" text-anchor="end">12,000円</text><path d="M30 119H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="171" font-size="15" text-anchor="start">一つの勘定だけを抜粋</text></g></svg><figcaption>現金の借方合計50,000円、貸方合計12,000円、借方残高38,000円。</figcaption></figure><p>合計欄は元帳の左右を別々に集め、残高欄は差の38,000円を借方だけに示します。これは現金一行の見本であり、この行だけの左右を一致させる表ではありません。試算表全体の一致は全勘定で確かめます。</p></div><div data-bb-lab-state="1" data-bb-lab-label="残高試算表" data-bb-lab-summary="現金の借方合計50,000円、貸方合計12,000円、借方残高38,000円。" hidden><figure id="bb2-trial-balance-state-1" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 196" width="540" height="294" role="img" aria-label="残高試算表の現金行"><g font-family="sans-serif" font-size="17" fill="currentColor"><rect x="12" y="4" width="336" height="182" rx="3" fill="var(--paper)" stroke="currentColor"/><text x="30" y="34" font-size="18" text-anchor="start">残高試算表の現金行</text><text x="30" y="67" font-size="16" text-anchor="start">借方残高</text><text x="330" y="67" font-size="17" text-anchor="end">38,000円</text><path d="M30 77H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="109" font-size="16" text-anchor="start">貸方残高</text><text x="330" y="109" font-size="17" text-anchor="end">0円</text><path d="M30 119H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="171" font-size="15" text-anchor="start">一つの勘定だけを抜粋</text></g></svg><figcaption>現金の借方合計50,000円、貸方合計12,000円、借方残高38,000円。</figcaption></figure><p>合計欄は元帳の左右を別々に集め、残高欄は差の38,000円を借方だけに示します。これは現金一行の見本であり、この行だけの左右を一致させる表ではありません。試算表全体の一致は全勘定で確かめます。</p></div><div data-bb-lab-state="2" data-bb-lab-label="合計残高試算表" data-bb-lab-summary="現金の借方合計50,000円、貸方合計12,000円、借方残高38,000円。" hidden><figure id="bb2-trial-balance-state-2" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 238" width="540" height="357" role="img" aria-label="合計残高試算表の現金行"><g font-family="sans-serif" font-size="17" fill="currentColor"><rect x="12" y="4" width="336" height="224" rx="3" fill="var(--paper)" stroke="currentColor"/><text x="30" y="34" font-size="18" text-anchor="start">合計残高試算表の現金行</text><text x="30" y="67" font-size="16" text-anchor="start">借方合計</text><text x="330" y="67" font-size="17" text-anchor="end">50,000円</text><path d="M30 77H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="109" font-size="16" text-anchor="start">貸方合計</text><text x="330" y="109" font-size="17" text-anchor="end">12,000円</text><path d="M30 119H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="151" font-size="16" text-anchor="start">借方残高</text><text x="330" y="151" font-size="17" text-anchor="end">38,000円</text><path d="M30 161H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="213" font-size="15" text-anchor="start">一つの勘定だけを抜粋</text></g></svg><figcaption>現金の借方合計50,000円、貸方合計12,000円、借方残高38,000円。</figcaption></figure><p>合計欄は元帳の左右を別々に集め、残高欄は差の38,000円を借方だけに示します。これは現金一行の見本であり、この行だけの左右を一致させる表ではありません。試算表全体の一致は全勘定で確かめます。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>合計試算表</dt><dd>現金の借方合計50,000円、貸方合計12,000円、借方残高38,000円。 合計欄は元帳の左右を別々に集め、残高欄は差の38,000円を借方だけに示します。これは現金一行の見本であり、この行だけの左右を一致させる表ではありません。試算表全体の一致は全勘定で確かめます。</dd><dt>残高試算表</dt><dd>現金の借方合計50,000円、貸方合計12,000円、借方残高38,000円。 合計欄は元帳の左右を別々に集め、残高欄は差の38,000円を借方だけに示します。これは現金一行の見本であり、この行だけの左右を一致させる表ではありません。試算表全体の一致は全勘定で確かめます。</dd><dt>合計残高試算表</dt><dd>現金の借方合計50,000円、貸方合計12,000円、借方残高38,000円。 合計欄は元帳の左右を別々に集め、残高欄は差の38,000円を借方だけに示します。これは現金一行の見本であり、この行だけの左右を一致させる表ではありません。試算表全体の一致は全勘定で確かめます。</dd></dl></details><p class="bb-lab-note">図の操作は得点や完了記録を変えません。理解度チェックの結果は別に保存します。</p></section>
+
 
 ### 条件を変えて確かめる
 

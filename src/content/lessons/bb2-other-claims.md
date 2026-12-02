@@ -4,10 +4,10 @@
   "qualification": "boki-beginner",
   "title": "未収入金・未払金と商品取引の区別",
   "description": "未収入金・未払金と商品取引の区別を、取引の読み取り、仕訳、残高の検算から学びます。具体例と独自問題で処理の理由まで確認できます。",
-  "order": 15,
+  "order": 17,
   "minutes": 120,
   "sample": false,
-  "updated":"2026-11-18",
+  "updated": "2026-12-02",
   "unit": 3,
   "syllabus": [
     2
@@ -59,15 +59,37 @@
       "definition": "資産の取得に直接必要となる費用。この教材の取得例では指示された仲介手数料などを取得原価へ含める。"
     }
   ],
-  "inlineGlossary": [{"id": "glossary-f0eb638c2f", "term": "固定資産売却損"}, {"id": "glossary-5eba7b091c", "term": "固定資産売却益"}, {"id": "glossary-86f4abef80", "term": "付随費用"}, {"id": "glossary-ccb457e72b", "term": "帳簿価額"}, {"id": "glossary-69ca9f6220", "term": "未収入金"}]
+  "inlineGlossary": [
+    {
+      "id": "glossary-f0eb638c2f",
+      "term": "固定資産売却損"
+    },
+    {
+      "id": "glossary-5eba7b091c",
+      "term": "固定資産売却益"
+    },
+    {
+      "id": "glossary-86f4abef80",
+      "term": "付随費用"
+    },
+    {
+      "id": "glossary-ccb457e72b",
+      "term": "帳簿価額"
+    },
+    {
+      "id": "glossary-69ca9f6220",
+      "term": "未収入金"
+    }
+  ]
 }
 ---
-
 代金を後日受け取る権利を債権、後日支払う義務を債務といいます。どちらの勘定を使うかは、その代金が何の取引から生じたかで決まります。販売用の商品を売り、代金を後日受け取る約束なら売掛金です。店で使っていた土地を売って代金が残ったときは、<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-69ca9f6220">未収入金</a>に記録します。
 
 支払う側でも、販売用の商品を仕入れて残った代金は買掛金、自店で使う机などを購入して残った代金は未払金です。たとえば事務用の机は、店が仕事のために長く使う物なので備品に記録します。机を販売する店が売るために買えば、仕入に記録します。同じ物であっても、店がどのように使うかで勘定が変わります。
 
 この章では、受渡しの日にどの債権・債務が生じ、代金の受払いでどれが減るかを追います。土地の例で使う<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-ccb457e72b">帳簿価額</a>は、売る直前に土地の勘定に記録されていた金額です。売却の仕訳に必要な差額は、土地の例の手前で確認します。簿記初級の固定資産の売却問題は土地が対象です。例題では消費税や土地の評価替えを考えません。
+
+同じ相手との取引でも、代金が発生した原因を手掛かりに記録を分けます。請求書に商品代と事務用備品代が一緒に並んでいれば、各行の用途から、買掛金と未払金へ分けて記帳します。後日の振込が一回でも、この区分はそのまま引き継ぎます。支払明細で充当先が指定されているときは、その内訳ごとに負債を減らします。
 
 <span id="objective-1"></span>
 ## 「何の代金か」で勘定科目を決める
@@ -84,6 +106,8 @@
 同じパソコンでも、販売店が転売するために仕入れたものなら商品、自店の経理作業に使うために買ったものなら備品です。物の名称だけでは決められません。問題文の「販売用」「店舗で使用する」「事務用」といった用途を読みます。
 
 未収入金を未収収益、未払金を未払費用と混同しないようにしてください。このレッスンは商品以外の売買代金を扱います。一定期間の家賃や利息を決算で期間配分する処理とは異なります。初級の指定勘定科目には「未収入金」「未払金」があるので、その名称を正確に選びます。
+
+<figure id="bb2-other-claims-purpose-document" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 298" width="540" height="447" role="img" aria-label="納品控え　取引D-42" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><path d="M22 10 H308 L338 40 V286 H22 Z M308 10 V40 H338" fill="var(--surface)" stroke="currentColor" stroke-width="1.5" /><text x="38" y="48" font-size="20" text-anchor="start">納品控え　取引D-42</text><text x="38" y="76" font-size="15" text-anchor="start">学習用の架空資料</text><text x="38" y="112" font-size="16" text-anchor="start">同じ品名：椅子／販売用</text><text x="320" y="134" font-size="18" text-anchor="end">仕入32,000円</text><text x="38" y="159" font-size="16" text-anchor="start">同じ品名：椅子／事務所用</text><text x="320" y="181" font-size="18" text-anchor="end">備品28,000円</text><text x="38" y="206" font-size="16" text-anchor="start">支払いは翌月</text><text x="320" y="228" font-size="18" text-anchor="end">買掛金32,000円</text><text x="38" y="253" font-size="16" text-anchor="start">事務所用の後払い</text><text x="320" y="275" font-size="18" text-anchor="end">未払金28,000円</text></g></svg><figcaption>商品名だけでは判断できません。用途欄と、後日払う対象が商品代か自店用資産代かを対応させます。架空の教材用様式です。</figcaption></figure>
 
 <span id="worked-1"></span>
 ### 例題1：事業用の備品を一部後払いで取得する
@@ -128,6 +152,8 @@
 翌月全額が普通預金へ入金されると、普通預金360,000円／未収入金360,000円です。入金時には売却益を追加しません。利益60,000円は売却時に計上済みで、回収は資産の種類が変わるだけです。
 
 未収入金を300,000円にすると、契約代金360,000円を受け取る権利のうち60,000円が漏れます。一方、土地を360,000円減らすと、もともと記録された300,000円を超えて取り崩すことになります。各金額が、契約代金か帳簿価額かを区別して書き込みましょう。
+
+<section class="bb-visual-lab" id="bb2-other-claims-visual-lab" data-bb-lab aria-labelledby="bb2-other-claims-visual-lab-title"><h3 id="bb2-other-claims-visual-lab-title">入金の多少と、土地の売却損益を切り離す</h3><p>帳簿価額300,000円の土地を330,000円で売却し、引渡し済みです。当日の入金だけを変えます。売却損益が変わるか、先に予想してください。税と手数料はありません。</p><div data-bb-lab-controls hidden><fieldset><legend>比較する条件</legend><label for="bb2-other-claims-visual-lab-choice-0"><input type="radio" name="bb2-other-claims-visual-lab-case" id="bb2-other-claims-visual-lab-choice-0" value="0" data-bb-lab-choice checked /> 当日入金なし</label><label for="bb2-other-claims-visual-lab-choice-1"><input type="radio" name="bb2-other-claims-visual-lab-case" id="bb2-other-claims-visual-lab-choice-1" value="1" data-bb-lab-choice /> 当日80,000円を受取</label><label for="bb2-other-claims-visual-lab-choice-2"><input type="radio" name="bb2-other-claims-visual-lab-case" id="bb2-other-claims-visual-lab-choice-2" value="2" data-bb-lab-choice /> 当日全額330,000円を受取</label></fieldset></div><div data-bb-lab-state="0" data-bb-lab-label="当日入金なし" data-bb-lab-summary="未収入金330,000円、売却益30,000円です。"><figure id="bb2-other-claims-visual-lab-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 276" width="540" height="414" role="img" aria-label="売却代金と受取先" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">売却代金と受取先</text><text x="342" y="54" font-size="16" text-anchor="end">単位：円</text><text x="12" y="80" font-size="17" text-anchor="start">入金</text><rect x="90" y="88" width="0.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="104" font-size="17" text-anchor="end">0</text><text x="12" y="142" font-size="17" text-anchor="start">未収入金</text><rect x="90" y="150" width="240.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="166" font-size="17" text-anchor="end">330,000</text><text x="12" y="204" font-size="17" text-anchor="start">売却益</text><rect x="90" y="212" width="21.818" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="228" font-size="17" text-anchor="end">30,000</text></g></svg><figcaption>売却益は代金330,000円と帳簿価額300,000円の差です。</figcaption></figure><p>借方は未収入金330,000円、貸方は土地300,000円と固定資産売却益30,000円です。入金がなくても土地は引渡し済みで、売却の事実を記録します。</p></div><div data-bb-lab-state="1" data-bb-lab-label="当日80,000円を受取" data-bb-lab-summary="未収入金250,000円、売却益30,000円です。" hidden><figure id="bb2-other-claims-visual-lab-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 276" width="540" height="414" role="img" aria-label="売却代金と受取先" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">売却代金と受取先</text><text x="342" y="54" font-size="16" text-anchor="end">単位：円</text><text x="12" y="80" font-size="17" text-anchor="start">入金</text><rect x="90" y="88" width="58.182" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="104" font-size="17" text-anchor="end">80,000</text><text x="12" y="142" font-size="17" text-anchor="start">未収入金</text><rect x="90" y="150" width="181.818" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="166" font-size="17" text-anchor="end">250,000</text><text x="12" y="204" font-size="17" text-anchor="start">売却益</text><rect x="90" y="212" width="21.818" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="228" font-size="17" text-anchor="end">30,000</text></g></svg><figcaption>受取先の内訳が変わります。入金80,000円と権利250,000円で代金330,000円です。</figcaption></figure><p>借方は普通預金80,000円と未収入金250,000円。貸方は変わらず土地300,000円と固定資産売却益30,000円です。代金のうちまだ受け取っていない額を、売却損としないようにします。</p></div><div data-bb-lab-state="2" data-bb-lab-label="当日全額330,000円を受取" data-bb-lab-summary="未収入金0円、売却益30,000円です。" hidden><figure id="bb2-other-claims-visual-lab-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 276" width="540" height="414" role="img" aria-label="売却代金と受取先" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">売却代金と受取先</text><text x="342" y="54" font-size="16" text-anchor="end">単位：円</text><text x="12" y="80" font-size="17" text-anchor="start">入金</text><rect x="90" y="88" width="240.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="104" font-size="17" text-anchor="end">330,000</text><text x="12" y="142" font-size="17" text-anchor="start">未収入金</text><rect x="90" y="150" width="0.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="166" font-size="17" text-anchor="end">0</text><text x="12" y="204" font-size="17" text-anchor="start">売却益</text><rect x="90" y="212" width="21.818" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="228" font-size="17" text-anchor="end">30,000</text></g></svg><figcaption>受取方法が変わっただけなので、売却益は三条件とも30,000円です。</figcaption></figure><p>借方は普通預金330,000円、貸方は土地300,000円と固定資産売却益30,000円です。未収入金がないことと、売却益がないことは別の意味です。</p></div><p data-bb-lab-status role="status" aria-atomic="true"></p><details class="bb-lab-static"><summary>全条件の比較を文章で読む</summary><p><strong>当日入金なし</strong>：借方は未収入金330,000円、貸方は土地300,000円と固定資産売却益30,000円です。入金がなくても土地は引渡し済みで、売却の事実を記録します。</p><p><strong>当日80,000円を受取</strong>：借方は普通預金80,000円と未収入金250,000円。貸方は変わらず土地300,000円と固定資産売却益30,000円です。代金のうちまだ受け取っていない額を、売却損としないようにします。</p><p><strong>当日全額330,000円を受取</strong>：借方は普通預金330,000円、貸方は土地300,000円と固定資産売却益30,000円です。未収入金がないことと、売却益がないことは別の意味です。</p></details></section>
 
 <span id="worked-3"></span>
 ### 例題3：土地の売却損と一部即時回収
@@ -207,7 +233,7 @@
 
 代金の決済時期だけでなく、取引の対象と用途を確認します。商品なら売掛金・買掛金、商品以外の売買代金なら未収入金・未払金を使い、土地の売却損益は契約代金と帳簿価額から計算しましょう。
 
-科目選択は[最初の表](#objective-1)、売却益は[例題2](#worked-2)、売却損と未回収額の違いは[例題3](#worked-3)で復習します。次は[貸付金・借入金と元利区分](/qualifications/boki-beginner/bb2-loans/)で、商品代金以外の金銭債権・債務を学びます。
+科目選択は[最初の表](#objective-1)、売却益は[例題2](#worked-2)、売却損と未回収額の違いは[例題3](#worked-3)で復習します。次は[証ひょうと決済資料を照合する演習](/qualifications/boki-beginner/bb2-settlement-case/)で、このユニットの資料を結び付けます。
 
 <span id="textbook-other-claims"></span>
 
@@ -320,6 +346,20 @@
 
 商品を掛けで売った代金11,000円と、土地の未収代金69,000円が、同じ普通預金へ振り込まれました。この日に増える普通預金は80,000円です。勘定別に見ると売掛金が11,000円、未収入金が69,000円減ります。もとの取引を記録していれば、入金日に売上や土地の利益を重ねて記録しません。
 
+
+
+<span id="bb2-other-claims-transfer-check"></span>
+
+### 自力演習：振込の内訳を二つの負債へ戻す
+
+販売用商品45,000円と自店用の備品68,000円を同じ業者から受け取り、全額を後日払いとしました。後日の振込額は70,000円で、明細には商品代45,000円と備品代25,000円とあります。振込の仕訳、買掛金と未払金の残高を求めてください。
+
+<details><summary>解答と検算</summary>
+
+振込は買掛金45,000円、未払金25,000円／普通預金70,000円です。買掛金は0円、未払金は68,000−25,000＝43,000円。合計の未払額113,000−70,000＝43,000円とも合いますが、それだけでは科目を検証できません。商品代が完済し、備品代だけが残ることまで納品書・支払明細と照合します。
+
+</details>
+
 ## 参照した公式範囲
 
-[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年11月14日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。
+[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年12月2日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。

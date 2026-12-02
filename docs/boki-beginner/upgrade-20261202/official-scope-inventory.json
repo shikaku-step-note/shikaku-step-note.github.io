@@ -1,0 +1,353 @@
+{
+  "verifiedOn": "2026-12-02",
+  "qualification": "日商簿記初級",
+  "current": "2026年度試験適用範囲、2027年3月31日まで",
+  "sourceURL": "https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf",
+  "sourcePagesRead": [
+    1,
+    2,
+    3
+  ],
+  "visualMethod": "全3ページをPopplerで画像化し本文・科目表を確認。サンプルも全6ページを画像化し設問形式と表の列を確認。公式資料の画像は公開サイトへ転載しない。",
+  "officialStructure": {
+    "topLevelSections": 3,
+    "basicPrincipleNumberedSubsections": 5,
+    "transactionNumberedSubsections": 9,
+    "monthlySectionHasNumberedSubsections": false,
+    "namedAccounts": 55,
+    "explicitMonthlyOutputLabels": 15,
+    "monthlyListIsExhaustive": false
+  },
+  "denominatorNote": "14の番号付き小項目と月次集計節、55の指定科目、月次の15明示ラベルを区別して保持する。サイトのBB01〜BB46は独自の教学確認群であり、公式の能力件数ではない。月次数値には「等」があり、15だけが全出題であるとはしない。",
+  "groups": [
+    {
+      "officialLocation": "1(1)",
+      "heading": "基礎概念",
+      "page": 1,
+      "requirements": [
+        "資産・負債・純資産（資本）",
+        "収益・費用",
+        "損益計算書と貸借対照表の関係"
+      ],
+      "baselineLessonIDs": [
+        "bb2-business",
+        "bb2-profit",
+        "bb2-foundations-case"
+      ]
+    },
+    {
+      "officialLocation": "1(2)",
+      "heading": "取引",
+      "page": 1,
+      "requirements": [
+        "取引の意義と種類",
+        "取引の8要素と結合関係"
+      ],
+      "baselineLessonIDs": [
+        "bb2-transaction",
+        "bb2-journal"
+      ]
+    },
+    {
+      "officialLocation": "1(3)",
+      "heading": "勘定",
+      "page": 1,
+      "requirements": [
+        "勘定の意義と分類",
+        "勘定記入法則",
+        "仕訳の意義",
+        "貸借平均の原理"
+      ],
+      "baselineLessonIDs": [
+        "bb2-journal",
+        "bb2-ledger",
+        "bb2-trial-balance"
+      ]
+    },
+    {
+      "officialLocation": "1(4)",
+      "heading": "帳簿",
+      "page": 1,
+      "requirements": [
+        "主要簿（仕訳帳・総勘定元帳）",
+        "補助簿"
+      ],
+      "baselineLessonIDs": [
+        "bb2-ledger",
+        "bb2-receivables"
+      ]
+    },
+    {
+      "officialLocation": "1(5)",
+      "heading": "証ひょうと伝票",
+      "page": 1,
+      "requirements": [
+        "証ひょう",
+        "入金・出金・振替伝票",
+        "伝票の集計・管理"
+      ],
+      "baselineLessonIDs": [
+        "bb2-evidence",
+        "bb2-trade-case"
+      ]
+    },
+    {
+      "officialLocation": "2(1)",
+      "heading": "現金預金",
+      "page": 1,
+      "requirements": [
+        "現金",
+        "当座預金その他預貯金"
+      ],
+      "baselineLessonIDs": [
+        "bb2-cash"
+      ]
+    },
+    {
+      "officialLocation": "2(2)",
+      "heading": "売掛金と買掛金",
+      "page": 2,
+      "requirements": [
+        "売掛金・買掛金",
+        "クレジット売掛金"
+      ],
+      "baselineLessonIDs": [
+        "bb2-receivables",
+        "bb2-credit"
+      ]
+    },
+    {
+      "officialLocation": "2(3)",
+      "heading": "その他の債権と債務",
+      "page": 2,
+      "requirements": [
+        "貸付金・借入金",
+        "未収入金・未払金",
+        "前払金・前受金",
+        "立替金・預り金",
+        "仮払金・仮受金"
+      ],
+      "baselineLessonIDs": [
+        "bb2-loans",
+        "bb2-other-claims",
+        "bb2-prepayments",
+        "bb2-custody",
+        "bb2-temporary"
+      ]
+    },
+    {
+      "officialLocation": "2(4)",
+      "heading": "手形",
+      "page": 2,
+      "requirements": [
+        "振出・受入・支払",
+        "電子記録債権・電子記録債務"
+      ],
+      "baselineLessonIDs": [
+        "bb2-bills"
+      ]
+    },
+    {
+      "officialLocation": "2(5)",
+      "heading": "商品",
+      "page": 2,
+      "requirements": [
+        "三分法による売買",
+        "仕入・売上返品"
+      ],
+      "baselineLessonIDs": [
+        "bb2-sales",
+        "bb2-sales-returns",
+        "bb2-trade-case"
+      ]
+    },
+    {
+      "officialLocation": "2(6)",
+      "heading": "固定資産",
+      "page": 2,
+      "requirements": [
+        "有形固定資産の取得",
+        "土地のみの有形固定資産売却",
+        "見積額の毎月減価償却"
+      ],
+      "baselineLessonIDs": [
+        "bb2-assets",
+        "bb2-depreciation"
+      ]
+    },
+    {
+      "officialLocation": "2(7)",
+      "heading": "純資産（資本）",
+      "page": 2,
+      "requirements": [
+        "追加元入・引出を含む資本金"
+      ],
+      "baselineLessonIDs": [
+        "bb2-capital"
+      ]
+    },
+    {
+      "officialLocation": "2(8)",
+      "heading": "収益と費用",
+      "page": 2,
+      "requirements": [
+        "収益・費用。消耗品は支払時に消耗品費を用いる方法のみ"
+      ],
+      "baselineLessonIDs": [
+        "bb2-expenses",
+        "bb2-profit"
+      ]
+    },
+    {
+      "officialLocation": "2(9)",
+      "heading": "税金",
+      "page": 2,
+      "requirements": [
+        "所得税",
+        "固定資産税",
+        "印紙税",
+        "税抜方式の消費税"
+      ],
+      "baselineLessonIDs": [
+        "bb2-capital",
+        "bb2-expenses",
+        "bb2-vat"
+      ]
+    },
+    {
+      "officialLocation": "3",
+      "heading": "月次の集計（番号なしの内訳）",
+      "page": 3,
+      "requirements": [
+        "合計・残高・合計残高試算表による月次集計と読取り"
+      ],
+      "baselineLessonIDs": [
+        "bb2-trial-balance",
+        "bb2-monthly",
+        "bb2-opening-balances",
+        "bb2-integration"
+      ]
+    }
+  ],
+  "monthlyOutputLabels": [
+    "資産総額",
+    "現金残高",
+    "現金の純増加額",
+    "（当座）預金残高",
+    "売掛金回収額",
+    "売掛金残高（未回収額）",
+    "商品残高（次期繰越）",
+    "商品仕入高",
+    "負債残高",
+    "買掛金残高（未払額）",
+    "資本金（追加元入額）",
+    "未払の税額",
+    "売上高",
+    "費用総額",
+    "当月の損益"
+  ],
+  "accounts": {
+    "資産": [
+      "現金",
+      "当座預金",
+      "普通預金",
+      "定期預金",
+      "売掛金",
+      "クレジット売掛金",
+      "貸付金",
+      "立替金",
+      "前払金",
+      "未収入金",
+      "仮払金",
+      "受取手形",
+      "電子記録債権",
+      "繰越商品",
+      "備品",
+      "車両運搬具",
+      "建物",
+      "土地",
+      "減価償却累計額",
+      "仮払消費税"
+    ],
+    "負債": [
+      "買掛金",
+      "借入金",
+      "前受金",
+      "未払金",
+      "仮受金",
+      "預り金",
+      "支払手形",
+      "電子記録債務",
+      "未払固定資産税",
+      "仮受消費税"
+    ],
+    "純資産": [
+      "資本金"
+    ],
+    "収益": [
+      "売上",
+      "受取家賃",
+      "受取地代",
+      "受取手数料",
+      "受取利息",
+      "固定資産売却益"
+    ],
+    "費用": [
+      "仕入",
+      "発送費",
+      "給料",
+      "広告宣伝費",
+      "支払手数料",
+      "支払利息",
+      "旅費交通費",
+      "減価償却費",
+      "通信費",
+      "消耗品費",
+      "水道光熱費",
+      "支払家賃",
+      "支払地代",
+      "保険料",
+      "租税公課",
+      "修繕費",
+      "雑費",
+      "固定資産売却損"
+    ]
+  },
+  "accountNotes": {
+    "減価償却累計額": "公式の資産区分表に掲載される控除項目。通常の貸方残高を負債と読み違えず資産から控除する。"
+  },
+  "limits": [
+    {
+      "topic": "固定資産売却",
+      "required": "土地のみ。備品・建物売却の応用を現行初級範囲へ混入しない。"
+    },
+    {
+      "topic": "減価償却",
+      "required": "毎月の見積額を計上する。税法償却・決算整理の計算を必要条件にしない。"
+    },
+    {
+      "topic": "消耗品",
+      "required": "支払時に消耗品費処理する方法のみ。未使用消耗品の決算整理を必須化しない。"
+    },
+    {
+      "topic": "消費税",
+      "required": "税抜方式のみ。申告・控除・免税など個別実務の判断を教える教材とは区別する。"
+    },
+    {
+      "topic": "決算処理",
+      "required": "公式Q&Aで範囲外。与件の在庫と原価の数値読取りと、決算整理仕訳を混同しない。"
+    }
+  ],
+  "future": {
+    "effectiveFrom": "2027-04-01",
+    "version": "2026-07-31確定版",
+    "URL": "https://www.kentei.ne.jp/wp/wp-content/uploads/2014/10/2027shokyu_fixed.pdf",
+    "separateFromCurrent": true,
+    "changes": [
+      "手形の振出・受入・支払と紙の手形・小切手に関連する出題を削除。当座預金は継続。",
+      "クレジット売掛金にキャッシュレス決済を含むことを明記。",
+      "株式会社の設立・増資時の株式発行による資本金を明記。"
+    ],
+    "notDone": "将来版の全教材・将来版の模試を別課程として新設する依頼ではない。現行の紙の手形問題を削除しない。"
+  }
+}

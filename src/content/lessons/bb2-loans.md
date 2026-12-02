@@ -4,10 +4,10 @@
   "qualification": "boki-beginner",
   "title": "貸付金・借入金と元金・利息の区別",
   "description": "貸付金・借入金と元金・利息の区別を、取引の読み取り、仕訳、残高の検算から学びます。具体例と独自問題で処理の理由まで確認できます。",
-  "order": 16,
+  "order": 19,
   "minutes": 89,
   "sample": false,
-  "updated":"2026-11-18",
+  "updated": "2026-12-02",
   "unit": 4,
   "syllabus": [
     2
@@ -59,15 +59,37 @@
       "definition": "金銭を借り入れるなどして負担した利息を記録する費用勘定。"
     }
   ],
-  "inlineGlossary": [{"id": "glossary-100f0489c2", "term": "受取利息"}, {"id": "glossary-833a4944f5", "term": "支払利息"}, {"id": "glossary-ade6218a28", "term": "借入金"}, {"id": "glossary-3641887bac", "term": "貸付金"}, {"id": "glossary-77aad903f0", "term": "元金"}]
+  "inlineGlossary": [
+    {
+      "id": "glossary-100f0489c2",
+      "term": "受取利息"
+    },
+    {
+      "id": "glossary-833a4944f5",
+      "term": "支払利息"
+    },
+    {
+      "id": "glossary-ade6218a28",
+      "term": "借入金"
+    },
+    {
+      "id": "glossary-3641887bac",
+      "term": "貸付金"
+    },
+    {
+      "id": "glossary-77aad903f0",
+      "term": "元金"
+    }
+  ]
 }
 ---
-
 お金を借りると、預金が増え、受け取ったお金を返す義務が生じます。返さなければならない金額を記録するのが、負債の<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-ade6218a28">借入金</a>です。貸した側では、預金が減り、後から返してもらう権利が生じます。その権利は、資産の<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-3641887bac">貸付金</a>に記録します。実際に貸し借りしたお金を<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-77aad903f0">元金</a>と呼びます。元金を返済した分だけ、借入金と貸付金の残高は減ります。
 
 返済の際には、元金に利息が加わることがあります。利息は、借り手がお金を利用したことに対して払う金額です。借りた店には<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-833a4944f5">支払利息</a>という費用、貸した店には<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-100f0489c2">受取利息</a>という収益になります。返済額を元金と利息に分けると、預金の動きだけでなく、返済後にあといくら残っているかも確かめられます。
 
 年利は、元金に対する一年分の利息の割合です。実際に借りた期間が一年より短ければ、設問に書かれた月数や日数を使って、その期間分を求めます。以下では、利息の税金、保証料、遅延損害金を省き、各例題で示す単純な計算条件を使います。
+
+利息を元金に組み入れず、各期間の元金に率を掛ける計算を、この章では単利と呼びます。計算の途中で元金を返したなら、その返した部分には、返済後の期間の利息はかかりません。そこでまず残高を日付順に追い、元金が変わったところで期間を分けます。式に数字を入れる前に、その期間に実際いくら借りていたかを確定させることが、利息計算の出発点です。
 
 <span id="objective-1"></span>
 ## 元金は資産・負債、利息は収益・費用に分ける
@@ -82,6 +104,8 @@
 | 借入元金を普通預金から返済 | 借入金 | 普通預金 |
 
 商品の購入代金を後日払う買掛金・未払金と、金銭を借りた借入金は、いずれも負債ですが、発生理由が違います。「代金を来月払う」は商品や資産の売買、「現金を借りた」は金銭貸借です。入金があるから収益、出金があるから費用という選び方はしません。
+
+<figure id="bb2-loans-repayment-note" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 345" width="540" height="517" role="img" aria-label="返済明細　借入L-08" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><path d="M22 10 H308 L338 40 V333 H22 Z M308 10 V40 H338" fill="var(--surface)" stroke="currentColor" stroke-width="1.5" /><text x="38" y="48" font-size="20" text-anchor="start">返済明細　借入L-08</text><text x="38" y="76" font-size="15" text-anchor="start">学習用の架空資料</text><text x="38" y="112" font-size="16" text-anchor="start">返済前の元金</text><text x="320" y="134" font-size="18" text-anchor="end">240,000円</text><text x="38" y="159" font-size="16" text-anchor="start">今回の元金返済</text><text x="320" y="181" font-size="18" text-anchor="end">60,000円</text><text x="38" y="206" font-size="16" text-anchor="start">今回までの利息</text><text x="320" y="228" font-size="18" text-anchor="end">1,800円</text><text x="38" y="253" font-size="16" text-anchor="start">預金からの引落額</text><text x="320" y="275" font-size="18" text-anchor="end">61,800円</text><text x="38" y="300" font-size="16" text-anchor="start">返済後の元金</text><text x="320" y="322" font-size="18" text-anchor="end">180,000円</text></g></svg><figcaption>利息は返済前の元金に対する3か月分（年利3％）です。61,800円のうち借入金を減らすのは60,000円だけで、1,800円は支払利息です。</figcaption></figure>
 
 <span id="worked-1"></span>
 ### 例題1：借入れから元利返済まで
@@ -140,6 +164,8 @@
 ## 一部返済後の利息は残った元金に対して計算する
 
 途中で元金の一部を返済した場合、その後の利息計算の元金が変わります。返済前後の期間を分け、それぞれの元金にその期間の率を掛けます。ただし、利息計算条件は契約や問題の指定によります。ここでは返済後の期間は残元金に対して単利を計算するという条件を明示します。
+
+<section class="bb-visual-lab" id="bb2-loans-visual-lab" data-bb-lab aria-labelledby="bb2-loans-visual-lab-title"><h3 id="bb2-loans-visual-lab-title">途中返済の額を変え、次の利息を読む</h3><p>240,000円を年利3％で借り、3か月後に一部返済します。返済日までの利息1,800円はその日に別途支払い、さらに3か月後に残元金を返す条件です。途中返済の額を変えたとき、後半の利息を予想してください。</p><div data-bb-lab-controls hidden><label for="bb2-loans-visual-lab-choice">条件の段階</label><input type="range" id="bb2-loans-visual-lab-choice" min="0" max="2" step="1" value="0" data-bb-lab-choice /></div><div data-bb-lab-state="0" data-bb-lab-label="途中返済なし" data-bb-lab-summary="後半の元金240,000円、利息1,800円です。"><figure id="bb2-loans-visual-lab-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="540" height="450" role="img" aria-label="期間の境目で元金を確認" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">期間の境目で元金を確認</text><text x="12" y="57" font-size="16" text-anchor="start">元金残高（円）</text><path d="M65 75 V242 H345" stroke="currentColor" fill="none" /><text x="55" y="247" font-size="16" text-anchor="end">0</text><circle cx="65.00" cy="92.00" r="5" fill="var(--teal)" stroke="currentColor" /><text x="65.0" y="272" font-size="16" text-anchor="middle">借入</text><text x="65.0" y="80.0" font-size="16" text-anchor="middle">240,000</text><circle cx="195.00" cy="92.00" r="5" fill="var(--teal)" stroke="currentColor" /><text x="195.0" y="272" font-size="16" text-anchor="middle">3か月後</text><text x="195.0" y="80.0" font-size="16" text-anchor="middle">240,000</text><circle cx="325.00" cy="242.00" r="5" fill="var(--teal)" stroke="currentColor" /><text x="325.0" y="272" font-size="16" text-anchor="middle">6か月後</text><text x="325.0" y="230.0" font-size="16" text-anchor="middle">0</text><path d="M65.00 92.00 H195.00 V92.00 H325.00 V242.00" fill="none" stroke="var(--teal)" stroke-width="4" /></g></svg><figcaption>横軸は3か月ごと、縦軸は共通の240,000円を上限にしています。</figcaption></figure><p>後半も240,000円を借りているので、240,000×0.03×3÷12＝1,800円です。前半と後半の利息合計は3,600円。3か月後の支払は利息だけで、元金を減らしません。</p></div><div data-bb-lab-state="1" data-bb-lab-label="途中で60,000円返済" data-bb-lab-summary="後半の元金180,000円、利息1,350円です。" hidden><figure id="bb2-loans-visual-lab-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="540" height="450" role="img" aria-label="期間の境目で元金を確認" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">期間の境目で元金を確認</text><text x="12" y="57" font-size="16" text-anchor="start">元金残高（円）</text><path d="M65 75 V242 H345" stroke="currentColor" fill="none" /><text x="55" y="247" font-size="16" text-anchor="end">0</text><circle cx="65.00" cy="92.00" r="5" fill="var(--teal)" stroke="currentColor" /><text x="65.0" y="272" font-size="16" text-anchor="middle">借入</text><text x="65.0" y="80.0" font-size="16" text-anchor="middle">240,000</text><circle cx="195.00" cy="129.50" r="5" fill="var(--teal)" stroke="currentColor" /><text x="195.0" y="272" font-size="16" text-anchor="middle">3か月後</text><text x="195.0" y="117.5" font-size="16" text-anchor="middle">180,000</text><circle cx="325.00" cy="242.00" r="5" fill="var(--teal)" stroke="currentColor" /><text x="325.0" y="272" font-size="16" text-anchor="middle">6か月後</text><text x="325.0" y="230.0" font-size="16" text-anchor="middle">0</text><path d="M65.00 92.00 H195.00 V129.50 H325.00 V242.00" fill="none" stroke="var(--teal)" stroke-width="4" /></g></svg><figcaption>3か月後に元金が60,000円下がり、その後の期間は180,000円が基礎です。</figcaption></figure><p>後半の利息は180,000×0.03×3÷12＝1,350円。前半1,800円と合わせて3,150円です。返済総額61,800円を元金から引くと、利息1,800円まで元金を減らしすぎます。</p></div><div data-bb-lab-state="2" data-bb-lab-label="途中で120,000円返済" data-bb-lab-summary="後半の元金120,000円、利息900円です。" hidden><figure id="bb2-loans-visual-lab-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="540" height="450" role="img" aria-label="期間の境目で元金を確認" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">期間の境目で元金を確認</text><text x="12" y="57" font-size="16" text-anchor="start">元金残高（円）</text><path d="M65 75 V242 H345" stroke="currentColor" fill="none" /><text x="55" y="247" font-size="16" text-anchor="end">0</text><circle cx="65.00" cy="92.00" r="5" fill="var(--teal)" stroke="currentColor" /><text x="65.0" y="272" font-size="16" text-anchor="middle">借入</text><text x="65.0" y="80.0" font-size="16" text-anchor="middle">240,000</text><circle cx="195.00" cy="167.00" r="5" fill="var(--teal)" stroke="currentColor" /><text x="195.0" y="272" font-size="16" text-anchor="middle">3か月後</text><text x="195.0" y="155.0" font-size="16" text-anchor="middle">120,000</text><circle cx="325.00" cy="242.00" r="5" fill="var(--teal)" stroke="currentColor" /><text x="325.0" y="272" font-size="16" text-anchor="middle">6か月後</text><text x="325.0" y="230.0" font-size="16" text-anchor="middle">0</text><path d="M65.00 92.00 H195.00 V167.00 H325.00 V242.00" fill="none" stroke="var(--teal)" stroke-width="4" /></g></svg><figcaption>返済が大きくなると、後半に借りている元金がさらに小さくなります。</figcaption></figure><p>後半は120,000×0.03×3÷12＝900円、利息合計は2,700円です。借りた総額240,000円は三つの条件とも同じですが、借り続けた期間と残元金の組合せが異なります。</p></div><p data-bb-lab-status role="status" aria-atomic="true"></p><details class="bb-lab-static"><summary>全条件の比較を文章で読む</summary><p><strong>途中返済なし</strong>：後半も240,000円を借りているので、240,000×0.03×3÷12＝1,800円です。前半と後半の利息合計は3,600円。3か月後の支払は利息だけで、元金を減らしません。</p><p><strong>途中で60,000円返済</strong>：後半の利息は180,000×0.03×3÷12＝1,350円。前半1,800円と合わせて3,150円です。返済総額61,800円を元金から引くと、利息1,800円まで元金を減らしすぎます。</p><p><strong>途中で120,000円返済</strong>：後半は120,000×0.03×3÷12＝900円、利息合計は2,700円です。借りた総額240,000円は三つの条件とも同じですが、借り続けた期間と残元金の組合せが異なります。</p></details></section>
 
 <span id="worked-3"></span>
 ### 例題3：元金の一部返済とその後の利息
@@ -276,6 +302,20 @@
 
 60,000円を年利6％で借り、3か月後に20,000円を返し、その3か月後に残りを返します。各返済日には、その日までの利息も支払います。月割りなら前半の利息は60,000×0.06×3÷12＝900円、後半は40,000×0.06×3÷12＝600円です。最後の支払い40,600円のうち、40,000円は負債の減少、600円は利息です。見ている期間の始めに残る元金を確認すると、返済後の期間に元の60,000円を使う誤りを防げます。
 
+
+
+<span id="bb2-loans-transfer-check"></span>
+
+### 自力演習：入金の一部は元金、残りは利息
+
+貸付金300,000円を年利4％、月割りの条件で貸していました。3か月後に元金80,000円と、その日までの利息を普通預金で回収しました。さらに3か月後、残元金と後半の利息を全額回収します。2回目の入金仕訳と、二度の受取利息の合計を求めてください。
+
+<details><summary>解答と検算</summary>
+
+前半の利息は300,000×0.04×3÷12＝3,000円です。元金は80,000円だけ減るため、後半は220,000円。後半の利息は220,000×0.04×3÷12＝2,200円なので、2回目は普通預金222,200円／貸付金220,000円、受取利息2,200円です。利息合計は5,200円。入金合計83,000＋222,200＝305,200円から元金300,000円を差し引いても一致します。
+
+</details>
+
 ## 参照した公式範囲
 
-[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年10月28日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。
+[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年12月2日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。

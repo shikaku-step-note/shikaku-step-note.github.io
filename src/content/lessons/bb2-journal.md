@@ -1,6 +1,85 @@
 ---
-{"stableId":"bb2-journal","qualification":"boki-beginner","title":"仕訳を組み立て、複合取引と誤りを確かめる","description":"取引内容から勘定科目、分類、増減、借貸、金額を順に決めます。出資・借入れ・掛売買・部分決済を使い、貸借一致だけでは分からない科目誤りまで確認します。","order":4,"minutes":112,"sample":false,"updated":"2026-11-18","unit":1,"syllabus":[1],"scopeLabel":"2026年度適用範囲・勘定記入法則、仕訳、貸借平均","subject":"basics","objectives":["取引内容から勘定科目・増減・借貸を決めて仕訳する","複合取引の金額を配分して左右の合計を合わせる","貸借一致と内容の正しさを別々に検査する"],"prerequisite":"前の取引のレッスンで、借方4要素と貸方4要素を確認してください。ここから仕訳を紙に書いて練習します。","keywords":["仕訳","勘定科目","複合仕訳","貸借一致","返品","返済"],"glossary":[{"term":"仕訳","definition":"取引を勘定科目と金額に分解し、借方と貸方に記録すること"},{"term":"勘定科目","definition":"現金や借入金など、取引を分類して記録するための名称"},{"term":"借方合計","definition":"一つの仕訳や集計表にある借方の金額を合算した額"},{"term":"貸方合計","definition":"一つの仕訳や集計表にある貸方の金額を合算した額"},{"term":"複合仕訳","definition":"借方または貸方に複数の勘定科目を用いる仕訳"},{"term":"転記","definition":"仕訳を勘定別の総勘定元帳に移して記録すること"},{"term":"二重計上","definition":"一つの取引を重複して記録する誤り"}],
-  "inlineGlossary": [{"id": "glossary-4505f9d334", "term": "借方合計"}, {"id": "glossary-df712a949a", "term": "勘定科目"}, {"id": "glossary-7a5d80c2e4", "term": "貸方合計"}, {"id": "glossary-445fdce417", "term": "仕訳"}, {"id": "glossary-90fc5fe300", "term": "転記"}]
+{
+  "stableId": "bb2-journal",
+  "qualification": "boki-beginner",
+  "title": "仕訳を組み立て、複合取引と誤りを確かめる",
+  "description": "取引内容から勘定科目、分類、増減、借貸、金額を順に決めます。出資・借入れ・掛売買・部分決済を使い、貸借一致だけでは分からない科目誤りまで確認します。",
+  "order": 4,
+  "minutes": 112,
+  "sample": false,
+  "updated": "2026-12-02",
+  "unit": 1,
+  "syllabus": [
+    1
+  ],
+  "scopeLabel": "2026年度適用範囲・勘定記入法則、仕訳、貸借平均",
+  "subject": "basics",
+  "objectives": [
+    "取引内容から勘定科目・増減・借貸を決めて仕訳する",
+    "複合取引の金額を配分して左右の合計を合わせる",
+    "貸借一致と内容の正しさを別々に検査する"
+  ],
+  "prerequisite": "前の取引のレッスンで、借方4要素と貸方4要素を確認してください。ここから仕訳を紙に書いて練習します。",
+  "keywords": [
+    "仕訳",
+    "勘定科目",
+    "複合仕訳",
+    "貸借一致",
+    "返品",
+    "返済"
+  ],
+  "glossary": [
+    {
+      "term": "仕訳",
+      "definition": "取引を勘定科目と金額に分解し、借方と貸方に記録すること"
+    },
+    {
+      "term": "勘定科目",
+      "definition": "現金や借入金など、取引を分類して記録するための名称"
+    },
+    {
+      "term": "借方合計",
+      "definition": "一つの仕訳や集計表にある借方の金額を合算した額"
+    },
+    {
+      "term": "貸方合計",
+      "definition": "一つの仕訳や集計表にある貸方の金額を合算した額"
+    },
+    {
+      "term": "複合仕訳",
+      "definition": "借方または貸方に複数の勘定科目を用いる仕訳"
+    },
+    {
+      "term": "転記",
+      "definition": "仕訳を勘定別の総勘定元帳に移して記録すること"
+    },
+    {
+      "term": "二重計上",
+      "definition": "一つの取引を重複して記録する誤り"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-4505f9d334",
+      "term": "借方合計"
+    },
+    {
+      "id": "glossary-df712a949a",
+      "term": "勘定科目"
+    },
+    {
+      "id": "glossary-7a5d80c2e4",
+      "term": "貸方合計"
+    },
+    {
+      "id": "glossary-445fdce417",
+      "term": "仕訳"
+    },
+    {
+      "id": "glossary-90fc5fe300",
+      "term": "転記"
+    }
+  ]
 }
 ---
 
@@ -50,6 +129,12 @@
 
 商品の購入代金を後払いにする買掛金と、店が使う備品の購入代金を後払いにする未払金は区別します。支払いが後日という点だけを見ると似ていますが、通常の商品の売買取引かどうかが異なります。このレッスンでは判断の手順を練習し、科目ごとの詳しい処理は後の債権債務のレッスンへつなげます。
 
+<figure id="bb2-journal-teaching-object" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 239" width="720" height="478" role="img" aria-label="販売の納品・決済メモ。商品代 24,000円。受取済み 6,000円。後日受取 18,000円。独自見本" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><path d="M26 10h276l30 30v184H26Z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><path d="M302 10v30h30" fill="none" stroke="currentColor"/><text x="43" y="42" font-size="18" text-anchor="start" font-weight="700">販売の納品・決済メモ</text><text x="44" y="79" font-size="17" text-anchor="start">商品代 24,000円</text><text x="44" y="118" font-size="17" text-anchor="start">受取済み 6,000円</text><text x="44" y="157" font-size="17" text-anchor="start">後日受取 18,000円</text><g transform="translate(221 205) rotate(-12)"><rect x="-28" y="-24" width="112" height="34" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="28" y="0" font-size="17" text-anchor="middle">独自見本</text></g></g></svg><figcaption>一枚の販売資料で、商品の総額と受取り方の内訳を分けます。受取済みと未回収を足すと商品代の全額に戻ります。</figcaption></figure>
+
+<figure id="bb2-journal-receipt-proportions" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="540" height="360" role="img" aria-label="借方の受取内訳と貸方の販売額"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="20" y="28" font-size="18" text-anchor="start">商品代24,000円の受取内訳</text><text x="20" y="61" font-size="17" text-anchor="start">借方：受け取った資産</text><rect x="20" y="78" width="80" height="28" fill="var(--mint)" stroke="currentColor"/><rect x="100" y="78" width="240" height="28" fill="var(--paper)" stroke="currentColor"/><text x="60" y="99" font-size="16" text-anchor="middle">6,000</text><text x="220" y="99" font-size="16" text-anchor="middle">18,000</text><text x="20" y="135" font-size="16" text-anchor="start">現金6,000円＋売掛金18,000円</text><text x="20" y="173" font-size="17" text-anchor="start">貸方：売上</text><rect x="20" y="190" width="320" height="28" fill="var(--mint)" stroke="currentColor"/><text x="180" y="211" font-size="17" text-anchor="middle">24,000円</text></g></svg><figcaption>借方二科目の合計が、貸方の売上24,000円に一致します。二つの受取方法を一つの販売の対価として表しています。</figcaption></figure>
+
+<section class="bb-visual-lab" id="bb2-journal-visual-lab" data-bb-lab aria-labelledby="bb2-journal-visual-lab-heading"><h3 id="bb2-journal-visual-lab-heading">販売額は同じで、受取方法だけが変わる</h3><p>商品24,000円を販売しました。消費税は考えません。全額現金、全額掛け、一部現金の三つを比べ、借方の配分がどう変わるかを読みます。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-journal-visual-case-cash"><input type="radio" name="bb2-journal-visual-case" id="bb2-journal-visual-case-cash" value="cash" data-bb-lab-choice checked>全額を現金受取</label><label for="bb2-journal-visual-case-credit"><input type="radio" name="bb2-journal-visual-case" id="bb2-journal-visual-case-credit" value="credit" data-bb-lab-choice>全額を掛け販売</label><label for="bb2-journal-visual-case-mixed"><input type="radio" name="bb2-journal-visual-case" id="bb2-journal-visual-case-mixed" value="mixed" data-bb-lab-choice>6,000円だけ現金</label></fieldset><div data-bb-lab-state="cash" data-bb-lab-label="全額を現金受取" data-bb-lab-summary="全額をその場で受け取ったので、資産の増加は現金だけです。売上の全額は24,000円です。"><figure id="bb2-journal-visual-state-cash" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="720" height="360" role="img" aria-label="販売時の仕訳。借方は現金 24,000。貸方は売上 24,000。借方合計＝貸方合計 24,000" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">販売時の仕訳</text><path d="M10 40h340M180 40v106" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">現金 24,000</text><text x="198" y="95" font-size="16" text-anchor="start">売上 24,000</text><text x="180" y="168" font-size="16" text-anchor="middle">借方合計＝貸方合計 24,000</text></g></svg><figcaption>全額を現金受取</figcaption></figure><p>全額をその場で受け取ったので、資産の増加は現金だけです。売上の全額は24,000円です。</p></div><div data-bb-lab-state="credit" data-bb-lab-label="全額を掛け販売" data-bb-lab-summary="商品を渡したため売上は全額を記録します。未回収の24,000円は売掛金という権利です。" hidden><figure id="bb2-journal-visual-state-credit" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="720" height="360" role="img" aria-label="販売時の仕訳。借方は売掛金 24,000。貸方は売上 24,000。借方合計＝貸方合計 24,000" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">販売時の仕訳</text><path d="M10 40h340M180 40v106" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">売掛金 24,000</text><text x="198" y="95" font-size="16" text-anchor="start">売上 24,000</text><text x="180" y="168" font-size="16" text-anchor="middle">借方合計＝貸方合計 24,000</text></g></svg><figcaption>全額を掛け販売</figcaption></figure><p>商品を渡したため売上は全額を記録します。未回収の24,000円は売掛金という権利です。</p></div><div data-bb-lab-state="mixed" data-bb-lab-label="6,000円だけ現金" data-bb-lab-summary="借方の二つは同じ販売額の分け方です。現金6,000円だけを売上にすると、未回収分18,000円を落とします。" hidden><figure id="bb2-journal-visual-state-mixed" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216" width="720" height="432" role="img" aria-label="販売時の複合仕訳。借方は現金 6,000、売掛金 18,000。貸方は売上 24,000。6,000＋18,000＝24,000" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">販売時の複合仕訳</text><path d="M10 40h340M180 40v142" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">現金 6,000</text><text x="18" y="131" font-size="16" text-anchor="start">売掛金 18,000</text><text x="198" y="95" font-size="16" text-anchor="start">売上 24,000</text><text x="180" y="204" font-size="16" text-anchor="middle">6,000＋18,000＝24,000</text></g></svg><figcaption>6,000円だけ現金</figcaption></figure><p>借方の二つは同じ販売額の分け方です。現金6,000円だけを売上にすると、未回収分18,000円を落とします。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>全額を現金受取</dt><dd>全額をその場で受け取ったので、資産の増加は現金だけです。売上の全額は24,000円です。</dd><dt>全額を掛け販売</dt><dd>商品を渡したため売上は全額を記録します。未回収の24,000円は売掛金という権利です。</dd><dt>6,000円だけ現金</dt><dd>借方の二つは同じ販売額の分け方です。現金6,000円だけを売上にすると、未回収分18,000円を落とします。</dd></dl></details></section>
+
 <span id="worked-2"></span>
 
 ### 例題2：一部現金、一部掛けで商品を仕入れる
@@ -68,6 +153,8 @@
 別の場面として、商品を84,000円で販売し、現金20,000円を受け取り、残額を売掛けとしたとします。借方は現金20,000円と売掛金64,000円、貸方は売上84,000円です。仕入の例と左右が同じとは限りません。買った側と売った側のどちらの立場かを最初に確かめましょう。
 
 ## 仕訳を読むときは、相手勘定も含める
+
+一つの仕訳で、ある勘定と反対側に記録する勘定を、その勘定の相手勘定と呼びます。現金の借方だけを見れば現金が増えたことは分かりますが、相手勘定が売上なのか借入金なのかによって、入金の理由は変わります。相手勘定は固定された一つの科目名ではなく、取引ごとの対応関係を表す言い方です。
 
 「借方の科目を一つ答える」という小問で正解できても、仕訳全体が組み立てられるとは限りません。仕入を借方へ置くことに加え、現金・買掛金などをどの金額で貸方へ置くかが必要です。練習では、科目だけを答える問題の後に、両側を含む仕訳を紙に書いて確認してください。
 

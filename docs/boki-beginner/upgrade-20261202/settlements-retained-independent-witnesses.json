@@ -1,0 +1,342 @@
+{
+  "verifiedOn": "2026-12-02",
+  "method": "キー・解説を除いた既存8章の追加32問から独立解答と計算根拠を保存。その後に著者JSONを比較。",
+  "results": [
+    {
+      "id": "bb-upgrade-receivables-1",
+      "kind": "number",
+      "expected": 49000,
+      "reason": "43000+68000-9000-17000-36000=49000。電子分未決済でも売掛金からは減少済み。"
+    },
+    {
+      "id": "bb-upgrade-receivables-2",
+      "kind": "number",
+      "expected": 34000,
+      "reason": "22000+57000-4000-13000-28000=34000。"
+    },
+    {
+      "id": "bb-upgrade-receivables-3",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "総額は一致するので、相手先と消込対象を照合。"
+    },
+    {
+      "id": "bb-upgrade-receivables-4",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "普通預金",
+            24000
+          ]
+        ],
+        "credit": [
+          [
+            "売掛金",
+            24000
+          ]
+        ]
+      },
+      "reason": "既存の売掛金回収、売上を再計上しない。"
+    },
+    {
+      "id": "bb-upgrade-credit-1",
+      "kind": "number",
+      "expected": 81900,
+      "reason": "84000*(1-.025)=81900。"
+    },
+    {
+      "id": "bb-upgrade-credit-2",
+      "kind": "number",
+      "expected": 58000,
+      "reason": "未決済B58000だけが残る。"
+    },
+    {
+      "id": "bb-upgrade-credit-3",
+      "kind": "choice",
+      "expected": 0,
+      "reason": "販売時に差引債権へ記録済みなので再控除しない。"
+    },
+    {
+      "id": "bb-upgrade-credit-4",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "普通預金",
+            72750
+          ],
+          [
+            "支払手数料",
+            2250
+          ]
+        ],
+        "credit": [
+          [
+            "クレジット売掛金",
+            75000
+          ]
+        ]
+      },
+      "reason": "75000*.03=2250、入金72750。"
+    },
+    {
+      "id": "bb-upgrade-prepayments-1",
+      "kind": "number",
+      "expected": 13000,
+      "reason": "52000-31000-8000=13000。"
+    },
+    {
+      "id": "bb-upgrade-prepayments-2",
+      "kind": "number",
+      "expected": 45000,
+      "reason": "84000-21000-18000=45000。"
+    },
+    {
+      "id": "bb-upgrade-prepayments-3",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "未引渡しなら売上なし、前受負債を返金消去。"
+    },
+    {
+      "id": "bb-upgrade-prepayments-4",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "仕入",
+            92000
+          ]
+        ],
+        "credit": [
+          [
+            "前払金",
+            27000
+          ],
+          [
+            "普通預金",
+            20000
+          ],
+          [
+            "買掛金",
+            45000
+          ]
+        ]
+      },
+      "reason": "92000-27000-20000=買掛45000。"
+    },
+    {
+      "id": "bb-upgrade-other-claims-1",
+      "kind": "number",
+      "expected": 26000,
+      "reason": "306000-280000=26000。回収時期は売却益に無関係。"
+    },
+    {
+      "id": "bb-upgrade-other-claims-2",
+      "kind": "number",
+      "expected": 43000,
+      "reason": "未払金65000-22000=43000。商品代は買掛金。"
+    },
+    {
+      "id": "bb-upgrade-other-claims-3",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "土地と商品代の既存権利を別科目で減少。"
+    },
+    {
+      "id": "bb-upgrade-other-claims-4",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "普通預金",
+            65000
+          ],
+          [
+            "未収入金",
+            100000
+          ],
+          [
+            "固定資産売却損",
+            15000
+          ]
+        ],
+        "credit": [
+          [
+            "土地",
+            180000
+          ]
+        ]
+      },
+      "reason": "代金165000-受取65000=未収100000、帳簿180000-代金165000=損15000。"
+    },
+    {
+      "id": "bb-upgrade-loans-1",
+      "kind": "number",
+      "expected": 2400,
+      "reason": "残元金240000*.06*2/12=2400。"
+    },
+    {
+      "id": "bb-upgrade-loans-2",
+      "kind": "number",
+      "expected": 170000,
+      "reason": "150000+50000-30000=170000。利息は元金から減らさない。"
+    },
+    {
+      "id": "bb-upgrade-loans-3",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "資産元金減少60000と収益900を区別。"
+    },
+    {
+      "id": "bb-upgrade-loans-4",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "借入金",
+            45000
+          ],
+          [
+            "支払利息",
+            750
+          ]
+        ],
+        "credit": [
+          [
+            "普通預金",
+            45750
+          ]
+        ]
+      },
+      "reason": "元金45000と費用750を分け、預金45750減少。"
+    },
+    {
+      "id": "bb-upgrade-temporary-1",
+      "kind": "number",
+      "expected": 4000,
+      "reason": "32000-23600-1400-3000=4000。"
+    },
+    {
+      "id": "bb-upgrade-temporary-2",
+      "kind": "number",
+      "expected": 16000,
+      "reason": "78000-43000-19000=16000。"
+    },
+    {
+      "id": "bb-upgrade-temporary-3",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "入金は既に記録済み、仮受金を売掛金へ振替。"
+    },
+    {
+      "id": "bb-upgrade-temporary-4",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "旅費交通費",
+            24000
+          ],
+          [
+            "通信費",
+            2000
+          ],
+          [
+            "現金",
+            2000
+          ]
+        ],
+        "credit": [
+          [
+            "仮払金",
+            28000
+          ]
+        ]
+      },
+      "reason": "費用26000と現金2000により仮払28000を解消。"
+    },
+    {
+      "id": "bb-upgrade-custody-1",
+      "kind": "number",
+      "expected": 180000,
+      "reason": "192000-7400-4600=180000。"
+    },
+    {
+      "id": "bb-upgrade-custody-2",
+      "kind": "number",
+      "expected": 4300,
+      "reason": "3500+6200-5400=4300。"
+    },
+    {
+      "id": "bb-upgrade-custody-3",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "預かった税の義務5000と立替資産回収3000を区別。"
+    },
+    {
+      "id": "bb-upgrade-custody-4",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "給料",
+            168000
+          ]
+        ],
+        "credit": [
+          [
+            "預り金",
+            6000
+          ],
+          [
+            "立替金",
+            4000
+          ],
+          [
+            "普通預金",
+            158000
+          ]
+        ]
+      },
+      "reason": "168000-6000-4000=手取158000。"
+    },
+    {
+      "id": "bb-upgrade-bills-1",
+      "kind": "number",
+      "expected": 26000,
+      "reason": "93000-38000-29000=26000。電子回収は残る売掛金と無関係。"
+    },
+    {
+      "id": "bb-upgrade-bills-2",
+      "kind": "number",
+      "expected": 66000,
+      "reason": "買掛29000+電子37000=66000。手形42000だけ決済。"
+    },
+    {
+      "id": "bb-upgrade-bills-3",
+      "kind": "choice",
+      "expected": 0,
+      "reason": "買掛金から手形への負債内訳変更。預金の減少はまだない。"
+    },
+    {
+      "id": "bb-upgrade-bills-4",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "支払手形",
+            56000
+          ]
+        ],
+        "credit": [
+          [
+            "当座預金",
+            56000
+          ]
+        ]
+      },
+      "reason": "記録済み手形債務の決済なので支払手形を借方、当座預金を貸方。"
+    }
+  ]
+}

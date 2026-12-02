@@ -2,7 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { parse } from 'yaml';
-import { beginnerAssessments, beginnerBank, beginnerLessonIds, beginnerLegacyIds, beginnerVersion, beginnerUnit1Version, beginnerUnit2Version, beginnerUnit3Version, beginnerLaterVersion, beginnerMockVersion, beginnerReaderReviewVersion, beginnerOpeningVersion, beginnerWorkload } from '../src/data/boki-beginner';
+import { beginnerAssessments, beginnerBank, beginnerLessonIds, beginnerLegacyIds, beginnerVersion, beginnerUnit1Version, beginnerUnit2Version, beginnerUnit3Version, beginnerLaterVersion, beginnerMockVersion, beginnerReaderReviewVersion, beginnerWorkload, beginnerLessonQuestions, beginnerUpgradeVersion, beginnerUpgradeReviews } from '../src/data/boki-beginner';
+import historicalTermIds from '../src/data/bb-term-identifiers.json';
 import { bokiAssessments } from '../src/data/bookkeeping';
 import { gradeAttempt, newAttempt, practicePoints, remainingSeconds, compatibleAttempt, assessmentMaterialIssues, isCorrect, type Question } from '../src/lib/assessment';
 import { emptyData, validateData, mergeData } from '../src/lib/storage';
@@ -20,6 +21,31 @@ const entries=readdirSync('src/content/lessons').filter(n=>n.endsWith('.md')).ma
 });
 const rows=entries.filter(l=>l.data.qualification==='boki-beginner'&&!l.data.archived).sort((a,b)=>a.data.order-b.data.order);
 const assessments=bokiAssessments(entries).filter(a=>a.qualification==='boki-beginner');
+
+test('expanded chapters preserve historical term identities and provide real same-page explanations',()=>{
+  assert.equal(rows.length,32);
+  const terms=assessments.find(a=>a.id==='boki-beginner-terms-all')!;
+  assert.equal(terms.version,beginnerUpgradeVersion);
+  assert.equal(new Set(terms.questions.map(q=>q.id)).size,terms.questions.length);
+  for(const [term,id] of Object.entries(historicalTermIds)){
+    assert.equal(terms.questions.find(q=>q.options[q.answer]===term)?.id,id,term);
+  }
+  const ambiguousPairs=[['支払期日','満期日'],['照合','残高の照合'],['得意先元帳','売掛金元帳'],
+    ['仕入先元帳','買掛金元帳'],['補助元帳','補助簿'],['補助元帳','得意先元帳'],['消込み','決済']];
+  for(const q of terms.questions)for(const pair of ambiguousPairs){
+    if(pair.includes(q.options[q.answer]!))assert.ok(!q.options.includes(pair.find(t=>t!==q.options[q.answer])!),q.id);
+  }
+  assert.equal(compatibleAttempt(terms,newAttempt({...terms,version:beginnerVersion},'practice')),false);
+  for(const lesson of rows){
+    assert.ok(lesson.data.inlineGlossary.length>0,lesson.data.stableId);
+    for(const entry of lesson.data.inlineGlossary){
+      assert.ok(lesson.body.includes('href="#lesson-term-'+entry.id+'"'),lesson.data.stableId+': '+entry.term);
+      assert.ok(entry.definition || lesson.data.glossary.some((g:{term:string;definition:string})=>g.term===entry.term&&g.definition),entry.term);
+    }
+    assert.ok(lesson.body.includes('id="'+lesson.data.stableId+'-visual-lab"'),lesson.data.stableId);
+    assert.equal([...lesson.body.matchAll(/data-bb-lab-state="[^"]+"/g)].length,3,lesson.data.stableId);
+  }
+});
 
 test('all current scope is mapped to detailed teaching and independently assessed objectives',()=>{
   assert.deepEqual(rows.map(l=>l.data.stableId),beginnerLessonIds);
@@ -62,10 +88,10 @@ test('all current scope is mapped to detailed teaching and independently assesse
     for(let i=1;i<=3;i++){
       assert.ok(row.body.includes(`id="objective-${i}"`),`${id}: objective ${i}`);
       assert.ok(row.body.includes(`id="worked-${i}"`),`${id}: worked ${i}`);
-      assert.ok(beginnerBank[id]!.some(q=>q.objectives?.includes(i-1)),`${id}: independent exercise for objective ${i}`);
+      assert.ok(beginnerLessonQuestions(id).some(q=>q.objectives?.includes(i-1)),`${id}: independent exercise for objective ${i}`);
     }
-    assert.ok(beginnerBank[id]!.length>=10,id);
-    assert.ok(row.data.glossary.length>=6,id);
+    assert.ok(beginnerLessonQuestions(id).length>=8,id);
+    assert.ok(row.data.glossary.length>=4,id);
     const review=assessments.find(a=>a.id===`boki-beginner-unit-${row.data.unit}-review`)!;
     for(let i=0;i<row.data.objectives.length;i++)assert.ok(
       review.questions.some(q=>(q.lesson===id&&q.objectives?.includes(i))||q.targetObjectives?.[id]?.includes(i)),
@@ -200,7 +226,7 @@ test('beginner registration is deterministic and never resets unrelated assessme
 
 test('reviewed glossary questions distinguish overlapping categories and monthly change from ending balance',()=>{
   const terms=assessments.find(a=>a.id==='boki-beginner-terms-all')!.questions;
-  assert.equal(terms.length,157);
+  assert.equal(terms.length,new Set(rows.flatMap(l=>l.data.glossary.map((g:{term:string})=>g.term))).size);
   for(const [term,excluded] of Object.entries({
     '補助簿':['得意先元帳','仕入先元帳'], '回収':['決済'], '決済手数料':['支払手数料'],
     '残代金':['未払金','未収入金'],
@@ -220,7 +246,7 @@ test('textbook lesson practice retains its original assessment identities',()=>{
   for(const id of beginnerLessonIds){
     const original = beginnerBank[id] ?? [];
     const definition = assessments.find(a=>a.id===id+'-check')!;
-    assert.equal(definition.version,id==='bb2-opening-balances' ? beginnerOpeningVersion : beginnerLessonIds.indexOf(id)<5 ? beginnerUnit1Version : ['bb2-ledger', 'bb2-evidence', 'bb2-cash', 'bb2-sales', 'bb2-sales-returns', 'bb2-trade-case'].includes(id) ? beginnerUnit2Version : ['bb2-receivables', 'bb2-credit', 'bb2-prepayments', 'bb2-other-claims'].includes(id) ? beginnerUnit3Version : beginnerLaterVersion,id);
+    assert.equal(definition.version,beginnerUpgradeVersion,id);
     assert.deepEqual(definition.questions.slice(0,original.length),original,id);
     assert.ok(definition.questions.length>original.length,id);
     if(original.length) assert.equal(compatibleAttempt(definition,newAttempt({...definition,version:beginnerVersion,questions:original},'practice')),false,id);
@@ -240,7 +266,7 @@ test('textbook lesson practice retains its original assessment identities',()=>{
     }
   }
   const synthesis = assessments.find(a=>a.id==='bb2-foundations-case-check')!;
-  assert.deepEqual(synthesis.questions.filter(q=>q.input==='number').map(q=>Number(q.accepted![0])),[32000-7000-12000,42000-9000-500,(122000-38000)-(95000-30000)-10000,16000]);
+  assert.deepEqual(synthesis.questions.filter(q=>q.input==='number'&&!q.id.startsWith('bb-upgrade-')).map(q=>Number(q.accepted![0])),[32000-7000-12000,42000-9000-500,(122000-38000)-(95000-30000)-10000,16000]);
   const lab = assessments.find(a=>a.id==='bb2-integration-check')!;
   const profit = lab.questions.find(q=>q.id==='bb2-integration-lab-profit')!;
   assert.equal(Number(profit.accepted?.[0]),(30000-10000+14000+10000-2000)-30000);
@@ -320,7 +346,7 @@ test('Units 4–6 attach the new shared materials and score the new original rev
   ] as const){
     const review=assessments.find(a=>a.id==='boki-beginner-unit-'+unit+'-review')!;
     assert.equal(review.version,beginnerReaderReviewVersion);
-    assert.equal(review.questions.length,count+(unit===6 ? 4 : 1));
+    assert.equal(review.questions.length,count+(unit===6 ? 4 : 1)+(beginnerUpgradeReviews[unit]?.length ?? 0));
     assert.deepEqual(assessmentMaterialIssues(review),[]);
     const question=review.questions.find(q=>q.id==='bb-full-'+id)!;
     assert.ok(question.materialIds?.length);

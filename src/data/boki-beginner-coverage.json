@@ -1175,7 +1175,8 @@
     "upgradeAction": "補助記録と合計の突合せ例を追加",
     "lessons": [
       "bb2-ledger",
-      "bb2-trade-case"
+      "bb2-trade-case",
+      "bb2-subsidiary-ledgers"
     ],
     "teaching": [
       {
@@ -1188,6 +1189,18 @@
       },
       {
         "lesson": "bb2-trade-case",
+        "anchor": "objective-3"
+      },
+      {
+        "lesson": "bb2-subsidiary-ledgers",
+        "anchor": "objective-1"
+      },
+      {
+        "lesson": "bb2-subsidiary-ledgers",
+        "anchor": "objective-2"
+      },
+      {
+        "lesson": "bb2-subsidiary-ledgers",
         "anchor": "objective-3"
       }
     ],
@@ -1215,6 +1228,18 @@
       {
         "lesson": "bb2-trade-case",
         "anchor": "unit2-trade-case-reconciliation"
+      },
+      {
+        "lesson": "bb2-subsidiary-ledgers",
+        "anchor": "worked-1"
+      },
+      {
+        "lesson": "bb2-subsidiary-ledgers",
+        "anchor": "worked-2"
+      },
+      {
+        "lesson": "bb2-subsidiary-ledgers",
+        "anchor": "worked-3"
       }
     ],
     "explanationStatus": "complete",
@@ -1326,7 +1351,8 @@
     "upgradeAction": "請求・領収・納品等の独自資料で判断",
     "lessons": [
       "bb2-evidence",
-      "bb2-trade-case"
+      "bb2-trade-case",
+      "bb2-settlement-case"
     ],
     "teaching": [
       {
@@ -1340,6 +1366,18 @@
       {
         "lesson": "bb2-trade-case",
         "anchor": "objective-1"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "objective-1"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "objective-2"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "objective-3"
       }
     ],
     "workedExamples": [
@@ -1362,6 +1400,18 @@
       {
         "lesson": "bb2-evidence",
         "anchor": "unit2-evidence-canceled-slip"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "worked-1"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "worked-2"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "worked-3"
       }
     ],
     "explanationStatus": "complete",
@@ -1492,7 +1542,8 @@
     "upgradeAction": "非現金決済、混合取引、二重集計防止を追加",
     "lessons": [
       "bb2-evidence",
-      "bb2-trade-case"
+      "bb2-trade-case",
+      "bb2-voucher-control"
     ],
     "teaching": [
       {
@@ -1510,6 +1561,18 @@
       {
         "lesson": "bb2-trade-case",
         "anchor": "objective-2"
+      },
+      {
+        "lesson": "bb2-voucher-control",
+        "anchor": "objective-1"
+      },
+      {
+        "lesson": "bb2-voucher-control",
+        "anchor": "objective-2"
+      },
+      {
+        "lesson": "bb2-voucher-control",
+        "anchor": "objective-3"
       }
     ],
     "workedExamples": [
@@ -1532,6 +1595,18 @@
       {
         "lesson": "bb2-evidence",
         "anchor": "unit2-evidence-canceled-slip"
+      },
+      {
+        "lesson": "bb2-voucher-control",
+        "anchor": "worked-1"
+      },
+      {
+        "lesson": "bb2-voucher-control",
+        "anchor": "worked-2"
+      },
+      {
+        "lesson": "bb2-voucher-control",
+        "anchor": "worked-3"
       }
     ],
     "explanationStatus": "complete",
@@ -2343,7 +2418,8 @@
     "before": "transactionsに各1例",
     "upgradeAction": "部分決済と残額の関連を追加",
     "lessons": [
-      "bb2-receivables"
+      "bb2-receivables",
+      "bb2-settlement-case"
     ],
     "teaching": [
       {
@@ -2353,6 +2429,18 @@
       {
         "lesson": "bb2-receivables",
         "anchor": "objective-2"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "objective-1"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "objective-2"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "objective-3"
       }
     ],
     "workedExamples": [
@@ -2371,6 +2459,18 @@
       {
         "lesson": "bb2-receivables",
         "anchor": "unit3-receivables-same-total"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "worked-1"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "worked-2"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "worked-3"
       }
     ],
     "explanationStatus": "complete",
@@ -3228,7 +3328,8 @@
     "before": "定義のみ",
     "upgradeAction": "手付→引渡→残額決済を双方から追加",
     "lessons": [
-      "bb2-prepayments"
+      "bb2-prepayments",
+      "bb2-settlement-case"
     ],
     "teaching": [
       {
@@ -3241,6 +3342,18 @@
       },
       {
         "lesson": "bb2-prepayments",
+        "anchor": "objective-3"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "objective-1"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "objective-2"
+      },
+      {
+        "lesson": "bb2-settlement-case",
         "anchor": "objective-3"
       }
     ],
@@ -3260,6 +3373,18 @@
       {
         "lesson": "bb2-prepayments",
         "anchor": "unit3-prepayments-predict"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "worked-1"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "worked-2"
+      },
+      {
+        "lesson": "bb2-settlement-case",
+        "anchor": "worked-3"
       }
     ],
     "explanationStatus": "complete",
@@ -3942,7 +4067,8 @@
     "before": "科目名の紹介だけ",
     "upgradeAction": "掛勘定からの振替と決済を追加",
     "lessons": [
-      "bb2-bills"
+      "bb2-bills",
+      "bb2-electronic-records"
     ],
     "teaching": [
       {
@@ -3951,6 +4077,18 @@
       },
       {
         "lesson": "bb2-bills",
+        "anchor": "objective-3"
+      },
+      {
+        "lesson": "bb2-electronic-records",
+        "anchor": "objective-1"
+      },
+      {
+        "lesson": "bb2-electronic-records",
+        "anchor": "objective-2"
+      },
+      {
+        "lesson": "bb2-electronic-records",
         "anchor": "objective-3"
       }
     ],
@@ -3970,6 +4108,18 @@
       {
         "lesson": "bb2-bills",
         "anchor": "unit4-bills-transfer"
+      },
+      {
+        "lesson": "bb2-electronic-records",
+        "anchor": "worked-1"
+      },
+      {
+        "lesson": "bb2-electronic-records",
+        "anchor": "worked-2"
+      },
+      {
+        "lesson": "bb2-electronic-records",
+        "anchor": "worked-3"
       }
     ],
     "explanationStatus": "complete",

@@ -1,0 +1,114 @@
+{
+  "verifiedOn": "2026-12-02",
+  "reviewType": "independent visual-only browser screenshot review",
+  "method": "実際のブラウザで取得した全8枚のコンタクトシートを画像として開いて確認。小さなラベル、条件の違い、符号の見せ方が疑わしくなり得る8図は元の320px端末用画像も原寸で開いた。数値の全面監査は別の独立記録に分離。",
+  "environments": [
+    {
+      "viewportWidth": 1365,
+      "theme": "light"
+    },
+    {
+      "viewportWidth": 320,
+      "theme": "dark"
+    }
+  ],
+  "contactSheetsViewed": [
+    "output/playwright/bb-contact/desktop-1.jpg",
+    "output/playwright/bb-contact/desktop-2.jpg",
+    "output/playwright/bb-contact/desktop-3.jpg",
+    "output/playwright/bb-contact/desktop-4.jpg",
+    "output/playwright/bb-contact/phone-1.jpg",
+    "output/playwright/bb-contact/phone-2.jpg",
+    "output/playwright/bb-contact/phone-3.jpg",
+    "output/playwright/bb-contact/phone-4.jpg"
+  ],
+  "chaptersReviewed": [
+    "bb2-business",
+    "bb2-profit",
+    "bb2-transaction",
+    "bb2-journal",
+    "bb2-foundations-case",
+    "bb2-ledger",
+    "bb2-subsidiary-ledgers",
+    "bb2-evidence",
+    "bb2-voucher-control",
+    "bb2-cash",
+    "bb2-sales",
+    "bb2-sales-returns",
+    "bb2-trade-case",
+    "bb2-receivables",
+    "bb2-credit",
+    "bb2-prepayments",
+    "bb2-other-claims",
+    "bb2-settlement-case",
+    "bb2-loans",
+    "bb2-temporary",
+    "bb2-custody",
+    "bb2-bills",
+    "bb2-electronic-records",
+    "bb2-assets",
+    "bb2-depreciation",
+    "bb2-capital",
+    "bb2-expenses",
+    "bb2-vat",
+    "bb2-trial-balance",
+    "bb2-monthly",
+    "bb2-opening-balances",
+    "bb2-integration"
+  ],
+  "fullSizeFiguresViewed": [
+    "output/playwright/bb/phone-bb2-loans-bb2-loans-visual-lab-state-0.png",
+    "output/playwright/bb/phone-bb2-settlement-case-bb2-settlement-case-visual-lab-state-2.png",
+    "output/playwright/bb/phone-bb2-journal-bb2-journal-receipt-proportions.png",
+    "output/playwright/bb/phone-bb2-assets-bb2-assets-land-parcels.png",
+    "output/playwright/bb/phone-bb2-credit-bb2-credit-clearing-note.png",
+    "output/playwright/bb/phone-bb2-credit-bb2-credit-visual-lab-state-1.png",
+    "output/playwright/bb/phone-bb2-voucher-control-bb2-voucher-control-canceled-versus-active.png",
+    "output/playwright/bb/phone-bb2-electronic-records-bb2-electronic-records-status-note.png"
+  ],
+  "observations": [
+    {
+      "aspect": "instructional variety",
+      "result": "図解は一種類の箱矢印の反復ではない。店と家計・商品返送の場面図、元帳の左右、引渡しと回収の時間軸、注文別の負残高を左右に分ける棒、借入元金の段差、代金と手数料の部分全体、仮払の費用確定と未返金、土地の区画、独自の明細・伝票・資料見本など、学習操作に対応した視覚表現がある。4点の場面イラストは商品受渡し・カード決済・備品取得・集計の状況を補助し、数値根拠は本文と別の明細に残る。"
+    },
+    {
+      "aspect": "legibility and dark mode",
+      "result": "320pxの暗色表示でも、拡大して確認した元画像の重要な科目・金額・条件ラベルは収まり、白系文字と背景の対比が保たれている。色だけで資産・負債や正誤を識別させず、文字・金額・借貸表示が併用される。"
+    },
+    {
+      "aspect": "source-like artifacts",
+      "result": "決済明細、電子記録確認票、伝票対応メモ等は学習用の架空資料・独自見本と示されている。公式帳票を装う表示や、場面イラストの文字を計算証拠として要求する構成は見つからなかった。"
+    },
+    {
+      "aspect": "credit rate comparison",
+      "result": "決済明細の2.5%・手数料1600円・入金62400円と、活動初期の2%・1280円・62720円は別条件。本文の活動は料率を比べる目的と条件を明記し、2.5%の表示状態は明細と同じ数値になる。誤ラベルではない。"
+    },
+    {
+      "aspect": "journal and voucher diagrams",
+      "result": "24000円の受取内訳は6000/18000の1対3で、売上24000円と上下対応する。伝票は旧5000円を取消済み・記録しないとし、有効3500円と実際記録3500円を区別して表示。合算8500円を費用とする見せ方になっていない。"
+    },
+    {
+      "aspect": "signed balances and spatial plan",
+      "result": "注文Aの貸方残高12000円は中央線の左、Bの借方42000円は右に示される。土地の600000円/1000000円の区画幅も3対5で、面積ではなく区画別資料によるとの説明がある。"
+    },
+    {
+      "aspect": "time and balances",
+      "result": "借入図は3か月ごとの横軸と共通元金上限を明示し、離散的な返済時点を段差で示す。月次売掛金は減少45000円を回収30000・返品5000・電子振替10000に分け、残高や現金回収と混同しない説明を伴う。"
+    }
+  ],
+  "automatedReportCorroboration": {
+    "source": "work/bb-browser-report.json",
+    "lessons": 32,
+    "activityStates": 96,
+    "issues": [],
+    "smallLabelLessons": [],
+    "applicationErrors": []
+  },
+  "requiredFixes": [],
+  "blockingFindings": [],
+  "limitations": [
+    "コンタクトシートは全章の静的教材図と代表的な活動状態を一覧したもの。全96状態の元画像を一枚ずつ原寸で目視したとは主張しない。",
+    "この工程は図の実表示の独立点検。タイマー・保存・キーボード・PDF・全画面の本文可読性・実際の学習者評価は主担当の別工程。",
+    "数値・公式範囲の独立検証は official-source-verification.json、root-visual-independent-review.json および独立問題解答記録を参照。"
+  ]
+}

@@ -1,0 +1,1709 @@
+{
+  "lessons": {
+    "bb2-receivables": [
+      {
+        "id": "bb-upgrade-receivables-1",
+        "lesson": "bb2-receivables",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "49000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "月初売掛金43,000円、当月掛売上68,000円、未回収販売分の返品9,000円です。売掛金のうち17,000円を電子記録債権へ切り替え、普通預金で36,000円を回収しました。ほかの増減はなく、電子記録分は未決済です。月末の売掛金は何円ですか。",
+        "explanation": "43,000＋68,000−9,000−17,000−36,000＝49,000円です。未決済の電子記録債権17,000円は別の勘定へ移っているので、売掛金だけの残高には含めません。",
+        "objectives": [
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-receivables-2",
+        "lesson": "bb2-receivables",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "34000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "月初売掛金22,000円、当月掛売上57,000円、返品4,000円、電子記録への切替13,000円、月末売掛金28,000円です。他に増減がなければ、当月の現金・預金による回収は何円ですか。",
+        "explanation": "22,000＋57,000−4,000−13,000−28,000＝34,000円です。返品と電子記録への切替は、売掛金を減らしますが入金ではありません。",
+        "objectives": [
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-receivables-3",
+        "lesson": "bb2-receivables",
+        "field": "basics",
+        "options": [
+          "借方と貸方の合計だけを照合する",
+          "入金通知の相手先と、補助元帳の消込み先を照合する",
+          "当月の売上高と入金総額を同額にそろえる",
+          "売掛金合計と普通預金残高を同額にそろえる"
+        ],
+        "answer": 1,
+        "prompt": "宮本店からの入金12,000円を、誤って金井店の売掛金から減らしました。普通預金と売掛金合計は正しい額です。最も直接に誤りを検出できる確認はどれですか。",
+        "explanation": "総額と貸借は一致しても、宮本店の残高が12,000円多く、金井店は12,000円少なくなります。相手先別の補助元帳を入金通知へ戻して照合します。売上や預金の残高と売掛金合計が同額である必要はありません。",
+        "objectives": [
+          2
+        ]
+      },
+      {
+        "id": "bb-upgrade-receivables-4",
+        "lesson": "bb2-receivables",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "普通預金",
+            "売掛金",
+            "売上",
+            "前受金"
+          ],
+          "debits": [
+            {
+              "account": "普通預金",
+              "amount": 24000
+            }
+          ],
+          "credits": [
+            {
+              "account": "売掛金",
+              "amount": 24000
+            }
+          ]
+        },
+        "prompt": "以前の掛売り代金24,000円が、今回全額、普通預金へ入金されました。売上は販売日に記録済みです。今回の入金の仕訳を入力してください。",
+        "explanation": "普通預金の増加と売掛金の減少を記録します。販売の事実は増えていないため、売上を再計上しません。",
+        "objectives": [
+          0
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"普通預金\",\"amount\":24000}],\"credits\":[{\"account\":\"売掛金\",\"amount\":24000}]}"
+        ]
+      }
+    ],
+    "bb2-credit": [
+      {
+        "id": "bb-upgrade-credit-1",
+        "lesson": "bb2-credit",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "81900"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "販売代金84,000円、手数料率2.5％、ほかの控除なし。対象販売分が全額決済されるとき、普通預金への入金額は何円ですか。",
+        "explanation": "手数料は84,000×0.025＝2,100円。入金は84,000−2,100＝81,900円です。料率を掛ける基礎は差引後の入金額ではありません。",
+        "objectives": [
+          1
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-credit-2",
+        "lesson": "bb2-credit",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "58000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "月初残高0円で、カード販売Aが42,000円、Bが58,000円です。手数料は入金時に記録します。当月にAだけが決済され、Bは未決済でした。月末クレジット売掛金は何円ですか。",
+        "explanation": "販売時には総額100,000円を債権に記録し、Aの決済で42,000円の債権を消します。B58,000円は費用控除前のまま残ります。",
+        "objectives": [
+          0,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-credit-3",
+        "lesson": "bb2-credit",
+        "field": "basics",
+        "options": [
+          "差引額で記録済みの債権を減らし、預金を増やす",
+          "預金入金額へもう一度同じ手数料率を掛け、債権をさらに減らす",
+          "販売総額をもう一度売上へ記録する",
+          "手数料を差し引いた入金額へ売上高を修正する"
+        ],
+        "answer": 0,
+        "prompt": "手数料を販売時に費用処理している販売分が、後日、差引額どおり入金されました。入金時の適切な処理はどれですか。",
+        "explanation": "販売時に支払手数料を記録済みなので、入金時は差引額の債権を預金へ移します。手数料の二重計上や売上の重複はしません。",
+        "objectives": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "bb-upgrade-credit-4",
+        "lesson": "bb2-credit",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "普通預金",
+            "支払手数料",
+            "クレジット売掛金",
+            "売上",
+            "売掛金"
+          ],
+          "debits": [
+            {
+              "account": "普通預金",
+              "amount": 72750
+            },
+            {
+              "account": "支払手数料",
+              "amount": 2250
+            }
+          ],
+          "credits": [
+            {
+              "account": "クレジット売掛金",
+              "amount": 75000
+            }
+          ]
+        },
+        "prompt": "クレジット売掛金75,000円が全額決済され、手数料3％を差し引いた額が普通預金へ入金されました。手数料は入金時に費用処理する指定です。入金日の仕訳を入力してください。",
+        "explanation": "手数料は75,000×0.03＝2,250円、預金は72,750円です。二つを借方へ分け、債権の全額75,000円を貸方で減らします。",
+        "objectives": [
+          0,
+          1
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"普通預金\",\"amount\":72750},{\"account\":\"支払手数料\",\"amount\":2250}],\"credits\":[{\"account\":\"クレジット売掛金\",\"amount\":75000}]}"
+        ]
+      }
+    ],
+    "bb2-prepayments": [
+      {
+        "id": "bb-upgrade-prepayments-1",
+        "lesson": "bb2-prepayments",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "13000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "前払金52,000円のうち31,000円を今回の納品へ充当し、別注文の未納品分の取消しにより前払金8,000円が返金されました。ほかに増減がないとき、残る前払金は何円ですか。",
+        "explanation": "52,000−31,000−8,000＝13,000円です。充当と返金はどちらも前払金を減らしますが、現金・預金が戻るのは返金の8,000円です。",
+        "objectives": [
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-prepayments-2",
+        "lesson": "bb2-prepayments",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "45000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "商品84,000円を引き渡し、前受金21,000円を充当しました。当日18,000円を普通預金で受け取り、残りを掛けとします。この引渡しで増える売掛金は何円ですか。",
+        "explanation": "84,000−21,000−18,000＝45,000円です。前受金の減少21,000円、預金18,000円、売掛金45,000円で借方合計84,000円となります。",
+        "objectives": [
+          1
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-prepayments-3",
+        "lesson": "bb2-prepayments",
+        "field": "basics",
+        "options": [
+          "売上を借方で減らす",
+          "前受金を借方で減らす",
+          "前払金を貸方で減らす",
+          "売掛金を貸方で減らす"
+        ],
+        "answer": 1,
+        "prompt": "商品をまだ引き渡していない注文が取り消され、前受金の全額をそのまま返金しました。取引内容に合う処理はどれですか。",
+        "explanation": "未引渡しの内金は前受金という負債です。返金するとこの義務が消えるので借方へ記録します。商品の販売をまだ記録していないため、売上返品ではありません。",
+        "objectives": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "bb-upgrade-prepayments-4",
+        "lesson": "bb2-prepayments",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "仕入",
+            "前払金",
+            "普通預金",
+            "買掛金",
+            "未払金",
+            "現金"
+          ],
+          "debits": [
+            {
+              "account": "仕入",
+              "amount": 92000
+            }
+          ],
+          "credits": [
+            {
+              "account": "前払金",
+              "amount": 27000
+            },
+            {
+              "account": "普通預金",
+              "amount": 20000
+            },
+            {
+              "account": "買掛金",
+              "amount": 45000
+            }
+          ]
+        },
+        "prompt": "商品92,000円を受け取りました。以前に支払った前払金27,000円を今回全額充当し、普通預金から20,000円を払い、残額は掛けとします。消費税は考えません。商品の受取日の仕訳を入力してください。",
+        "explanation": "掛け分は92,000−27,000−20,000＝45,000円です。前払いは過去の支出なので、今回の預金支出へ重ねて27,000円を含めません。",
+        "objectives": [
+          0,
+          1
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"仕入\",\"amount\":92000}],\"credits\":[{\"account\":\"前払金\",\"amount\":27000},{\"account\":\"普通預金\",\"amount\":20000},{\"account\":\"買掛金\",\"amount\":45000}]}"
+        ]
+      }
+    ],
+    "bb2-other-claims": [
+      {
+        "id": "bb-upgrade-other-claims-1",
+        "lesson": "bb2-other-claims",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "26000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "自店用の土地を帳簿価額280,000円、売却代金306,000円で引渡し済みです。当日90,000円を受け取り、残額は後日受取。税・売却費用なし。固定資産売却益は何円ですか。",
+        "explanation": "売却益は306,000−280,000＝26,000円。未回収216,000円は未収入金であり、利益の計算から差し引く額ではありません。",
+        "objectives": [
+          1
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-other-claims-2",
+        "lesson": "bb2-other-claims",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "43000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "販売用商品の後払代金36,000円と、自店用の備品の後払代金65,000円が残っています。支払明細で商品代36,000円、備品代22,000円と確認し、58,000円を振り込みました。残る未払金は何円ですか。",
+        "explanation": "商品代は買掛金36,000円が全額消えます。未払金は備品代65,000−22,000＝43,000円です。支払総額58,000円をすべて一つの科目から引きません。",
+        "objectives": [
+          0,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-other-claims-3",
+        "lesson": "bb2-other-claims",
+        "field": "basics",
+        "options": [
+          "入金55,000円の全額を売上にする",
+          "相手が同じなので全額を売掛金から減らす",
+          "未収入金40,000円と売掛金15,000円を減らす",
+          "土地の売却益55,000円を計上する"
+        ],
+        "answer": 2,
+        "prompt": "同じ相手から、土地の売却代金40,000円と、以前の商品掛代金15,000円がまとめて入金されました。正しく区分する判断はどれですか。",
+        "explanation": "土地代金の未回収部分は未収入金、商品の未回収代金は売掛金です。売却や販売が記録済みなら、入金で新たな売上・売却益は生じません。",
+        "objectives": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "bb-upgrade-other-claims-4",
+        "lesson": "bb2-other-claims",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "普通預金",
+            "未収入金",
+            "固定資産売却損",
+            "土地",
+            "売上",
+            "売掛金"
+          ],
+          "debits": [
+            {
+              "account": "普通預金",
+              "amount": 65000
+            },
+            {
+              "account": "未収入金",
+              "amount": 100000
+            },
+            {
+              "account": "固定資産売却損",
+              "amount": 15000
+            }
+          ],
+          "credits": [
+            {
+              "account": "土地",
+              "amount": 180000
+            }
+          ]
+        },
+        "prompt": "帳簿価額180,000円の自店用土地を165,000円で売り、引き渡しました。代金のうち65,000円を普通預金で受け取り、残額は翌月受取です。税・売却費用なし。引渡日の仕訳を入力してください。",
+        "explanation": "売却損は180,000−165,000＝15,000円、未回収は165,000−65,000＝100,000円。借方合計180,000円が帳簿から除く土地の180,000円に一致します。",
+        "objectives": [
+          0,
+          1
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"普通預金\",\"amount\":65000},{\"account\":\"未収入金\",\"amount\":100000},{\"account\":\"固定資産売却損\",\"amount\":15000}],\"credits\":[{\"account\":\"土地\",\"amount\":180000}]}"
+        ]
+      }
+    ],
+    "bb2-loans": [
+      {
+        "id": "bb-upgrade-loans-1",
+        "lesson": "bb2-loans",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "2400"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "借入元金320,000円、年利6％、月割りです。3か月後に元金80,000円とその日までの利息を支払い、その後2か月分は残元金に同率で利息がかかります。後半2か月の利息は何円ですか。",
+        "explanation": "返済後の元金は240,000円です。240,000×0.06×2÷12＝2,400円。前半の元金320,000円を、そのまま後半へ使いません。",
+        "objectives": [
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-loans-2",
+        "lesson": "bb2-loans",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "170000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "月初借入金150,000円です。当月50,000円を新たに借り、元利合計31,200円を支払いました。その内訳は元金30,000円、利息1,200円です。ほかの増減がなければ月末借入金は何円ですか。",
+        "explanation": "150,000＋50,000−30,000＝170,000円。利息1,200円は費用なので、借入金の元金残高を減らしません。",
+        "objectives": [
+          0,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-loans-3",
+        "lesson": "bb2-loans",
+        "field": "basics",
+        "options": [
+          "収益は入金全額60,900円である",
+          "貸付金が60,900円減る",
+          "貸付金は60,000円減り、収益は900円増える",
+          "貸付金は減らず、売掛金が60,000円減る"
+        ],
+        "answer": 2,
+        "prompt": "貸付金の元金60,000円と受取利息900円が一括入金されました。適切な説明はどれですか。",
+        "explanation": "元金回収は資産の入替えで、利息900円だけが収益です。入金のうち何を返してもらったのかを明細で分けます。",
+        "objectives": [
+          0
+        ]
+      },
+      {
+        "id": "bb-upgrade-loans-4",
+        "lesson": "bb2-loans",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "借入金",
+            "支払利息",
+            "普通預金",
+            "支払手数料",
+            "貸付金"
+          ],
+          "debits": [
+            {
+              "account": "借入金",
+              "amount": 45000
+            },
+            {
+              "account": "支払利息",
+              "amount": 750
+            }
+          ],
+          "credits": [
+            {
+              "account": "普通預金",
+              "amount": 45750
+            }
+          ]
+        },
+        "prompt": "借入金のうち元金45,000円と利息750円を普通預金からまとめて支払いました。他の費用はありません。この返済の仕訳を入力してください。",
+        "explanation": "借入金は元金45,000円だけ減り、利息750円は費用として増えます。合計45,750円が実際の預金支出です。",
+        "objectives": [
+          0
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"借入金\",\"amount\":45000},{\"account\":\"支払利息\",\"amount\":750}],\"credits\":[{\"account\":\"普通預金\",\"amount\":45750}]}"
+        ]
+      }
+    ],
+    "bb2-temporary": [
+      {
+        "id": "bb-upgrade-temporary-1",
+        "lesson": "bb2-temporary",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "4000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "従業員へ概算32,000円を渡しました。旅費23,600円と通信費1,400円が確定し、現金3,000円が返されました。残りは後日返金する条件です。残る仮払金は何円ですか。",
+        "explanation": "使途が確定した額25,000円と返金3,000円だけを減らします。32,000−25,000−3,000＝4,000円が未返金で残ります。",
+        "objectives": [
+          0,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-temporary-2",
+        "lesson": "bb2-temporary",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "16000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "内容不明の入金78,000円を仮受金に記録済みです。後日、43,000円が売掛金回収、19,000円が未引渡し商品の手付金と判明しました。残りは未確認。残る仮受金は何円ですか。",
+        "explanation": "78,000−43,000−19,000＝16,000円です。判明した62,000円だけを売掛金と前受金へ振り替えます。未確認分を推測して消しません。",
+        "objectives": [
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-temporary-3",
+        "lesson": "bb2-temporary",
+        "field": "basics",
+        "options": [
+          "普通預金をもう一度増やす",
+          "仮受金を減らし、売掛金を減らす",
+          "仮受金を減らし、当日の売上を増やす",
+          "売掛金を減らさず、仮受金だけを費用へ振り替える"
+        ],
+        "answer": 1,
+        "prompt": "仮受金に計上済みの入金が、後日すべて売掛金回収と判明しました。判明日に入出金はありません。正しい判断はどれですか。",
+        "explanation": "仮受金／売掛金で、仮の分類を本来の回収へ直します。預金の入金は最初の日に記録済みで、判明日に二度目の入金はありません。",
+        "objectives": [
+          1
+        ]
+      },
+      {
+        "id": "bb-upgrade-temporary-4",
+        "lesson": "bb2-temporary",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "旅費交通費",
+            "通信費",
+            "現金",
+            "仮払金",
+            "立替金",
+            "仮受金"
+          ],
+          "debits": [
+            {
+              "account": "旅費交通費",
+              "amount": 24000
+            },
+            {
+              "account": "通信費",
+              "amount": 2000
+            },
+            {
+              "account": "現金",
+              "amount": 2000
+            }
+          ],
+          "credits": [
+            {
+              "account": "仮払金",
+              "amount": 28000
+            }
+          ]
+        },
+        "prompt": "出張の概算として渡した仮払金28,000円を精算します。業務上の旅費交通費24,000円と通信費2,000円が確定し、残金2,000円をこの日に現金で受け取りました。精算の仕訳を入力してください。",
+        "explanation": "確定した費用26,000円と返金2,000円で、元の仮払金28,000円の所在が確かめられます。仮払金は全額を貸方で取り崩します。",
+        "objectives": [
+          0,
+          2
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"旅費交通費\",\"amount\":24000},{\"account\":\"通信費\",\"amount\":2000},{\"account\":\"現金\",\"amount\":2000}],\"credits\":[{\"account\":\"仮払金\",\"amount\":28000}]}"
+        ]
+      }
+    ],
+    "bb2-custody": [
+      {
+        "id": "bb-upgrade-custody-1",
+        "lesson": "bb2-custody",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "180000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "給与総額192,000円から、指定された税金7,400円と以前の立替金の回収4,600円を差し引いて振り込みます。ほかの控除はありません。手取額は何円ですか。",
+        "explanation": "192,000−7,400−4,600＝180,000円です。給料の費用は192,000円で、振込額180,000円とは区別します。",
+        "objectives": [
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-custody-2",
+        "lesson": "bb2-custody",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "4300"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "月初預り金3,500円、当月の給与から預かった税金6,200円、納付額5,400円です。ほかの増減なし。月末預り金は何円ですか。",
+        "explanation": "3,500＋6,200−5,400＝4,300円です。納付額を給与費用に重ねず、すでにある納付義務の減少として記録します。",
+        "objectives": [
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-custody-3",
+        "lesson": "bb2-custody",
+        "field": "basics",
+        "options": [
+          "預り金8,000円",
+          "立替金8,000円",
+          "預り金5,000円と立替金3,000円",
+          "給料を8,000円減らすだけでよい"
+        ],
+        "answer": 2,
+        "prompt": "給与の控除欄に、源泉所得税5,000円と立替金回収3,000円があります。貸方の区分はどれですか。",
+        "explanation": "税金5,000円は後で納付する負債の増加、立替金3,000円は回収する資産の減少です。手取額が同じでも、二つの勘定を分けます。",
+        "objectives": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "bb-upgrade-custody-4",
+        "lesson": "bb2-custody",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "給料",
+            "預り金",
+            "立替金",
+            "普通預金",
+            "租税公課",
+            "前払金"
+          ],
+          "debits": [
+            {
+              "account": "給料",
+              "amount": 168000
+            }
+          ],
+          "credits": [
+            {
+              "account": "預り金",
+              "amount": 6000
+            },
+            {
+              "account": "立替金",
+              "amount": 4000
+            },
+            {
+              "account": "普通預金",
+              "amount": 158000
+            }
+          ]
+        },
+        "prompt": "給与総額168,000円から、本人の税金6,000円と以前の立替金4,000円を控除し、残りを普通預金から振り込みました。税額は指定額で、ほかの控除はありません。給与支給日の仕訳を入力してください。",
+        "explanation": "手取額は168,000−6,000−4,000＝158,000円。給料は控除前の総額で記録します。預り金は負債の増加、立替金は資産の減少です。",
+        "objectives": [
+          0,
+          1
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"給料\",\"amount\":168000}],\"credits\":[{\"account\":\"預り金\",\"amount\":6000},{\"account\":\"立替金\",\"amount\":4000},{\"account\":\"普通預金\",\"amount\":158000}]}"
+        ]
+      }
+    ],
+    "bb2-bills": [
+      {
+        "id": "bb-upgrade-bills-1",
+        "lesson": "bb2-bills",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "26000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "売掛金93,000円のうち38,000円を約束手形へ、29,000円を電子記録債権へ切替済みです。その後、電子記録債権29,000円だけを普通預金で回収しました。残る売掛金は何円ですか。",
+        "explanation": "93,000−38,000−29,000＝26,000円です。後日の29,000円の入金は電子記録債権を消すので、売掛金をさらに減らしません。",
+        "objectives": [
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-bills-2",
+        "lesson": "bb2-bills",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "66000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "買掛金108,000円のうち42,000円を自店振出しの手形、37,000円を電子記録債務へ切替済みです。手形42,000円だけを満期に支払いました。ほかの増減なし。最後の未決済負債の合計は何円ですか。",
+        "explanation": "買掛金29,000円と電子記録債務37,000円の計66,000円です。元の108,000円から実際の支払42,000円を引いても一致します。",
+        "objectives": [
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-bills-3",
+        "lesson": "bb2-bills",
+        "field": "basics",
+        "options": [
+          "買掛金が減り支払手形が増えるが、未決済義務の合計は変わらない",
+          "買掛金が減ったので、負債の合計も同額減る",
+          "当座預金を減らす",
+          "同額の仕入を追加する"
+        ],
+        "answer": 0,
+        "prompt": "買掛金を自店振出しの約束手形へ切り替えた日、預金の引落しはありません。適切な説明はどれですか。",
+        "explanation": "買掛金／支払手形で負債の形式を変えます。預金が減るのは、与えられた事実として引落し・決済があった日です。仕入はもとの商品受取時に記録済みです。",
+        "objectives": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "bb-upgrade-bills-4",
+        "lesson": "bb2-bills",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "支払手形",
+            "当座預金",
+            "買掛金",
+            "仕入",
+            "受取手形"
+          ],
+          "debits": [
+            {
+              "account": "支払手形",
+              "amount": 56000
+            }
+          ],
+          "credits": [
+            {
+              "account": "当座預金",
+              "amount": 56000
+            }
+          ]
+        },
+        "prompt": "自店が振り出し、支払手形に記録していた約束手形56,000円が、満期に当座預金から全額引き落とされました。この決済の仕訳を入力してください。",
+        "explanation": "満期には、すでにある支払手形の負債を減らします。仕入や買掛金は、過去の発生・切替時に処理済みです。",
+        "objectives": [
+          0,
+          2
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"支払手形\",\"amount\":56000}],\"credits\":[{\"account\":\"当座預金\",\"amount\":56000}]}"
+        ]
+      }
+    ],
+    "bb2-settlement-case": [
+      {
+        "id": "bb-upgrade-settlement-case-1",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "options": [
+          "5月の売上55,000円を追加する",
+          "売掛金だけ55,000円を追加する",
+          "請求書発行だけを理由に新しい販売仕訳はしない",
+          "4月の売上を取り消して5月へ移す"
+        ],
+        "answer": 2,
+        "prompt": "4月29日に商品55,000円を引き渡し、売掛金と売上を記帳済みです。5月3日に同じ納品分の請求書を発行しました。追加納品や金額訂正はありません。5月3日の扱いはどれですか。",
+        "explanation": "同じ商品の販売は4月29日に記録済みです。5月3日は既存の代金を請求する資料が増えたのであり、販売や債権が新しく生じた日ではありません。",
+        "objectives": [
+          0
+        ]
+      },
+      {
+        "id": "bb-upgrade-settlement-case-2",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "65000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "注文総額105,000円の商品について、内金25,000円を先に受け取りました。当月は65,000円分を引き渡し、内金25,000円を全額充当して残りは掛けです。残る商品は未引渡し。追加納品・返品なし。当月売上は何円ですか。",
+        "explanation": "当月に引き渡した65,000円が売上です。借方は前受金25,000円と売掛金40,000円で65,000円。注文総額105,000円や差額の売掛金40,000円を売上高にしません。",
+        "objectives": [
+          0,
+          1
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-settlement-case-3",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "15000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "入金前に注文Aの売掛金が41,000円、注文Bが29,000円あります。普通預金への入金43,000円の通知には、Aへ26,000円、Bへ17,000円とあります。Aの入金後残高は何円ですか。",
+        "explanation": "Aは41,000−26,000＝15,000円。Bは12,000円で合計27,000円です。入金合計43,000円をA一件から引くと、Aの内訳を誤ります。",
+        "objectives": [
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-settlement-case-4",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "前受金",
+            "売掛金",
+            "売上",
+            "普通預金",
+            "未収入金"
+          ],
+          "debits": [
+            {
+              "account": "前受金",
+              "amount": 23000
+            },
+            {
+              "account": "売掛金",
+              "amount": 41000
+            }
+          ],
+          "credits": [
+            {
+              "account": "売上",
+              "amount": 64000
+            }
+          ]
+        },
+        "prompt": "商品88,000円の注文に対し、前受金23,000円を計上済みです。今回、商品64,000円分だけを引き渡し、前受金23,000円を全額充当、残りは掛けとしました。未引渡し分は未記帳です。消費税なし。今回の引渡しの仕訳を入力してください。",
+        "explanation": "今回の売上は引渡し分64,000円。借方は充当した前受金23,000円と未回収41,000円です。注文の未引渡し24,000円や、過去に入金した23,000円を、今回の預金増加へ含めません。",
+        "objectives": [
+          0,
+          1
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"前受金\",\"amount\":23000},{\"account\":\"売掛金\",\"amount\":41000}],\"credits\":[{\"account\":\"売上\",\"amount\":64000}]}"
+        ]
+      },
+      {
+        "id": "bb-upgrade-settlement-case-5",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "普通預金",
+            "売掛金",
+            "未収入金",
+            "売上",
+            "固定資産売却益"
+          ],
+          "debits": [
+            {
+              "account": "普通預金",
+              "amount": 49000
+            }
+          ],
+          "credits": [
+            {
+              "account": "売掛金",
+              "amount": 21000
+            },
+            {
+              "account": "未収入金",
+              "amount": 28000
+            }
+          ]
+        },
+        "prompt": "一回の振込49,000円について、送金通知に「商品請求S-08の代金21,000円、土地契約L-05の未収代金28,000円」とあります。販売・売却の記録は済んでいます。普通預金への入金の仕訳を入力してください。",
+        "explanation": "商品代は売掛金、土地代は未収入金を減らします。相手名や銀行振込が一つでも、請求の由来が違うため二つの科目へ分けます。",
+        "objectives": [
+          0,
+          1
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"普通預金\",\"amount\":49000}],\"credits\":[{\"account\":\"売掛金\",\"amount\":21000},{\"account\":\"未収入金\",\"amount\":28000}]}"
+        ]
+      },
+      {
+        "id": "bb-upgrade-settlement-case-6",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "12000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "売掛金Aが34,000円、Bが26,000円です。実際にはAから18,000円、Bから12,000円を回収しましたが、30,000円全額をAの回収と誤記しました。正しい残高と比べ、Bの帳簿残高は何円多くなっていますか。",
+        "explanation": "Bの正しい残高は26,000−12,000＝14,000円ですが、誤記では26,000円のままです。12,000円過大です。Aは同額過少になり、売掛金合計だけでは差が出ません。",
+        "objectives": [
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-settlement-case-7",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "32000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "今月、前月からの売掛金19,000円を全額回収し、未引渡し商品の内金13,000円も受け取りました。今月の新しい掛売りは45,000円で未回収です。すべて普通預金で受け取り、ほかの入出金はありません。当月の普通預金増加額は何円ですか。",
+        "explanation": "前月分の回収19,000円と内金13,000円で、普通預金は32,000円増えます。今月の掛売り45,000円はまだ入金されていません。売上45,000円と入金32,000円を別に集計します。",
+        "objectives": [
+          0,
+          1
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-settlement-case-8",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "58000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "月初売掛金18,000円があります。今月商品64,000円を掛けで引き渡し、同じ納品分の請求書を翌日発行しました。その後、当月の納品分から6,000円の返品を受け、月初からの掛代金18,000円を全額回収しました。ほかの増減なし。月末売掛金は何円ですか。",
+        "explanation": "18,000＋64,000−6,000−18,000＝58,000円です。同じ納品の請求書発行を売掛金の増加に含めません。残高は今月の納品64,000円から返品6,000円を引いた額に一致します。",
+        "objectives": [
+          0,
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-settlement-case-9",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "普通預金",
+            "前受金",
+            "売上",
+            "仮受金"
+          ],
+          "debits": [
+            {
+              "account": "普通預金",
+              "amount": 17000
+            }
+          ],
+          "credits": [
+            {
+              "account": "前受金",
+              "amount": 17000
+            }
+          ]
+        },
+        "prompt": "注文R-16の商品はまだ引き渡していません。内金17,000円が普通預金へ入金され、注文番号と内訳を確認できています。この受取日の仕訳を入力してください。",
+        "explanation": "何の入金かは分かっていますが、商品は未引渡しです。将来商品を引き渡す義務を前受金へ記録し、売上をまだ記録しません。",
+        "objectives": [
+          0,
+          1
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"普通預金\",\"amount\":17000}],\"credits\":[{\"account\":\"前受金\",\"amount\":17000}]}"
+        ]
+      },
+      {
+        "id": "bb-upgrade-settlement-case-10",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "options": [
+          "常に最も古い請求から全額を減らす",
+          "残高が大きい請求へ全額を割り当てる",
+          "相手や担当者へ内訳を確認し、根拠を得る",
+          "二つの請求へ必ず同額ずつ分ける"
+        ],
+        "answer": 2,
+        "prompt": "同じ相手にA・B二つの請求があり、金額の異なる一回の振込を受け取りました。送金通知に充当先がなく、どの請求を払ったか確認できていません。注文別の消込みを確定する前に必要な行動はどれですか。",
+        "explanation": "日付や残高だけで任意の配分を作れません。どの請求をいくら決済したかを示す資料・確認を得て、注文別の残高を確定します。この問いは入金の一時的な記帳科目を答える問題ではありません。",
+        "objectives": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "bb-upgrade-settlement-case-11",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "49000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "商品49,000円を掛けで引き渡して記帳した後、同じ納品分の請求書を作成しました。誤って、請求書に基づく売上49,000円も追加しました。新たな納品はありません。正しい額と比べ、売上はいくら過大ですか。",
+        "explanation": "一つの販売を二回記録したため、49,000円過大です。請求書は既存の販売への請求で、販売の件数も引渡し額も増えていません。売掛金も同額過大になります。",
+        "objectives": [
+          0,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-settlement-case-12",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "普通預金",
+            "未収入金",
+            "売掛金",
+            "売上",
+            "土地"
+          ],
+          "debits": [
+            {
+              "account": "普通預金",
+              "amount": 46000
+            }
+          ],
+          "credits": [
+            {
+              "account": "未収入金",
+              "amount": 28000
+            },
+            {
+              "account": "売掛金",
+              "amount": 18000
+            }
+          ]
+        },
+        "prompt": "自店用土地の未収入金58,000円と商品代の売掛金31,000円が残っています。普通預金に46,000円が入り、確認した内訳は土地代28,000円、商品代18,000円です。入金の仕訳を入力してください。",
+        "explanation": "内訳のとおり二つの債権を減らします。入金後は未収入金30,000円、売掛金13,000円で、合計43,000円。もとの89,000円から46,000円を引いても一致します。",
+        "objectives": [
+          1,
+          2
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"普通預金\",\"amount\":46000}],\"credits\":[{\"account\":\"未収入金\",\"amount\":28000},{\"account\":\"売掛金\",\"amount\":18000}]}"
+        ]
+      }
+    ],
+    "bb2-electronic-records": [
+      {
+        "id": "bb-upgrade-electronic-records-1",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "options": [
+          "電子記録債権40,000円を増やし、売掛金40,000円を減らす",
+          "普通預金40,000円を増やす",
+          "売上40,000円を増やす",
+          "成立前の予定として、売掛金の記録を維持する"
+        ],
+        "answer": 3,
+        "prompt": "売掛金のうち40,000円を電子記録へ切り替える予定がありますが、問題には「発生記録はまだ行われていない」とあります。入金もありません。この資料だけからの判断はどれですか。",
+        "explanation": "この問題では成立した事実が与えられていません。切替えの予定を、発生記録済みや決済済みと取り違えず、元の売掛金を維持します。",
+        "objectives": [
+          0
+        ]
+      },
+      {
+        "id": "bb-upgrade-electronic-records-2",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "37000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "売掛金142,000円のうちE-Aが51,000円、E-Bが37,000円として電子記録債権へ切替済みです。当月E-Aだけが正常に決済され、普通預金へ入金されました。ほかの回収なし。月末の電子記録債権は何円ですか。",
+        "explanation": "電子記録債権88,000円からE-A51,000円を消すと37,000円で、未決済のE-Bと一致します。残る売掛金54,000円は別の勘定です。",
+        "objectives": [
+          1
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-electronic-records-3",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "39000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "月初買掛金83,000円のうち52,000円を電子記録債務へ切替済みです。その後商品24,000円を新たに掛仕入れし、電子記録債務52,000円と買掛金16,000円を普通預金から支払いました。月末の負債合計は何円ですか。",
+        "explanation": "月初83,000円＋新規仕入24,000円−実支払68,000円＝39,000円です。電子記録への切替えでは負債合計は変わりません。個別計算でも買掛金83,000−52,000＋24,000−16,000＝39,000円、電子記録債務0円です。",
+        "objectives": [
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-electronic-records-4",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "買掛金",
+            "電子記録債務",
+            "普通預金",
+            "仕入"
+          ],
+          "debits": [
+            {
+              "account": "買掛金",
+              "amount": 48000
+            }
+          ],
+          "credits": [
+            {
+              "account": "電子記録債務",
+              "amount": 48000
+            }
+          ]
+        },
+        "prompt": "買掛金76,000円のうち48,000円について、電子記録債務の発生記録が行われ、買掛金からの切替えが成立しました。この日に預金の引落しはありません。切替日の仕訳を入力してください。",
+        "explanation": "買掛金の負債を48,000円減らし、同額を電子記録債務へ移します。仕入を追加せず、普通預金も減らしません。",
+        "objectives": [
+          0,
+          2
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"買掛金\",\"amount\":48000}],\"credits\":[{\"account\":\"電子記録債務\",\"amount\":48000}]}"
+        ]
+      },
+      {
+        "id": "bb-upgrade-electronic-records-5",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "普通預金",
+            "電子記録債権",
+            "売掛金",
+            "売上"
+          ],
+          "debits": [
+            {
+              "account": "普通預金",
+              "amount": 63000
+            }
+          ],
+          "credits": [
+            {
+              "account": "電子記録債権",
+              "amount": 63000
+            }
+          ]
+        },
+        "prompt": "電子記録債権E-18の63,000円が、期日に正常に決済され、普通預金へ全額入金されました。この63,000円は以前に売掛金から切替済みです。決済日の仕訳を入力してください。",
+        "explanation": "今回消えるのは電子記録債権63,000円です。売掛金は切替日に減らしているので、決済日にもう一度減らしません。",
+        "objectives": [
+          1,
+          2
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"普通預金\",\"amount\":63000}],\"credits\":[{\"account\":\"電子記録債権\",\"amount\":63000}]}"
+        ]
+      },
+      {
+        "id": "bb-upgrade-electronic-records-6",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "54000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "売掛金91,000円のうち54,000円を電子記録債権へ切替済みです。残る掛代金37,000円だけが先に普通預金へ入金されました。電子記録分は未決済です。この時点の未回収合計は何円ですか。",
+        "explanation": "売掛金は91,000−54,000−37,000＝0円ですが、電子記録債権54,000円が残ります。掛代金の元帳が0円でも、全額回収したわけではありません。",
+        "objectives": [
+          0,
+          1
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-electronic-records-7",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "105000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "売掛金105,000円のうち46,000円を電子記録債権へ切り替えました。まだ入金はありません。切替後の売掛金と電子記録債権の合計は何円ですか。",
+        "explanation": "売掛金59,000円と電子記録債権46,000円で105,000円です。受取方法の変更だけでは権利合計は変わりません。",
+        "objectives": [
+          0,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-electronic-records-8",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "電子記録債権",
+            "売上",
+            "売掛金",
+            "普通預金"
+          ],
+          "debits": [
+            {
+              "account": "電子記録債権",
+              "amount": 39000
+            }
+          ],
+          "credits": [
+            {
+              "account": "売上",
+              "amount": 39000
+            }
+          ]
+        },
+        "prompt": "新しく商品39,000円を引き渡し、同時に、その代金の全額について電子記録債権の発生記録が行われました。売掛金や売上はまだ記帳していません。消費税なし。今回の販売の仕訳を入力してください。",
+        "explanation": "新しい商品の販売なので、売上39,000円を記録し、その代金の権利を電子記録債権にします。すでにある売掛金の切替えとは違い、元の売掛金はありません。",
+        "objectives": [
+          0,
+          2
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"電子記録債権\",\"amount\":39000}],\"credits\":[{\"account\":\"売上\",\"amount\":39000}]}"
+        ]
+      },
+      {
+        "id": "bb-upgrade-electronic-records-9",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "options": [
+          "切替時に売上50,000円が増え、入金時にさらに50,000円増える",
+          "切替では資産の内訳、入金では権利から預金への内訳が変わり、追加売上はない",
+          "切替時に利益が50,000円増え、入金時に利益が50,000円減る",
+          "入金後も売掛金と電子記録債権を両方残す"
+        ],
+        "answer": 1,
+        "prompt": "売掛金50,000円を電子記録債権へ切り替え、後日その全額が預金へ入金されました。新しい販売はありません。この一連の処理の説明として適切なのはどれですか。",
+        "explanation": "切替は電子記録債権／売掛金、入金は普通預金／電子記録債権です。もとの受取権利が別の形に移っているため、販売を重複して記録しません。",
+        "objectives": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "bb-upgrade-electronic-records-10",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "33000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "売掛金88,000円のうち33,000円を電子記録債権へ切り替える際、電子記録債権33,000円を増やしましたが、売掛金を減らし忘れました。権利合計は正しい額より何円過大ですか。",
+        "explanation": "誤記では売掛金88,000円と電子記録債権33,000円で121,000円。正しい合計88,000円より33,000円過大です。切替対象の同じ権利を二つの勘定で数えています。",
+        "objectives": [
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-electronic-records-11",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "電子記録債務",
+            "普通預金",
+            "買掛金",
+            "仕入"
+          ],
+          "debits": [
+            {
+              "account": "電子記録債務",
+              "amount": 47000
+            }
+          ],
+          "credits": [
+            {
+              "account": "普通預金",
+              "amount": 47000
+            }
+          ]
+        },
+        "prompt": "電子記録債務に記録済みの47,000円が、期日に普通預金から全額引き落とされ、決済が完了しました。今回の決済の仕訳を入力してください。",
+        "explanation": "決済された義務を電子記録債務の借方で減らし、実際に支払った普通預金を貸方で減らします。買掛金は以前の切替時に減らしています。",
+        "objectives": [
+          1,
+          2
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"電子記録債務\",\"amount\":47000}],\"credits\":[{\"account\":\"普通預金\",\"amount\":47000}]}"
+        ]
+      },
+      {
+        "id": "bb-upgrade-electronic-records-12",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "9000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "電子記録債権がE-A28,000円、E-B46,000円あります。当月E-Aだけが決済され、普通預金へ入金されました。別の相手への電子記録債務19,000円も同じ口座から決済されました。この二つの決済による普通預金の純増加額は何円ですか。",
+        "explanation": "入金28,000円から支出19,000円を引いて9,000円の純増です。未決済のE-B46,000円は、この月の口座増減へ含めません。債権と債務は、それぞれの決済額で処理します。",
+        "objectives": [
+          1,
+          2
+        ],
+        "strictNumber": true
+      }
+    ]
+  },
+  "unitReviews": {
+    "3": [
+      {
+        "id": "bb-upgrade-unit-3-review-1",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "57000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "前月引渡し済みの商品48,000円について、今月請求書を発行しました。今月は別の商品57,000円を掛けで引き渡し、同じ納品分の請求書も発行しました。以前の代金24,000円を回収しています。他の販売・返品はありません。今月の売上は何円ですか。",
+        "explanation": "今月の商品の引渡し57,000円だけが今月売上です。前月の請求書発行や以前の代金回収、同じ納品の請求書を重ねて加えません。",
+        "objectives": [
+          0
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-unit-3-review-2",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "14000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "注文総額132,000円について内金32,000円を受け取りました。今回86,000円分を引き渡し、内金32,000円と当日入金19,000円を充当して残りは掛けです。あとで、この請求へ21,000円の入金がありました。この注文の売掛金残高は何円ですか。",
+        "explanation": "引渡し直後の売掛金は86,000−32,000−19,000＝35,000円。21,000円の回収後は14,000円です。未引渡し46,000円を売掛金へ含めません。",
+        "objectives": [
+          1
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-unit-3-review-3",
+        "lesson": "bb2-settlement-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "15000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "入金前、Aの売掛金27,000円、Bの売掛金38,000円です。入金通知ではAへ15,000円、Bへ22,000円とあります。誤って37,000円全額をBから減らしました。正しい残高と比べ、Aの残高は何円過大ですか。",
+        "explanation": "正しいAは12,000円ですが、誤記では27,000円のままです。15,000円過大。Bは15,000円過少になり、合計残高28,000円は正しい場合も誤記の場合も同じなので、内訳を照合します。",
+        "objectives": [
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-unit-3-review-4",
+        "lesson": "bb2-credit",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "42680"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "月初クレジット売掛金0円です。販売Xが66,000円、Yが44,000円。手数料率3％は販売時に費用処理します。Xだけが当月入金され、Yは未決済です。月末に残るクレジット売掛金は何円ですか。",
+        "explanation": "Yの債権は44,000−1,320＝42,680円です。Xの差引額64,020円は入金で消えます。債権合計106,700円から64,020円を引いても42,680円です。",
+        "objectives": [
+          0,
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-unit-3-review-5",
+        "lesson": "bb2-prepayments",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "前受金",
+            "普通預金",
+            "売掛金",
+            "売上",
+            "未収入金"
+          ],
+          "debits": [
+            {
+              "account": "前受金",
+              "amount": 18000
+            },
+            {
+              "account": "普通預金",
+              "amount": 25000
+            },
+            {
+              "account": "売掛金",
+              "amount": 30000
+            }
+          ],
+          "credits": [
+            {
+              "account": "売上",
+              "amount": 73000
+            }
+          ]
+        },
+        "prompt": "前受金18,000円のある注文について商品73,000円を引き渡しました。内金18,000円を全額充当し、当日25,000円を普通預金で受け取り、残りは掛けとしました。消費税なし。引渡日の仕訳を入力してください。",
+        "explanation": "残る掛け分は73,000−18,000−25,000＝30,000円です。借方の三つで引渡し総額73,000円を構成し、過去の内金を当日の入金へ重ねません。",
+        "objectives": [
+          0,
+          1
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"前受金\",\"amount\":18000},{\"account\":\"普通預金\",\"amount\":25000},{\"account\":\"売掛金\",\"amount\":30000}],\"credits\":[{\"account\":\"売上\",\"amount\":73000}]}"
+        ]
+      },
+      {
+        "id": "bb-upgrade-unit-3-review-6",
+        "lesson": "bb2-other-claims",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "普通預金",
+            "売掛金",
+            "未収入金",
+            "売上",
+            "固定資産売却益"
+          ],
+          "debits": [
+            {
+              "account": "普通預金",
+              "amount": 60000
+            }
+          ],
+          "credits": [
+            {
+              "account": "売掛金",
+              "amount": 26000
+            },
+            {
+              "account": "未収入金",
+              "amount": 34000
+            }
+          ]
+        },
+        "prompt": "同じ相手から、商品掛代金26,000円と土地の未収代金34,000円がまとめて普通預金へ入金されました。売買・損益の記録は済んでいます。今回の仕訳を入力してください。",
+        "explanation": "一回の入金でも、由来が異なる二つの債権を減らします。26,000＋34,000＝60,000円で貸借を確認し、売掛金と未収入金の内訳も送金通知へ照合します。",
+        "objectives": [
+          0,
+          2
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"普通預金\",\"amount\":60000}],\"credits\":[{\"account\":\"売掛金\",\"amount\":26000},{\"account\":\"未収入金\",\"amount\":34000}]}"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "id": "bb-upgrade-unit-4-review-1",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "74000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "売掛金124,000円のうち74,000円を電子記録債権へ切替済みです。電子記録分は未決済ですが、残る掛代金50,000円を普通預金で回収しました。この後に残る電子記録債権は何円ですか。",
+        "explanation": "掛代金50,000円の回収では売掛金を減らします。電子記録債権74,000円は別の未決済権利なので、そのまま残ります。",
+        "objectives": [
+          0,
+          1
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-unit-4-review-2",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "58000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "電子記録債権E01が42,000円、E02が58,000円あります。当月、E01の全額が期日に入金されました。E02は翌月決済で未入金です。月末の電子記録債権は何円ですか。",
+        "explanation": "決済されたE01の42,000円だけを減らします。100,000−42,000＝58,000円で、残るE02と一致します。",
+        "objectives": [
+          1
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-unit-4-review-3",
+        "lesson": "bb2-electronic-records",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "買掛金",
+            "電子記録債務",
+            "仕入",
+            "普通預金"
+          ],
+          "debits": [
+            {
+              "account": "買掛金",
+              "amount": 57000
+            }
+          ],
+          "credits": [
+            {
+              "account": "電子記録債務",
+              "amount": 57000
+            }
+          ]
+        },
+        "prompt": "月初からの買掛金85,000円のうち57,000円について、電子記録債務への切替えが成立しました。元の商品仕入は記録済みで、この日の預金支払いはありません。切替日の仕訳を入力してください。",
+        "explanation": "負債の形式を変えるので、買掛金を借方、電子記録債務を貸方にします。残る義務は買掛金28,000円と電子記録債務57,000円で、合計85,000円のままです。",
+        "objectives": [
+          0,
+          2
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"買掛金\",\"amount\":57000}],\"credits\":[{\"account\":\"電子記録債務\",\"amount\":57000}]}"
+        ]
+      },
+      {
+        "id": "bb-upgrade-unit-4-review-4",
+        "lesson": "bb2-loans",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "4500"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "240,000円を年利5％で借り、月割りで3か月後に元金60,000円とその日までの利息を支払いました。残元金へ同率でさらに2か月分の利息を計算します。前半と後半の支払利息の合計は何円ですか。",
+        "explanation": "前半は240,000×0.05×3÷12＝3,000円、後半は180,000×0.05×2÷12＝1,500円。計4,500円です。元金返済60,000円を費用へ含めません。",
+        "objectives": [
+          0,
+          1,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-unit-4-review-5",
+        "lesson": "bb2-temporary",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "5000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "従業員へ仮払金46,000円を渡しました。交通費31,600円と通信費2,400円が確定し、現金7,000円が返されました。残りは未返金です。月末仮払金は何円ですか。",
+        "explanation": "費用34,000円と返金7,000円の計41,000円だけを減らします。46,000−41,000＝5,000円です。残金を計算できても、まだ返っていない5,000円を現金へ加えません。",
+        "objectives": [
+          0,
+          2
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-unit-4-review-6",
+        "lesson": "bb2-custody",
+        "field": "basics",
+        "input": "journal",
+        "options": [],
+        "answer": 0,
+        "journal": {
+          "accounts": [
+            "給料",
+            "預り金",
+            "立替金",
+            "普通預金",
+            "租税公課",
+            "仮払金"
+          ],
+          "debits": [
+            {
+              "account": "給料",
+              "amount": 204000
+            }
+          ],
+          "credits": [
+            {
+              "account": "預り金",
+              "amount": 7000
+            },
+            {
+              "account": "立替金",
+              "amount": 6000
+            },
+            {
+              "account": "普通預金",
+              "amount": 191000
+            }
+          ]
+        },
+        "prompt": "給与総額204,000円から、指定された本人税額7,000円と以前の立替金6,000円を差し引き、残りを普通預金から振り込みました。ほかの控除なし。支給日の仕訳を入力してください。",
+        "explanation": "204,000−7,000−6,000＝191,000円です。税金は納付義務の増加、立替分は回収する権利の減少なので、貸方の科目を分けます。",
+        "objectives": [
+          0,
+          1
+        ],
+        "accepted": [
+          "{\"debits\":[{\"account\":\"給料\",\"amount\":204000}],\"credits\":[{\"account\":\"預り金\",\"amount\":7000},{\"account\":\"立替金\",\"amount\":6000},{\"account\":\"普通預金\",\"amount\":191000}]}"
+        ]
+      }
+    ]
+  }
+}

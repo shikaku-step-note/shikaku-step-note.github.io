@@ -1,27 +1,92 @@
 ---
 {
-  "stableId": "bb2-assets", "qualification": "boki-beginner",
+  "stableId": "bb2-assets",
+  "qualification": "boki-beginner",
   "title": "固定資産の取得額を決め、土地の売却損益を計算する",
   "description": "商品と固定資産を用途で区別し、購入代金と付随費用から取得額を計算します。現金購入、後払い、土地の売却を仕訳と残高の両方で確かめます。",
-  "order": 20, "minutes": 85, "sample": false, "unit": 5, "subject": "basics", "syllabus": [2],
-  "scopeLabel": "2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）", "updated":"2026-11-18",
-  "objectives": ["使用目的と付随費用から固定資産の取得額を判断する", "固定資産の現金購入・後払い・支払いを仕訳する", "土地の帳簿価額と売却代金を比較して売却損益を記録する"],
-  "prerequisite": "資産の増減、未払金と買掛金の区別、未収入金の使い方を復習してください。",
-  "keywords": ["有形固定資産", "取得原価", "付随費用", "土地", "未払金", "未収入金", "固定資産売却益"],
-  "glossary": [
-    {"term":"有形固定資産","definition":"店舗の建物や備品など、事業で継続して使用する形のある資産。販売するための商品とは用途が異なる。"},
-    {"term":"取得原価","definition":"資産を取得して使用できるようにするための購入代金と、その取得に必要な付随費用の合計。"},
-    {"term":"付随費用","definition":"運送・据付けなど、資産の取得に伴って必要となる支出。取得に必要なものは資産の取得額に含める。"},
-    {"term":"帳簿価額","definition":"帳簿上で資産として残っている金額。この課の土地は、示された土地勘定の金額を用いる。"},
-    {"term":"固定資産売却益","definition":"固定資産の売却代金が、その資産の帳簿価額を上回るときの差額を記録する収益。"},
-    {"term":"固定資産売却損","definition":"固定資産の売却代金が、その資産の帳簿価額を下回るときの差額を記録する費用。"},
-    {"term":"未払金","definition":"備品の購入代金など、通常の商品仕入れ以外の取引で後日支払う義務を記録する負債。"},
-    {"term":"未収入金","definition":"土地の売却代金など、通常の商品販売以外の取引で後日受け取る権利を記録する資産。"}
+  "order": 24,
+  "minutes": 100,
+  "sample": false,
+  "unit": 5,
+  "subject": "basics",
+  "syllabus": [
+    2
   ],
-  "inlineGlossary": [{"id": "glossary-f0eb638c2f", "term": "固定資産売却損"}, {"id": "glossary-5eba7b091c", "term": "固定資産売却益"}, {"id": "glossary-b9cdfd1040", "term": "有形固定資産"}, {"id": "glossary-ae54aecaed", "term": "取得原価"}, {"id": "glossary-ccb457e72b", "term": "帳簿価額"}]
+  "scopeLabel": "2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）",
+  "updated": "2026-12-02",
+  "objectives": [
+    "使用目的と付随費用から固定資産の取得額を判断する",
+    "固定資産の現金購入・後払い・支払いを仕訳する",
+    "土地の帳簿価額と売却代金を比較して売却損益を記録する"
+  ],
+  "prerequisite": "資産の増減、未払金と買掛金の区別、未収入金の使い方を復習してください。",
+  "keywords": [
+    "有形固定資産",
+    "取得原価",
+    "付随費用",
+    "土地",
+    "未払金",
+    "未収入金",
+    "固定資産売却益"
+  ],
+  "glossary": [
+    {
+      "term": "有形固定資産",
+      "definition": "店舗の建物や備品など、事業で継続して使用する形のある資産。販売するための商品とは用途が異なる。"
+    },
+    {
+      "term": "取得原価",
+      "definition": "資産を取得して使用できるようにするための購入代金と、その取得に必要な付随費用の合計。"
+    },
+    {
+      "term": "付随費用",
+      "definition": "運送・据付けなど、資産の取得に伴って必要となる支出。取得に必要なものは資産の取得額に含める。"
+    },
+    {
+      "term": "帳簿価額",
+      "definition": "帳簿上で資産として残っている金額。この課の土地は、示された土地勘定の金額を用いる。"
+    },
+    {
+      "term": "固定資産売却益",
+      "definition": "固定資産の売却代金が、その資産の帳簿価額を上回るときの差額を記録する収益。"
+    },
+    {
+      "term": "固定資産売却損",
+      "definition": "固定資産の売却代金が、その資産の帳簿価額を下回るときの差額を記録する費用。"
+    },
+    {
+      "term": "未払金",
+      "definition": "備品の購入代金など、通常の商品仕入れ以外の取引で後日支払う義務を記録する負債。"
+    },
+    {
+      "term": "未収入金",
+      "definition": "土地の売却代金など、通常の商品販売以外の取引で後日受け取る権利を記録する資産。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-f0eb638c2f",
+      "term": "固定資産売却損"
+    },
+    {
+      "id": "glossary-5eba7b091c",
+      "term": "固定資産売却益"
+    },
+    {
+      "id": "glossary-b9cdfd1040",
+      "term": "有形固定資産"
+    },
+    {
+      "id": "glossary-ae54aecaed",
+      "term": "取得原価"
+    },
+    {
+      "id": "glossary-ccb457e72b",
+      "term": "帳簿価額"
+    }
+  ]
 }
 ---
-
 店で何度も使う機械や机を買うと、代金を支払った後も、店には仕事に使える物が残ります。事業で続けて使う形のある財産を**<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-b9cdfd1040">有形固定資産</a>**といい、机や工具などを記録する科目には「備品」があります。同じ机でも、客に売るために買ったなら、商品です。物の名前や金額に加え、店が自分で使うのか、売るために持つのかを確かめると、記録先を判断できます。
 
 備品を使える状態にするためにかかった金額が**<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-ae54aecaed">取得原価</a>**です。購入代金のほか、その備品を届けてもらう運送料や、使い始めるために必要な据付費があれば、備品の取得原価に含めます。代金をあとで支払う取引でも、備品を受け取って使える状態になれば取得を記録します。その時点で残っている後払いの義務は、備品とは別に「未払金」に記録します。
@@ -29,6 +94,9 @@
 土地を売るときは、代金を受け取る取引と、土地を店の帳簿から取り除く取引を一緒に記録します。帳簿に載っていた土地の金額を**<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-ccb457e72b">帳簿価額</a>**と呼び、ここでは売った土地の帳簿価額と売却代金を比べます。差額は、代金の受け取り方にかかわらず、土地を売ったことで生じた利益または損失です。
 
 この章の取引では消費税を考慮しません。
+
+
+<figure id="bb2-assets-original-scene" class="bb-generated-illustration" data-bb-visual-type="scene"><img src="/images/boki-beginner/equipment-and-repair-1200.webp" srcset="/images/boki-beginner/equipment-and-repair-600.webp 600w, /images/boki-beginner/equipment-and-repair-1200.webp 1200w" sizes="(max-width:700px) 100vw, 720px" width="1200" height="800" loading="lazy" decoding="async" alt="新しい陳列棚の搬入と、使用中の棚を元の状態へ直す修理"><figcaption>新しい財産を手に入れる支出と、使用中の物を維持する支出を区別します。模式画であり、取得原価へ含めるかどうかは本文の具体的な条件で判断します。</figcaption></figure>
 
 ## 同じ代金でも、資産の使い道で記録先が変わる
 
@@ -81,6 +149,12 @@
 
 検算は、実際に出ていった現金の合計と貸方の金額を照合して行います。さらに、借方に書いた200,000円が購入代金だけでなく、取得に必要な支出全体になっているかも確かめます。左右が一致していても、科目の誤りまでは判定できません。
 
+
+
+請求書の本体、運送、据付けを別の行で確かめると、購入代金だけを拾う誤りを防げます。次の見本では、使用開始までに必要な三つの支出を一つの備品へまとめます。
+
+<figure id="bb2-assets-purchase-document" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 238" width="540" height="357" role="img" aria-label="陳列棚の取得明細"><g font-family="sans-serif" font-size="17" fill="currentColor"><rect x="12" y="4" width="336" height="224" rx="3" fill="var(--paper)" stroke="currentColor"/><text x="30" y="34" font-size="18" text-anchor="start">陳列棚の取得明細</text><text x="30" y="67" font-size="16" text-anchor="start">本体</text><text x="330" y="67" font-size="17" text-anchor="end">180,000円</text><path d="M30 77H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="109" font-size="16" text-anchor="start">取得時の運送</text><text x="330" y="109" font-size="17" text-anchor="end">6,000円</text><path d="M30 119H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="151" font-size="16" text-anchor="start">必要な据付け</text><text x="330" y="151" font-size="17" text-anchor="end">14,000円</text><path d="M30 161H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="213" font-size="15" text-anchor="start">取得原価の合計200,000円</text></g></svg><figcaption>本文の例題1の見本資料。通常の使用後の修理は、この三行に含めません。</figcaption></figure>
+
 <span id="objective-2"></span>
 
 ## 代金を後で払う場合も、取得と支払いを分ける
@@ -100,6 +174,12 @@
 翌月、普通預金から200,000円を振り込んだときは、借方「未払金200,000」、貸方「普通預金200,000」です。未払金は負債の減少なので借方です。この時点で備品残高は変わりません。購入直後の未払金残高200,000円が支払い後に0円になっているか、勘定の動きでも確認してください。
 
 取得日の現金支払額と、翌月の預金支払額を合わせると240,000円になります。支払い方法が二つあっても、取得原価を二つに分けて覚える必要はありません。資産の金額と、資金の出所を別々に追います。
+
+
+
+一部の土地を売るときは、売る部分と残す部分を図でも分けます。下の区画幅は帳簿価額の比を示すための模式表示で、実測の面積や地形を示していません。
+
+<figure id="bb2-assets-land-parcels" data-bb-visual-type="spatial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="540" height="360" role="img" aria-label="売る区画と残す区画の帳簿価額"><g font-family="sans-serif" font-size="17" fill="currentColor"><rect x="20" y="55" width="120" height="125" fill="var(--mint)" stroke="currentColor"/><rect x="140" y="55" width="200" height="125" fill="none" stroke="currentColor"/><text x="80" y="91" font-size="17" text-anchor="middle">売る区画</text><text x="80" y="123" font-size="17" text-anchor="middle">600,000円</text><text x="240" y="91" font-size="17" text-anchor="middle">残す区画</text><text x="240" y="123" font-size="17" text-anchor="middle">1,000,000円</text><text x="180" y="26" font-size="17" text-anchor="middle">区画別の帳簿価額が資料にある</text><text x="180" y="215" font-size="17" text-anchor="middle">面積比でなく、区画別資料を使う</text></g></svg><figcaption>全体1,600,000円のうち、売却部分は資料に示された600,000円です。</figcaption></figure>
 
 <span id="objective-3"></span>
 
@@ -170,6 +250,10 @@
 <p data-guided-solution>98,000＋4,600＋2,400＝105,000円です。使用開始に必要な運賃と設置は含め、使用後の通常の修理は費用に分けます。</p>
 </details>
 </section>
+
+
+<section class="bb-visual-lab" id="bb2-assets-visual-lab" data-bb-lab aria-labelledby="bb2-assets-visual-heading"><h3 id="bb2-assets-visual-heading">売値だけを変えて、土地と損益を比べる</h3><p>独立した練習です。全体1,600,000円の土地のうち、帳簿価額600,000円の区画を売却します。費用や税はなく、代金は全額を普通預金で受け取る条件です。</p><p>売値が変わったとき、土地から消す額まで変えてよいか、先に予測してください。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-assets-case-0"><input type="radio" id="bb2-assets-case-0" name="bb2-assets-case" data-bb-lab-choice value="0" checked>安く売る</label><label for="bb2-assets-case-1"><input type="radio" id="bb2-assets-case-1" name="bb2-assets-case" data-bb-lab-choice value="1">同額で売る</label><label for="bb2-assets-case-2"><input type="radio" id="bb2-assets-case-2" name="bb2-assets-case" data-bb-lab-choice value="2">高く売る</label></fieldset><div data-bb-lab-state="0" data-bb-lab-label="安く売る" data-bb-lab-summary="代金540,000円、帳簿価額600,000円、売却損60,000円。"><figure id="bb2-assets-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="540" height="300" role="img" aria-label="同じ土地を売る価格だけを変える"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">同じ土地を売る価格だけを変える</text><text x="16" y="52" font-size="17" text-anchor="start">帳簿から外す土地</text><text x="344" y="52" font-size="17" text-anchor="end">600,000円</text><rect x="16" y="64" width="272.727" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">受け取る代金</text><text x="344" y="121" font-size="17" text-anchor="end">540,000円</text><rect x="16" y="133" width="245.455" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>代金540,000円、帳簿価額600,000円、売却損60,000円。</figcaption></figure><p>土地から消す額は600,000円のままです。代金との差だけが損益になり、残す区画1,000,000円には触れません。受取方法の変更は、この比較を変えません。</p></div><div data-bb-lab-state="1" data-bb-lab-label="同額で売る" data-bb-lab-summary="代金600,000円、帳簿価額600,000円、売却損益0円。" hidden><figure id="bb2-assets-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="540" height="300" role="img" aria-label="同じ土地を売る価格だけを変える"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">同じ土地を売る価格だけを変える</text><text x="16" y="52" font-size="17" text-anchor="start">帳簿から外す土地</text><text x="344" y="52" font-size="17" text-anchor="end">600,000円</text><rect x="16" y="64" width="272.727" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">受け取る代金</text><text x="344" y="121" font-size="17" text-anchor="end">600,000円</text><rect x="16" y="133" width="272.727" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>代金600,000円、帳簿価額600,000円、売却損益0円。</figcaption></figure><p>土地から消す額は600,000円のままです。代金との差だけが損益になり、残す区画1,000,000円には触れません。受取方法の変更は、この比較を変えません。</p></div><div data-bb-lab-state="2" data-bb-lab-label="高く売る" data-bb-lab-summary="代金660,000円、帳簿価額600,000円、売却益60,000円。" hidden><figure id="bb2-assets-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="540" height="300" role="img" aria-label="同じ土地を売る価格だけを変える"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">同じ土地を売る価格だけを変える</text><text x="16" y="52" font-size="17" text-anchor="start">帳簿から外す土地</text><text x="344" y="52" font-size="17" text-anchor="end">600,000円</text><rect x="16" y="64" width="272.727" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">受け取る代金</text><text x="344" y="121" font-size="17" text-anchor="end">660,000円</text><rect x="16" y="133" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>代金660,000円、帳簿価額600,000円、売却益60,000円。</figcaption></figure><p>土地から消す額は600,000円のままです。代金との差だけが損益になり、残す区画1,000,000円には触れません。受取方法の変更は、この比較を変えません。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>安く売る</dt><dd>代金540,000円、帳簿価額600,000円、売却損60,000円。 土地から消す額は600,000円のままです。代金との差だけが損益になり、残す区画1,000,000円には触れません。受取方法の変更は、この比較を変えません。</dd><dt>同額で売る</dt><dd>代金600,000円、帳簿価額600,000円、売却損益0円。 土地から消す額は600,000円のままです。代金との差だけが損益になり、残す区画1,000,000円には触れません。受取方法の変更は、この比較を変えません。</dd><dt>高く売る</dt><dd>代金660,000円、帳簿価額600,000円、売却益60,000円。 土地から消す額は600,000円のままです。代金との差だけが損益になり、残す区画1,000,000円には触れません。受取方法の変更は、この比較を変えません。</dd></dl></details><p class="bb-lab-note">図の操作は得点や完了記録を変えません。理解度チェックの結果は別に保存します。</p></section>
+
 
 ### 条件を変えて確かめる
 

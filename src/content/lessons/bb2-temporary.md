@@ -4,10 +4,10 @@
   "qualification": "boki-beginner",
   "title": "仮払金・仮受金の内容判明と精算",
   "description": "仮払金・仮受金の内容判明と精算を、取引の読み取り、仕訳、残高の検算から学びます。具体例と独自問題で処理の理由まで確認できます。",
-  "order": 17,
+  "order": 20,
   "minutes": 91,
   "sample": false,
-  "updated":"2026-11-18",
+  "updated": "2026-12-02",
   "unit": 4,
   "syllabus": [
     2
@@ -59,15 +59,37 @@
       "definition": "仮に渡した額では足りなかったため、精算時に追加で支払う金額。"
     }
   ],
-  "inlineGlossary": [{"id": "glossary-ad7cf90527", "term": "追加支払額"}, {"id": "glossary-11ae4a07fa", "term": "仮受金"}, {"id": "glossary-2ec4e742ea", "term": "仮払金"}, {"id": "glossary-4bcacf97bc", "term": "概算額"}, {"id": "glossary-733d4cc8f4", "term": "返却額"}]
+  "inlineGlossary": [
+    {
+      "id": "glossary-ad7cf90527",
+      "term": "追加支払額"
+    },
+    {
+      "id": "glossary-11ae4a07fa",
+      "term": "仮受金"
+    },
+    {
+      "id": "glossary-2ec4e742ea",
+      "term": "仮払金"
+    },
+    {
+      "id": "glossary-4bcacf97bc",
+      "term": "概算額"
+    },
+    {
+      "id": "glossary-733d4cc8f4",
+      "term": "返却額"
+    }
+  ]
 }
 ---
-
 支払いは済んでも、費用の内訳が後で分かることがあります。出張前に交通費の概算を渡した場合、現金は渡した日に減ります。実際に使った額が分かるまでは、精算の対象となる支払額を資産の<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-2ec4e742ea">仮払金</a>に記録しておきます。精算とは、領収書や返金の記録をもとに、何に使い、いくら残ったかを確定することです。
 
 預金の明細に入金があっても、何の代金かが分からないことがあります。その入金を一時的に記録する負債の勘定が<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-11ae4a07fa">仮受金</a>です。相手や内容を確認したら、分かった額だけ、売掛金の回収など実際の取引に合う記録へ直します。入金は最初の日に記録しているので、預金をもう一度増やす必要はありません。
 
 出張費の確認日と残金の返金日がずれる場合も、同じ順に考えます。領収書が届いた日に費用が確定し、お金が戻った日に現金が増えます。以下の例では消費税、源泉徴収、出張日当は扱いません。
+
+ある勘定に仮に置いた金額を、内容が分かった後で本来の勘定へ移すことを振替といいます。仮受金を売掛金へ振り替える場合は、過去に受け取ったお金が売掛代金の回収だったと分かったため、記録の分類を確定させています。実際の入金は最初の一回なので、判明日に預金をもう一度増やしません。仮払金の精算でも、使途が確定した事実と、残金を実際に受け取った事実を別々に確かめます。
 
 <span id="objective-1"></span>
 ## 「まだ分からないこと」を特定する
@@ -84,6 +106,8 @@
 | 仮受金が売掛金回収だと判明する | 仮受金 | 売掛金 |
 
 前払金は、商品の代金を先に払ったことが分かっている場合の科目です。商品注文の内金を仮払金にする必要はありません。立替金は、誰かが負担すべき金額を自店が代わりに支払ったことが分かっている場合です。「先に払った」という共通点だけで三つの科目をまとめないでください。
+
+<figure id="bb2-temporary-receipt-packet" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 345" width="540" height="517" role="img" aria-label="出張精算票　T-11" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><path d="M22 10 H308 L338 40 V333 H22 Z M308 10 V40 H338" fill="var(--surface)" stroke="currentColor" stroke-width="1.5" /><text x="38" y="48" font-size="20" text-anchor="start">出張精算票　T-11</text><text x="38" y="76" font-size="15" text-anchor="start">学習用の架空資料</text><text x="38" y="112" font-size="16" text-anchor="start">先に渡した概算額</text><text x="320" y="134" font-size="18" text-anchor="end">40,000円</text><text x="38" y="159" font-size="16" text-anchor="start">交通費の領収書</text><text x="320" y="181" font-size="18" text-anchor="end">28,400円</text><text x="38" y="206" font-size="16" text-anchor="start">通信費の領収書</text><text x="320" y="228" font-size="18" text-anchor="end">1,600円</text><text x="38" y="253" font-size="16" text-anchor="start">今回の現金返却</text><text x="320" y="275" font-size="18" text-anchor="end">3,000円</text><text x="38" y="300" font-size="16" text-anchor="start">まだ返っていない額</text><text x="320" y="322" font-size="18" text-anchor="end">7,000円</text></g></svg><figcaption>領収書の合計30,000円、返金3,000円、残り7,000円で、先に渡した40,000円へ戻ります。精算票は架空の教材用様式です。</figcaption></figure>
 
 <span id="worked-1"></span>
 ### 例題1：概算旅費を渡し、残金を返してもらう
@@ -138,6 +162,8 @@
 ## 不足分の追加払いと複数使途の精算
 
 実際に使った額が概算渡しより多い場合は、仮払金を取り崩すだけでは費用額に足りません。会社が不足分を追加で支払うなら、差額を現金・預金の減少として貸方に加えます。費用の合計は「仮払金取崩額＋<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-ad7cf90527">追加支払額</a>」です。
+
+<section class="bb-visual-lab" id="bb2-temporary-visual-lab" data-bb-lab aria-labelledby="bb2-temporary-visual-lab-title"><h3 id="bb2-temporary-visual-lab-title">領収書の確認と、返金の受取りを分ける</h3><p>概算40,000円を先に渡し、業務費用30,000円が確定しました。未使用の10,000円について、返金の確認状況を切り替えます。どの時点で現金を増やせるかを考えてください。</p><div data-bb-lab-controls hidden><fieldset><legend>比較する条件</legend><label for="bb2-temporary-visual-lab-choice-0"><input type="radio" name="bb2-temporary-visual-lab-case" id="bb2-temporary-visual-lab-choice-0" value="0" data-bb-lab-choice checked /> 費用のみ確定・返金なし</label><label for="bb2-temporary-visual-lab-choice-1"><input type="radio" name="bb2-temporary-visual-lab-case" id="bb2-temporary-visual-lab-choice-1" value="1" data-bb-lab-choice /> 現金3,000円を返却</label><label for="bb2-temporary-visual-lab-choice-2"><input type="radio" name="bb2-temporary-visual-lab-case" id="bb2-temporary-visual-lab-choice-2" value="2" data-bb-lab-choice /> 未使用額10,000円を全額返却</label></fieldset></div><div data-bb-lab-state="0" data-bb-lab-label="費用のみ確定・返金なし" data-bb-lab-summary="仮払金10,000円が残ります。"><figure id="bb2-temporary-visual-lab-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 285" width="540" height="427" role="img" aria-label="40,000円の所在" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">40,000円の所在</text><text x="12" y="57" font-size="18" text-anchor="start">全体 40,000円</text><rect x="20.000" y="86" width="240.000" height="32" fill="var(--teal)" opacity=".55" stroke="currentColor" /><rect x="20" y="139" width="15" height="15" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="43" y="153" font-size="17" text-anchor="start">確定した費用 30,000円</text><rect x="260.000" y="86" width="0.000" height="32" fill="var(--navy)" opacity=".55" stroke="currentColor" /><rect x="20" y="174" width="15" height="15" fill="var(--navy)" opacity=".55" stroke="currentColor" /><text x="43" y="188" font-size="17" text-anchor="start">返金された現金 0円</text><rect x="260.000" y="86" width="80.000" height="32" fill="var(--mint)" opacity=".55" stroke="currentColor" /><rect x="20" y="209" width="15" height="15" fill="var(--mint)" opacity=".55" stroke="currentColor" /><text x="43" y="223" font-size="17" text-anchor="start">未返金の仮払金 10,000円</text></g></svg><figcaption>領収書で費用は分かっても、現金が戻った証拠はまだありません。</figcaption></figure><p>旅費交通費など30,000円／仮払金30,000円とし、残高10,000円を残します。現金を増やす事実がないので、未使用額を計算しただけで返金済みにしてはいけません。</p></div><div data-bb-lab-state="1" data-bb-lab-label="現金3,000円を返却" data-bb-lab-summary="仮払金7,000円が残ります。" hidden><figure id="bb2-temporary-visual-lab-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 285" width="540" height="427" role="img" aria-label="40,000円の所在" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">40,000円の所在</text><text x="12" y="57" font-size="18" text-anchor="start">全体 40,000円</text><rect x="20.000" y="86" width="240.000" height="32" fill="var(--teal)" opacity=".55" stroke="currentColor" /><rect x="20" y="139" width="15" height="15" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="43" y="153" font-size="17" text-anchor="start">確定した費用 30,000円</text><rect x="260.000" y="86" width="24.000" height="32" fill="var(--navy)" opacity=".55" stroke="currentColor" /><rect x="20" y="174" width="15" height="15" fill="var(--navy)" opacity=".55" stroke="currentColor" /><text x="43" y="188" font-size="17" text-anchor="start">返金された現金 3,000円</text><rect x="284.000" y="86" width="56.000" height="32" fill="var(--mint)" opacity=".55" stroke="currentColor" /><rect x="20" y="209" width="15" height="15" fill="var(--mint)" opacity=".55" stroke="currentColor" /><text x="43" y="223" font-size="17" text-anchor="start">未返金の仮払金 7,000円</text></g></svg><figcaption>返却された3,000円だけが現金へ移り、まだ返っていない7,000円は残ります。</figcaption></figure><p>費用30,000円と現金3,000円を借方、仮払金33,000円を貸方に記録します。40,000−30,000−3,000＝7,000円です。費用と返金を合計しても元の40,000円に届かない部分が、未精算残高です。</p></div><div data-bb-lab-state="2" data-bb-lab-label="未使用額10,000円を全額返却" data-bb-lab-summary="仮払金は0円です。" hidden><figure id="bb2-temporary-visual-lab-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 285" width="540" height="427" role="img" aria-label="40,000円の所在" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">40,000円の所在</text><text x="12" y="57" font-size="18" text-anchor="start">全体 40,000円</text><rect x="20.000" y="86" width="240.000" height="32" fill="var(--teal)" opacity=".55" stroke="currentColor" /><rect x="20" y="139" width="15" height="15" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="43" y="153" font-size="17" text-anchor="start">確定した費用 30,000円</text><rect x="260.000" y="86" width="80.000" height="32" fill="var(--navy)" opacity=".55" stroke="currentColor" /><rect x="20" y="174" width="15" height="15" fill="var(--navy)" opacity=".55" stroke="currentColor" /><text x="43" y="188" font-size="17" text-anchor="start">返金された現金 10,000円</text><rect x="340.000" y="86" width="0.000" height="32" fill="var(--mint)" opacity=".55" stroke="currentColor" /><rect x="20" y="209" width="15" height="15" fill="var(--mint)" opacity=".55" stroke="currentColor" /><text x="43" y="223" font-size="17" text-anchor="start">未返金の仮払金 0円</text></g></svg><figcaption>費用と返金で全額の所在が確かめられ、仮払金をすべて取り崩せます。</figcaption></figure><p>費用30,000円、現金10,000円／仮払金40,000円です。最初の支出40,000円から返金10,000円を引いた現金の純減30,000円と、費用合計が一致します。</p></div><p data-bb-lab-status role="status" aria-atomic="true"></p><details class="bb-lab-static"><summary>全条件の比較を文章で読む</summary><p><strong>費用のみ確定・返金なし</strong>：旅費交通費など30,000円／仮払金30,000円とし、残高10,000円を残します。現金を増やす事実がないので、未使用額を計算しただけで返金済みにしてはいけません。</p><p><strong>現金3,000円を返却</strong>：費用30,000円と現金3,000円を借方、仮払金33,000円を貸方に記録します。40,000−30,000−3,000＝7,000円です。費用と返金を合計しても元の40,000円に届かない部分が、未精算残高です。</p><p><strong>未使用額10,000円を全額返却</strong>：費用30,000円、現金10,000円／仮払金40,000円です。最初の支出40,000円から返金10,000円を引いた現金の純減30,000円と、費用合計が一致します。</p></details></section>
 
 <span id="worked-3"></span>
 ### 例題3：旅費と通信費を確定し、不足額を支払う
@@ -220,7 +246,7 @@
 
 ### 証ひょうから仕訳へ
 
-概算渡しでは借方 仮払金40,000円、貸方 現金40,000円です。月末の費用30,000円は領収書で裏づけが取れたので、借方を旅費交通費28,400円、通信費1,600円、現金3,000円とし、貸方 仮払金33,000円で相殺します。40,000円全部を消すと、まだ返っていない7,000円の行方を帳簿で追えません。
+概算渡しでは借方 仮払金40,000円、貸方 現金40,000円です。月末の費用30,000円は領収書で裏づけが取れたので、借方を旅費交通費28,400円、通信費1,600円、現金3,000円とし、貸方 仮払金33,000円で取り崩します。40,000円全部を消すと、まだ返っていない7,000円の行方を帳簿で追えません。
 
 ### 帳簿で残高を検算する
 
@@ -279,6 +305,20 @@
 
 明細で不明入金25,000円を見つけ、そのうち18,000円が売掛金の回収だったと確認しました。普通預金は入金日に既に増えています。判明日には仮受金を18,000円減らし、売掛金を同額減らします。残り7,000円は理由が分かるまで仮受金です。全額を売掛金と結び付けると、未確認の入金で別の債権を消すおそれがあります。
 
+
+
+<span id="bb2-temporary-transfer-check"></span>
+
+### 自力演習：全額が分かったのか、一部だけなのか
+
+普通預金へ65,000円の入金があり、内容不明のため仮受金へ記録済みです。後日、36,000円が売掛金の回収、17,000円が未引渡し商品の内金と分かりました。残りは未確認です。判明日の仕訳と仮受金残高、判明日に増える預金額を答えてください。
+
+<details><summary>解答と検算</summary>
+
+判明した額は53,000円なので、仮受金53,000円／売掛金36,000円、前受金17,000円です。仮受金は65,000−53,000＝12,000円残り、判明日の預金増加は0円です。最初の入金65,000円が、回収36,000円・内金17,000円・未確認12,000円へ分かれた、と検算できます。
+
+</details>
+
 ## 参照した公式範囲
 
-[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年10月28日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。
+[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年12月2日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。

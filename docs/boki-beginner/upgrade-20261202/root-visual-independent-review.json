@@ -1,0 +1,165 @@
+{
+  "verifiedOn": "2026-12-02",
+  "method": "保存済み著者witnessを正答の根拠とせず、本文の事実を読み直し式と取引分類から別計算。ラベルと実SVG幅も照合。表示・キーボード・実画像のブラウザ確認はリード担当の別工程。",
+  "lessons": [
+    {
+      "lesson": "bb2-assets",
+      "witnessRecomputed": true,
+      "states": 3,
+      "proportionalScaleChecked": true,
+      "actualMarkupLabelsRead": true
+    },
+    {
+      "lesson": "bb2-depreciation",
+      "witnessRecomputed": true,
+      "states": 3,
+      "proportionalScaleChecked": true,
+      "actualMarkupLabelsRead": true
+    },
+    {
+      "lesson": "bb2-capital",
+      "witnessRecomputed": true,
+      "states": 3,
+      "proportionalScaleChecked": false,
+      "actualMarkupLabelsRead": true
+    },
+    {
+      "lesson": "bb2-expenses",
+      "witnessRecomputed": true,
+      "states": 3,
+      "proportionalScaleChecked": true,
+      "actualMarkupLabelsRead": true
+    },
+    {
+      "lesson": "bb2-vat",
+      "witnessRecomputed": true,
+      "states": 3,
+      "proportionalScaleChecked": true,
+      "actualMarkupLabelsRead": true
+    },
+    {
+      "lesson": "bb2-trial-balance",
+      "witnessRecomputed": true,
+      "states": 3,
+      "proportionalScaleChecked": false,
+      "actualMarkupLabelsRead": true
+    },
+    {
+      "lesson": "bb2-monthly",
+      "witnessRecomputed": true,
+      "states": 3,
+      "proportionalScaleChecked": true,
+      "actualMarkupLabelsRead": true
+    },
+    {
+      "lesson": "bb2-opening-balances",
+      "witnessRecomputed": true,
+      "states": 3,
+      "proportionalScaleChecked": false,
+      "actualMarkupLabelsRead": true
+    },
+    {
+      "lesson": "bb2-integration",
+      "witnessRecomputed": true,
+      "states": 3,
+      "proportionalScaleChecked": true,
+      "actualMarkupLabelsRead": true
+    }
+  ],
+  "statesRecomputed": 27,
+  "proportionalChartsChecked": 18,
+  "freshReviewerTasks": {
+    "bb2-assets": {
+      "task": "本体84,000、取得運送3,000、据付5,000。前払20,000を充当し運送3,000だけ現金、残額後払。使用後修理6,000。別の土地は全体200,000のうち簿価90,000を99,000で売り35,000即収。",
+      "solution": {
+        "assetCost": 92000,
+        "otherPayable": 69000,
+        "repairExpense": 6000,
+        "landGain": 9000,
+        "otherReceivable": 64000,
+        "remainingLand": 110000
+      }
+    },
+    "bb2-depreciation": {
+      "task": "既存取得額420,000、月初累計84,000、当月見積7,000のうち4,000計上済。取得額60,000の新備品は翌月から月額2,000。",
+      "solution": {
+        "additionalCurrentExpense": 3000,
+        "currentAccumulated": 91000,
+        "currentBook": 389000,
+        "nextMonthExpense": 9000,
+        "nextBook": 380000
+      }
+    },
+    "bb2-capital": {
+      "task": "月初310,000、月末327,000、生活費引出26,000、個人所得税9,000、当月店費用12,000。元入・引出のみが資本金を直接動かす。",
+      "solution": {
+        "additionalContribution": 52000,
+        "excludedBusinessExpense": 12000
+      }
+    },
+    "bb2-expenses": {
+      "task": "月初未払税11,000、当月通知27,000、前月分11,000と当月分8,000を納付。契約書に当月使用した印紙1,400、支払時消耗品2,600。借入元金12,000と個人出金3,000は費用外。",
+      "solution": {
+        "currentExpenses": 31000,
+        "endingTaxPayable": 19000,
+        "cashPayments": 38000
+      }
+    },
+    "bb2-vat": {
+      "task": "指定10%、仮受月初1,400/仮払900。税込掛売85,800と返品6,600、税込掛仕入49,500と返品3,300。他調整なし。",
+      "solution": {
+        "output": 8600,
+        "input": 5100,
+        "endingDifference": 3500,
+        "currentDifference": 3000,
+        "receivableIncrease": 79200,
+        "payableIncrease": 46200
+      }
+    },
+    "bb2-trial-balance": {
+      "task": "月初現金35,000と資本金35,000。現金仕入9,000、現金売上16,000、掛売上12,000、預金へ回収5,000、現金費用4,000。月初込み合計。",
+      "solution": {
+        "cashDebitTotal": 51000,
+        "cashCreditTotal": 13000,
+        "cashBalance": 38000,
+        "totalTrialSide": 81000,
+        "balanceTrialSide": 63000,
+        "cashCreditReversedDifference": 8000
+      }
+    },
+    "bb2-monthly": {
+      "task": "AR月初31,000/掛売56,000/月末34,000/返品5,000/電子移行8,000。AP月初24,000/掛仕入44,000/月末29,000/返品3,000/電子移行10,000。",
+      "solution": {
+        "collection": 40000,
+        "payment": 26000
+      }
+    },
+    "bb2-opening-balances": {
+      "task": "前月末AR26,000、預金45,000、累計売上104,000。請求前月末・引渡当月2日の掛売18,000、旧AR回収17,000、当月預金費用6,000。",
+      "solution": {
+        "openingReceivable": 26000,
+        "endingReceivable": 27000,
+        "endingBank": 56000,
+        "currentSales": 18000,
+        "cumulativeSales": 122000
+      }
+    },
+    "bb2-integration": {
+      "task": "月初現金42,000/AR18,000/商品9,000/資本金69,000/負債なし。掛仕入24,000、現金売上35,000+掛売上27,000、回収20,000、買掛金10,000支払、現金給料11,000と家計引出4,000。月末商品7,000。",
+      "solution": {
+        "cash": 72000,
+        "receivable": 25000,
+        "stock": 7000,
+        "payable": 14000,
+        "capital": 65000,
+        "profit": 25000,
+        "assets": 104000,
+        "wrongCollectionAssets": 124000,
+        "wrongCollectionProfit": 45000,
+        "wrongDrawingCapital": 69000,
+        "wrongDrawingProfit": 21000
+      }
+    }
+  },
+  "failures": []
+}

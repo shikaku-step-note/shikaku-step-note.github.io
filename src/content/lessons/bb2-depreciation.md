@@ -1,24 +1,87 @@
 ---
 {
-  "stableId":"bb2-depreciation", "qualification":"boki-beginner", "title":"見積額を毎月計上し、減価償却後の資産を読む",
-  "description":"減価償却費と減価償却累計額の役割を区別し、毎月の見積額を使って仕訳します。取得原価、累計額、帳簿価額の関係と、現金支出・費用・利益の違いまで練習します。",
-  "order": 21,"minutes":85,"sample":false,"unit":5,"subject":"basics","syllabus":[2],"scopeLabel":"2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）","updated":"2026-11-18",
-  "objectives":["固定資産の購入代金と毎月の減価償却費を区別する","見積額に基づく毎月の減価償却を仕訳する","取得原価・減価償却累計額・帳簿価額と利益の関係を計算する"],
-  "prerequisite":"固定資産の取得原価、費用の借方記入、資産の増減を復習してください。",
-  "keywords":["減価償却費","減価償却累計額","見積額","帳簿価額","月次","間接法"],
-  "glossary":[
-    {"term":"減価償却","definition":"備品などの取得原価を、使用する期間に配分して費用として記録する手続き。この課では問題で示された見積額を毎月計上する。"},
-    {"term":"減価償却費","definition":"対象期間に配分して費用にする金額。月次仕訳では、その月に計上する額を借方に記録する。"},
-    {"term":"減価償却累計額","definition":"これまで計上した減価償却額を蓄積する、資産の控除に用いる勘定。間接法では増加を貸方に記録する。"},
-    {"term":"間接法","definition":"取得した固定資産の勘定を直接減らさず、減価償却累計額を用いて減価償却を記録する方法。"},
-    {"term":"帳簿価額","definition":"この課では、固定資産の取得原価から対応する減価償却累計額を控除した帳簿上の残額。"},
-    {"term":"月次計上","definition":"月を単位に、その月に必要な取引や見積額を帳簿へ記録すること。"},
-    {"term":"見積額","definition":"将来の使用などを見込んで定めた額。初級の月次減価償却では、問題で示された対象月の額や計算条件を使う。"}
+  "stableId": "bb2-depreciation",
+  "qualification": "boki-beginner",
+  "title": "見積額を毎月計上し、減価償却後の資産を読む",
+  "description": "減価償却費と減価償却累計額の役割を区別し、毎月の見積額を使って仕訳します。取得原価、累計額、帳簿価額の関係と、現金支出・費用・利益の違いまで練習します。",
+  "order": 25,
+  "minutes": 100,
+  "sample": false,
+  "unit": 5,
+  "subject": "basics",
+  "syllabus": [
+    2
   ],
-  "inlineGlossary": [{"id": "glossary-9ee2218cd2", "term": "減価償却累計額"}, {"id": "glossary-505c862ff9", "term": "減価償却費"}, {"id": "glossary-ccb457e72b", "term": "帳簿価額"}, {"id": "glossary-e89cd8e0f5", "term": "減価償却"}, {"id": "glossary-ff0a0df124", "term": "見積額"}]
+  "scopeLabel": "2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）",
+  "updated": "2026-12-02",
+  "objectives": [
+    "固定資産の購入代金と毎月の減価償却費を区別する",
+    "見積額に基づく毎月の減価償却を仕訳する",
+    "取得原価・減価償却累計額・帳簿価額と利益の関係を計算する"
+  ],
+  "prerequisite": "固定資産の取得原価、費用の借方記入、資産の増減を復習してください。",
+  "keywords": [
+    "減価償却費",
+    "減価償却累計額",
+    "見積額",
+    "帳簿価額",
+    "月次",
+    "間接法"
+  ],
+  "glossary": [
+    {
+      "term": "減価償却",
+      "definition": "備品などの取得原価を、使用する期間に配分して費用として記録する手続き。この課では問題で示された見積額を毎月計上する。"
+    },
+    {
+      "term": "減価償却費",
+      "definition": "対象期間に配分して費用にする金額。月次仕訳では、その月に計上する額を借方に記録する。"
+    },
+    {
+      "term": "減価償却累計額",
+      "definition": "これまで計上した減価償却額を蓄積する、資産の控除に用いる勘定。間接法では増加を貸方に記録する。"
+    },
+    {
+      "term": "間接法",
+      "definition": "取得した固定資産の勘定を直接減らさず、減価償却累計額を用いて減価償却を記録する方法。"
+    },
+    {
+      "term": "帳簿価額",
+      "definition": "この課では、固定資産の取得原価から対応する減価償却累計額を控除した帳簿上の残額。"
+    },
+    {
+      "term": "月次計上",
+      "definition": "月を単位に、その月に必要な取引や見積額を帳簿へ記録すること。"
+    },
+    {
+      "term": "見積額",
+      "definition": "将来の使用などを見込んで定めた額。初級の月次減価償却では、問題で示された対象月の額や計算条件を使う。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-9ee2218cd2",
+      "term": "減価償却累計額"
+    },
+    {
+      "id": "glossary-505c862ff9",
+      "term": "減価償却費"
+    },
+    {
+      "id": "glossary-ccb457e72b",
+      "term": "帳簿価額"
+    },
+    {
+      "id": "glossary-e89cd8e0f5",
+      "term": "減価償却"
+    },
+    {
+      "id": "glossary-ff0a0df124",
+      "term": "見積額"
+    }
+  ]
 }
 ---
-
 店が買った備品は、代金を支払った月だけで使い切るわけではありません。そこで、備品を手に入れるためにかかった金額を、使用する期間に分けて費用にします。この手続が**<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-e89cd8e0f5">減価償却</a>**です。6月に使った分を6月の費用にすれば、6月の売上から、その月に仕事で使った分を差し引いて利益を求められます。備品を購入したときに払った代金と、月ごとに計上する費用では、測っているものが違います。
 
 毎月計上する分を**<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-505c862ff9">減価償却費</a>**、それまでの償却額を足し合わせた金額を**<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-9ee2218cd2">減価償却累計額</a>**といいます。累計額は、これまでに取得原価のうちいくらを費用にしたかを示します。備品そのものの取得原価を帳簿に残し、そこから累計額を差し引けば、まだ費用にしていない金額が分かります。簿記初級では、問題で示された毎月の<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-ff0a0df124">見積額</a>と、どの月から計上するかという条件を使います。
@@ -53,7 +116,7 @@
 
 ## 購入した月の支出と、使用する月の費用を分ける
 
-事務用パソコンを240,000円で買えば、取得日の仕訳で備品240,000円が増え、現金または預金が減ります。翌月以降に使用したことを費用にする際には、支払い済みの代金を使用期間へ配分します。その月の減価償却費を記録して、取得原価のうち使用した期間に対応する部分を費用へ配分します。
+事務用パソコンを240,000円で取得すると、備品240,000円が増えます。代金をすぐ払うなら現金や預金が減り、後払いなら未払金が増えます。減価償却で使用期間へ配分するのは、支払済みの金額ではなく、この取得原価です。代金が未払いでも、問題で指定された月の減価償却費を記録します。取得と決済を分けてから、取得原価のうち使用した期間に対応する部分を費用へ配分してください。
 
 毎月の費用を8,000円とする条件なら、購入時に240,000円を記録したうえで、使用月の費用を8,000円ずつ計上します。現金支出240,000円と当月の費用8,000円は、異なる金額として記録します。反対に、その月に支払いがないから費用も0円になる、という関係でもありません。
 
@@ -67,6 +130,12 @@
 | 月末の帳簿価額 | 取得原価から月末の減価償却累計額を引いた額 |
 
 土地も有形固定資産ですが、通常の使用によって価値が減る備品や建物とは扱いが異なり、この課の土地には減価償却を行いません。土地の購入額に毎月の割合を掛ける問題へ、勝手に置き換えないようにしてください。土地の売却は、前課で学んだ帳簿価額と代金の比較で処理します。
+
+
+
+費用と累計額は、同じ仕訳の二つの行です。しかし「その月に増えた額」と「これまでの合計」は同じではありません。月初までに48,000円を記録済みで、当月分が6,000円なら、累計額の口座は次のようになります。
+
+<figure id="bb2-depreciation-accumulated-ledger" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" width="540" height="321" role="img" aria-label="減価償却累計額"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="180" y="26" font-size="18" text-anchor="middle">減価償却累計額</text><path d="M12 40H348 M180 40V179" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="65" font-size="17" text-anchor="start">借方</text><text x="196" y="65" font-size="17" text-anchor="start">貸方</text><text x="196" y="94" font-size="16" text-anchor="start">月初まで</text><text x="196" y="115" font-size="17" text-anchor="start">48,000円</text><text x="196" y="145" font-size="16" text-anchor="start">当月の追加</text><text x="196" y="166" font-size="17" text-anchor="start">6,000円</text><text x="180" y="206" font-size="17" text-anchor="middle">貸方残高54,000円</text></g></svg><figcaption>取得原価240,000円なら帳簿価額は186,000円。当月費用は6,000円だけです。</figcaption></figure>
 
 <span id="objective-2"></span>
 
@@ -95,6 +164,12 @@
 当月の費用は18,000＋7,000＋12,000＝37,000円です。借方「減価償却費37,000」、貸方「減価償却累計額37,000」とします。ここで集めたのは、各資産について見積もられた当月の費用です。取得原価の合計とは区別します。
 
 内訳表には、どの資産にどれだけ対応するかを残します。建物の帳簿価額だけを問われたときに、累計額全体37,000円を建物から控除すると、備品と車両の分まで差し引くことになります。勘定が合計表示でも、資料にある資産との対応関係を維持して読みます。
+
+
+
+取得原価から累計額を引いた額が、帳簿上に残る価額です。次の図は、取得原価240,000円、開始時の累計額48,000円、月額6,000円という独立例で、一か月を計上した直後の関係です。一年分の費用を求めているのではありません。
+
+<figure id="bb2-depreciation-cost-and-book" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="同じ時点の三つの額"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">同じ時点の三つの額</text><text x="16" y="52" font-size="17" text-anchor="start">取得原価</text><text x="344" y="52" font-size="17" text-anchor="end">240,000円</text><rect x="16" y="64" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">減価償却累計額</text><text x="344" y="121" font-size="17" text-anchor="end">54,000円</text><rect x="16" y="133" width="67.500" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">帳簿価額</text><text x="344" y="190" font-size="17" text-anchor="end">186,000円</text><rect x="16" y="202" width="232.500" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>240,000−54,000＝186,000円。累計額を費用へもう一度足しません。</figcaption></figure>
 
 <span id="objective-3"></span>
 
@@ -171,6 +246,10 @@
 </details>
 </section>
 
+
+<section class="bb-visual-lab" id="bb2-depreciation-visual-lab" data-bb-lab aria-labelledby="bb2-depreciation-visual-heading"><h3 id="bb2-depreciation-visual-heading">計上する月数を変えて、累計と当月分を分ける</h3><p>独立した練習です。取得原価240,000円、開始時の累計額48,000円。指定された毎月の見積額は6,000円で、途中の取得・売却や他の増減はありません。</p><p>一か月増えたとき、取得原価、累計額、帳簿価額のどれが変わるでしょうか。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-depreciation-case-0"><input type="radio" id="bb2-depreciation-case-0" name="bb2-depreciation-case" data-bb-lab-choice value="0" checked>1か月計上</label><label for="bb2-depreciation-case-1"><input type="radio" id="bb2-depreciation-case-1" name="bb2-depreciation-case" data-bb-lab-choice value="1">2か月計上</label><label for="bb2-depreciation-case-2"><input type="radio" id="bb2-depreciation-case-2" name="bb2-depreciation-case" data-bb-lab-choice value="2">3か月計上</label></fieldset><div data-bb-lab-state="0" data-bb-lab-label="1か月計上" data-bb-lab-summary="累計額54,000円、帳簿価額186,000円。"><figure id="bb2-depreciation-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="取得原価と配分後の内訳"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">取得原価と配分後の内訳</text><text x="16" y="52" font-size="17" text-anchor="start">取得原価</text><text x="344" y="52" font-size="17" text-anchor="end">240,000円</text><rect x="16" y="64" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">月末の累計額</text><text x="344" y="121" font-size="17" text-anchor="end">54,000円</text><rect x="16" y="133" width="67.500" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">帳簿価額</text><text x="344" y="190" font-size="17" text-anchor="end">186,000円</text><rect x="16" y="202" width="232.500" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>累計額54,000円、帳簿価額186,000円。</figcaption></figure><p>開始時点までの48,000円に、指定月額6,000円を1回分足します。54,000円は累計であり、このうち選んだ月数の期間に追加した費用は6,000円です。支払日や預金の残高から償却額を決めません。</p></div><div data-bb-lab-state="1" data-bb-lab-label="2か月計上" data-bb-lab-summary="累計額60,000円、帳簿価額180,000円。" hidden><figure id="bb2-depreciation-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="取得原価と配分後の内訳"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">取得原価と配分後の内訳</text><text x="16" y="52" font-size="17" text-anchor="start">取得原価</text><text x="344" y="52" font-size="17" text-anchor="end">240,000円</text><rect x="16" y="64" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">月末の累計額</text><text x="344" y="121" font-size="17" text-anchor="end">60,000円</text><rect x="16" y="133" width="75.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">帳簿価額</text><text x="344" y="190" font-size="17" text-anchor="end">180,000円</text><rect x="16" y="202" width="225.000" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>累計額60,000円、帳簿価額180,000円。</figcaption></figure><p>開始時点までの48,000円に、指定月額6,000円を2回分足します。60,000円は累計であり、このうち選んだ月数の期間に追加した費用は12,000円です。支払日や預金の残高から償却額を決めません。</p></div><div data-bb-lab-state="2" data-bb-lab-label="3か月計上" data-bb-lab-summary="累計額66,000円、帳簿価額174,000円。" hidden><figure id="bb2-depreciation-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="取得原価と配分後の内訳"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">取得原価と配分後の内訳</text><text x="16" y="52" font-size="17" text-anchor="start">取得原価</text><text x="344" y="52" font-size="17" text-anchor="end">240,000円</text><rect x="16" y="64" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">月末の累計額</text><text x="344" y="121" font-size="17" text-anchor="end">66,000円</text><rect x="16" y="133" width="82.500" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">帳簿価額</text><text x="344" y="190" font-size="17" text-anchor="end">174,000円</text><rect x="16" y="202" width="217.500" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>累計額66,000円、帳簿価額174,000円。</figcaption></figure><p>開始時点までの48,000円に、指定月額6,000円を3回分足します。66,000円は累計であり、このうち選んだ月数の期間に追加した費用は18,000円です。支払日や預金の残高から償却額を決めません。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>1か月計上</dt><dd>累計額54,000円、帳簿価額186,000円。 開始時点までの48,000円に、指定月額6,000円を1回分足します。54,000円は累計であり、このうち選んだ月数の期間に追加した費用は6,000円です。支払日や預金の残高から償却額を決めません。</dd><dt>2か月計上</dt><dd>累計額60,000円、帳簿価額180,000円。 開始時点までの48,000円に、指定月額6,000円を2回分足します。60,000円は累計であり、このうち選んだ月数の期間に追加した費用は12,000円です。支払日や預金の残高から償却額を決めません。</dd><dt>3か月計上</dt><dd>累計額66,000円、帳簿価額174,000円。 開始時点までの48,000円に、指定月額6,000円を3回分足します。66,000円は累計であり、このうち選んだ月数の期間に追加した費用は18,000円です。支払日や預金の残高から償却額を決めません。</dd></dl></details><p class="bb-lab-note">図の操作は得点や完了記録を変えません。理解度チェックの結果は別に保存します。</p></section>
+
+
 ### 条件を変えて確かめる
 
 取得原価36,000円の備品を今月から、取得原価24,000円の備品を翌月から償却します。指定された月額は前者が1,500円、後者が1,000円です。今月の費用と、翌月末の二つの帳簿価額の合計を求めてください。
@@ -195,7 +274,7 @@
 
 ## 費用の月額と、帳簿に残る額を別々に追う
 
-<figure id="bb2-depreciation-aid-2"><svg viewBox="0 0 350 123" width="350" height="123" role="img" aria-label="取得額336,000円のうち73,000円を費用に配分済み。残り263,000円を帳簿価額として読みます。" style="max-width:100%;height:auto"><rect x="17" y="38" width="247.3452380952381" height="28" fill="currentColor" fill-opacity=".2"/><rect x="264.3452380952381" y="38" width="68.6547619047619" height="28" fill="currentColor" fill-opacity=".55"/><rect x="17" y="38" width="316" height="28" stroke="currentColor" fill="none"/><path d="M264.3452380952381 38v28 M298.67261904761904 66v24H333" stroke="currentColor" fill="none"/><g fill="currentColor" font-size="15"><text x="17" y="24">取得額336,000円</text><text x="17" y="94">帳簿価額263,000円</text><text x="333" y="113" text-anchor="end">累計73,000円</text></g></svg><figcaption>取得額336,000円のうち73,000円を費用に配分済み。残り263,000円を帳簿価額として読みます。</figcaption></figure>
+<figure id="bb2-depreciation-aid-2"><svg viewBox="0 0 350 123" width="350" height="123" role="img" aria-label="取得額336,000円のうち73,000円を費用に配分済み。残り263,000円を帳簿価額として読みます。" style="max-width:100%;height:auto"><rect x="17" y="38" width="247.3452380952381" height="28" fill="currentColor" fill-opacity=".2"/><rect x="264.3452380952381" y="38" width="68.6547619047619" height="28" fill="currentColor" fill-opacity=".55"/><rect x="17" y="38" width="316" height="28" stroke="currentColor" fill="none"/><path d="M264.3452380952381 38v28 M298.67261904761904 66v24H333" stroke="currentColor" fill="none"/><g fill="currentColor" font-size="15"><text x="17" y="24">取得額336,000円</text><text x="17" y="94">帳簿価額263,000円</text><text x="333" y="113" text-anchor="end">累計73,000円</text></g></svg><figcaption>後の「Bの計上開始が6月なら」という変形条件での6月末です。取得額336,000円のうち73,000円を配分済みで、帳簿価額は263,000円。両方を5月から計上する最初の条件とは区別します。</figcaption></figure>
 
 月初に備品Aの取得額240,000円、減価償却累計額54,000円が残っています。5月に備品Bを96,000円で取得します。問題の指示ではAは毎月7,500円、Bは5月から毎月4,000円を計上します。取得月から計上するかは、問題に書かれた条件で決めます。
 

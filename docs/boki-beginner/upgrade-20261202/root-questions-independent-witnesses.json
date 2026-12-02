@@ -1,0 +1,294 @@
+{
+  "verifiedOn": "2026-12-02",
+  "method": "work/bb-root-question-prompts.json（正答・解説を除外）から全48問の結果と理由を独立に作成し、このファイルを保存してから著者のキーを照合。",
+  "results": [
+    {
+      "id": "bb-upgrade-asset-parcel",
+      "kind": "number",
+      "expected": 1500000,
+      "reason": "残す土地=2,000,000-500,000。売値は残す簿価の計算に使わない。"
+    },
+    {
+      "id": "bb-upgrade-asset-deposit",
+      "kind": "number",
+      "expected": 170000,
+      "reason": "取得200,000-前払30,000=未払170,000。"
+    },
+    {
+      "id": "bb-upgrade-asset-gain-timing",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "800,000-750,000=利益50,000。回収時期と損益額を分ける。"
+    },
+    {
+      "id": "bb-upgrade-asset-debt-payment",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "取得済みの後払い義務を減らす。備品や費用を再計上しない。"
+    },
+    {
+      "id": "bb-upgrade-depreciation-shortfall",
+      "kind": "number",
+      "expected": 5500,
+      "reason": "9,500-4,000=不足5,500。"
+    },
+    {
+      "id": "bb-upgrade-depreciation-start-month",
+      "kind": "number",
+      "expected": 9200,
+      "reason": "6月3,500+7月(3,500+2,200)=9,200。"
+    },
+    {
+      "id": "bb-upgrade-depreciation-unpaid",
+      "kind": "choice",
+      "expected": 0,
+      "reason": "取得済みであり支払の有無と独立に当月見積12,000を間接法計上。"
+    },
+    {
+      "id": "bb-upgrade-depreciation-opening",
+      "kind": "number",
+      "expected": 92000,
+      "reason": "101,000-9,000=月初92,000。"
+    },
+    {
+      "id": "bb-upgrade-capital-inverse",
+      "kind": "number",
+      "expected": 48000,
+      "reason": "210,000-190,000+28,000=追加48,000。店通信費は元手の動きに混ぜない。"
+    },
+    {
+      "id": "bb-upgrade-capital-two-taxes",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "個人所得税は元手引出、事業用税8,000だけ費用。"
+    },
+    {
+      "id": "bb-upgrade-capital-profit",
+      "kind": "number",
+      "expected": 60000,
+      "reason": "420,000-360,000=利益60,000。元入・私用引出は損益外。"
+    },
+    {
+      "id": "bb-upgrade-capital-ending",
+      "kind": "number",
+      "expected": 230000,
+      "reason": "210,000+45,000-25,000=230,000。利益振替なし。"
+    },
+    {
+      "id": "bb-upgrade-expense-already-booked",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "残額支払の借方は未払固定資産税15,000。"
+    },
+    {
+      "id": "bb-upgrade-expense-supplies",
+      "kind": "number",
+      "expected": 12000,
+      "reason": "指定の支払時費用処理は全額12,000。使用8,000にしない。"
+    },
+    {
+      "id": "bb-upgrade-expense-exclusions",
+      "kind": "number",
+      "expected": 23000,
+      "reason": "広告15,000+通信8,000=23,000。元本と私用は費用外。"
+    },
+    {
+      "id": "bb-upgrade-expense-receipt-nature",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "対価の手数料14,000だけ収益。預り6,000は負債。"
+    },
+    {
+      "id": "bb-upgrade-vat-included",
+      "kind": "number",
+      "expected": 60000,
+      "reason": "66,000÷1.10=60,000。"
+    },
+    {
+      "id": "bb-upgrade-vat-both-returns",
+      "kind": "number",
+      "expected": 4200,
+      "reason": "(75,000-5,000)×.10-(30,000-2,000)×.10=4,200。"
+    },
+    {
+      "id": "bb-upgrade-vat-purchase-return-direction",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "仕入返品で仮払消費税が減るため貸方へ。"
+    },
+    {
+      "id": "bb-upgrade-vat-return-tax",
+      "kind": "number",
+      "expected": 400,
+      "reason": "4,400÷1.10=4,000、税400。"
+    },
+    {
+      "id": "bb-upgrade-trial-bank-totals",
+      "kind": "number",
+      "expected": 44000,
+      "reason": "貸方には払出44,000。借方初残80,000と預入35,000は含めない。"
+    },
+    {
+      "id": "bb-upgrade-trial-reversal-difference",
+      "kind": "number",
+      "expected": 18000,
+      "reason": "借方9,000不足・貸方9,000過大から差18,000。"
+    },
+    {
+      "id": "bb-upgrade-trial-same-difference",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "同じ差額を作る原因は複数ある。資料と記入側を照合する。"
+    },
+    {
+      "id": "bb-upgrade-trial-balanced-omission",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "左右全体が漏れると貸借は一致し得る。証ひょうで記録漏れを確認。"
+    },
+    {
+      "id": "bb-upgrade-monthly-collection",
+      "kind": "number",
+      "expected": 60000,
+      "reason": "70,000+90,000-80,000-6,000-14,000=回収60,000。"
+    },
+    {
+      "id": "bb-upgrade-monthly-stock-profit",
+      "kind": "number",
+      "expected": 16000,
+      "reason": "原価12,000+95,000-5,000-18,000=84,000、利益130,000-84,000-30,000=16,000。"
+    },
+    {
+      "id": "bb-upgrade-monthly-assets-contra",
+      "kind": "number",
+      "expected": 235000,
+      "reason": "30,000+70,000+40,000+20,000+100,000-25,000=235,000。"
+    },
+    {
+      "id": "bb-upgrade-monthly-bank-transfer",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "現金から預金への内部移動。合算額は変わらない。"
+    },
+    {
+      "id": "bb-upgrade-opening-receivable",
+      "kind": "number",
+      "expected": 32000,
+      "reason": "29,000+41,000-3,000-35,000=32,000。"
+    },
+    {
+      "id": "bb-upgrade-opening-event-date",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "指定された引渡日の6月2日。"
+    },
+    {
+      "id": "bb-upgrade-opening-current-period-sales",
+      "kind": "number",
+      "expected": 67000,
+      "reason": "同じ開始日の累計251,000-184,000=6月67,000。"
+    },
+    {
+      "id": "bb-upgrade-opening-capital-next-month",
+      "kind": "number",
+      "expected": 227000,
+      "reason": "210,000+25,000-8,000=227,000。"
+    },
+    {
+      "id": "bb-upgrade-integration-profit",
+      "kind": "number",
+      "expected": 19000,
+      "reason": "商品原価8,000+14,000-10,000=12,000、利益40,000-12,000-9,000=19,000。"
+    },
+    {
+      "id": "bb-upgrade-integration-cash",
+      "kind": "number",
+      "expected": 45000,
+      "reason": "40,000+24,000+7,000-14,000-9,000-3,000=45,000。掛売上に現金なし。"
+    },
+    {
+      "id": "bb-upgrade-integration-balanced-receipt",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "現金は正しく増加。売掛金減少が欠け、売上を二重計上するので両者7,000過大。"
+    },
+    {
+      "id": "bb-upgrade-integration-goods-check",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "期首8,000+仕入14,000-期末10,000=原価12,000。"
+    },
+    {
+      "id": "bb-upgrade-review5-asset-payment",
+      "kind": "number",
+      "expected": 54000,
+      "reason": "(126,000-18,000)÷2=54,000未払。"
+    },
+    {
+      "id": "bb-upgrade-review5-book-value",
+      "kind": "number",
+      "expected": 168000,
+      "reason": "210,000-35,000-7,000=168,000。代金未払を原価から控除しない。"
+    },
+    {
+      "id": "bb-upgrade-review5-capital-inverse",
+      "kind": "number",
+      "expected": 52000,
+      "reason": "351,000-325,000+19,000+7,000=52,000。事業保険料を除く。"
+    },
+    {
+      "id": "bb-upgrade-review5-stamp-use",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "使用印紙1,000+消耗品4,000=費用5,000。私用5,000は元手引出。"
+    },
+    {
+      "id": "bb-upgrade-review5-land-loss",
+      "kind": "number",
+      "expected": 30000,
+      "reason": "380,000-(80,000+270,000)=損30,000。"
+    },
+    {
+      "id": "bb-upgrade-review5-notice-duplicate",
+      "kind": "choice",
+      "expected": 0,
+      "reason": "正しくは未払税の取崩し。費用と未払税がそれぞれ20,000過大。"
+    },
+    {
+      "id": "bb-upgrade-review6-tax-balance",
+      "kind": "number",
+      "expected": 3700,
+      "reason": "仮受2,400+4,200-200=6,400、仮払900+1,800=2,700、差3,700。"
+    },
+    {
+      "id": "bb-upgrade-review6-recovery-bank",
+      "kind": "number",
+      "expected": 67000,
+      "reason": "回収46,000+68,000-4,000-12,000-51,000=47,000、借入20,000も入金で計67,000。"
+    },
+    {
+      "id": "bb-upgrade-review6-profit-net-worth",
+      "kind": "number",
+      "expected": 25000,
+      "reason": "月末純資産249,000-48,000=201,000。201,000-168,000-17,000+9,000=利益25,000。"
+    },
+    {
+      "id": "bb-upgrade-review6-equal-error",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "統制総額は正しい。入金の取引先と補助元帳の回収先を照合する。"
+    },
+    {
+      "id": "bb-upgrade-review6-period-profit",
+      "kind": "number",
+      "expected": 18000,
+      "reason": "当月売上389,000-312,000=77,000。77,000-41,000-18,000=利益18,000。"
+    },
+    {
+      "id": "bb-upgrade-review6-cash-vs-assets",
+      "kind": "number",
+      "expected": 300000,
+      "reason": "42,000+81,000+35,000+14,000+160,000-32,000=300,000。"
+    }
+  ]
+}

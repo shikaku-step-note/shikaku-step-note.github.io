@@ -1,0 +1,92 @@
+{
+  "checkedOn": "2026-12-02",
+  "typecheck": {
+    "errors": 0,
+    "warnings": 0,
+    "hints": 0
+  },
+  "tests": {
+    "storageAndCourse": 108,
+    "indexnow": 3
+  },
+  "build": {
+    "html": 1256,
+    "sitemap": 438,
+    "localReferences": 35796,
+    "publishedLessons": 372,
+    "intentionalNoindexSamples": 17,
+    "eligibleAdSensePages": 416
+  },
+  "browser": {
+    "allCourseLessons": 32,
+    "interactiveStates": 96,
+    "viewports": [
+      1365,
+      320
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "reducedMotion": true,
+    "clippedFigures": 0,
+    "pageOverflow": 0,
+    "applicationErrors": 0,
+    "independentVisualReview": "final-visual-browser-review.json",
+    "functionalLessonQuestions": 20,
+    "functionalJournalQuestions": 4,
+    "functionalNumericQuestions": 11,
+    "fullwidthInputs": true,
+    "partialAnswersAfterReload": true,
+    "fullBrowserCloseReopen": true,
+    "bookmarksAndStatus": true,
+    "twoTimedMocksExpireAfter41Minutes": true,
+    "pastDeadlineOnReopen": true,
+    "glossaryAndReviewHistory": true,
+    "version4BackupMigratesTo5": true,
+    "old28CompletionsRemain28of32": true,
+    "unknownArchivedRecordRetained": true,
+    "invalidBackupRejected": true,
+    "mergeReplaceRoundtrip": true,
+    "resetConfirmationCancel": true,
+    "termsHoverTouchAndPin": true,
+    "canonicalSocialLinksAndCopy": true,
+    "noJSStaticCases": true,
+    "searchAndEmptyState": true,
+    "keyboardActivity": true,
+    "axeMainRegion": {
+      "pages": [
+        "course",
+        "subsidiary-ledgers",
+        "mock-a"
+      ],
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": 0
+    },
+    "unavailableStorageMessageAndBackupAdvice": true
+  },
+  "print": {
+    "lessons": {
+      "bb2-voucher-control": 12,
+      "bb2-settlement-case": 13,
+      "bb2-depreciation": 19,
+      "bb2-integration": 26
+    },
+    "allThreeStatesIncluded": true,
+    "allPDFPagesRenderedAndContactSheetsInspected": true,
+    "enlargedJapaneseAndIllustrationPagesInspected": true,
+    "monochromeReadable": true
+  },
+  "limitations": [
+    "Local browser tests block third-party advertising requests to avoid sending test traffic; actual AdSense serving and consent UX are not audited. Shared publisher settings and exclusions are preserved and build-verified.",
+    "Automated accessibility checks and keyboard/touch tests do not establish full WCAG certification.",
+    "Timers are deadline-based; controlled clock checks cover inactive pages and reentry, not a physical operating-system sleep experiment.",
+    "No human candidate trial, external subject-expert certification, measured difficulty/time calibration, keyword volumes or new webmaster analytics.",
+    "Deployment/live results are recorded after release in work checkpoint and final handoff."
+  ]
+}

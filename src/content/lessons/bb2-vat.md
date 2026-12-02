@@ -1,24 +1,87 @@
 ---
 {
-  "stableId":"bb2-vat","qualification":"boki-beginner","title":"税抜方式で消費税を分け、仮払・仮受残高を読む",
-  "description":"与えられた税率から税抜額・消費税額・税込額を区別し、仕入・売上・返品を税抜方式で記録します。仮払消費税と仮受消費税の差額を読み、損益や現金残高へ混ぜない練習をします。",
-  "order": 24,"minutes":80,"sample":false,"unit":6,"subject":"basics","syllabus":[2],"scopeLabel":"2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）","updated":"2026-11-18",
-  "objectives":["指定税率から税抜額・消費税額・税込額を計算する","税抜方式で仕入・売上とそれぞれの返品を仕訳する","仮受・仮払消費税の残高から指定条件で未払税額を読み取る"],
-  "prerequisite":"商品の三分法、返品、売掛金・買掛金と、費用・収益の増減を復習してください。",
-  "keywords":["税抜方式","仮払消費税","仮受消費税","税込額","税抜額","未払の税額"],
-  "glossary":[
-    {"term":"税抜方式","definition":"取引の本体額と消費税額を分け、支払った消費税を仮払消費税、受け取った消費税を仮受消費税として記録する方法。"},
-    {"term":"税抜額","definition":"この課の設例で、指定された消費税額を含める前の取引本体の金額。"},
-    {"term":"税込額","definition":"取引本体の税抜額に、問題で指定された条件による消費税額を加えた支払・受取総額。"},
-    {"term":"仮払消費税","definition":"税抜方式で仕入れや経費支出などに伴い支払った消費税を記録する勘定。増加は借方、返品による取消しは貸方。"},
-    {"term":"仮受消費税","definition":"税抜方式で売上などに伴い受け取った消費税を記録する勘定。増加は貸方、返品による取消しは借方。"},
-    {"term":"消費税の差額読取","definition":"この課の単純化した条件では、仮受消費税残高から仮払消費税残高を引き、納付前の差額を計算すること。"},
-    {"term":"返品に伴う税額取消し","definition":"返品した本体額に対応する消費税額も、元の取引と逆側へ記録して減らすこと。"}
+  "stableId": "bb2-vat",
+  "qualification": "boki-beginner",
+  "title": "税抜方式で消費税を分け、仮払・仮受残高を読む",
+  "description": "与えられた税率から税抜額・消費税額・税込額を区別し、仕入・売上・返品を税抜方式で記録します。仮払消費税と仮受消費税の差額を読み、損益や現金残高へ混ぜない練習をします。",
+  "order": 28,
+  "minutes": 95,
+  "sample": false,
+  "unit": 6,
+  "subject": "basics",
+  "syllabus": [
+    2
   ],
-  "inlineGlossary": [{"id": "glossary-480ae50a6a", "term": "仮受消費税"}, {"id": "glossary-81569a3d6d", "term": "仮払消費税"}, {"id": "glossary-18a45a46fc", "term": "税抜方式"}, {"id": "glossary-277fe948bb", "term": "税抜額"}, {"id": "glossary-faef0f9fd5", "term": "税込額"}]
+  "scopeLabel": "2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）",
+  "updated": "2026-12-02",
+  "objectives": [
+    "指定税率から税抜額・消費税額・税込額を計算する",
+    "税抜方式で仕入・売上とそれぞれの返品を仕訳する",
+    "仮受・仮払消費税の残高から指定条件で未払税額を読み取る"
+  ],
+  "prerequisite": "商品の三分法、返品、売掛金・買掛金と、費用・収益の増減を復習してください。",
+  "keywords": [
+    "税抜方式",
+    "仮払消費税",
+    "仮受消費税",
+    "税込額",
+    "税抜額",
+    "未払の税額"
+  ],
+  "glossary": [
+    {
+      "term": "税抜方式",
+      "definition": "取引の本体額と消費税額を分け、支払った消費税を仮払消費税、受け取った消費税を仮受消費税として記録する方法。"
+    },
+    {
+      "term": "税抜額",
+      "definition": "この課の設例で、指定された消費税額を含める前の取引本体の金額。"
+    },
+    {
+      "term": "税込額",
+      "definition": "取引本体の税抜額に、問題で指定された条件による消費税額を加えた支払・受取総額。"
+    },
+    {
+      "term": "仮払消費税",
+      "definition": "税抜方式で仕入れや経費支出などに伴い支払った消費税を記録する勘定。増加は借方、返品による取消しは貸方。"
+    },
+    {
+      "term": "仮受消費税",
+      "definition": "税抜方式で売上などに伴い受け取った消費税を記録する勘定。増加は貸方、返品による取消しは借方。"
+    },
+    {
+      "term": "消費税の差額読取",
+      "definition": "この課の単純化した条件では、仮受消費税残高から仮払消費税残高を引き、納付前の差額を計算すること。"
+    },
+    {
+      "term": "返品に伴う税額取消し",
+      "definition": "返品した本体額に対応する消費税額も、元の取引と逆側へ記録して減らすこと。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-480ae50a6a",
+      "term": "仮受消費税"
+    },
+    {
+      "id": "glossary-81569a3d6d",
+      "term": "仮払消費税"
+    },
+    {
+      "id": "glossary-18a45a46fc",
+      "term": "税抜方式"
+    },
+    {
+      "id": "glossary-277fe948bb",
+      "term": "税抜額"
+    },
+    {
+      "id": "glossary-faef0f9fd5",
+      "term": "税込額"
+    }
+  ]
 }
 ---
-
 商品を買う人が支払う金額には、商品の代金と消費税が含まれる場合があります。たとえば、本体価格1,000円と税額100円を合わせて請求すると、相手から受け取る金額は1,100円です。このうち商品を売ったことで店の売上に入るのは、本体価格の1,000円です。請求する総額と、本体だけで測る売上高を両方知るため、本体額と税額を別々に記録します。この記録方法を**<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-18a45a46fc">税抜方式</a>**といいます。
 
 販売時に客へ請求した税額は「<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-480ae50a6a">仮受消費税</a>」、仕入先へ支払う税額は「<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-81569a3d6d">仮払消費税</a>」に記録します。掛け取引では請求と入出金の日が違っても、売掛金・買掛金は本体額と税額を合わせた金額です。販売側の税額と仕入側の税額を分けておけば、設問が指定する条件に沿って、あとで両者の差を求められます。この章の税率・控除・端数処理は、すべて練習問題の条件に従います。
@@ -45,7 +108,7 @@
 
 <a class="lesson-term" data-lesson-term href="#lesson-term-glossary-277fe948bb">税抜額</a>が50,000円、指定税率が10％なら、消費税額は50,000×0.10＝5,000円、<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-faef0f9fd5">税込額</a>は55,000円です。掛け取引の債権・債務や、現金・預金の増減には、実際に受け取る・支払う総額55,000円を使います。一方、売上や仕入の金額は本体の50,000円です。
 
-税込額が先に与えられた場合は、税込額を1.10で割って税抜額を求めます。例えば税込88,000円なら、税抜額は88,000÷1.10＝80,000円、消費税額は88,000−80,000＝8,000円です。88,000円に10％を掛けた8,800円は、本体80,000円の税額とは異なります。
+指定税率が10％なら、本体を1としたとき、税額はその0.10、税込額は合わせて1.10に当たります。税込額は本体額の1.10倍なので、税込額が先に与えられた場合は、1.10で割ると本体額へ戻せます。例えば税込88,000円なら、税抜額は88,000÷1.10＝80,000円、消費税額は88,000−80,000＝8,000円です。88,000円に10％を掛けた8,800円は、本体80,000円の税額とは異なります。
 
 | 指定された金額 | 税抜額 | 消費税額 | 税込額 |
 | --- | ---: | ---: | ---: |
@@ -55,6 +118,12 @@
 
 解答には税抜額と税額を別々に書き、合計して税込額へ戻ることを確認してください。この三つが合えば、その後の仕訳で債権・債務の金額と本体額を取り違えにくくなります。税率を問題ごとに確認する習慣も必要です。この課の10％を、ほかの条件の問題へ無条件に使わないようにします。
 
+
+
+本体額と税額を請求書の別々の欄で確かめます。この独立した販売の見本では、指定税率10％、本体80,000円に対する税額8,000円で、相手へ請求する総額は88,000円です。三つの額を入れ替えないようにします。
+
+<figure id="bb2-vat-tax-invoice" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 238" width="540" height="357" role="img" aria-label="商品販売の請求明細"><g font-family="sans-serif" font-size="17" fill="currentColor"><rect x="12" y="4" width="336" height="224" rx="3" fill="var(--paper)" stroke="currentColor"/><text x="30" y="34" font-size="18" text-anchor="start">商品販売の請求明細</text><text x="30" y="67" font-size="16" text-anchor="start">税抜の本体</text><text x="330" y="67" font-size="17" text-anchor="end">80,000円</text><path d="M30 77H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="109" font-size="16" text-anchor="start">指定税率10％の税額</text><text x="330" y="109" font-size="17" text-anchor="end">8,000円</text><path d="M30 119H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="151" font-size="16" text-anchor="start">請求総額</text><text x="330" y="151" font-size="17" text-anchor="end">88,000円</text><path d="M30 161H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="213" font-size="15" text-anchor="start">借方の売掛金は88,000円</text></g></svg><figcaption>課税条件は独自設例の指定です。実際の請求書や申告用書類ではありません。</figcaption></figure>
+
 <span id="objective-2"></span>
 
 ## 仕入れは仮払、売上は仮受を対応させる
@@ -62,6 +131,8 @@
 商品を仕入れる際の消費税は、仮払消費税の借方へ記録します。商品を販売する際の消費税は、仮受消費税の貸方へ記録します。名前が似ていますが、仕入れと販売のどちらで生じた税額かを区別すれば、方向を判断できます。
 
 掛け仕入れでも仮払消費税を使い、掛け売上でも仮受消費税を使います。現金の決済前でも、仕入れや売上の発生時に税額を記録します。商品取引の発生に合わせて、本体、税額、税込の債権・債務を記録します。
+
+初級の公式勘定科目表では、仮払消費税は資産、仮受消費税は負債の区分に置かれています。仮払消費税は、後で仮受消費税と差し引く側の税額を表し、仕入という費用とは分けて持ちます。仮受消費税も、店自身の売上ではなく、受け取った税額として別に持つ負債です。この区分を押さえると、税額が増えるときに仮払は借方、仮受は貸方へ記録する理由が、資産と負債の記入法則につながります。
 
 <span id="worked-1"></span>
 
@@ -94,6 +165,12 @@
 例題2の売上について税抜20,000円分が返品され、未回収の売掛金を減額した場合は、借方「売上20,000／仮受消費税2,000」、貸方「売掛金22,000」です。仮受消費税は減少するので借方です。仕入返品と売上返品を同じ向きで処理せず、元の取引の逆側に記録します。
 
 返品した本体だけを取り消して税額を残すと、本体の正味額と税額の関係が合わなくなります。返品後の金額を三列に並べ、正味の税抜額に指定税率を掛けた額が残っているかを確かめてください。
+
+
+
+売上側で記録した税額と、仕入側で記録した税額は、それぞれ反対側の返品で減ります。下は売上返品だけを反映した時点です。
+
+<figure id="bb2-vat-vat-comparison" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="売上返品だけを反映"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">売上返品だけを反映</text><text x="16" y="52" font-size="17" text-anchor="start">仮受消費税</text><text x="344" y="52" font-size="17" text-anchor="end">6,000円</text><rect x="16" y="64" width="225.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">仮払消費税</text><text x="344" y="121" font-size="17" text-anchor="end">3,000円</text><rect x="16" y="133" width="112.500" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">両者の差額</text><text x="344" y="190" font-size="17" text-anchor="end">3,000円</text><rect x="16" y="202" width="112.500" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>当初の仮受8,000円から返品分2,000円を減らし、仮払3,000円はそのまま残ります。</figcaption></figure>
 
 <span id="objective-3"></span>
 
@@ -156,6 +233,10 @@
 <p data-guided-solution>仮受から返品の税額を引くと6,500円です。仮払4,100円との差は2,400円。税抜方式では、この差を商品の売上や利益に混ぜません。</p>
 </details>
 </section>
+
+
+<section class="bb-visual-lab" id="bb2-vat-visual-lab" data-bb-lab aria-labelledby="bb2-vat-visual-heading"><h3 id="bb2-vat-visual-heading">どちらの返品かで、税額の残りを比べる</h3><p>独立例です。税抜売上80,000円、税抜仕入30,000円で指定税率はすべて10％。その後、売上を税抜20,000円、仕入を税抜5,000円それぞれ返品します。月初残高や他の税額、納付はありません。</p><p>仕入返品によって仮払消費税が減ると、仮受との差は小さくなるでしょうか。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-vat-case-0"><input type="radio" id="bb2-vat-case-0" name="bb2-vat-case" data-bb-lab-choice value="0" checked>返品前</label><label for="bb2-vat-case-1"><input type="radio" id="bb2-vat-case-1" name="bb2-vat-case" data-bb-lab-choice value="1">売上返品の後</label><label for="bb2-vat-case-2"><input type="radio" id="bb2-vat-case-2" name="bb2-vat-case" data-bb-lab-choice value="2">仕入返品も反映</label></fieldset><div data-bb-lab-state="0" data-bb-lab-label="返品前" data-bb-lab-summary="仮受8,000円−仮払3,000円＝差額5,000円。"><figure id="bb2-vat-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="残っている税額を比べる"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">残っている税額を比べる</text><text x="16" y="52" font-size="17" text-anchor="start">仮受消費税</text><text x="344" y="52" font-size="17" text-anchor="end">8,000円</text><rect x="16" y="64" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">仮払消費税</text><text x="344" y="121" font-size="17" text-anchor="end">3,000円</text><rect x="16" y="133" width="112.500" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">両者の差額</text><text x="344" y="190" font-size="17" text-anchor="end">5,000円</text><rect x="16" y="202" width="187.500" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>仮受8,000円−仮払3,000円＝差額5,000円。</figcaption></figure><p>売上返品の税額2,000円は仮受消費税を減らします。仕入返品の税額500円は仮払消費税を減らすため、後者だけを戻すと両者の差額は増えます。売上や利益の増加額を求めているのではありません。</p></div><div data-bb-lab-state="1" data-bb-lab-label="売上返品の後" data-bb-lab-summary="仮受6,000円−仮払3,000円＝差額3,000円。" hidden><figure id="bb2-vat-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="残っている税額を比べる"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">残っている税額を比べる</text><text x="16" y="52" font-size="17" text-anchor="start">仮受消費税</text><text x="344" y="52" font-size="17" text-anchor="end">6,000円</text><rect x="16" y="64" width="225.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">仮払消費税</text><text x="344" y="121" font-size="17" text-anchor="end">3,000円</text><rect x="16" y="133" width="112.500" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">両者の差額</text><text x="344" y="190" font-size="17" text-anchor="end">3,000円</text><rect x="16" y="202" width="112.500" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>仮受6,000円−仮払3,000円＝差額3,000円。</figcaption></figure><p>売上返品の税額2,000円は仮受消費税を減らします。仕入返品の税額500円は仮払消費税を減らすため、後者だけを戻すと両者の差額は増えます。売上や利益の増加額を求めているのではありません。</p></div><div data-bb-lab-state="2" data-bb-lab-label="仕入返品も反映" data-bb-lab-summary="仮受6,000円−仮払2,500円＝差額3,500円。" hidden><figure id="bb2-vat-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="残っている税額を比べる"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">残っている税額を比べる</text><text x="16" y="52" font-size="17" text-anchor="start">仮受消費税</text><text x="344" y="52" font-size="17" text-anchor="end">6,000円</text><rect x="16" y="64" width="225.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">仮払消費税</text><text x="344" y="121" font-size="17" text-anchor="end">2,500円</text><rect x="16" y="133" width="93.750" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">両者の差額</text><text x="344" y="190" font-size="17" text-anchor="end">3,500円</text><rect x="16" y="202" width="131.250" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>仮受6,000円−仮払2,500円＝差額3,500円。</figcaption></figure><p>売上返品の税額2,000円は仮受消費税を減らします。仕入返品の税額500円は仮払消費税を減らすため、後者だけを戻すと両者の差額は増えます。売上や利益の増加額を求めているのではありません。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>返品前</dt><dd>仮受8,000円−仮払3,000円＝差額5,000円。 売上返品の税額2,000円は仮受消費税を減らします。仕入返品の税額500円は仮払消費税を減らすため、後者だけを戻すと両者の差額は増えます。売上や利益の増加額を求めているのではありません。</dd><dt>売上返品の後</dt><dd>仮受6,000円−仮払3,000円＝差額3,000円。 売上返品の税額2,000円は仮受消費税を減らします。仕入返品の税額500円は仮払消費税を減らすため、後者だけを戻すと両者の差額は増えます。売上や利益の増加額を求めているのではありません。</dd><dt>仕入返品も反映</dt><dd>仮受6,000円−仮払2,500円＝差額3,500円。 売上返品の税額2,000円は仮受消費税を減らします。仕入返品の税額500円は仮払消費税を減らすため、後者だけを戻すと両者の差額は増えます。売上や利益の増加額を求めているのではありません。</dd></dl></details><p class="bb-lab-note">図の操作は得点や完了記録を変えません。理解度チェックの結果は別に保存します。</p></section>
+
 
 ### 条件を変えて確かめる
 

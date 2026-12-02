@@ -1,30 +1,91 @@
 ---
 {
-  "stableId":"bb2-integration","qualification":"boki-beginner","title":"月次総合演習で取引・試算表・損益をつなぐ",
-  "description":"一か月の一貫した取引資料から、仕訳、月末残高、試算表、当月損益を作ります。商品原価の条件を明示し、元入・引出・減価償却を含む集計と、貸借一致でも残る誤りを診断します。",
-  "order": 28,"minutes":100,"sample":false,"unit":6,"subject":"basics","syllabus":[3],"scopeLabel":"2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）","updated":"2026-11-18",
-  "objectives":["一貫した月初残高と当月取引から月末試算表を作成する","元入・引出・元本返済と収益費用を分けて月次損益を求める","誤りの原因を診断し、残高と損益への影響を説明する"],
-  "prerequisite":"初級コースの期中取引と、三種類の試算表、月次残高の読取りまでを学んでから取り組んでください。",
-  "keywords":["月次総合演習","残高試算表","貸借一致","誤りの診断","当月損益","元入と引出"],
-  "glossary":[
-    {"term":"月次総合演習","definition":"複数種類の当月取引を、仕訳・残高・試算表・損益の関係を保って解く演習。"},
-    {"term":"集計範囲","definition":"対象月、月初残高を含めるか、返品控除前後かなど、計算へ含める資料の範囲。"},
-    {"term":"正味仕入高","definition":"この課では当月仕入高から当月仕入返品を差し引いた金額。商品原価との一致には別途条件が必要。"},
-    {"term":"正味売上高","definition":"この課では当月売上高から当月売上返品を差し引いた金額。"},
-    {"term":"残高の照合","definition":"計算した残高を、入出金明細や相手先別の資料などと突き合わせて確認すること。"},
-    {"term":"両側の記録漏れ","definition":"取引の借方・貸方をともに記録し忘れる誤り。貸借差額が出なくても残高や損益が誤る。"},
-    {"term":"科目の誤り","definition":"記録額の左右は一致していても、取引の内容に合わない科目へ記入する誤り。"},
-    {"term":"元本と利息の分離","definition":"借入金の返済元本は負債の減少、利息は費用として区別し、一緒の支払いでも内訳を分けること。"}
+  "stableId": "bb2-integration",
+  "qualification": "boki-beginner",
+  "title": "月次総合演習で取引・試算表・損益をつなぐ",
+  "description": "一か月の一貫した取引資料から、仕訳、月末残高、試算表、当月損益を作ります。商品原価の条件を明示し、元入・引出・減価償却を含む集計と、貸借一致でも残る誤りを診断します。",
+  "order": 32,
+  "minutes": 115,
+  "sample": false,
+  "unit": 6,
+  "subject": "basics",
+  "syllabus": [
+    3
   ],
-  "inlineGlossary": [{"id": "glossary-ff31449d1f", "term": "正味仕入高"}, {"id": "glossary-8d58f30584", "term": "正味売上高"}, {"id": "glossary-6f11013d00", "term": "残高の照合"}]
+  "scopeLabel": "2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）",
+  "updated": "2026-12-02",
+  "objectives": [
+    "一貫した月初残高と当月取引から月末試算表を作成する",
+    "元入・引出・元本返済と収益費用を分けて月次損益を求める",
+    "誤りの原因を診断し、残高と損益への影響を説明する"
+  ],
+  "prerequisite": "初級コースの期中取引と、三種類の試算表、月次残高の読取りまでを学んでから取り組んでください。",
+  "keywords": [
+    "月次総合演習",
+    "残高試算表",
+    "貸借一致",
+    "誤りの診断",
+    "当月損益",
+    "元入と引出"
+  ],
+  "glossary": [
+    {
+      "term": "月次総合演習",
+      "definition": "複数種類の当月取引を、仕訳・残高・試算表・損益の関係を保って解く演習。"
+    },
+    {
+      "term": "集計範囲",
+      "definition": "対象月、月初残高を含めるか、返品控除前後かなど、計算へ含める資料の範囲。"
+    },
+    {
+      "term": "正味仕入高",
+      "definition": "この課では当月仕入高から当月仕入返品を差し引いた金額。商品原価との一致には別途条件が必要。"
+    },
+    {
+      "term": "正味売上高",
+      "definition": "この課では当月売上高から当月売上返品を差し引いた金額。"
+    },
+    {
+      "term": "残高の照合",
+      "definition": "計算した残高を、入出金明細や相手先別の資料などと突き合わせて確認すること。"
+    },
+    {
+      "term": "両側の記録漏れ",
+      "definition": "取引の借方・貸方をともに記録し忘れる誤り。貸借差額が出なくても残高や損益が誤る。"
+    },
+    {
+      "term": "科目の誤り",
+      "definition": "記録額の左右は一致していても、取引の内容に合わない科目へ記入する誤り。"
+    },
+    {
+      "term": "元本と利息の分離",
+      "definition": "借入金の返済元本は負債の減少、利息は費用として区別し、一緒の支払いでも内訳を分けること。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-ff31449d1f",
+      "term": "正味仕入高"
+    },
+    {
+      "id": "glossary-8d58f30584",
+      "term": "正味売上高"
+    },
+    {
+      "id": "glossary-6f11013d00",
+      "term": "残高の照合"
+    }
+  ]
 }
 ---
-
 月初の残高は、前の月の取引が終わった時点で残っていた財産や支払義務を、次の月に引き継いだ金額です。そこに当月の取引を加えると、月末に残っているものが分かります。たとえば、前月から受け取り待ちだった代金を当月に振込で受け取った場合、普通預金が増え、代金を請求できる権利である売掛金が減ります。この処理で月末の二つの残高は変わりますが、以前の売上を当月の売上として記録することはありません。
 
 [前月からの残高の引継ぎ](../bb2-opening-balances/)を使い、まず月初残高と取引を区別して科目別に記録し、月末に残る金額を残高試算表へ集めます。その後、当月の収益と費用を選んで利益を求めます。店主から入った元手や家計への持出しも、月末に店に残る財産には影響します。利益を確かめる段階では、こうした元手の変化を、商売で生じた利益と分けて読みます。
 
 金額はすべて円です。消費税は考慮しません。月初・月末の商品残高はいずれも0円で、当月の正味仕入商品はすべて当月に販売されています。したがって、この演習では<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-ff31449d1f">正味仕入高</a>を当月の商品原価として使えます。ほかの在庫条件の問題に、この関係を無条件で当てはめないでください。年末の締切仕訳や決算整理は行いません。
+
+
+<figure id="bb2-integration-original-scene" class="bb-generated-illustration" data-bb-visual-type="scene"><img src="/images/boki-beginner/month-end-reconciliation-1200.webp" srcset="/images/boki-beginner/month-end-reconciliation-600.webp 600w, /images/boki-beginner/month-end-reconciliation-1200.webp 1200w" sizes="(max-width:700px) 100vw, 720px" width="1200" height="800" loading="lazy" decoding="async" alt="元帳の行と入出金明細の行を指して照合する店主"><figcaption>一つの記録を根拠資料へ戻し、勘定・金額・時点を確かめます。架空の場面の模式画で、実際に計算する資料は本文と表に示します。</figcaption></figure>
 
 ## 一件の仕訳を、月末の表と当月の利益の両方から確かめる
 
@@ -121,6 +182,10 @@
 
 この表は残高試算表なので、現金96,000円は差し引いた残りです。月初残高込みの借方合計は160,000円、貸方合計は64,000円です。また、売掛金の借方合計190,000円は、<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-8d58f30584">正味売上高</a>190,000円とたまたま同額ですが、内容は異なります。売掛金の借方合計には月初50,000円を含み、現金売上60,000円は含みません。
 
+
+
+
+
 <span id="objective-2"></span>
 
 ## 損益は収益と費用を集め、元入・引出を除く
@@ -136,6 +201,10 @@
 月末の資産総額は、現金96,000＋預金219,000＋売掛金80,000＋備品120,000−累計額30,000＝485,000円です。負債総額は買掛金55,000＋借入金80,000＝135,000円です。その差350,000円は、資本金336,000円と当月利益14,000円の合計に一致します。ここでは利益を資本金へ振り替える仕訳を行わず、関係だけを確かめます。
 
 月初の純資産は306,000円でした。追加元入40,000円、引出10,000円、利益14,000円を反映すると350,000円となります。また、現金の純増減は96,000−100,000＝マイナス4,000円です。利益が14,000円でも現金は4,000円減っており、二つは同じ数字になりません。
+
+
+
+
 
 <span id="objective-3"></span>
 
@@ -181,9 +250,23 @@
 </details>
 </section>
 
+
+<h3>別の月次資料で、二つの経路を照合する</h3>
+
+独立した小さな月次例で、仕訳と利益の二つの経路を照合します。月初は現金50,000円、売掛金20,000円、商品10,000円、資本金80,000円で、負債はありません。当月は現金売上30,000円、掛売上20,000円、現金仕入18,000円、給料10,000円の現金支払い、売掛金15,000円の現金回収、家計への現金引出し5,000円があり、月末商品は12,000円です。税や他の取引はありません。
+
+<figure id="bb2-integration-cash-witness" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 265" width="540" height="397.5" role="img" aria-label="現金"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="180" y="26" font-size="18" text-anchor="middle">現金</text><path d="M12 40H348 M180 40V230" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="65" font-size="17" text-anchor="start">借方</text><text x="196" y="65" font-size="17" text-anchor="start">貸方</text><text x="22" y="94" font-size="16" text-anchor="start">月初</text><text x="22" y="115" font-size="17" text-anchor="start">50,000円</text><text x="22" y="145" font-size="16" text-anchor="start">現金売上</text><text x="22" y="166" font-size="17" text-anchor="start">30,000円</text><text x="22" y="196" font-size="16" text-anchor="start">売掛金の回収</text><text x="22" y="217" font-size="17" text-anchor="start">15,000円</text><text x="196" y="94" font-size="16" text-anchor="start">仕入</text><text x="196" y="115" font-size="17" text-anchor="start">18,000円</text><text x="196" y="145" font-size="16" text-anchor="start">給料</text><text x="196" y="166" font-size="17" text-anchor="start">10,000円</text><text x="196" y="196" font-size="16" text-anchor="start">家計への引出し</text><text x="196" y="217" font-size="17" text-anchor="start">5,000円</text><text x="180" y="257" font-size="17" text-anchor="middle">借方残高62,000円</text></g></svg><figcaption>50,000＋30,000＋15,000−18,000−10,000−5,000＝62,000円。</figcaption></figure>
+
+商品原価は10,000＋18,000−12,000＝16,000円です。売上50,000円から原価16,000円と給料10,000円を引くと、利益は24,000円。現金だけでなく売掛金25,000円と商品12,000円も加えると、資産99,000円と、引出し後の資本金75,000円に利益24,000円を加えた額が一致します。
+
+<figure id="bb2-integration-independent-paths" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="正しい月次集計の三つの額"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">正しい月次集計の三つの額</text><text x="16" y="52" font-size="17" text-anchor="start">資産総額</text><text x="344" y="52" font-size="17" text-anchor="end">99,000円</text><rect x="16" y="64" width="260.526" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">資本金</text><text x="344" y="121" font-size="17" text-anchor="end">75,000円</text><rect x="16" y="133" width="197.368" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">当月利益</text><text x="344" y="190" font-size="17" text-anchor="end">24,000円</text><rect x="16" y="202" width="63.158" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>貸借一致に加え、売掛金の回収と家計の引出しの根拠資料も照合します。</figcaption></figure>
+
+<section class="bb-visual-lab" id="bb2-integration-visual-lab" data-bb-lab aria-labelledby="bb2-integration-visual-heading"><h3 id="bb2-integration-visual-heading">左右が合う誤りを、資料から見つける</h3><p>上の独立した小さな月次例を使います。商品原価を月次集計に反映したうえで、正しい処理と二つの誤りを比較します。誤りの条件は正答として覚えるものではありません。</p><p>三つとも左右の関係は合います。どの取引の目的や残高へ戻れば誤りを見抜けるか、先に考えてください。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-integration-case-0"><input type="radio" id="bb2-integration-case-0" name="bb2-integration-case" data-bb-lab-choice value="0" checked>正しい処理</label><label for="bb2-integration-case-1"><input type="radio" id="bb2-integration-case-1" name="bb2-integration-case" data-bb-lab-choice value="1">回収を売上にした誤り</label><label for="bb2-integration-case-2"><input type="radio" id="bb2-integration-case-2" name="bb2-integration-case" data-bb-lab-choice value="2">引出しを費用にした誤り</label></fieldset><div data-bb-lab-state="0" data-bb-lab-label="正しい処理" data-bb-lab-summary="資産99,000円＝資本金75,000円＋当月利益24,000円。"><figure id="bb2-integration-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="同じ月の二つの確認経路"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">同じ月の二つの確認経路</text><text x="16" y="52" font-size="17" text-anchor="start">資産総額</text><text x="344" y="52" font-size="17" text-anchor="end">99,000円</text><rect x="16" y="64" width="260.526" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">資本金</text><text x="344" y="121" font-size="17" text-anchor="end">75,000円</text><rect x="16" y="133" width="197.368" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">当月利益</text><text x="344" y="190" font-size="17" text-anchor="end">24,000円</text><rect x="16" y="202" width="63.158" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>資産99,000円＝資本金75,000円＋当月利益24,000円。</figcaption></figure><p>回収15,000円は売掛金を減らし、家計への引出し5,000円は資本金を減らします。売上50,000円−売上原価16,000円−給料10,000円＝利益24,000円です。</p></div><div data-bb-lab-state="1" data-bb-lab-label="回収を売上にした誤り" data-bb-lab-summary="資産114,000円＝資本金75,000円＋当月利益39,000円。" hidden><figure id="bb2-integration-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="同じ月の二つの確認経路"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">同じ月の二つの確認経路</text><text x="16" y="52" font-size="17" text-anchor="start">資産総額</text><text x="344" y="52" font-size="17" text-anchor="end">114,000円</text><rect x="16" y="64" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">資本金</text><text x="344" y="121" font-size="17" text-anchor="end">75,000円</text><rect x="16" y="133" width="197.368" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">当月利益</text><text x="344" y="190" font-size="17" text-anchor="end">39,000円</text><rect x="16" y="202" width="102.632" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>資産114,000円＝資本金75,000円＋当月利益39,000円。</figcaption></figure><p>回収を売上にすると、売掛金が15,000円減らず、収益も15,000円過大になります。左右は合っても、未回収額と利益の両方を誤ります。入金資料と得意先別の残高へ戻って直します。</p></div><div data-bb-lab-state="2" data-bb-lab-label="引出しを費用にした誤り" data-bb-lab-summary="資産99,000円＝資本金80,000円＋当月利益19,000円。" hidden><figure id="bb2-integration-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="同じ月の二つの確認経路"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">同じ月の二つの確認経路</text><text x="16" y="52" font-size="17" text-anchor="start">資産総額</text><text x="344" y="52" font-size="17" text-anchor="end">99,000円</text><rect x="16" y="64" width="260.526" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">資本金</text><text x="344" y="121" font-size="17" text-anchor="end">80,000円</text><rect x="16" y="133" width="210.526" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">当月利益</text><text x="344" y="190" font-size="17" text-anchor="end">19,000円</text><rect x="16" y="202" width="50.000" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>資産99,000円＝資本金80,000円＋当月利益19,000円。</figcaption></figure><p>家計への5,000円を費用にすると、資本金が減らず、利益が5,000円少なくなります。左右の一致だけでは見抜けないため、支払いの目的と費用の内訳を確認します。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>正しい処理</dt><dd>資産99,000円＝資本金75,000円＋当月利益24,000円。 回収15,000円は売掛金を減らし、家計への引出し5,000円は資本金を減らします。売上50,000円−売上原価16,000円−給料10,000円＝利益24,000円です。</dd><dt>回収を売上にした誤り</dt><dd>資産114,000円＝資本金75,000円＋当月利益39,000円。 回収を売上にすると、売掛金が15,000円減らず、収益も15,000円過大になります。左右は合っても、未回収額と利益の両方を誤ります。入金資料と得意先別の残高へ戻って直します。</dd><dt>引出しを費用にした誤り</dt><dd>資産99,000円＝資本金80,000円＋当月利益19,000円。 家計への5,000円を費用にすると、資本金が減らず、利益が5,000円少なくなります。左右の一致だけでは見抜けないため、支払いの目的と費用の内訳を確認します。</dd></dl></details><p class="bb-lab-note">図の操作は得点や完了記録を変えません。理解度チェックの結果は別に保存します。</p></section>
+
+
 ### 条件を変えて確かめる
 
-前段の例で、500円の利息を予定どおり支払わず、当月に負担する利息として未払いで記録する条件に変えます。普通預金の月末残高、資産と負債の差、当月の利益への影響はどう変わりますか。
+この章の最初の例（月初普通預金60,000円から借入元本5,000円と利息500円を支払う条件）に戻り、500円の利息を予定どおり支払わず、当月に負担する利息として未払いで記録する条件に変えます。普通預金の月末残高、資産と負債の差、当月の利益への影響はどう変わりますか。
 
 <details>
 <summary>解答と計算の順を確認する</summary>
@@ -272,7 +355,7 @@
 
 ### 先に残高試算表を作る
 
-たとえば、普通預金は120,000−40,000＋6,000＋20,000−10,000−5,000＝91,000円です。現金に入る取引は店主の引出しと消耗品の支払いなので、30,000−4,000−3,000＝23,000円になります。全科目の結果は次のとおりです。
+たとえば、普通預金は120,000−40,000＋6,000＋20,000−10,000−5,000＝91,000円です。現金が減る取引は店主の引出しと消耗品の支払いなので、30,000−4,000−3,000＝23,000円になります。全科目の結果は次のとおりです。
 
 | 科目 | 借方残高 | 貸方残高 |
 | --- | ---: | ---: |

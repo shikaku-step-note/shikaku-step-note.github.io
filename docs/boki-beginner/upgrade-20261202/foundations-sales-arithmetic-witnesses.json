@@ -1,0 +1,266 @@
+{
+  "checked": "2026-12-02",
+  "method": "Author second pass: recomputed numeric source-fact calculations before comparing with storedkeys; journal sumschecked separately. This is not a claim of externalexpert review or difficulty calibration.",
+  "numeric": [
+    {
+      "id": "bb-upgrade-fs-business-1",
+      "sourceFactCalculation": "23000+41000+16000-28000",
+      "recomputed": 52000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-business-3",
+      "sourceFactCalculation": "93000-36000",
+      "recomputed": 57000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-profit-1",
+      "sourceFactCalculation": "47000-18000",
+      "recomputed": 29000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-profit-2",
+      "sourceFactCalculation": "abs(163000-150000-24000+6000)",
+      "recomputed": 5000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-transaction-2",
+      "sourceFactCalculation": "interest800;principal26000 excluded",
+      "recomputed": 800,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-foundations-case-1",
+      "sourceFactCalculation": "84000+15000-4000+9000+31000",
+      "recomputed": 135000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-foundations-case-2",
+      "sourceFactCalculation": "70000-7200-25000",
+      "recomputed": 37800,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-ledger-1",
+      "sourceFactCalculation": "48000-19000",
+      "recomputed": 29000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-ledger-2",
+      "sourceFactCalculation": "17000+28000-19000",
+      "recomputed": 26000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-evidence-2",
+      "sourceFactCalculation": "58200 once;delivery andinvoice same transaction",
+      "recomputed": 58200,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-cash-1",
+      "sourceFactCalculation": "24000+11000-8000",
+      "recomputed": 27000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-sales-1",
+      "sourceFactCalculation": "34000+1800",
+      "recomputed": 35800,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-sales-2",
+      "sourceFactCalculation": "46000;freight2500 separateexpense",
+      "recomputed": 46000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-sales-returns-1",
+      "sourceFactCalculation": "9500-(42000-36000)",
+      "recomputed": 3500,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-sales-returns-2",
+      "sourceFactCalculation": "48000+2400-12000",
+      "recomputed": 38400,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-trade-case-1",
+      "sourceFactCalculation": "6000+27000-4500-13000",
+      "recomputed": 15500,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-1",
+      "sourceFactCalculation": "9000+23000-15000",
+      "recomputed": 17000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-2",
+      "sourceFactCalculation": "11000+26000-20000",
+      "recomputed": 17000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-3",
+      "sourceFactCalculation": "18000-4000",
+      "recomputed": 14000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-6",
+      "sourceFactCalculation": "21000-7000+7000",
+      "recomputed": 21000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-7",
+      "sourceFactCalculation": "14000-25000+18000",
+      "recomputed": 7000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-1",
+      "sourceFactCalculation": "15000+9000-2000",
+      "recomputed": 22000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-2",
+      "sourceFactCalculation": "4800;6800 canceled before posting",
+      "recomputed": 4800,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-5",
+      "sourceFactCalculation": "8000+6000+2000",
+      "recomputed": 16000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-6",
+      "sourceFactCalculation": "7000;16000 previousday balance excluded",
+      "recomputed": 7000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-8",
+      "sourceFactCalculation": "19000-(6000-4500)",
+      "recomputed": 17500,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-foundations-case-review-1",
+      "sourceFactCalculation": "106000+18000-5000+(52000-21000-9000-600)",
+      "recomputed": 140400,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-profit-review-3",
+      "sourceFactCalculation": "20000+8000+15000-7000",
+      "recomputed": 36000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-transaction-review-4",
+      "sourceFactCalculation": "77000-32000+10000",
+      "recomputed": 55000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-trade-case-review-1",
+      "sourceFactCalculation": "13000+32000-5000-18000",
+      "recomputed": 22000,
+      "storedKeyMatches": true
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-review-3",
+      "sourceFactCalculation": "23000+6000",
+      "recomputed": 29000,
+      "storedKeyMatches": true
+    }
+  ],
+  "journalTotals": [
+    {
+      "id": "bb-upgrade-fs-journal-1",
+      "debitTotal": 38000,
+      "creditTotal": 38000,
+      "balanced": true
+    },
+    {
+      "id": "bb-upgrade-fs-journal-3",
+      "debitTotal": 12400,
+      "creditTotal": 12400,
+      "balanced": true
+    },
+    {
+      "id": "bb-upgrade-fs-evidence-3",
+      "debitTotal": 29000,
+      "creditTotal": 29000,
+      "balanced": true
+    },
+    {
+      "id": "bb-upgrade-fs-cash-2",
+      "debitTotal": 15000,
+      "creditTotal": 15000,
+      "balanced": true
+    },
+    {
+      "id": "bb-upgrade-fs-sales-3",
+      "debitTotal": 51000,
+      "creditTotal": 51000,
+      "balanced": true
+    },
+    {
+      "id": "bb-upgrade-fs-sales-returns-3",
+      "debitTotal": 10000,
+      "creditTotal": 10000,
+      "balanced": true
+    },
+    {
+      "id": "bb-upgrade-fs-trade-case-3",
+      "debitTotal": 14000,
+      "creditTotal": 14000,
+      "balanced": true
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-3",
+      "debitTotal": 700,
+      "creditTotal": 700,
+      "balanced": true
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-4",
+      "debitTotal": 1800,
+      "creditTotal": 1800,
+      "balanced": true
+    },
+    {
+      "id": "bb-upgrade-fs-journal-review-2",
+      "debitTotal": 18600,
+      "creditTotal": 18600,
+      "balanced": true
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-review-2",
+      "debitTotal": 2800,
+      "creditTotal": 2800,
+      "balanced": true
+    },
+    {
+      "id": "bb-upgrade-fs-sales-returns-review-4",
+      "debitTotal": 9000,
+      "creditTotal": 9000,
+      "balanced": true
+    }
+  ]
+}

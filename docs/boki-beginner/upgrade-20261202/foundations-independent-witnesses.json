@@ -1,0 +1,528 @@
+{
+  "verifiedOn": "2026-12-02",
+  "method": "保存キー・解説・journalを除いた57問から解答と計算根拠を保存してから、著者JSONを初めて照合。別途済みの追加累積3問を除く。",
+  "results": [
+    {
+      "id": "bb-upgrade-fs-business-1",
+      "kind": "number",
+      "expected": 52000,
+      "reason": "23000+41000+16000-28000=52000。家計現金は除外。"
+    },
+    {
+      "id": "bb-upgrade-fs-business-2",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "借入れは資産・負債同額増、純資産不変。"
+    },
+    {
+      "id": "bb-upgrade-fs-business-3",
+      "kind": "number",
+      "expected": 57000,
+      "reason": "現金から備品への資産内訳変更なので93000-36000=57000。"
+    },
+    {
+      "id": "bb-upgrade-fs-profit-1",
+      "kind": "number",
+      "expected": 29000,
+      "reason": "47000-18000=29000。借入は収益でない。"
+    },
+    {
+      "id": "bb-upgrade-fs-profit-2",
+      "kind": "number",
+      "expected": 5000,
+      "reason": "163000-(150000+24000-6000)=-5000。損失額は正で5000。"
+    },
+    {
+      "id": "bb-upgrade-fs-profit-3",
+      "kind": "text",
+      "expected": "損益計算書",
+      "reason": "一期間の収益費用による利益を示す表は損益計算書。"
+    },
+    {
+      "id": "bb-upgrade-fs-transaction-1",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "未受渡し・未払いの通常注文だけなら取引を未記録。"
+    },
+    {
+      "id": "bb-upgrade-fs-transaction-2",
+      "kind": "number",
+      "expected": 800,
+      "reason": "費用は利息800だけ。元金は負債減少。"
+    },
+    {
+      "id": "bb-upgrade-fs-transaction-3",
+      "kind": "choice",
+      "expected": 3,
+      "reason": "備品取得は資産増加、現金支払は資産減少。"
+    },
+    {
+      "id": "bb-upgrade-fs-journal-1",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "現金",
+            13000
+          ],
+          [
+            "売掛金",
+            25000
+          ]
+        ],
+        "credit": [
+          [
+            "売上",
+            38000
+          ]
+        ]
+      },
+      "reason": "現金13000+売掛25000=売上38000。"
+    },
+    {
+      "id": "bb-upgrade-fs-journal-2",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "貸方の現金と買掛金の割当額が逆。"
+    },
+    {
+      "id": "bb-upgrade-fs-journal-3",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "借入金",
+            12000
+          ],
+          [
+            "支払利息",
+            400
+          ]
+        ],
+        "credit": [
+          [
+            "現金",
+            12400
+          ]
+        ]
+      },
+      "reason": "元金12000と利息400、現金12400。"
+    },
+    {
+      "id": "bb-upgrade-fs-foundations-case-1",
+      "kind": "number",
+      "expected": 135000,
+      "reason": "純資産84000+15000-4000+9000=104000、負債31000を加え資産135000。"
+    },
+    {
+      "id": "bb-upgrade-fs-foundations-case-2",
+      "kind": "number",
+      "expected": 37800,
+      "reason": "現金7200減少により資産62800、負債25000、純資産37800。"
+    },
+    {
+      "id": "bb-upgrade-fs-foundations-case-3",
+      "kind": "choice",
+      "expected": 0,
+      "reason": "売掛から預金への資産内訳変更、収益追加なし。"
+    },
+    {
+      "id": "bb-upgrade-fs-ledger-1",
+      "kind": "number",
+      "expected": 29000,
+      "reason": "借方48000-繰越19000=当月受取29000。"
+    },
+    {
+      "id": "bb-upgrade-fs-ledger-2",
+      "kind": "number",
+      "expected": 26000,
+      "reason": "17000+28000-19000=26000。"
+    },
+    {
+      "id": "bb-upgrade-fs-ledger-3",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "仕訳の売掛金借方を同じ側へ転記。"
+    },
+    {
+      "id": "bb-upgrade-fs-evidence-1",
+      "kind": "text",
+      "expected": "振替伝票",
+      "reason": "現金勘定が動かないので三伝票の振替伝票。"
+    },
+    {
+      "id": "bb-upgrade-fs-evidence-2",
+      "kind": "number",
+      "expected": 58200,
+      "reason": "同一販売の書類は二重売上にしない、58200。"
+    },
+    {
+      "id": "bb-upgrade-fs-evidence-3",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "現金",
+            9000
+          ],
+          [
+            "売掛金",
+            20000
+          ]
+        ],
+        "credit": [
+          [
+            "売上",
+            29000
+          ]
+        ]
+      },
+      "reason": "現金9000と掛20000で29000。"
+    },
+    {
+      "id": "bb-upgrade-fs-cash-1",
+      "kind": "number",
+      "expected": 27000,
+      "reason": "24000+11000-8000=27000。他人小切手は現行条件で現金。"
+    },
+    {
+      "id": "bb-upgrade-fs-cash-2",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "普通預金",
+            15000
+          ]
+        ],
+        "credit": [
+          [
+            "現金",
+            15000
+          ]
+        ]
+      },
+      "reason": "普通預金増加15000、現金減少15000。"
+    },
+    {
+      "id": "bb-upgrade-fs-cash-3",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "自店振出し小切手は当座預金減少。"
+    },
+    {
+      "id": "bb-upgrade-fs-sales-1",
+      "kind": "number",
+      "expected": 35800,
+      "reason": "商品34000+引取運賃1800=仕入35800。"
+    },
+    {
+      "id": "bb-upgrade-fs-sales-2",
+      "kind": "number",
+      "expected": 46000,
+      "reason": "発送費は別費用、売上46000は減らさない。"
+    },
+    {
+      "id": "bb-upgrade-fs-sales-3",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "仕入",
+            51000
+          ]
+        ],
+        "credit": [
+          [
+            "現金",
+            17000
+          ],
+          [
+            "買掛金",
+            34000
+          ]
+        ]
+      },
+      "reason": "仕入51000=現金17000+買掛34000。"
+    },
+    {
+      "id": "bb-upgrade-fs-sales-returns-1",
+      "kind": "number",
+      "expected": 3500,
+      "reason": "未回収6000を先に減らし9500-6000=返金3500。"
+    },
+    {
+      "id": "bb-upgrade-fs-sales-returns-2",
+      "kind": "number",
+      "expected": 38400,
+      "reason": "48000+2400-12000=38400、運賃返金なし。"
+    },
+    {
+      "id": "bb-upgrade-fs-sales-returns-3",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "売上",
+            10000
+          ]
+        ],
+        "credit": [
+          [
+            "売掛金",
+            6500
+          ],
+          [
+            "現金",
+            3500
+          ]
+        ]
+      },
+      "reason": "返品10000を売上減少、売掛6500と現金3500を減少。"
+    },
+    {
+      "id": "bb-upgrade-fs-trade-case-1",
+      "kind": "number",
+      "expected": 15500,
+      "reason": "6000+27000-4500-13000=15500。請求書で二重計上なし。"
+    },
+    {
+      "id": "bb-upgrade-fs-trade-case-2",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "誤りは得意先内訳だけ。総額・現金・売上を変えない。"
+    },
+    {
+      "id": "bb-upgrade-fs-trade-case-3",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "買掛金",
+            14000
+          ]
+        ],
+        "credit": [
+          [
+            "普通預金",
+            14000
+          ]
+        ]
+      },
+      "reason": "既存買掛14000支払、追加仕入なし。"
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-1",
+      "kind": "number",
+      "expected": 17000,
+      "reason": "9000+23000-15000=17000。"
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-2",
+      "kind": "number",
+      "expected": 17000,
+      "reason": "11000+26000-20000=17000。"
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-3",
+      "kind": "number",
+      "expected": 14000,
+      "reason": "Bの回収をAへ誤記し、Aは正しい18000より4000少なく14000。"
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-4",
+      "kind": "choice",
+      "expected": 3,
+      "reason": "差額は原因を一意に決めない。原資料確認が必要。"
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-5",
+      "kind": "choice",
+      "expected": 0,
+      "reason": "相手先取違えは合計一致でも起こる。"
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-6",
+      "kind": "number",
+      "expected": 21000,
+      "reason": "販売漏れ-7000、回収漏れ+7000、相殺して21000。"
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-7",
+      "kind": "number",
+      "expected": 7000,
+      "reason": "月初=14000+18000-25000=7000。"
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-8",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "重複した補助記録だけ取消し、正しい総勘定は維持。"
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-1",
+      "kind": "number",
+      "expected": 22000,
+      "reason": "15000+9000-2000=22000。掛売上に現金増なし。"
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-2",
+      "kind": "number",
+      "expected": 4800,
+      "reason": "取消し旧伝票を除き4800だけ集計。"
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-3",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "広告宣伝費",
+            700
+          ]
+        ],
+        "credit": [
+          [
+            "現金",
+            700
+          ]
+        ]
+      },
+      "reason": "正5700-誤5000=不足700を同じ方向で追加。"
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-4",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "現金",
+            1800
+          ]
+        ],
+        "credit": [
+          [
+            "通信費",
+            1800
+          ]
+        ]
+      },
+      "reason": "誤6000-正4200=超過1800を反対仕訳で取消し。"
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-5",
+      "kind": "number",
+      "expected": 16000,
+      "reason": "借方8000+6000+2000=16000。"
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-6",
+      "kind": "number",
+      "expected": 7000,
+      "reason": "当日借方は7000のみ。繰越16000を含めない。"
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-7",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "両側二重計上は貸借一致でも起こる。"
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-8",
+      "kind": "number",
+      "expected": 17500,
+      "reason": "19000-(6000-4500)=17500。"
+    },
+    {
+      "id": "bb-upgrade-fs-foundations-case-review-1",
+      "kind": "number",
+      "expected": 140400,
+      "reason": "利益52000-21000-9000-600=21400、106000+18000-5000+21400=140400。"
+    },
+    {
+      "id": "bb-upgrade-fs-journal-review-2",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "借入金",
+            18000
+          ],
+          [
+            "支払利息",
+            600
+          ]
+        ],
+        "credit": [
+          [
+            "普通預金",
+            18600
+          ]
+        ]
+      },
+      "reason": "元金18000と費用600、預金18600減少。"
+    },
+    {
+      "id": "bb-upgrade-fs-profit-review-3",
+      "kind": "number",
+      "expected": 36000,
+      "reason": "現金20000+8000+15000-7000=36000。翌月回収16000は除外。"
+    },
+    {
+      "id": "bb-upgrade-fs-transaction-review-4",
+      "kind": "number",
+      "expected": 55000,
+      "reason": "77000-32000+10000=55000。元金返済は純資産不変。"
+    },
+    {
+      "id": "bb-upgrade-fs-trade-case-review-1",
+      "kind": "number",
+      "expected": 22000,
+      "reason": "13000+32000-5000-18000=22000。"
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-control-review-2",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "消耗品費",
+            2800
+          ]
+        ],
+        "credit": [
+          [
+            "現金",
+            2800
+          ]
+        ]
+      },
+      "reason": "未記帳旧伝票を除き、実際の消耗品費2800を記録。"
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-ledgers-review-3",
+      "kind": "number",
+      "expected": 29000,
+      "reason": "Eからの回収6000をEから引かなかったため23000+6000=29000。"
+    },
+    {
+      "id": "bb-upgrade-fs-sales-returns-review-4",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "普通預金",
+            9000
+          ]
+        ],
+        "credit": [
+          [
+            "仕入",
+            9000
+          ]
+        ]
+      },
+      "reason": "返品による預金9000増、仕入9000減少。運賃は変更なし。"
+    }
+  ]
+}

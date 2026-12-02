@@ -1,4 +1,9 @@
 import unit12 from './boki-beginner-unit12-questions.json';
+import upgradeFoundations from './bb-upgrade-foundations-sales.json';
+import upgradeSettlements from './bb-upgrade-settlements.json';
+import upgradeReporting from './bb-upgrade-reporting.json';
+import termIdentifiers from './bb-term-identifiers.json';
+import learningStages from './bb-learning-stages.json';
 import unit2Sales from './bb-unit2-sales.json';
 import unit2Trade from './bb-unit2-trade-case.json';
 import unit2Depth from './bb-unit2-depth.json';
@@ -22,9 +27,20 @@ import sources from '../../docs/boki-beginner/source-register.json';
 import type { Assessment, Question } from '../lib/assessment';
 
 export const beginnerVersion = 'bb-2026-v2';
-export const beginnerReviewed = '2026-11-18';
+export const beginnerReviewed = '2026-12-02';
+export const beginnerUpgradeVersion = 'bb-2026-12-02-course-v1';
+export const beginnerLearningStages = learningStages as Record<string,string>;
+export const beginnerUpgradeLessons = {...upgradeFoundations.lessons,...upgradeSettlements.lessons,...upgradeReporting.lessons} as Record<string,Question[]>;
+export const beginnerUpgradeReviews = Object.fromEntries(Object.entries({
+  ...upgradeFoundations.unitReviews,...upgradeSettlements.unitReviews,...upgradeReporting.unitReviews,
+}).map(([unit,questions])=>[unit,questions.map((question):Question=>({
+  ...question,
+  input:question.input as Question['input'],
+  targetObjectives:Object.fromEntries(Object.entries('targetObjectives' in question ? question.targetObjectives : {})
+    .filter((entry):entry is [string,number[]]=>Array.isArray(entry[1]))),
+}))]));
 export const beginnerMockVersion = 'bb-2026-mock-v4';
-export const beginnerReaderReviewVersion = 'bb-2026-reader-review-v1';
+export const beginnerReaderReviewVersion = 'bb-2026-12-02-review-v1';
 export const beginnerOpeningVersion = 'bb-2026-opening-v1';
 const beginnerNewLessons = readerPractice.newLessons as Record<string, Question[]>;
 export const beginnerGroups = [
@@ -33,12 +49,38 @@ export const beginnerGroups = [
   '固定資産・資本金・収益費用', '消費税と月次の総合集計',
 ];
 export const beginnerLessonIds = [
-  'bb2-business', 'bb2-profit', 'bb2-transaction', 'bb2-journal',
-  'bb2-foundations-case', 'bb2-ledger', 'bb2-evidence', 'bb2-cash', 'bb2-sales',
-  'bb2-sales-returns', 'bb2-trade-case', 'bb2-receivables', 'bb2-credit', 'bb2-prepayments', 'bb2-other-claims',
-  'bb2-loans', 'bb2-temporary', 'bb2-custody', 'bb2-bills',
-  'bb2-assets', 'bb2-depreciation', 'bb2-capital', 'bb2-expenses',
-  'bb2-vat', 'bb2-trial-balance', 'bb2-monthly', 'bb2-opening-balances', 'bb2-integration',
+  "bb2-business",
+  "bb2-profit",
+  "bb2-transaction",
+  "bb2-journal",
+  "bb2-foundations-case",
+  "bb2-ledger",
+  "bb2-subsidiary-ledgers",
+  "bb2-evidence",
+  "bb2-voucher-control",
+  "bb2-cash",
+  "bb2-sales",
+  "bb2-sales-returns",
+  "bb2-trade-case",
+  "bb2-receivables",
+  "bb2-credit",
+  "bb2-prepayments",
+  "bb2-other-claims",
+  "bb2-settlement-case",
+  "bb2-loans",
+  "bb2-temporary",
+  "bb2-custody",
+  "bb2-bills",
+  "bb2-electronic-records",
+  "bb2-assets",
+  "bb2-depreciation",
+  "bb2-capital",
+  "bb2-expenses",
+  "bb2-vat",
+  "bb2-trial-balance",
+  "bb2-monthly",
+  "bb2-opening-balances",
+  "bb2-integration"
 ];
 export const beginnerLegacyIds = ['bb-foundation', 'bb-journal', 'bb-transactions', 'bb-monthly'];
 export const beginnerSources = sources.sources;
@@ -70,6 +112,7 @@ const beginnerUnit2DepthReview = unit2Depth.review.map((question): Question => (
 }));
 const beginnerUnit2Bank = { ...unit2Sales, ...unit2Trade.lessons } as Record<string, Question[]>;
 export const beginnerLessonVersion = (id: string) =>
+  beginnerUpgradeLessons[id]?.length ? beginnerUpgradeVersion :
   beginnerNewLessons[id]?.length ? beginnerOpeningVersion : beginnerLaterLessons[id]?.length ? beginnerLaterVersion : beginnerUnit3Lessons[id]?.length ? beginnerUnit3Version : beginnerUnit2DepthLessons[id]?.length ? beginnerUnit2Version : beginnerUnit1Bank[id]?.length ? beginnerUnit1Version : beginnerTextbookBank[id]?.length ? beginnerTextbookVersion : beginnerVersion;
 export const beginnerLessonQuestions = (id: string) => [
   ...(beginnerBank[id] ?? []),
@@ -82,6 +125,7 @@ export const beginnerLessonQuestions = (id: string) => [
   ...(beginnerUnit3Lessons[id] ?? []),
   ...(beginnerLaterLessons[id] ?? []),
   ...(id === 'bb2-integration' ? (textbookLab as Question[]) : []),
+  ...(beginnerUpgradeLessons[id] ?? []),
 ];
 export const beginnerReviewBank = Object.fromEntries(Object.entries(reviews).map(([key,questions])=>[
   key,[...questions,...((reviewAdditions as Record<string, Question[]>)[key] ?? []),
@@ -89,7 +133,8 @@ export const beginnerReviewBank = Object.fromEntries(Object.entries(reviews).map
     ...(key === 'unit-2' ? [...(unit2Trade.review as Question[]), ...beginnerUnit2DepthReview] : []),
     ...(key === 'unit-3' ? beginnerUnit3Review : []),
     ...(laterUnits[key.slice(5)]?.review ?? []),
-    ...((readerPractice.reviews as Record<string, Question[]>)[key] ?? [])],
+    ...((readerPractice.reviews as Record<string, Question[]>)[key] ?? []),
+    ...(beginnerUpgradeReviews[key.replace('unit-','')] ?? [])],
 ])) as Record<string, Question[]>;
 export const beginnerUnitReviewCount = Object.entries(beginnerReviewBank)
   .filter(([key])=>key.startsWith('unit-')).reduce((sum,[,questions])=>sum+questions.length,0);
@@ -127,15 +172,21 @@ export function beginnerAssessments(
     version: beginnerLessonVersion(l.data.stableId),
     questions: beginnerLessonQuestions(l.data.stableId),
     instructions: '独自に作成した理解度チェックです。問題ごとの解説で考え方を確かめてください。学習済みの印とは別に結果を保存します。' }));
-  // Term-question IDs are positional. Keep the original insertion order after moving the lesson.
+  // Preserve historical term IDs explicitly. New terms use stable hashes, independent of lesson order.
   const termRows = [...rows.filter(l => l.data.stableId !== 'bb2-opening-balances'),
     ...rows.filter(l => l.data.stableId === 'bb2-opening-balances')];
   const terms = [...new Map(termRows.flatMap(l => l.data.glossary.map(g => [g.term,{...g,lesson:l.data.stableId}] as const))).values()];
   // Avoid category/subtype or expense-name/account-name alternatives that also fit a definition.
   const overlapping: Record<string,string[]> = {
-    '補助簿':['得意先元帳','仕入先元帳'], '回収':['決済'], '決済手数料':['支払手数料'],
+    '補助簿':['補助元帳','得意先元帳','仕入先元帳','売掛金元帳','買掛金元帳','商品有高帳'],
+    '補助元帳':['得意先元帳','仕入先元帳','売掛金元帳','買掛金元帳','商品有高帳'],
+    '主要簿':['仕訳帳','総勘定元帳'], '証ひょう':['納品書','請求書','領収書'],
+    '伝票':['入金伝票','出金伝票','振替伝票'],
+    '回収':['決済'], '決済手数料':['支払手数料'],
     '残代金':['未払金','未収入金'],
   };
+  const aliases = [['支払期日','満期日'],['照合','残高の照合'],['得意先元帳','売掛金元帳'],
+    ['仕入先元帳','買掛金元帳'],['消込み','決済']];
   const optionOrder = (key:string) => {
     let hash=2166136261;
     for(const character of key)hash=Math.imul(hash^character.charCodeAt(0),16777619);
@@ -143,12 +194,14 @@ export function beginnerAssessments(
   };
   const termQuestion = (term: typeof terms[number], n: number): Question => {
     const definition = (text: string) => text.replace(/[。．.]+$/, '');
-    const candidates = terms.filter(g => g.term !== term.term&&!overlapping[term.term]?.includes(g.term));
+    const candidates = terms.filter(g => g.term !== term.term
+      && !overlapping[term.term]?.includes(g.term) && !overlapping[g.term]?.includes(term.term)
+      && !aliases.some(pair=>pair.includes(term.term)&&pair.includes(g.term)));
     const start=Math.min(n%Math.max(1,terms.length-4),candidates.length-3);
     const wrong = candidates.slice(start,start+3);
     const options = [term.term, ...wrong.map(g=>g.term)].sort((a,b)=>optionOrder(`${term.term}:${a}`)-optionOrder(`${term.term}:${b}`)||a.localeCompare(b));
     const answer = options.indexOf(term.term);
-    return { id:`bb2-term-${n+1}`, prompt:`「${definition(term.definition)}」に当てはまる用語を選んでください。`,
+    return { id:(termIdentifiers as Record<string,string>)[term.term] ?? 'bb-term-'+optionOrder(term.term).toString(36), prompt:`「${definition(term.definition)}」に当てはまる用語を選んでください。`,
       options,answer,explanation:`正解は${term.term}です。${definition(term.definition)}。${wrong.map(g=>`${g.term}は「${definition(g.definition)}」を指すため、この説明とは異なります。`).join('')}`,
       lesson:term.lesson,field:'basics' };
   };
@@ -156,7 +209,7 @@ export function beginnerAssessments(
   for (const [i,group] of beginnerGroups.entries()) {
     const unit = i+1;
     const unitTerms = new Set(rows.filter(l=>l.data.unit===unit).flatMap(l=>l.data.glossary.map(g=>g.term)));
-    result.push({ ...base,id:`boki-beginner-unit-${unit}-glossary`,title:`簿記初級・ユニット${unit} 用語確認`,kind:'glossary',unit,
+    result.push({ ...base,id:`boki-beginner-unit-${unit}-glossary`,title:`簿記初級・ユニット${unit} 用語確認`,kind:'glossary',unit,version:beginnerUpgradeVersion,
       questions:termQuestions.filter((_,n)=>unitTerms.has(terms[n]!.term)),
       instructions:'本文の用語定義から作る確認問題です。同じ用語は重複を除き、各用語の説明を解説で比較できます。応用力はユニット確認で別に確かめます。' });
     result.push({ ...base,id:`boki-beginner-unit-${unit}-review`,title:`簿記初級・${group} 総合確認`,kind:'review',unit, version: beginnerReaderReviewVersion,
@@ -167,7 +220,7 @@ export function beginnerAssessments(
       questions:beginnerReviewBank[`unit-${unit}`] ?? [],
       instructions:'レッスン末尾とは別に作成した独自問題です。資料の条件と処理の理由を確認し、解説から関連レッスンへ戻ってください。' });
   }
-  result.push({ ...base,id:'boki-beginner-terms-all',title:'簿記初級 用語総復習',kind:'glossary',questions:termQuestions,
+  result.push({ ...base,id:'boki-beginner-terms-all',title:'簿記初級 用語総復習',kind:'glossary',version:beginnerUpgradeVersion,questions:termQuestions,
     instructions:'各ユニットの用語問題を再利用します。同じ問題を別の独立問題として数えていません。' });
   result.push({ ...base,id:'boki-beginner-review-all',title:'簿記初級 科目横断の総復習',kind:'review',
     questions:beginnerReviewBank.all ?? [],instructions:'新しい複合問題12問と、ユニット確認から再利用する12問の計24問です。再利用分は独立した新作として数えていません。模試とは別の問題です。' });

@@ -1,25 +1,92 @@
 ---
 {
-  "stableId":"bb2-monthly","qualification":"boki-beginner","title":"月次残高から資産・回収額・当月損益を読み取る",
-  "description":"試算表と元帳から売掛金の回収額を計算します。返品や電子記録債権への切替えを取り除き、現金・資産の残高と当月の損益の読み方も学びます。",
-  "order": 26,"minutes":90,"sample":false,"unit":6,"subject":"basics","syllabus":[3],"scopeLabel":"2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）","updated":"2026-11-18",
-  "objectives":["現金・預金・債権債務の残高と当月の回収・支払額を計算する","商品残高と原価の指定条件を使って当月損益を求める","資産総額・負債総額を適切な科目と控除額から読み取る"],
-  "prerequisite":"合計・残高試算表、売掛金・買掛金、減価償却、追加元入・引出、税抜方式を復習してください。",
-  "keywords":["月次集計","現金純増加額","売掛金回収額","買掛金残高","商品残高","資産総額","当月損益"],
-  "glossary":[
-    {"term":"現金純増加額","definition":"対象期間の現金増加額から減少額を引いた額。月末残高から月初残高を引いても求められる。"},
-    {"term":"売掛金回収額","definition":"既存の売掛債権に対する当月の入金額。掛け売上や返品など、ほかの増減と区別して計算する。"},
-    {"term":"買掛金残高","definition":"商品仕入れの代金のうち、対象時点でまだ支払っていない額。"},
-    {"term":"商品残高","definition":"対象時点でまだ残っている商品の帳簿上の金額。仕入高全額を当月の原価とみなせるかの判断に関わる。"},
-    {"term":"資産総額","definition":"対象時点の資産を集計した額。減価償却累計額などの控除項目を適切に差し引く。"},
-    {"term":"負債総額","definition":"買掛金・借入金など、対象時点で残っている負債の金額を集計した額。元手や収益は含めない。"},
-    {"term":"当月損益","definition":"対象月の収益合計から、その月に対応する費用合計を引いた差額。現金純増加額とは異なる。"},
-    {"term":"原価の読取条件","definition":"商品の原価を計算する際に使う期首・当月仕入・期末商品などの指定条件。この課では与えられた評価額を用いる。"}
+  "stableId": "bb2-monthly",
+  "qualification": "boki-beginner",
+  "title": "月次残高から資産・回収額・当月損益を読み取る",
+  "description": "試算表と元帳から売掛金の回収額を計算します。返品や電子記録債権への切替えを取り除き、現金・資産の残高と当月の損益の読み方も学びます。",
+  "order": 30,
+  "minutes": 105,
+  "sample": false,
+  "unit": 6,
+  "subject": "basics",
+  "syllabus": [
+    3
   ],
-  "inlineGlossary": [{"id": "glossary-91a944c675", "term": "売掛金回収額"}, {"id": "glossary-1121208581", "term": "商品残高"}, {"id": "glossary-7f0b5ace66", "term": "当月損益"}, {"id": "glossary-2109686662", "term": "負債総額"}, {"id": "glossary-92955b8ca5", "term": "資産総額"}]
+  "scopeLabel": "2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）",
+  "updated": "2026-12-02",
+  "objectives": [
+    "現金・預金・債権債務の残高と当月の回収・支払額を計算する",
+    "商品残高と原価の指定条件を使って当月損益を求める",
+    "資産総額・負債総額を適切な科目と控除額から読み取る"
+  ],
+  "prerequisite": "合計・残高試算表、売掛金・買掛金、減価償却、追加元入・引出、税抜方式を復習してください。",
+  "keywords": [
+    "月次集計",
+    "現金純増加額",
+    "売掛金回収額",
+    "買掛金残高",
+    "商品残高",
+    "資産総額",
+    "当月損益"
+  ],
+  "glossary": [
+    {
+      "term": "現金純増加額",
+      "definition": "対象期間の現金増加額から減少額を引いた額。月末残高から月初残高を引いても求められる。"
+    },
+    {
+      "term": "売掛金回収額",
+      "definition": "既存の売掛債権に対する当月の入金額。掛け売上や返品など、ほかの増減と区別して計算する。"
+    },
+    {
+      "term": "買掛金残高",
+      "definition": "商品仕入れの代金のうち、対象時点でまだ支払っていない額。"
+    },
+    {
+      "term": "商品残高",
+      "definition": "対象時点でまだ残っている商品の帳簿上の金額。仕入高全額を当月の原価とみなせるかの判断に関わる。"
+    },
+    {
+      "term": "資産総額",
+      "definition": "対象時点の資産を集計した額。減価償却累計額などの控除項目を適切に差し引く。"
+    },
+    {
+      "term": "負債総額",
+      "definition": "買掛金・借入金など、対象時点で残っている負債の金額を集計した額。元手や収益は含めない。"
+    },
+    {
+      "term": "当月損益",
+      "definition": "対象月の収益合計から、その月に対応する費用合計を引いた差額。現金純増加額とは異なる。"
+    },
+    {
+      "term": "原価の読取条件",
+      "definition": "商品の原価を計算する際に使う期首・当月仕入・期末商品などの指定条件。この課では与えられた評価額を用いる。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-91a944c675",
+      "term": "売掛金回収額"
+    },
+    {
+      "id": "glossary-1121208581",
+      "term": "商品残高"
+    },
+    {
+      "id": "glossary-7f0b5ace66",
+      "term": "当月損益"
+    },
+    {
+      "id": "glossary-2109686662",
+      "term": "負債総額"
+    },
+    {
+      "id": "glossary-92955b8ca5",
+      "term": "資産総額"
+    }
+  ]
 }
 ---
-
 **月次集計**は、一か月の帳簿をまとめて、月の終わりに何が残り、その一か月に何が起きたかを読む作業です。月末の現金や、あとで受け取る代金など、ある時点で残っている額を**残高**といいます。一方、回収額は、すでに販売していた商品などの代金を、その月の間に実際に受け取った額です。同じ売掛金の資料でも、「月末に残った額」と「月内に受け取った額」では、必要な数字が違います。
 
 例えば、月初に受け取り待ちの代金が10,000円あり、その月に掛け販売で5,000円分が新しく発生し、7,000円を受け取ったとします。月末の売掛金は10,000＋5,000−7,000＝8,000円です。回収額に当たるのは7,000円で、月初と月末の差2,000円ではありません。間に掛け販売があるので、月初から月末への変化には、増加と減少の両方が反映されています。
@@ -69,6 +136,12 @@
 
 売上180,000円のうち現金販売が含まれている場合、全額を掛け売上として使うことはできません。この例は掛け売上180,000円と明記しています。返品が代金支払済み・回収済みの取引について別途返金された場合も、どの債権・債務が減るかを資料に合わせて読みます。
 
+
+
+売掛金の貸方には、回収以外の減少も入ります。月初40,000円、当月掛売上50,000円、月末45,000円という独立例で、返品5,000円と電子記録債権への振替10,000円もあったとします。
+
+<figure id="bb2-monthly-receivable-account" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 265" width="540" height="397.5" role="img" aria-label="売掛金"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="180" y="26" font-size="18" text-anchor="middle">売掛金</text><path d="M12 40H348 M180 40V230" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="65" font-size="17" text-anchor="start">借方</text><text x="196" y="65" font-size="17" text-anchor="start">貸方</text><text x="22" y="94" font-size="16" text-anchor="start">月初</text><text x="22" y="115" font-size="17" text-anchor="start">40,000円</text><text x="22" y="145" font-size="16" text-anchor="start">掛売上</text><text x="22" y="166" font-size="17" text-anchor="start">50,000円</text><text x="196" y="94" font-size="16" text-anchor="start">売上返品</text><text x="196" y="115" font-size="17" text-anchor="start">5,000円</text><text x="196" y="145" font-size="16" text-anchor="start">電子債権へ振替</text><text x="196" y="166" font-size="17" text-anchor="start">10,000円</text><text x="196" y="196" font-size="16" text-anchor="start">回収</text><text x="196" y="217" font-size="17" text-anchor="start">30,000円</text><text x="180" y="257" font-size="17" text-anchor="middle">借方残高45,000円</text></g></svg><figcaption>貸方45,000円の全部が回収ではありません。</figcaption></figure>
+
 <span id="objective-2"></span>
 
 ## 商品が残る条件では、仕入高をそのまま原価にしない
@@ -97,6 +170,12 @@
 | 当月利益 | 264,000−214,000 | 50,000円 |
 
 仕入高140,000円をそのまま原価に使うと、利益が10,000円多い60,000円になります。月初・月末商品を一緒に無視したことが原因です。反対に、問題が当月原価150,000円を直接示している場合は、その与件を使い、<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-1121208581">商品残高</a>から同じ費用をもう一回加減しません。
+
+
+
+次の図は、先の独立例（月初売掛金40,000円、掛売上50,000円、月末45,000円）の貸方の内訳です。回収30,000円と、入金を伴わない15,000円を同じ尺度で分けて読めます。会計上の債権が減ったことと、預金へお金が入ったことは同じではありません。
+
+<figure id="bb2-monthly-credit-breakdown" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="売掛金の減少45,000円"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">売掛金の減少45,000円</text><text x="16" y="52" font-size="17" text-anchor="start">回収</text><text x="344" y="52" font-size="17" text-anchor="end">30,000円</text><rect x="16" y="64" width="200.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">売上返品</text><text x="344" y="121" font-size="17" text-anchor="end">5,000円</text><rect x="16" y="133" width="33.333" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">電子債権への振替</text><text x="344" y="190" font-size="17" text-anchor="end">10,000円</text><rect x="16" y="202" width="66.667" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>30,000＋5,000＋10,000＝45,000円。入金資料とも回収額を照合します。</figcaption></figure>
 
 <span id="objective-3"></span>
 
@@ -153,6 +232,10 @@
 <p data-guided-solution>21,000＋39,600−600−23,000＝37,000円です。返品の600円は権利が減った額ですが、現金や預金の回収には入りません。</p>
 </details>
 </section>
+
+
+<section class="bb-visual-lab" id="bb2-monthly-visual-lab" data-bb-lab aria-labelledby="bb2-monthly-visual-heading"><h3 id="bb2-monthly-visual-heading">貸方の内訳を変えて、回収だけを求める</h3><p>独立した三条件です。どれも月初売掛金40,000円、掛売上50,000円、月末残高45,000円とします。返品と電子債権への振替の有無だけを変え、他の減少はない条件です。</p><p>差額45,000円をそのまま回収とできるのは、どの条件でしょうか。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-monthly-case-0"><input type="radio" id="bb2-monthly-case-0" name="bb2-monthly-case" data-bb-lab-choice value="0" checked>回収だけ</label><label for="bb2-monthly-case-1"><input type="radio" id="bb2-monthly-case-1" name="bb2-monthly-case" data-bb-lab-choice value="1">返品もある</label><label for="bb2-monthly-case-2"><input type="radio" id="bb2-monthly-case-2" name="bb2-monthly-case" data-bb-lab-choice value="2">電子債権への振替もある</label></fieldset><div data-bb-lab-state="0" data-bb-lab-label="回収だけ" data-bb-lab-summary="貸方の減少45,000円のうち、現金・預金による回収は45,000円。"><figure id="bb2-monthly-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="売掛金の貸方45,000円の内訳"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">売掛金の貸方45,000円の内訳</text><text x="16" y="52" font-size="17" text-anchor="start">回収</text><text x="344" y="52" font-size="17" text-anchor="end">45,000円</text><rect x="16" y="64" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">売上返品</text><text x="344" y="121" font-size="17" text-anchor="end">0円</text><rect x="16" y="133" width="0.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">電子債権への振替</text><text x="344" y="190" font-size="17" text-anchor="end">0円</text><rect x="16" y="202" width="0.000" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>貸方の減少45,000円のうち、現金・預金による回収は45,000円。</figcaption></figure><p>月初40,000円＋掛売上50,000円−月末45,000円＝45,000円は、売掛金が減った総額です。そこから返品と電子債権への振替を除き、入金を伴う回収だけを取り出します。三つの選択肢は、それぞれの内訳を置き換える別条件です。</p></div><div data-bb-lab-state="1" data-bb-lab-label="返品もある" data-bb-lab-summary="貸方の減少45,000円のうち、現金・預金による回収は40,000円。" hidden><figure id="bb2-monthly-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="売掛金の貸方45,000円の内訳"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">売掛金の貸方45,000円の内訳</text><text x="16" y="52" font-size="17" text-anchor="start">回収</text><text x="344" y="52" font-size="17" text-anchor="end">40,000円</text><rect x="16" y="64" width="266.667" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">売上返品</text><text x="344" y="121" font-size="17" text-anchor="end">5,000円</text><rect x="16" y="133" width="33.333" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">電子債権への振替</text><text x="344" y="190" font-size="17" text-anchor="end">0円</text><rect x="16" y="202" width="0.000" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>貸方の減少45,000円のうち、現金・預金による回収は40,000円。</figcaption></figure><p>月初40,000円＋掛売上50,000円−月末45,000円＝45,000円は、売掛金が減った総額です。そこから返品と電子債権への振替を除き、入金を伴う回収だけを取り出します。三つの選択肢は、それぞれの内訳を置き換える別条件です。</p></div><div data-bb-lab-state="2" data-bb-lab-label="電子債権への振替もある" data-bb-lab-summary="貸方の減少45,000円のうち、現金・預金による回収は30,000円。" hidden><figure id="bb2-monthly-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="売掛金の貸方45,000円の内訳"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">売掛金の貸方45,000円の内訳</text><text x="16" y="52" font-size="17" text-anchor="start">回収</text><text x="344" y="52" font-size="17" text-anchor="end">30,000円</text><rect x="16" y="64" width="200.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">売上返品</text><text x="344" y="121" font-size="17" text-anchor="end">5,000円</text><rect x="16" y="133" width="33.333" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">電子債権への振替</text><text x="344" y="190" font-size="17" text-anchor="end">10,000円</text><rect x="16" y="202" width="66.667" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>貸方の減少45,000円のうち、現金・預金による回収は30,000円。</figcaption></figure><p>月初40,000円＋掛売上50,000円−月末45,000円＝45,000円は、売掛金が減った総額です。そこから返品と電子債権への振替を除き、入金を伴う回収だけを取り出します。三つの選択肢は、それぞれの内訳を置き換える別条件です。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>回収だけ</dt><dd>貸方の減少45,000円のうち、現金・預金による回収は45,000円。 月初40,000円＋掛売上50,000円−月末45,000円＝45,000円は、売掛金が減った総額です。そこから返品と電子債権への振替を除き、入金を伴う回収だけを取り出します。三つの選択肢は、それぞれの内訳を置き換える別条件です。</dd><dt>返品もある</dt><dd>貸方の減少45,000円のうち、現金・預金による回収は40,000円。 月初40,000円＋掛売上50,000円−月末45,000円＝45,000円は、売掛金が減った総額です。そこから返品と電子債権への振替を除き、入金を伴う回収だけを取り出します。三つの選択肢は、それぞれの内訳を置き換える別条件です。</dd><dt>電子債権への振替もある</dt><dd>貸方の減少45,000円のうち、現金・預金による回収は30,000円。 月初40,000円＋掛売上50,000円−月末45,000円＝45,000円は、売掛金が減った総額です。そこから返品と電子債権への振替を除き、入金を伴う回収だけを取り出します。三つの選択肢は、それぞれの内訳を置き換える別条件です。</dd></dl></details><p class="bb-lab-note">図の操作は得点や完了記録を変えません。理解度チェックの結果は別に保存します。</p></section>
+
 
 ### 条件を変えて確かめる
 
@@ -239,6 +322,6 @@
 
 税抜方式で記録しているため、取引相手に請求する66,000円と売上高60,000円は一致しません。その差が、販売と一緒に請求した税額です。また当月に回収した20,000円は、前に販売した代金に当たります。6月に振り込まれたという理由で、もう一度6月の売上に加えないようにします。
 
-**自分で確かめる。** 同じ条件で、売掛金の月末残高だけが69,000円だったら、6月の回収額はいくらですか。返品、値引き、回収以外の売掛金の減少はないものとします。
+**自分で確かめる。** 回収額20,000円という資料がなく、代わりに売掛金の月末残高69,000円だけが分かる場合に条件を置き換えます。月初残高と当月の掛売上は同じです。6月の回収額はいくらですか。返品、値引き、回収以外の売掛金の減少はないものとします。
 
 **解答。** 月初20,000円と掛代金66,000円を合わせると、回収前には86,000円ありました。そのうち69,000円が月末まで未回収なので、回収額は86,000−69,000＝17,000円です。20,000＋66,000−17,000＝69,000円と式を戻して確認します。返品があれば回収と返品の両方が売掛金を減らすため、この差だけで回収額を決めることはできません。次の総合例では元の回収額20,000円を使います。

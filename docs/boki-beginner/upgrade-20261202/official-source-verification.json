@@ -1,0 +1,86 @@
+{
+  "verifiedOn": "2026-12-02",
+  "publisher": "日本商工会議所",
+  "method": "公式本文を読んだ事項のみ今回の日付で確認。未閲覧の既存S09/S10/S11等の確認日は一括更新しない。",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "簿記初級 趣旨・内容",
+      "url": "https://www.kentei.ne.jp/bookkeeping/class-s/effect",
+      "verifiedOn": "2026-12-02",
+      "checked": "40分、100点満点70点以上、認定会場ネット試験、受験資格制限なし。"
+    },
+    {
+      "id": "S02",
+      "title": "簿記初級 出題範囲・内容（現行）",
+      "url": "https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf",
+      "verifiedOn": "2026-12-02",
+      "checked": "全3ページ。上記構造、55科目、限定条件、月次表示。"
+    },
+    {
+      "id": "S03",
+      "title": "簿記初級サンプル問題",
+      "url": "https://www.kentei.ne.jp/wp/wp-content/uploads/2018/04/s-sample0404.pdf",
+      "verifiedOn": "2026-12-02",
+      "checked": "全6ページ。概念10項目、仕訳10取引、月次合計残高試算表と5つの数値読取り。大問30/40/30点。固定実試験小問数の証拠ではない。無断転載・無断営利利用禁止表示あり。"
+    },
+    {
+      "id": "S04",
+      "title": "日商簿記ネット試験について",
+      "url": "https://www.kentei.ne.jp/33013",
+      "verifiedOn": "2026-12-02",
+      "checked": "2026-04-01案内。初級選択式40分。電卓可。A4紙2枚・ボールペンは会場配布。採点内容・基準・方法への質問は非回答。"
+    },
+    {
+      "id": "S05",
+      "title": "簿記初級Q&A",
+      "url": "https://www.kentei.ne.jp/bookkeeping/class-s/qa",
+      "verifiedOn": "2026-12-02",
+      "checked": "決算処理除外、自宅受験不可、時間到達で終了、四則電卓の制限。数値入力の旧説明を最新案内の初級選択式へ優先しない。"
+    },
+    {
+      "id": "S06",
+      "title": "簿記初級ネット試験操作体験版",
+      "url": "https://www.kentei.ne.jp/bookkeeping/class-s/exercise",
+      "verifiedOn": "2026-12-02",
+      "checked": "体験用の出題数は本試験と異なる。実行ファイルをダウンロード・実行していない。"
+    },
+    {
+      "id": "S07",
+      "title": "簿記出題区分表",
+      "url": "https://www.kentei.ne.jp/bookkeeping/exam-list",
+      "verifiedOn": "2026-12-02",
+      "checked": "2026-07-31案内。2026年度には現行版、2027年度は確定版。"
+    },
+    {
+      "id": "S08",
+      "title": "簿記初級2027年度確定版",
+      "url": "https://www.kentei.ne.jp/wp/wp-content/uploads/2014/10/2027shokyu_fixed.pdf",
+      "verifiedOn": "2026-12-02",
+      "checked": "2027-04-01施行。全3ページ抽出本文で現行版との適用差を照合。"
+    },
+    {
+      "id": "NETCALC",
+      "title": "電卓の使用条件（最新ネット案内から参照）",
+      "url": "https://www.kentei.ne.jp/bookkeeping/class2/exam",
+      "verifiedOn": "2026-12-02",
+      "checked": "電卓の出力・音・プログラム・辞書機能を除外し、日数/時間/換算/税/検算の無音機能を許容。２級用ページの試験時間・出題数・筆記具やそろばん条件を初級ネットへ流用しない。"
+    }
+  ],
+  "exam": {
+    "minutes": 40,
+    "maximum": 100,
+    "passingThreshold": 70,
+    "selectionOnly": true,
+    "sourceIDs": [
+      "S01",
+      "S04"
+    ],
+    "officialGrade": "簿記初級の一つ。サイトの6ユニットは学習順。",
+    "officialQuestionCountFixed": null,
+    "officialItemPointsFixed": null,
+    "officialPartialCredit": null
+  },
+  "sampleVsCurrentFormat": "2018年サンプルの解答欄には入力可能表示があるが、最新2026-04-01ネット案内は初級を選択式と明記する。学習用の入力式ドリルは補助活動、時間付き模試は選択式とする。",
+  "copyright": "公開サンプルの文章・数字・図表を転載せず、構造理解と要求される技能の把握にのみ使用。模試は独自資料。"
+}

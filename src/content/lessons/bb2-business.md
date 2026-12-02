@@ -1,6 +1,85 @@
 ---
-{"stableId":"bb2-business","qualification":"boki-beginner","title":"店の財産を資産・負債・純資産に分ける","description":"現金、売掛金、商品、借入金を分類し、貸借対照表の等式を具体的な取引から確かめます。出資と借入れ、店と個人の財産を区別し、金額を逆算する練習まで進みます。","order":1,"minutes":100,"sample":false,"updated":"2026-11-18","unit":1,"syllabus":[1],"scopeLabel":"2026年度適用範囲・簿記の基本原理","subject":"basics","objectives":["店の財産と返済義務を資産・負債・純資産に分類する","貸借対照表の等式から金額を求める","出資・借入れ・財産の入替えが等式へ与える影響を説明する"],"prerequisite":"四則計算を使います。簿記の前提知識は不要です。紙に左右二つの欄を作って進めてください。","keywords":["資産","負債","純資産","資本金","貸借対照表","会計主体"],"glossary":[{"term":"資産","definition":"現金や商品、代金を受け取る権利など、企業が持つ経済的な資源"},{"term":"負債","definition":"借入金や買掛金など、企業が将来支払う義務"},{"term":"純資産","definition":"資産の総額から負債の総額を差し引いた額"},{"term":"資本金","definition":"このコースの個人企業の例で、事業主の元入れや引出しを記録する純資産の勘定"},{"term":"貸借対照表","definition":"ある時点の資産、負債、純資産を示す表"},{"term":"売掛金","definition":"通常の商品販売で生じた、代金を後日受け取る権利"},{"term":"買掛金","definition":"通常の商品仕入で生じた、代金を後日支払う義務"}],
-  "inlineGlossary": [{"id": "glossary-f85ba0dd90", "term": "貸借対照表"}, {"id": "glossary-da848a2092", "term": "売掛金"}, {"id": "glossary-62c156bd6b", "term": "純資産"}, {"id": "glossary-1a072ce5bc", "term": "買掛金"}, {"id": "glossary-0c3e7528a0", "term": "資本金"}]
+{
+  "stableId": "bb2-business",
+  "qualification": "boki-beginner",
+  "title": "店の財産を資産・負債・純資産に分ける",
+  "description": "現金、売掛金、商品、借入金を分類し、貸借対照表の等式を具体的な取引から確かめます。出資と借入れ、店と個人の財産を区別し、金額を逆算する練習まで進みます。",
+  "order": 1,
+  "minutes": 100,
+  "sample": false,
+  "updated": "2026-12-02",
+  "unit": 1,
+  "syllabus": [
+    1
+  ],
+  "scopeLabel": "2026年度適用範囲・簿記の基本原理",
+  "subject": "basics",
+  "objectives": [
+    "店の財産と返済義務を資産・負債・純資産に分類する",
+    "貸借対照表の等式から金額を求める",
+    "出資・借入れ・財産の入替えが等式へ与える影響を説明する"
+  ],
+  "prerequisite": "四則計算を使います。簿記の前提知識は不要です。紙に左右二つの欄を作って進めてください。",
+  "keywords": [
+    "資産",
+    "負債",
+    "純資産",
+    "資本金",
+    "貸借対照表",
+    "会計主体"
+  ],
+  "glossary": [
+    {
+      "term": "資産",
+      "definition": "現金や商品、代金を受け取る権利など、企業が持つ経済的な資源"
+    },
+    {
+      "term": "負債",
+      "definition": "借入金や買掛金など、企業が将来支払う義務"
+    },
+    {
+      "term": "純資産",
+      "definition": "資産の総額から負債の総額を差し引いた額"
+    },
+    {
+      "term": "資本金",
+      "definition": "このコースの個人企業の例で、事業主の元入れや引出しを記録する純資産の勘定"
+    },
+    {
+      "term": "貸借対照表",
+      "definition": "ある時点の資産、負債、純資産を示す表"
+    },
+    {
+      "term": "売掛金",
+      "definition": "通常の商品販売で生じた、代金を後日受け取る権利"
+    },
+    {
+      "term": "買掛金",
+      "definition": "通常の商品仕入で生じた、代金を後日支払う義務"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-f85ba0dd90",
+      "term": "貸借対照表"
+    },
+    {
+      "id": "glossary-da848a2092",
+      "term": "売掛金"
+    },
+    {
+      "id": "glossary-62c156bd6b",
+      "term": "純資産"
+    },
+    {
+      "id": "glossary-1a072ce5bc",
+      "term": "買掛金"
+    },
+    {
+      "id": "glossary-0c3e7528a0",
+      "term": "資本金"
+    }
+  ]
 }
 ---
 
@@ -15,6 +94,10 @@
 紙幣18,000円は店が使える財産、未回収の7,000円は店が受け取る権利です。どちらも店の**資産**なので、合計25,000円を左側に書きます。仕入先への10,000円は、店が支払う義務である**負債**として右側に書きます。残る15,000円も右側に書きます。これが**純資産**です。家計用の5,000円を入れると、店の財産を数えるという前提から外れます。
 
 <figure id="bb2-business-aid-1"><svg viewBox="0 0 338 149" width="338" height="149" role="img" aria-label="左側は現金1万8千円と受取る権利7千円で資産2万5千円。右側は負債1万円と純資産1万5千円。家計の現金は表の外。" style="display:block;width:100%;max-width:34rem;height:auto"><g fill="none" stroke="currentColor"><rect x="4" y="6" width="158" height="105" rx="5"/><rect x="176" y="6" width="158" height="105" rx="5"/><path d="M4 35h158m14 0h158"/></g><g fill="currentColor" font-size="13"><text x="14" y="25">左　資産 25,000円</text><text x="186" y="25">右　合計 25,000円</text><text x="14" y="57">現金 18,000円</text><text x="14" y="82">売掛金 7,000円</text><text x="186" y="57">負債 10,000円</text><text x="186" y="82">純資産 15,000円</text><text x="6" y="137">家計の現金 5,000円は表の外</text></g></svg><figcaption>未回収の7,000円を左側に、まだ支払っていない10,000円を右側に置きます。右側の純資産15,000円は、別の紙幣を足した額ではなく、差額です。</figcaption></figure>
+
+<figure id="bb2-business-teaching-object" data-bb-visual-type="scene"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 262" width="720" height="524" role="img" aria-label="店の棚の商品、金庫の現金、受取りの権利を示す書類は店の財産。右側の家計の財布は店の表の外。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><path d="M28 66 137 14 246 66v149H28Z" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><path d="M39 66h197M60 106h152M60 146h152" fill="none" stroke="currentColor"/><rect x="65" y="85" width="28" height="21" fill="none" stroke="currentColor"/><rect x="108" y="79" width="25" height="27" fill="none" stroke="currentColor"/><rect x="151" y="86" width="39" height="20" fill="none" stroke="currentColor"/><rect x="62" y="162" width="73" height="37" rx="5" fill="var(--paper)" stroke="currentColor"/><ellipse cx="99" cy="179" rx="14" ry="9" fill="none" stroke="currentColor"/><path d="M165 159h37v40h-37Z M170 170h27 M170 179h27 M170 188h17" fill="var(--paper)" stroke="currentColor"/><text x="137" y="53" font-size="18" text-anchor="middle">店の財産</text><text x="138" y="241" font-size="17" text-anchor="middle">現金・商品・受取る権利</text><path d="M280 111h61v43h-61Z M280 119h61 M326 129h15v17h-15Z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="307" y="85" font-size="18" text-anchor="middle">家計</text><text x="308" y="179" font-size="17" text-anchor="middle">表の外</text></g></svg><figcaption>棚の商品と金庫の現金は店の財産です。家計の財布は店の表の外へ置き、店へ実際に移した額だけを記録します。</figcaption></figure>
+
+
 
 <span id="objective-1"></span>
 
@@ -88,6 +171,8 @@
 財産は営業の途中で形を変えます。現金で備品を買えば、現金が減り、備品が増えます。購入した備品をこの例では資産として扱うので、資産総額は変わりません。一方、銀行から借りれば、現金や預金と借入金が同額増え、資産と負債の両方が増えます。
 
 事業主による追加元入れでは、店の資産と資本金が増えます。借入れとは異なり、借入金を計上しません。店主が店の現金を家計へ引き出した場合は、店の現金と資本金が減ります。店の家賃などの営業費用とは区別する必要があります。詳しい記録は資本のレッスンで扱いますが、ここで財産の動きを捉えておきましょう。
+
+<section class="bb-visual-lab" id="bb2-business-visual-lab" data-bb-lab aria-labelledby="bb2-business-visual-lab-heading"><h3 id="bb2-business-visual-lab-heading">同じ現金の増加を、負債と純資産に分ける</h3><p>借入れも元入れも現金を増やします。開始時点の資産30,000円、負債10,000円、純資産20,000円から、どの関係が変わるかを比べます。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-business-visual-case-base"><input type="radio" name="bb2-business-visual-case" id="bb2-business-visual-case-base" value="base" data-bb-lab-choice checked>取引の前</label><label for="bb2-business-visual-case-loan"><input type="radio" name="bb2-business-visual-case" id="bb2-business-visual-case-loan" value="loan" data-bb-lab-choice>10,000円を借りる</label><label for="bb2-business-visual-case-owner"><input type="radio" name="bb2-business-visual-case" id="bb2-business-visual-case-owner" value="owner" data-bb-lab-choice>10,000円を元入れ</label></fieldset><div data-bb-lab-state="base" data-bb-lab-label="取引の前" data-bb-lab-summary="30,000＝10,000＋20,000です。純資産は現金を別に足した額ではなく、資産と負債の差です。"><figure id="bb2-business-visual-state-base" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 314" width="720" height="628" role="img" aria-label="取引前の貸借の関係。資産30000円、負債10000円、純資産20000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">取引前の貸借の関係</text><text x="15" y="55" font-size="17" text-anchor="start">資産</text><text x="343" y="55" font-size="17" text-anchor="end">30,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="246.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">負債</text><text x="343" y="133" font-size="17" text-anchor="end">10,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="82.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="211" font-size="17" text-anchor="start">純資産</text><text x="343" y="211" font-size="17" text-anchor="end">20,000円</text><rect x="16" y="223" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="223" width="164.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="306" font-size="15" text-anchor="start">0円</text><text x="344" y="306" font-size="15" text-anchor="end">上限 40,000円</text></g></svg><figcaption>取引の前</figcaption></figure><p>30,000＝10,000＋20,000です。純資産は現金を別に足した額ではなく、資産と負債の差です。</p></div><div data-bb-lab-state="loan" data-bb-lab-label="10,000円を借りる" data-bb-lab-summary="現金という資産と返済義務である負債が10,000円ずつ増えます。純資産20,000円は変わりません。" hidden><figure id="bb2-business-visual-state-loan" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 314" width="720" height="628" role="img" aria-label="借入れ後の関係。資産40000円、負債20000円、純資産20000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">借入れ後の関係</text><text x="15" y="55" font-size="17" text-anchor="start">資産</text><text x="343" y="55" font-size="17" text-anchor="end">40,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="328.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">負債</text><text x="343" y="133" font-size="17" text-anchor="end">20,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="164.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="211" font-size="17" text-anchor="start">純資産</text><text x="343" y="211" font-size="17" text-anchor="end">20,000円</text><rect x="16" y="223" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="223" width="164.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="306" font-size="15" text-anchor="start">0円</text><text x="344" y="306" font-size="15" text-anchor="end">上限 40,000円</text></g></svg><figcaption>10,000円を借りる</figcaption></figure><p>現金という資産と返済義務である負債が10,000円ずつ増えます。純資産20,000円は変わりません。</p></div><div data-bb-lab-state="owner" data-bb-lab-label="10,000円を元入れ" data-bb-lab-summary="借入れと独立した条件です。元入れでは資産と純資産が増え、返済義務は増えません。40,000＝10,000＋30,000です。" hidden><figure id="bb2-business-visual-state-owner" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 314" width="720" height="628" role="img" aria-label="元入れ後の関係。資産40000円、負債10000円、純資産30000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">元入れ後の関係</text><text x="15" y="55" font-size="17" text-anchor="start">資産</text><text x="343" y="55" font-size="17" text-anchor="end">40,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="328.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">負債</text><text x="343" y="133" font-size="17" text-anchor="end">10,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="82.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="211" font-size="17" text-anchor="start">純資産</text><text x="343" y="211" font-size="17" text-anchor="end">30,000円</text><rect x="16" y="223" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="223" width="246.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="306" font-size="15" text-anchor="start">0円</text><text x="344" y="306" font-size="15" text-anchor="end">上限 40,000円</text></g></svg><figcaption>10,000円を元入れ</figcaption></figure><p>借入れと独立した条件です。元入れでは資産と純資産が増え、返済義務は増えません。40,000＝10,000＋30,000です。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>取引の前</dt><dd>30,000＝10,000＋20,000です。純資産は現金を別に足した額ではなく、資産と負債の差です。</dd><dt>10,000円を借りる</dt><dd>現金という資産と返済義務である負債が10,000円ずつ増えます。純資産20,000円は変わりません。</dd><dt>10,000円を元入れ</dt><dd>借入れと独立した条件です。元入れでは資産と純資産が増え、返済義務は増えません。40,000＝10,000＋30,000です。</dd></dl></details></section>
 
 <span id="worked-3"></span>
 

@@ -1,0 +1,379 @@
+[
+  {
+    "id": "bb2-business",
+    "visualFamilies": [
+      "scene",
+      "graph"
+    ],
+    "staticAnchor": "bb2-business-teaching-object",
+    "activityAnchor": "bb2-business-visual-lab",
+    "states": [
+      {
+        "key": "base",
+        "label": "取引の前",
+        "reason": "30,000＝10,000＋20,000です。純資産は現金を別に足した額ではなく、資産と負債の差です。"
+      },
+      {
+        "key": "loan",
+        "label": "10,000円を借りる",
+        "reason": "現金という資産と返済義務である負債が10,000円ずつ増えます。純資産20,000円は変わりません。"
+      },
+      {
+        "key": "owner",
+        "label": "10,000円を元入れ",
+        "reason": "借入れと独立した条件です。元入れでは資産と純資産が増え、返済義務は増えません。40,000＝10,000＋30,000です。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "Existing continuous explanations and worked cases retained after novice reading review; new teaching visuals reinforce adjacent reasoned examples."
+  },
+  {
+    "id": "bb2-profit",
+    "visualFamilies": [
+      "timeline",
+      "graph"
+    ],
+    "staticAnchor": "bb2-profit-teaching-object",
+    "activityAnchor": "bb2-profit-visual-lab",
+    "states": [
+      {
+        "key": "sale",
+        "label": "当月の仕事の代金",
+        "reason": "当月の仕事が完了したため収益12,000円、費用3,000円で利益9,000円です。その場で代金を受け取る条件なので、以前の売掛金や負債は動きません。現金も差引9,000円増えます。"
+      },
+      {
+        "key": "collect",
+        "label": "先月の売掛金を回収",
+        "reason": "収益は先月に記録済みです。当月は売掛金12,000円が現金へ替わり、当月損益は3,000円の損失です。現金の差引増加9,000円と区別します。"
+      },
+      {
+        "key": "borrow",
+        "label": "銀行から借りる",
+        "reason": "借入れは負債12,000円も増やすため収益ではありません。当月損益は3,000円の損失です。回収と損益は同じでも、図の売掛金・負債の動きは異なります。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "売上原価は、その期間に売れた商品の仕入原価など、売上に対応する原価です。買った商品が月末に残るなら、買った額のすべてがその期間に売れた商品の原価になるとは限りません。次の例は原価の金額が問題で与えられている条件で計算し、原価の求め方そのものは後の月次集計で確かめます。"
+  },
+  {
+    "id": "bb2-transaction",
+    "visualFamilies": [
+      "scene",
+      "ledger"
+    ],
+    "staticAnchor": "bb2-transaction-teaching-object",
+    "activityAnchor": "bb2-transaction-visual-lab",
+    "states": [
+      {
+        "key": "exchange",
+        "label": "備品を現金で買う",
+        "reason": "この例では備品を資産として扱います。現金が備品へ替わるため、資産総額と純資産は変わりません。"
+      },
+      {
+        "key": "loan",
+        "label": "現金を借りる",
+        "reason": "現金は増えますが返済義務も増えます。収益の発生ではなく、資産と負債が同額増える組合せです。"
+      },
+      {
+        "key": "fee",
+        "label": "当月分の家賃を払う",
+        "reason": "当月の店の家賃を費用として記録する条件です。現金が減るとともに、費用の発生によって利益が減ります。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "Existing continuous explanations and worked cases retained after novice reading review; new teaching visuals reinforce adjacent reasoned examples."
+  },
+  {
+    "id": "bb2-journal",
+    "visualFamilies": [
+      "artifact",
+      "ledger"
+    ],
+    "staticAnchor": "bb2-journal-teaching-object",
+    "activityAnchor": "bb2-journal-visual-lab",
+    "states": [
+      {
+        "key": "cash",
+        "label": "全額を現金受取",
+        "reason": "全額をその場で受け取ったので、資産の増加は現金だけです。売上の全額は24,000円です。"
+      },
+      {
+        "key": "credit",
+        "label": "全額を掛け販売",
+        "reason": "商品を渡したため売上は全額を記録します。未回収の24,000円は売掛金という権利です。"
+      },
+      {
+        "key": "mixed",
+        "label": "6,000円だけ現金",
+        "reason": "借方の二つは同じ販売額の分け方です。現金6,000円だけを売上にすると、未回収分18,000円を落とします。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "一つの仕訳で、ある勘定と反対側に記録する勘定を、その勘定の相手勘定と呼びます。現金の借方だけを見れば現金が増えたことは分かりますが、相手勘定が売上なのか借入金なのかによって、入金の理由は変わります。相手勘定は固定された一つの科目名ではなく、取引ごとの対応関係を表す言い方です。"
+  },
+  {
+    "id": "bb2-foundations-case",
+    "visualFamilies": [
+      "artifact",
+      "graph"
+    ],
+    "staticAnchor": "bb2-foundations-case-teaching-object",
+    "activityAnchor": "bb2-foundations-case-visual-lab",
+    "states": [
+      {
+        "key": "collect",
+        "label": "売掛金10,000円を回収",
+        "reason": "売掛金が10,000円減り現金が10,000円増えます。資産の内訳だけが変わり、資産総額100,000円は変わりません。"
+      },
+      {
+        "key": "loan",
+        "label": "20,000円を借入れ",
+        "reason": "現金と返済義務が20,000円ずつ増えます。純資産を増やすと、借入れを利益や元入れと取り違えています。"
+      },
+      {
+        "key": "expense",
+        "label": "当月家賃5,000円を支払",
+        "reason": "費用として計上する当月家賃の支払いです。現金と利益が5,000円減り、その結果純資産も5,000円減ります。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "Existing continuous explanations and worked cases retained after novice reading review; new teaching visuals reinforce adjacent reasoned examples."
+  },
+  {
+    "id": "bb2-ledger",
+    "visualFamilies": [
+      "graph",
+      "ledger"
+    ],
+    "staticAnchor": "bb2-ledger-teaching-object",
+    "activityAnchor": "bb2-ledger-visual-lab",
+    "states": [
+      {
+        "key": "sale",
+        "label": "現金売上12,000円",
+        "reason": "現金の増加は借方です。相手欄の売上は現金を受け取った理由を示し、売上勘定自体をこの元帳へ移す意味ではありません。"
+      },
+      {
+        "key": "rent",
+        "label": "現金で家賃3,000円",
+        "reason": "現金の減少は貸方です。仕訳の現金が貸方だった向きを、そのまま現金元帳の貸方へ写します。"
+      },
+      {
+        "key": "mixed",
+        "label": "仕入の一部6,000円を払う",
+        "reason": "商品代の全額が24,000円でも、現金元帳へ写すのは現金6,000円です。残額18,000円の買掛金は別の勘定へ写します。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "Existing continuous explanations and worked cases retained after novice reading review; new teaching visuals reinforce adjacent reasoned examples."
+  },
+  {
+    "id": "bb2-evidence",
+    "visualFamilies": [
+      "artifact",
+      "ledger"
+    ],
+    "staticAnchor": "bb2-evidence-teaching-object",
+    "activityAnchor": "bb2-evidence-visual-lab",
+    "states": [
+      {
+        "key": "delivery",
+        "label": "3日：納品済み",
+        "reason": "商品を渡したため、売上と売掛金を記録します。納品書はこの引渡しを確かめる資料です。"
+      },
+      {
+        "key": "invoice",
+        "label": "5日：請求書を送る",
+        "reason": "同じ販売の請求書です。既に記録した代金を知らせるため、売掛金をさらに18,000円増やしません。"
+      },
+      {
+        "key": "payment",
+        "label": "10日：預金で回収",
+        "reason": "入金資料から回収を確かめ、売掛金を減らします。ここで売上を再計上せず、資産を売掛金から普通預金へ替えます。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "証ひょうの「取引先」は売買や支払いの相手、「受領」は物やお金を受け取ったことを指します。請求書は支払いを求める資料であり、それだけで支払済みとはいえません。帳簿へ入れる事実を決めるときは、書類の名称に加えて、商品の受取りや金銭の受渡しが実際に済んだかを確かめます。"
+  },
+  {
+    "id": "bb2-cash",
+    "visualFamilies": [
+      "artifact",
+      "graph"
+    ],
+    "staticAnchor": "bb2-cash-teaching-object",
+    "activityAnchor": "bb2-cash-visual-lab",
+    "states": [
+      {
+        "key": "receive",
+        "label": "他店の小切手を受取",
+        "reason": "直ちに換金できる他人振出しの小切手を、売掛金回収として受け取った条件です。現金が10,000円増え、売掛金は同額減ります。"
+      },
+      {
+        "key": "deposit",
+        "label": "現金を当座預金へ預入",
+        "reason": "預けた10,000円は店頭の現金から当座預金へ移ります。資産全体が10,000円増えたわけではありません。"
+      },
+      {
+        "key": "issue",
+        "label": "自店の小切手で支払",
+        "reason": "買掛金の支払いとして自店が小切手を振り出した条件です。当座預金を減らし、現金勘定は動かしません。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "小切手は、振り出した人が銀行に支払いを委託するための証券です。この章の「振出し」は自店がその小切手を作って相手に渡すこと、「受取り」は他人が振り出した小切手を自店が受け取ることです。どちらも紙を扱いますが、自店の現金と当座預金のどちらが変わるかは、誰が振り出したかで区別します。"
+  },
+  {
+    "id": "bb2-sales",
+    "visualFamilies": [
+      "scene",
+      "ledger"
+    ],
+    "staticAnchor": "bb2-sales-teaching-object",
+    "activityAnchor": "bb2-sales-visual-lab",
+    "states": [
+      {
+        "key": "buyer",
+        "label": "買い手が引取り運賃負担",
+        "reason": "仕入商品を引き取るための当店負担の運賃を仕入に含める条件です。商品代の未払と運賃の現金払いは別の決済です。"
+      },
+      {
+        "key": "seller",
+        "label": "売り手が発送費負担",
+        "reason": "販売代金は売上24,000円です。当店負担で払った発送費2,000円を別に記録し、売上から直接差し引きません。"
+      },
+      {
+        "key": "no-freight",
+        "label": "売り手は送料を負担しない",
+        "reason": "当店は送料を払わず、立替えもしていない条件です。売り手の帳簿に発送費や現金の減少は生じません。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "Existing continuous explanations and worked cases retained after novice reading review; new teaching visuals reinforce adjacent reasoned examples."
+  },
+  {
+    "id": "bb2-sales-returns",
+    "visualFamilies": [
+      "scene",
+      "graph"
+    ],
+    "staticAnchor": "bb2-sales-returns-teaching-object",
+    "activityAnchor": "bb2-sales-returns-visual-lab",
+    "states": [
+      {
+        "key": "small",
+        "label": "返品額3,000円",
+        "reason": "未回収5,000円から返品3,000円を引き、売掛金が2,000円残ります。まだ受け取っていない代金の減額なので現金を返しません。"
+      },
+      {
+        "key": "equal",
+        "label": "返品額5,000円",
+        "reason": "返品額が未回収額と一致するため、売掛金を全額減らします。現金の返金はありません。"
+      },
+      {
+        "key": "large",
+        "label": "返品額8,000円",
+        "reason": "売掛金を減らせるのは5,000円までです。超える3,000円は受取済みの代金を現金で返し、売上の取消しは合計8,000円になります。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "Existing continuous explanations and worked cases retained after novice reading review; new teaching visuals reinforce adjacent reasoned examples."
+  },
+  {
+    "id": "bb2-trade-case",
+    "visualFamilies": [
+      "ledger",
+      "graph"
+    ],
+    "staticAnchor": "bb2-trade-case-teaching-object",
+    "activityAnchor": "bb2-trade-case-visual-lab",
+    "states": [
+      {
+        "key": "delivery",
+        "label": "6日：商品を渡した後",
+        "reason": "現金8,000円と売掛金28,000円を合わせると売上36,000円です。"
+      },
+      {
+        "key": "return",
+        "label": "8日：返品を受けた後",
+        "reason": "売上と売掛金を7,000円ずつ減らします。差引売上29,000円は、受取済み8,000円と売掛金21,000円の合計です。"
+      },
+      {
+        "key": "collect",
+        "label": "18日：振込を受けた後",
+        "reason": "現金8,000円と普通預金13,000円で21,000円回収済みです。売掛金8,000円を足すと差引売上29,000円へ戻ります。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "Existing continuous explanations and worked cases retained after novice reading review; new teaching visuals reinforce adjacent reasoned examples."
+  },
+  {
+    "id": "bb2-subsidiary-ledgers",
+    "visualFamilies": [
+      "ledger",
+      "graph"
+    ],
+    "staticAnchor": "bb2-subsidiary-ledgers-teaching-object",
+    "activityAnchor": "bb2-subsidiary-ledgers-visual-lab",
+    "states": [
+      {
+        "key": "correct",
+        "label": "正しい相手先へ記入",
+        "reason": "合計26,000円です。販売・回収をそれぞれ正しい相手先へ記入した状態です。"
+      },
+      {
+        "key": "wrong-customer",
+        "label": "7,000円の回収先を誤記",
+        "reason": "みなと店の回収7,000円をあおい店から減らすと、合計26,000円は変わりません。振込人名と対象請求書で内訳を直します。"
+      },
+      {
+        "key": "missing",
+        "label": "補助簿だけ回収が未記入",
+        "reason": "補助簿でみなと店の回収7,000円を記入し忘れた条件です。合計33,000円となり、総勘定元帳26,000円とも差が出ます。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "Existing continuous explanations and worked cases retained after novice reading review; new teaching visuals reinforce adjacent reasoned examples."
+  },
+  {
+    "id": "bb2-voucher-control",
+    "visualFamilies": [
+      "artifact",
+      "ledger"
+    ],
+    "staticAnchor": "bb2-voucher-control-teaching-object",
+    "activityAnchor": "bb2-voucher-control-visual-lab",
+    "states": [
+      {
+        "key": "not-posted",
+        "label": "5,000円の伝票は未記帳",
+        "reason": "誤った5,000円を帳簿へ入れていないので、反対仕訳も不要です。再発行した3,500円だけを集計します。"
+      },
+      {
+        "key": "posted-low",
+        "label": "すでに3,000円を記帳",
+        "reason": "科目と左右は正しく、金額が500円不足しています。不足分を同じ側に追加して、合計3,500円へ直します。"
+      },
+      {
+        "key": "posted-high",
+        "label": "すでに5,000円を記帳",
+        "reason": "すでに1,500円多く記帳されています。超過分を反対側へ記入し、費用と現金減少の両方を減らします。"
+      }
+    ],
+    "staticEquivalent": "details.bb-lab-static + complete state figures in initial HTML",
+    "meaningfulChange": "Represented account amounts, graph geometry or document/entry contents change; controls and captions not counted as extra visuals",
+    "proseChange": "Existing continuous explanations and worked cases retained after novice reading review; new teaching visuals reinforce adjacent reasoned examples."
+  }
+]

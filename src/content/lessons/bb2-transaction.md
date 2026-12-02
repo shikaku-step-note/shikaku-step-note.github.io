@@ -1,12 +1,95 @@
 ---
-{"stableId":"bb2-transaction","qualification":"boki-beginner","title":"簿記上の取引を見分け、8要素の動きを読む","description":"契約・注文と記録すべき取引を区別し、資産・負債・純資産・収益・費用の変化を8要素で整理します。現金取引、掛取引、損失、複合取引の理由を説明する練習を行います。","order":3,"minutes":99,"sample":false,"updated":"2026-11-18","unit":1,"syllabus":[1],"scopeLabel":"2026年度適用範囲・取引の意義、種類、8要素","subject":"basics","objectives":["簿記上の取引と、まだ記録しない出来事を区別する","取引を借方4要素・貸方4要素の組合せに分解する","複合取引でも借方と貸方の金額が一致する理由を説明する"],"prerequisite":"資産・負債・純資産の分類と、収益・費用の意味を確認してください。借方・貸方という名前はこのレッスンで導入します。","keywords":["取引","8要素","借方","貸方","複合取引","貸借平均"],"glossary":[{"term":"簿記上の取引","definition":"資産、負債、純資産などに変化を生じさせ、金額で記録する出来事"},{"term":"借方","definition":"仕訳や勘定で用いる左側の名称"},{"term":"貸方","definition":"仕訳や勘定で用いる右側の名称"},{"term":"取引の8要素","definition":"資産・負債・純資産の増減と、収益の発生・費用の発生を借貸に分けた8つの要素"},{"term":"単純取引","definition":"借方と貸方がそれぞれ一つの勘定で構成される取引"},{"term":"複合取引","definition":"借方または貸方に複数の勘定を用いる取引"},{"term":"貸借平均の原理","definition":"取引を正しく複式で記録すると借方合計と貸方合計が一致する性質"}],
-  "inlineGlossary": [{"id": "glossary-82a8936555", "term": "取引の8要素"}, {"id": "glossary-209e5a2c69", "term": "簿記上の取引"}, {"id": "glossary-d91c6282f4", "term": "複合取引"}, {"id": "glossary-f581cd4dd8", "term": "借方"}, {"id": "glossary-f022a82ad0", "term": "貸方"}]
+{
+  "stableId": "bb2-transaction",
+  "qualification": "boki-beginner",
+  "title": "簿記上の取引を見分け、8要素の動きを読む",
+  "description": "契約・注文と記録すべき取引を区別し、資産・負債・純資産・収益・費用の変化を8要素で整理します。現金取引、掛取引、損失、複合取引の理由を説明する練習を行います。",
+  "order": 3,
+  "minutes": 99,
+  "sample": false,
+  "updated": "2026-12-02",
+  "unit": 1,
+  "syllabus": [
+    1
+  ],
+  "scopeLabel": "2026年度適用範囲・取引の意義、種類、8要素",
+  "subject": "basics",
+  "objectives": [
+    "簿記上の取引と、まだ記録しない出来事を区別する",
+    "取引を借方4要素・貸方4要素の組合せに分解する",
+    "複合取引でも借方と貸方の金額が一致する理由を説明する"
+  ],
+  "prerequisite": "資産・負債・純資産の分類と、収益・費用の意味を確認してください。借方・貸方という名前はこのレッスンで導入します。",
+  "keywords": [
+    "取引",
+    "8要素",
+    "借方",
+    "貸方",
+    "複合取引",
+    "貸借平均"
+  ],
+  "glossary": [
+    {
+      "term": "簿記上の取引",
+      "definition": "資産、負債、純資産などに変化を生じさせ、金額で記録する出来事"
+    },
+    {
+      "term": "借方",
+      "definition": "仕訳や勘定で用いる左側の名称"
+    },
+    {
+      "term": "貸方",
+      "definition": "仕訳や勘定で用いる右側の名称"
+    },
+    {
+      "term": "取引の8要素",
+      "definition": "資産・負債・純資産の増減と、収益の発生・費用の発生を借貸に分けた8つの要素"
+    },
+    {
+      "term": "単純取引",
+      "definition": "借方と貸方がそれぞれ一つの勘定で構成される取引"
+    },
+    {
+      "term": "複合取引",
+      "definition": "借方または貸方に複数の勘定を用いる取引"
+    },
+    {
+      "term": "貸借平均の原理",
+      "definition": "取引を正しく複式で記録すると借方合計と貸方合計が一致する性質"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-82a8936555",
+      "term": "取引の8要素"
+    },
+    {
+      "id": "glossary-209e5a2c69",
+      "term": "簿記上の取引"
+    },
+    {
+      "id": "glossary-d91c6282f4",
+      "term": "複合取引"
+    },
+    {
+      "id": "glossary-f581cd4dd8",
+      "term": "借方"
+    },
+    {
+      "id": "glossary-f022a82ad0",
+      "term": "貸方"
+    }
+  ]
 }
 ---
 
 商品を注文すると、いつ、何を受け取る予定かが決まります。その時点で商品も代金も動かず、帳簿に記録する変化がまだ生じていなければ、この章の設例では注文を記録しません。商品が届いて代金を後で払う義務が生じたときには、金額を帳簿に書きます。こうして財産や支払義務などが変わり、その変化を金額で記録する出来事を**<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-209e5a2c69">簿記上の取引</a>**と呼びます。利益を増減させる収益や費用が生じたときも記録の対象です。
 
 一つの取引は、帳簿の左側と右側に分けて記入します。左側を**<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-f581cd4dd8">借方</a>**、右側を**<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-f022a82ad0">貸方</a>**といいます。この二つは記入欄の名前です。先に何が増え、何が減ったかを言葉で確かめてから、次の節で学ぶ決まりに沿って左右を決めます。
+
+<figure id="bb2-transaction-teaching-object" data-bb-visual-type="scene"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 258" width="720" height="516" role="img" aria-label="現金と備品を別の財産として見る。物の箱と代金資料を別々に示し、引渡しと受取り・支払を区別する。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="26" font-size="20" text-anchor="middle" font-weight="700">現金と備品を別の財産として見る</text><path d="M26 61h91v74H26Z M26 61l24-17h92l-25 17 M117 61l25-17v75l-25 16 M71 44v72" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><text x="74" y="99" font-size="19" text-anchor="middle">備品</text><path d="M206 65h121v66H206Z M206 80h121 M218 97h97 M218 115h59" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="266" y="56" font-size="17" text-anchor="middle">代金の資料</text><path d="M135 165h63m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="2"/><text x="75" y="198" font-size="18" text-anchor="middle">引渡し</text><text x="267" y="198" font-size="18" text-anchor="middle">受取り・支払</text><text x="180" y="235" font-size="17" text-anchor="middle">備品の動きと決済を別に確かめる</text></g></svg><figcaption>備品を購入した例では、代金の支払いと同時に店で使う財産を得ています。現金の減少だけを見て費用と決めません。</figcaption></figure>
+
+
 
 <span id="objective-1"></span>
 
@@ -92,6 +175,8 @@
 一つの取引で、借方または貸方に複数の勘定科目を使うことがあります。商品を仕入れ、代金の一部を現金で払い、残りを買掛けとすれば、仕入、現金、買掛金の三つを使います。借方が一科目、貸方が二科目でも構いません。合わせるべきなのは科目の数ではなく、左右の金額の合計です。
 
 同じ科目を分割して何度も書くより、一つの取引では必要に応じてまとめて表示します。たとえば現金を二口に分けて払っても、同じ仕訳の同じ側に記録する現金は合算して捉えます。問題の選択肢では、一部の金額だけが正しい仕訳を選ばないように、全体の合計を比べてください。
+
+<section class="bb-visual-lab" id="bb2-transaction-visual-lab" data-bb-lab aria-labelledby="bb2-transaction-visual-lab-heading"><h3 id="bb2-transaction-visual-lab-heading">資産が増えたとき、反対側に何が起きたか</h3><p>いずれも10,000円の出来事です。借方・貸方は記録する左右の名称で、資産の増加が常に利益を意味するわけではありません。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-transaction-visual-case-exchange"><input type="radio" name="bb2-transaction-visual-case" id="bb2-transaction-visual-case-exchange" value="exchange" data-bb-lab-choice checked>備品を現金で買う</label><label for="bb2-transaction-visual-case-loan"><input type="radio" name="bb2-transaction-visual-case" id="bb2-transaction-visual-case-loan" value="loan" data-bb-lab-choice>現金を借りる</label><label for="bb2-transaction-visual-case-fee"><input type="radio" name="bb2-transaction-visual-case" id="bb2-transaction-visual-case-fee" value="fee" data-bb-lab-choice>当月分の家賃を払う</label></fieldset><div data-bb-lab-state="exchange" data-bb-lab-label="備品を現金で買う" data-bb-lab-summary="この例では備品を資産として扱います。現金が備品へ替わるため、資産総額と純資産は変わりません。"><figure id="bb2-transaction-visual-state-exchange" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="720" height="360" role="img" aria-label="資産の入替え。借方は備品 10,000。貸方は現金 10,000。資産増加と資産減少" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">資産の入替え</text><path d="M10 40h340M180 40v106" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">備品 10,000</text><text x="198" y="95" font-size="16" text-anchor="start">現金 10,000</text><text x="180" y="168" font-size="16" text-anchor="middle">資産増加と資産減少</text></g></svg><figcaption>備品を現金で買う</figcaption></figure><p>この例では備品を資産として扱います。現金が備品へ替わるため、資産総額と純資産は変わりません。</p></div><div data-bb-lab-state="loan" data-bb-lab-label="現金を借りる" data-bb-lab-summary="現金は増えますが返済義務も増えます。収益の発生ではなく、資産と負債が同額増える組合せです。" hidden><figure id="bb2-transaction-visual-state-loan" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="720" height="360" role="img" aria-label="資産と負債の増加。借方は現金 10,000。貸方は借入金 10,000。資産増加と負債増加" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">資産と負債の増加</text><path d="M10 40h340M180 40v106" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">現金 10,000</text><text x="198" y="95" font-size="16" text-anchor="start">借入金 10,000</text><text x="180" y="168" font-size="16" text-anchor="middle">資産増加と負債増加</text></g></svg><figcaption>現金を借りる</figcaption></figure><p>現金は増えますが返済義務も増えます。収益の発生ではなく、資産と負債が同額増える組合せです。</p></div><div data-bb-lab-state="fee" data-bb-lab-label="当月分の家賃を払う" data-bb-lab-summary="当月の店の家賃を費用として記録する条件です。現金が減るとともに、費用の発生によって利益が減ります。" hidden><figure id="bb2-transaction-visual-state-fee" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="720" height="360" role="img" aria-label="費用と資産の減少。借方は支払家賃 10,000。貸方は現金 10,000。費用発生と資産減少" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">費用と資産の減少</text><path d="M10 40h340M180 40v106" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">支払家賃 10,000</text><text x="198" y="95" font-size="16" text-anchor="start">現金 10,000</text><text x="180" y="168" font-size="16" text-anchor="middle">費用発生と資産減少</text></g></svg><figcaption>当月分の家賃を払う</figcaption></figure><p>当月の店の家賃を費用として記録する条件です。現金が減るとともに、費用の発生によって利益が減ります。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>備品を現金で買う</dt><dd>この例では備品を資産として扱います。現金が備品へ替わるため、資産総額と純資産は変わりません。</dd><dt>現金を借りる</dt><dd>現金は増えますが返済義務も増えます。収益の発生ではなく、資産と負債が同額増える組合せです。</dd><dt>当月分の家賃を払う</dt><dd>当月の店の家賃を費用として記録する条件です。現金が減るとともに、費用の発生によって利益が減ります。</dd></dl></details></section>
 
 <span id="worked-3"></span>
 

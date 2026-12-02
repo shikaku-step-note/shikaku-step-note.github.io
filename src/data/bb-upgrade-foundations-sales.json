@@ -1,0 +1,1319 @@
+{
+  "lessons": {
+    "bb2-business": [
+      {
+        "id": "bb-upgrade-fs-business-1",
+        "prompt": "店の現金が23,000円、普通預金41,000円、商品16,000円、借入金28,000円です。店主の家計用の現金9,000円は店へ移していません。他の資産・負債がないとき、店の純資産は何円ですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "店の資産は23,000＋41,000＋16,000＝80,000円です。そこから借入金28,000円を引き、純資産は52,000円。家計用の9,000円を店の現金に含めません。",
+        "lesson": "bb2-business",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "52000"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-business-2",
+        "prompt": "店の現金が20,000円増え、同時に銀行への返済義務も20,000円増えました。この取引だけを記録した直後の変化として正しいものを選んでください。",
+        "options": [
+          "資産と純資産が20,000円ずつ増える",
+          "資産が増え、負債が減る",
+          "資産と負債が20,000円ずつ増え、純資産は変わらない",
+          "収益と純資産が20,000円ずつ増える"
+        ],
+        "answer": 2,
+        "explanation": "現金という資産と借入金という負債が同額増える取引です。純資産は資産から負債を引いた額なので変わりません。入金額をそのまま利益にしないようにします。",
+        "lesson": "bb2-business",
+        "field": "basics"
+      },
+      {
+        "id": "bb-upgrade-fs-business-3",
+        "prompt": "資産の総額が93,000円、負債が36,000円の店が、資産として扱う備品14,000円を現金で買いました。ほかの取引はありません。購入直後の純資産は何円ですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "現金14,000円が備品14,000円へ替わるため、資産総額93,000円は変わりません。負債も36,000円のままで、純資産は93,000−36,000＝57,000円です。",
+        "lesson": "bb2-business",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "57000"
+        ],
+        "strictNumber": true
+      }
+    ],
+    "bb2-profit": [
+      {
+        "id": "bb-upgrade-fs-profit-1",
+        "prompt": "当月の仕事を終えて得た売上は47,000円で、うち17,000円は翌月回収です。当月分の費用18,000円を払い、別に銀行から30,000円を借りました。他の収益・費用はありません。当月利益を円で求めてください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "仕事を終えた売上47,000円は、未回収の17,000円も当月収益です。借入れ30,000円は返済義務を伴う資金なので収益には含めず、47,000−18,000＝29,000円が利益となります。",
+        "lesson": "bb2-profit",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "29000"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-profit-2",
+        "prompt": "月初純資産は150,000円、月末純資産は163,000円でした。月中に追加元入れ24,000円、家計への引出し6,000円があり、ほかの直接の純資産変動はありません。当月の「損失額」を、正の金額で入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "損益は163,000−150,000−24,000＋6,000＝−5,000円です。追加元入れと引出しを除くと純資産は5,000円減っているため、求める損失額は5,000円です。",
+        "lesson": "bb2-profit",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "5000"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-profit-3",
+        "prompt": "「5月1日から5月31日までの収益と費用」を集め、利益や損失を示す表の名前を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "一定期間の収益・費用・損益を示すのは損益計算書です。貸借対照表は5月31日など、ある時点の資産・負債・純資産を示します。",
+        "lesson": "bb2-profit",
+        "field": "basics",
+        "input": "text",
+        "accepted": [
+          "損益計算書"
+        ]
+      }
+    ],
+    "bb2-transaction": [
+      {
+        "id": "bb-upgrade-fs-transaction-1",
+        "prompt": "販売用商品を注文しましたが、商品はまだ届かず、代金も手付金も払っていません。この章の通常の注文取引として適切な処理を選んでください。",
+        "options": [
+          "注文額を仕入と買掛金に記録する",
+          "この段階では仕訳せず、その後の受渡しや支払いを確かめる",
+          "注文額を現金の減少に記録する",
+          "注文額を費用と純資産の減少に記録する"
+        ],
+        "answer": 1,
+        "explanation": "注文だけで商品・代金の移動や記録すべき権利義務の変化がまだないという条件です。商品を受け取った日や手付金を払った日とは区別します。",
+        "lesson": "bb2-transaction",
+        "field": "basics"
+      },
+      {
+        "id": "bb-upgrade-fs-transaction-2",
+        "prompt": "借入元金26,000円と当月の利息800円を、合わせて現金で支払いました。借方に置く「費用の発生」は何円ですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "元金26,000円は借入金という負債の減少です。費用の発生は利息800円だけで、貸方には現金の減少26,800円を置きます。負債減少26,000円と費用800円を足すと左右が一致します。",
+        "lesson": "bb2-transaction",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "800"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-transaction-3",
+        "prompt": "現金9,000円で、資産として扱う備品を買いました。取引の8要素の組合せとして正しいものを選んでください。",
+        "options": [
+          "借方：費用の発生、貸方：資産の減少",
+          "借方：資産の増加、貸方：負債の増加",
+          "借方：資産の増加、貸方：収益の発生",
+          "借方：資産の増加、貸方：資産の減少"
+        ],
+        "answer": 3,
+        "explanation": "備品も現金も資産です。備品の増加を借方、現金の減少を貸方に記録します。この条件では費用を発生させず、資産の形が替わります。",
+        "lesson": "bb2-transaction",
+        "field": "basics"
+      }
+    ],
+    "bb2-journal": [
+      {
+        "id": "bb-upgrade-fs-journal-1",
+        "prompt": "商品38,000円を販売し、現金13,000円を受け取り、残りは後日回収することにしました。消費税は考えません。販売時の仕訳を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "販売額38,000円を売上へ記録します。借方は現金13,000円と、未回収の売掛金25,000円です。13,000＋25,000＝38,000円で、借方と貸方の合計が一致します。",
+        "lesson": "bb2-journal",
+        "field": "basics",
+        "input": "journal",
+        "journal": {
+          "accounts": [
+            "現金",
+            "売掛金",
+            "売上",
+            "普通預金",
+            "買掛金",
+            "仕入",
+            "支払手数料"
+          ],
+          "debits": [
+            {
+              "account": "現金",
+              "amount": 13000
+            },
+            {
+              "account": "売掛金",
+              "amount": 25000
+            }
+          ],
+          "credits": [
+            {
+              "account": "売上",
+              "amount": 38000
+            }
+          ]
+        },
+        "accepted": [
+          "{\"debits\":[{\"account\":\"現金\",\"amount\":13000},{\"account\":\"売掛金\",\"amount\":25000}],\"credits\":[{\"account\":\"売上\",\"amount\":38000}]}"
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-journal-2",
+        "prompt": "商品63,000円を仕入れ、現金18,000円を払い、残額は掛けです。帳簿には「仕入63,000円／現金45,000円、買掛金18,000円」とあります。左右の合計は一致しています。誤りの説明として適切なものを選んでください。",
+        "options": [
+          "仕入の金額を45,000円へ減らす必要がある",
+          "現金と買掛金に割り当てた金額が逆になっている",
+          "買掛金を借方へ移す必要がある",
+          "左右が一致しているため訂正するところはない"
+        ],
+        "answer": 1,
+        "explanation": "払った現金は18,000円、未払額は63,000−18,000＝45,000円です。貸方の二科目への配分が逆ですが、合計63,000円は同じです。貸借一致と取引内容の照合を別々に行います。",
+        "lesson": "bb2-journal",
+        "field": "basics"
+      },
+      {
+        "id": "bb-upgrade-fs-journal-3",
+        "prompt": "借入金12,000円を返済し、当月分の利息400円も現金で払いました。仕訳を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "借入金は負債なので、その減少12,000円を借方へ記録します。利息400円も費用の発生として借方です。貸方は実際に払った現金12,400円となります。",
+        "lesson": "bb2-journal",
+        "field": "basics",
+        "input": "journal",
+        "journal": {
+          "accounts": [
+            "借入金",
+            "支払利息",
+            "現金",
+            "普通預金",
+            "売掛金",
+            "買掛金",
+            "仕入",
+            "売上",
+            "支払手数料"
+          ],
+          "debits": [
+            {
+              "account": "借入金",
+              "amount": 12000
+            },
+            {
+              "account": "支払利息",
+              "amount": 400
+            }
+          ],
+          "credits": [
+            {
+              "account": "現金",
+              "amount": 12400
+            }
+          ]
+        },
+        "accepted": [
+          "{\"debits\":[{\"account\":\"借入金\",\"amount\":12000},{\"account\":\"支払利息\",\"amount\":400}],\"credits\":[{\"account\":\"現金\",\"amount\":12400}]}"
+        ]
+      }
+    ],
+    "bb2-foundations-case": [
+      {
+        "id": "bb-upgrade-fs-foundations-case-1",
+        "prompt": "月初の純資産は84,000円です。当月は追加元入れ15,000円、家計への引出し4,000円、利益9,000円がありました。ほかの純資産変動はなく、月末負債は31,000円です。月末資産はいくらですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "月末純資産は84,000＋15,000−4,000＋9,000＝104,000円です。資産＝負債＋純資産なので、31,000＋104,000＝135,000円となります。利益と元入れを別に足して確認します。",
+        "lesson": "bb2-foundations-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "135000"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-foundations-case-2",
+        "prompt": "当月の家賃7,200円を現金で払いましたが、仕訳が丸ごと漏れていました。現在の資産は70,000円、負債は25,000円です。この取引を正しく追加した後の純資産を円で求めてください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "修正前の純資産は70,000−25,000＝45,000円です。家賃の支払いで現金と利益が7,200円減るため、訂正後は37,800円。資産62,800円から負債25,000円を引いても37,800円です。",
+        "lesson": "bb2-foundations-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "37800"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-foundations-case-3",
+        "prompt": "売掛金を普通預金で回収した取引について、正しい説明を選んでください。",
+        "options": [
+          "資産の内訳が変わり、回収だけでは利益は変わらない",
+          "普通預金の増加額だけ当月利益が増える",
+          "売掛金が減った額だけ当月費用が増える",
+          "普通預金と負債が同額増える"
+        ],
+        "answer": 0,
+        "explanation": "売掛金を回収すると、受け取る権利がなくなり、代わりに普通預金が増えます。以前の販売の売上を再び記録しないため、今回の回収だけでは利益は変わりません。",
+        "lesson": "bb2-foundations-case",
+        "field": "basics"
+      }
+    ],
+    "bb2-ledger": [
+      {
+        "id": "bb-upgrade-fs-ledger-1",
+        "prompt": "現金元帳の借方合計48,000円には、前月繰越19,000円が含まれています。当月の現金受取額は何円ですか。ほかに借方記入はありません。",
+        "options": [],
+        "answer": 0,
+        "explanation": "借方合計48,000円は、前月から残っていた19,000円と当月の受取額の合計です。当月受取額は48,000−19,000＝29,000円。残高の出発点を当月の入金に含めません。",
+        "lesson": "bb2-ledger",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "29000"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-ledger-2",
+        "prompt": "ある仕入先への買掛金は、月初17,000円、当月の掛け仕入28,000円、当月支払19,000円です。返品などはありません。月末の買掛金残高を円で求めてください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "支払う義務は月初17,000円に掛け仕入28,000円を足し、支払い19,000円を引きます。17,000＋28,000−19,000＝26,000円の貸方残高です。",
+        "lesson": "bb2-ledger",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "26000"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-ledger-3",
+        "prompt": "「売掛金18,000円／売上18,000円」の仕訳を総勘定元帳へ転記します。売掛金勘定に記入する側として正しいものを選んでください。",
+        "options": [
+          "売上と同じ貸方へ18,000円",
+          "借方と貸方へ9,000円ずつ",
+          "仕訳と同じ借方へ18,000円",
+          "売上の残高から引き、売掛金元帳には書かない"
+        ],
+        "answer": 2,
+        "explanation": "売掛金は仕訳の借方なので、売掛金元帳でも借方へ18,000円を書きます。相手勘定の売上が貸方だからといって、売掛金まで貸方へ写しません。",
+        "lesson": "bb2-ledger",
+        "field": "basics"
+      }
+    ],
+    "bb2-evidence": [
+      {
+        "id": "bb-upgrade-fs-evidence-1",
+        "prompt": "以前の掛売上代金14,000円が、当店の普通預金へ振り込まれました。現金勘定は動きません。三伝票式で使う伝票の名前を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "借方は普通預金14,000円、貸方は売掛金14,000円です。現金勘定の入出金を伴わないため振替伝票を使います。日常語の「入金」と入金伝票の意味を分けます。",
+        "lesson": "bb2-evidence",
+        "field": "basics",
+        "input": "text",
+        "accepted": [
+          "振替伝票",
+          "振替"
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-evidence-2",
+        "prompt": "3日の納品書と6日の請求書は、同じ商品58,200円の販売を示しています。売上は引渡し時に記録し、返品はありません。この二枚に対応する売上の合計は何円ですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "二枚は同じ一件の販売について、引渡しと請求を示しています。販売は一回なので58,200円です。書類の枚数に応じて二回分116,400円を計上しません。",
+        "lesson": "bb2-evidence",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "58200"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-evidence-3",
+        "prompt": "商品29,000円を販売し、その場で現金9,000円を受け取り、残りは掛けとしました。消費税は考えません。取引全体の仕訳を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "借方は現金9,000円と売掛金20,000円、貸方は売上29,000円です。三伝票式で分割する場合も、現金部分と掛け部分の合計がこの仕訳に一致するか確かめます。",
+        "lesson": "bb2-evidence",
+        "field": "basics",
+        "input": "journal",
+        "journal": {
+          "accounts": [
+            "現金",
+            "売掛金",
+            "売上",
+            "普通預金",
+            "買掛金",
+            "仕入",
+            "支払手数料"
+          ],
+          "debits": [
+            {
+              "account": "現金",
+              "amount": 9000
+            },
+            {
+              "account": "売掛金",
+              "amount": 20000
+            }
+          ],
+          "credits": [
+            {
+              "account": "売上",
+              "amount": 29000
+            }
+          ]
+        },
+        "accepted": [
+          "{\"debits\":[{\"account\":\"現金\",\"amount\":9000},{\"account\":\"売掛金\",\"amount\":20000}],\"credits\":[{\"account\":\"売上\",\"amount\":29000}]}"
+        ]
+      }
+    ],
+    "bb2-cash": [
+      {
+        "id": "bb-upgrade-fs-cash-1",
+        "prompt": "現金の開始残高は24,000円です。売掛金回収として直ちに換金できる他人振出しの小切手11,000円を受け取り、現金8,000円を普通預金へ預け入れました。他の取引がないとき、現金勘定の残高は何円ですか。2026年度の現行範囲の条件で答えてください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "他人振出しの小切手11,000円を現金として受け取り、預入れで現金が8,000円減ります。24,000＋11,000−8,000＝27,000円です。預金へ移した額を現金にも残さないようにします。",
+        "lesson": "bb2-cash",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "27000"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-cash-2",
+        "prompt": "手元の現金15,000円を普通預金へ預け入れました。仕訳を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "現金という資産が減り、普通預金という資産が増えます。借方は普通預金15,000円、貸方は現金15,000円です。外部からの新しい収益ではありません。",
+        "lesson": "bb2-cash",
+        "field": "basics",
+        "input": "journal",
+        "journal": {
+          "accounts": [
+            "普通預金",
+            "現金",
+            "売掛金",
+            "買掛金",
+            "仕入",
+            "売上",
+            "支払手数料"
+          ],
+          "debits": [
+            {
+              "account": "普通預金",
+              "amount": 15000
+            }
+          ],
+          "credits": [
+            {
+              "account": "現金",
+              "amount": 15000
+            }
+          ]
+        },
+        "accepted": [
+          "{\"debits\":[{\"account\":\"普通預金\",\"amount\":15000}],\"credits\":[{\"account\":\"現金\",\"amount\":15000}]}"
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-cash-3",
+        "prompt": "当店が振り出した小切手で、買掛金16,000円を支払いました。2026年度の現行範囲で、この支払時に減らす資産の科目を選んでください。",
+        "options": [
+          "現金",
+          "当座預金",
+          "売掛金",
+          "定期預金"
+        ],
+        "answer": 1,
+        "explanation": "自店が振り出す小切手による支払いでは当座預金を減らします。他人振出しの小切手を受け取ったときの現金とは区別します。借方は買掛金、貸方は当座預金です。",
+        "lesson": "bb2-cash",
+        "field": "basics"
+      }
+    ],
+    "bb2-sales": [
+      {
+        "id": "bb-upgrade-fs-sales-1",
+        "prompt": "商品代34,000円を掛けで仕入れ、当店負担の引取り運賃1,800円を現金で払いました。三分法、消費税なしです。この取引で借方に記録する仕入の合計は何円ですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "仕入商品を引き取るための当店負担の運賃を含め、34,000＋1,800＝35,800円です。商品代の買掛金34,000円と、運賃の現金払い1,800円を貸方へ分けます。",
+        "lesson": "bb2-sales",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "35800"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-sales-2",
+        "prompt": "商品46,000円を掛けで販売し、当店負担の発送費2,500円を運送会社へ現金で払いました。消費税なしです。この販売で記録する売上はいくらですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "売上は商品代の46,000円です。店が負担する発送費2,500円は別の費用であり、売上を43,500円へ直接減らしません。利益を求めるには、さらに商品の原価などの条件も必要です。",
+        "lesson": "bb2-sales",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "46000"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-sales-3",
+        "prompt": "商品51,000円を仕入れ、現金17,000円を払い、残りは掛けにしました。三分法を使い、送料・消費税はありません。仕訳を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "仕入は商品の全額51,000円です。支払った17,000円を現金の減少、未払い34,000円を買掛金の増加として貸方に分けます。",
+        "lesson": "bb2-sales",
+        "field": "basics",
+        "input": "journal",
+        "journal": {
+          "accounts": [
+            "仕入",
+            "現金",
+            "買掛金",
+            "普通預金",
+            "売掛金",
+            "売上",
+            "支払手数料"
+          ],
+          "debits": [
+            {
+              "account": "仕入",
+              "amount": 51000
+            }
+          ],
+          "credits": [
+            {
+              "account": "現金",
+              "amount": 17000
+            },
+            {
+              "account": "買掛金",
+              "amount": 34000
+            }
+          ]
+        },
+        "accepted": [
+          "{\"debits\":[{\"account\":\"仕入\",\"amount\":51000}],\"credits\":[{\"account\":\"現金\",\"amount\":17000},{\"account\":\"買掛金\",\"amount\":34000}]}"
+        ]
+      }
+    ],
+    "bb2-sales-returns": [
+      {
+        "id": "bb-upgrade-fs-sales-returns-1",
+        "prompt": "販売代金42,000円のうち36,000円を回収済みです。商品9,500円分の返品を受け、返品額を未回収代金から先に差し引き、残りを現金で返します。現金返金はいくらですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "返品直前の売掛金は42,000−36,000＝6,000円です。その全額を減らしても返品額9,500円に3,500円足りないので、3,500円を現金で返します。売上の取消しは9,500円全額です。",
+        "lesson": "bb2-sales-returns",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "3500"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-sales-returns-2",
+        "prompt": "商品代48,000円を現金で仕入れ、当店負担の引取り運賃2,400円も現金で払いました。商品代12,000円分を返品して同額の現金返金を受け、運賃の返金はありません。三分法、消費税なしです。仕入の差引額を円で求めてください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "当初の仕入は48,000＋2,400＝50,400円。返品12,000円を引くと38,400円です。返金されない運賃まで取り消さないようにします。",
+        "lesson": "bb2-sales-returns",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "38400"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-sales-returns-3",
+        "prompt": "商品10,000円分の返品を受けた売り手です。返品額のうち売掛金6,500円を減額し、残り3,500円を現金で返しました。消費税は考えません。返品時の仕訳を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "売上の取消し10,000円を借方に置き、貸方は売掛金6,500円と現金3,500円です。減らす権利と実際の返金を分け、合計が返品額に一致するか確かめます。",
+        "lesson": "bb2-sales-returns",
+        "field": "basics",
+        "input": "journal",
+        "journal": {
+          "accounts": [
+            "売上",
+            "売掛金",
+            "現金",
+            "普通預金",
+            "買掛金",
+            "仕入",
+            "支払手数料"
+          ],
+          "debits": [
+            {
+              "account": "売上",
+              "amount": 10000
+            }
+          ],
+          "credits": [
+            {
+              "account": "売掛金",
+              "amount": 6500
+            },
+            {
+              "account": "現金",
+              "amount": 3500
+            }
+          ]
+        },
+        "accepted": [
+          "{\"debits\":[{\"account\":\"売上\",\"amount\":10000}],\"credits\":[{\"account\":\"売掛金\",\"amount\":6500},{\"account\":\"現金\",\"amount\":3500}]}"
+        ]
+      }
+    ],
+    "bb2-trade-case": [
+      {
+        "id": "bb-upgrade-fs-trade-case-1",
+        "prompt": "月初売掛金は6,000円。当月は商品27,000円を掛けで引き渡し、同じ納品について請求書も送りました。返品4,500円は掛代金から減額し、別に普通預金で13,000円を回収しました。ほかの取引・消費税はありません。月末売掛金は何円ですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "6,000＋27,000−4,500−13,000＝15,500円です。請求書は同じ販売の請求なので、売上や売掛金の増加を追加しません。",
+        "lesson": "bb2-trade-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "15500"
+        ],
+        "strictNumber": true
+      },
+      {
+        "id": "bb-upgrade-fs-trade-case-2",
+        "prompt": "得意先甲の売掛金を5,000円少なく、得意先乙を5,000円多く記録しています。総勘定元帳の売掛金総額は正しく、ほかの誤りはありません。訂正の対象として適切なものを選んでください。",
+        "options": [
+          "売上を5,000円追加する",
+          "現金を5,000円追加する",
+          "得意先ごとの内訳を直し、売掛金総額は変えない",
+          "両方の残高から5,000円ずつ引く"
+        ],
+        "answer": 2,
+        "explanation": "一方の残高が少なく、他方が同額多いため、総額は変わりません。原資料で回収先などの対応を確定し、得意先元帳の内訳を訂正します。総額が正しい勘定に新たな売上や回収を作りません。",
+        "lesson": "bb2-trade-case",
+        "field": "basics"
+      },
+      {
+        "id": "bb-upgrade-fs-trade-case-3",
+        "prompt": "以前の商品仕入に対応する買掛金22,000円のうち、14,000円を普通預金から支払いました。今回、新しい商品は受け取っていません。支払時の仕訳を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "借方は買掛金14,000円、貸方は普通預金14,000円です。支払義務が減る取引で、新しい仕入ではありません。支払い後の買掛金は8,000円残ります。",
+        "lesson": "bb2-trade-case",
+        "field": "basics",
+        "input": "journal",
+        "journal": {
+          "accounts": [
+            "買掛金",
+            "普通預金",
+            "現金",
+            "売掛金",
+            "仕入",
+            "売上",
+            "支払手数料"
+          ],
+          "debits": [
+            {
+              "account": "買掛金",
+              "amount": 14000
+            }
+          ],
+          "credits": [
+            {
+              "account": "普通預金",
+              "amount": 14000
+            }
+          ]
+        },
+        "accepted": [
+          "{\"debits\":[{\"account\":\"買掛金\",\"amount\":14000}],\"credits\":[{\"account\":\"普通預金\",\"amount\":14000}]}"
+        ]
+      }
+    ],
+    "bb2-subsidiary-ledgers": [
+      {
+        "id": "bb-upgrade-fs-subsidiary-ledgers-1",
+        "prompt": "A店の月初売掛金9,000円、当月掛売上23,000円、回収15,000円です。返品はありません。A店の月末残高を円で求めてください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "9,000＋23,000−15,000＝17,000円です。月初から残る権利に当月の発生を足し、回収で消えた権利を引きます。",
+        "lesson": "bb2-subsidiary-ledgers",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "17000"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          0
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-subsidiary-ledgers-2",
+        "prompt": "仕入先Bへの買掛金は月初11,000円、当月掛仕入26,000円、当月支払20,000円です。他の取引はありません。月末残高はいくらですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "11,000＋26,000−20,000＝17,000円の支払義務が残ります。負債の増加は掛仕入、減少は支払いです。",
+        "lesson": "bb2-subsidiary-ledgers",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "17000"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          0
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-subsidiary-ledgers-3",
+        "prompt": "正しい月末残高はA店18,000円、B店12,000円です。B店の回収4,000円を、補助簿だけA店の欄で減らしていました。この誤記を含むA店残高は何円ですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "A店では本来減らさない4,000円まで差し引いたので、18,000−4,000＝14,000円です。B店は逆に16,000円となり、合計30,000円は変わりません。",
+        "lesson": "bb2-subsidiary-ledgers",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "14000"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          1
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-subsidiary-ledgers-4",
+        "prompt": "売掛金の総勘定元帳残高が、得意先元帳の残高合計より6,000円多くなっています。この差額だけから確実に言えることを選んでください。",
+        "options": [
+          "補助簿の掛売上が必ず6,000円漏れている",
+          "必ず現金の入金を6,000円忘れている",
+          "必ず総勘定元帳が正しい",
+          "差があることは分かるが、原因は原資料との照合が必要である"
+        ],
+        "answer": 3,
+        "explanation": "差額は候補を絞る手掛かりです。補助簿の販売漏れや回収重複、総勘定元帳側の誤りなど複数の原因で同じ差が生じます。元の資料と記入を照合して原因を確定します。",
+        "lesson": "bb2-subsidiary-ledgers",
+        "field": "basics",
+        "objectives": [
+          1
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-subsidiary-ledgers-5",
+        "prompt": "総勘定元帳の売掛金と得意先別合計が一致しています。それでも調べる必要がある誤りを選んでください。",
+        "options": [
+          "回収を減らす相手先をA店とB店で取り違えた",
+          "補助簿だけで販売一件を記入せず、他の誤りはない",
+          "総勘定元帳だけで回収一件を記入せず、他の誤りはない",
+          "両方の帳簿が正しい同一時点を示している"
+        ],
+        "answer": 0,
+        "explanation": "A店の回収をB店に記入しても、売掛金全体の減少額は同じです。相手先別の請求額は誤ったままなので、振込人名や対象請求書を原資料で確かめます。",
+        "lesson": "bb2-subsidiary-ledgers",
+        "field": "basics",
+        "objectives": [
+          2
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-subsidiary-ledgers-6",
+        "prompt": "ある得意先の正しい月末残高は21,000円です。補助簿だけで7,000円の販売を一件書き忘れ、別の7,000円の回収も一件書き忘れました。ほかの誤りはありません。補助簿に表示される月末残高は何円ですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "販売漏れでは残高が7,000円少なく、回収漏れでは7,000円多くなるので、誤りが打ち消し合い21,000円のままです。残高の一致だけでは、発生額・回収額がそれぞれ正しいと確認できません。",
+        "lesson": "bb2-subsidiary-ledgers",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "21000"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          2
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-subsidiary-ledgers-7",
+        "prompt": "得意先の月末残高は14,000円、当月回収は18,000円、当月掛売上は25,000円です。返品はなく、月初残高以外に必要な資料はそろっています。月初残高を円で求めてください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "月初＋25,000−18,000＝14,000なので、月初は14,000−25,000＋18,000＝7,000円です。7,000＋25,000−18,000＝14,000と戻して検算します。",
+        "lesson": "bb2-subsidiary-ledgers",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "7000"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          0
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-subsidiary-ledgers-8",
+        "prompt": "仕入先元帳に同一振込番号の支払い8,000円が二回あり、実際の振込は一回でした。総勘定元帳は一回だけ正しく記録しています。適切な修正を選んでください。",
+        "options": [
+          "普通預金を8,000円追加して支払う",
+          "補助簿の重複支払いを取り消し、総勘定元帳は変更しない",
+          "仕入を8,000円追加する",
+          "買掛金の正しい総勘定元帳も8,000円減らす"
+        ],
+        "answer": 1,
+        "explanation": "誤りは補助簿だけで支払額を二度減らしたことです。余分な一回を取り消すと買掛金の内訳が8,000円増え、正しい総額へ戻ります。銀行への支払いを新しく作りません。",
+        "lesson": "bb2-subsidiary-ledgers",
+        "field": "basics",
+        "objectives": [
+          1,
+          2
+        ]
+      }
+    ],
+    "bb2-voucher-control": [
+      {
+        "id": "bb-upgrade-fs-voucher-control-1",
+        "prompt": "営業開始時の現金15,000円です。当日は現金売上9,000円、掛売上7,000円、当月家賃の現金払い2,000円だけでした。各有効伝票は一回ずつ記帳します。終了時現金は何円ですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "現金を増やすのは現金売上9,000円だけです。15,000＋9,000−2,000＝22,000円。掛売上7,000円は売掛金を増やし、現金には加えません。",
+        "lesson": "bb2-voucher-control",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "22000"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          1
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-voucher-control-2",
+        "prompt": "現金払いの通信費を誤って6,800円の伝票にしましたが、記帳前に取り消し、正しい4,800円の伝票を再発行しました。他の取引はありません。日計表で集計する通信費はいくらですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "未記帳で取り消した6,800円を集計せず、有効な4,800円だけを使います。二枚の紙があっても、実際の支払いは一回です。",
+        "lesson": "bb2-voucher-control",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "4800"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-voucher-control-3",
+        "prompt": "当月分の広告料5,700円を現金で支払い、すでに「広告宣伝費5,000円／現金5,000円」と記帳しました。不足額だけを追加する訂正仕訳を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "正しい5,700円と記帳済み5,000円の差700円を、元と同じ側へ追加します。借方広告宣伝費700円、貸方現金700円です。5,700円全額を追加すると二重になります。",
+        "lesson": "bb2-voucher-control",
+        "field": "basics",
+        "input": "journal",
+        "journal": {
+          "accounts": [
+            "広告宣伝費",
+            "現金",
+            "普通預金",
+            "売掛金",
+            "買掛金",
+            "仕入",
+            "売上",
+            "支払手数料"
+          ],
+          "debits": [
+            {
+              "account": "広告宣伝費",
+              "amount": 700
+            }
+          ],
+          "credits": [
+            {
+              "account": "現金",
+              "amount": 700
+            }
+          ]
+        },
+        "accepted": [
+          "{\"debits\":[{\"account\":\"広告宣伝費\",\"amount\":700}],\"credits\":[{\"account\":\"現金\",\"amount\":700}]}"
+        ],
+        "objectives": [
+          2
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-voucher-control-4",
+        "prompt": "当月分の通信料4,200円を現金で払いましたが、「通信費6,000円／現金6,000円」と記帳済みです。超過額だけを取り消す訂正仕訳を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "通信費と現金減少を6,000−4,200＝1,800円ずつ減らします。借方現金1,800円、貸方通信費1,800円です。通算すると通信費借方4,200円、現金貸方4,200円になります。",
+        "lesson": "bb2-voucher-control",
+        "field": "basics",
+        "input": "journal",
+        "journal": {
+          "accounts": [
+            "現金",
+            "通信費",
+            "普通預金",
+            "売掛金",
+            "買掛金",
+            "仕入",
+            "売上",
+            "支払手数料"
+          ],
+          "debits": [
+            {
+              "account": "現金",
+              "amount": 1800
+            }
+          ],
+          "credits": [
+            {
+              "account": "通信費",
+              "amount": 1800
+            }
+          ]
+        },
+        "accepted": [
+          "{\"debits\":[{\"account\":\"現金\",\"amount\":1800}],\"credits\":[{\"account\":\"通信費\",\"amount\":1800}]}"
+        ],
+        "objectives": [
+          2
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-voucher-control-5",
+        "prompt": "有効な当日伝票は「現金8,000円／売上8,000円」「売掛金6,000円／売上6,000円」「支払家賃2,000円／現金2,000円」です。日計表の借方合計を円で求めてください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "借方は現金8,000円、売掛金6,000円、支払家賃2,000円で計16,000円です。貸方も売上14,000円と現金2,000円で16,000円になります。残高の差引額ではなく、借方全体を足します。",
+        "lesson": "bb2-voucher-control",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "16000"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          1
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-voucher-control-6",
+        "prompt": "現金元帳の借方には前日繰越16,000円と当日入金7,000円があります。当日出金は4,000円です。当日の伝票だけを集計した日計表で、現金の借方はいくらですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "当日の現金借方は当日入金7,000円です。前日繰越16,000円は残高の出発点で、当日の新しい取引として日計表へ足しません。終了時現金は19,000円ですが、問いは当日借方合計です。",
+        "lesson": "bb2-voucher-control",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "7000"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          1
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-voucher-control-7",
+        "prompt": "伝票一枚を、借方・貸方とも同じ金額で二重に日計表へ足しました。ほかの誤りはありません。この誤りに対する説明として正しいものを選んでください。",
+        "options": [
+          "借方合計だけが増えるので貸借不一致で必ず分かる",
+          "現金残高だけを見ればどんな伝票でも原因を確定できる",
+          "貸借一致は保たれるため、伝票番号や原資料との照合が必要になる",
+          "左右が一致するなら二重計上を直す必要はない"
+        ],
+        "answer": 2,
+        "explanation": "一枚の仕訳を丸ごと二度足すと、借方と貸方が同じだけ増えるため、貸借一致は保たれます。有効な伝票番号や元の証ひょうと照合し、同じ取引を二回集計していないか確かめます。",
+        "lesson": "bb2-voucher-control",
+        "field": "basics",
+        "objectives": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "bb-upgrade-fs-voucher-control-8",
+        "prompt": "訂正前の広告宣伝費借方合計は19,000円でした。その中の現金払い6,000円が誤りで、正しい額は4,500円です。超過分を正しく取り消した後の広告宣伝費はいくらですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "超過額6,000−4,500＝1,500円を広告宣伝費の貸方へ記録するので、差引費用は19,000−1,500＝17,500円です。すでに入っている6,000円へ正しい全額4,500円を足しません。",
+        "lesson": "bb2-voucher-control",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "17500"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          2
+        ]
+      }
+    ]
+  },
+  "unitReviews": {
+    "1": [
+      {
+        "id": "bb-upgrade-fs-foundations-case-review-1",
+        "prompt": "月初純資産は106,000円。当月の売上52,000円に対応する原価は問題指定で21,000円、ほかの費用は家賃9,000円と利息600円です。店主が18,000円元入れし、5,000円引き出しました。ほかの変動はありません。月末純資産を円で求めてください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "利益は52,000−21,000−9,000−600＝21,400円。月末純資産は106,000＋18,000−5,000＋21,400＝140,400円です。元入れ・引出しを損益から分け、利益を二重に加えないようにします。",
+        "lesson": "bb2-foundations-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "140400"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          2
+        ],
+        "targetObjectives": {
+          "bb2-foundations-case": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "bb-upgrade-fs-journal-review-2",
+        "prompt": "銀行から借りていた元金18,000円と当月の利息600円を普通預金から支払いました。仕訳を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "借入金18,000円の減少と支払利息600円の発生は借方です。預金から実際に出た18,600円を貸方普通預金へ記録します。",
+        "lesson": "bb2-journal",
+        "field": "basics",
+        "input": "journal",
+        "journal": {
+          "accounts": [
+            "借入金",
+            "支払利息",
+            "普通預金",
+            "現金",
+            "売掛金",
+            "買掛金",
+            "仕入",
+            "売上",
+            "支払手数料"
+          ],
+          "debits": [
+            {
+              "account": "借入金",
+              "amount": 18000
+            },
+            {
+              "account": "支払利息",
+              "amount": 600
+            }
+          ],
+          "credits": [
+            {
+              "account": "普通預金",
+              "amount": 18600
+            }
+          ]
+        },
+        "accepted": [
+          "{\"debits\":[{\"account\":\"借入金\",\"amount\":18000},{\"account\":\"支払利息\",\"amount\":600}],\"credits\":[{\"account\":\"普通預金\",\"amount\":18600}]}"
+        ],
+        "objectives": [
+          0,
+          1
+        ],
+        "targetObjectives": {
+          "bb2-journal": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "id": "bb-upgrade-fs-profit-review-3",
+        "prompt": "当月に仕事36,000円を完了し、現金受取20,000円、翌月回収16,000円です。先月売上の回収8,000円、借入金受入れ15,000円、当月家賃支払い7,000円もすべて現金でした。他の取引はありません。当月の現金純増加額は何円ですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "現金は20,000＋8,000＋15,000−7,000＝36,000円増えました。当月利益は36,000−7,000＝29,000円で、問いの現金増加額とは別です。翌月回収16,000円は現金へ足しません。",
+        "lesson": "bb2-profit",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "36000"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          1
+        ],
+        "targetObjectives": {
+          "bb2-profit": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "bb-upgrade-fs-transaction-review-4",
+        "prompt": "店の資産総額が77,000円、負債総額が32,000円です。店主が家計から10,000円を店へ元入れし、続けて借入元金5,000円を店の現金で返しました。他の取引はありません。最後の純資産は何円ですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "最初の純資産は77,000−32,000＝45,000円。元入れで10,000円増え55,000円です。借入元金返済は資産と負債を同額減らすため、純資産55,000円は変わりません。",
+        "lesson": "bb2-transaction",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "55000"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          1
+        ],
+        "targetObjectives": {
+          "bb2-transaction": [
+            1
+          ]
+        }
+      }
+    ],
+    "2": [
+      {
+        "id": "bb-upgrade-fs-trade-case-review-1",
+        "prompt": "得意先Cの月初売掛金は13,000円。掛売上32,000円の後、返品5,000円を掛代金から減らし、18,000円を回収しました。請求書は同じ販売について一枚発行済みです。消費税・他の取引はありません。Cの月末売掛金はいくらですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "13,000＋32,000−5,000−18,000＝22,000円です。請求書の発行で販売額をもう一度足さず、返品と回収を別々の減少として記録します。",
+        "lesson": "bb2-trade-case",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "22000"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          0,
+          2
+        ],
+        "targetObjectives": {
+          "bb2-trade-case": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "id": "bb-upgrade-fs-voucher-control-review-2",
+        "prompt": "消耗品を購入時に消耗品費で処理する条件です。実際の現金払いは2,800円でしたが、未記帳の伝票には3,800円とあり、取消し・再発行しています。正しい取引の仕訳を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "誤った3,800円はまだ記帳していないので、反対仕訳を作りません。有効な消耗品費2,800円／現金2,800円を記録します。",
+        "lesson": "bb2-voucher-control",
+        "field": "basics",
+        "input": "journal",
+        "journal": {
+          "accounts": [
+            "消耗品費",
+            "現金",
+            "普通預金",
+            "売掛金",
+            "買掛金",
+            "仕入",
+            "売上",
+            "支払手数料"
+          ],
+          "debits": [
+            {
+              "account": "消耗品費",
+              "amount": 2800
+            }
+          ],
+          "credits": [
+            {
+              "account": "現金",
+              "amount": 2800
+            }
+          ]
+        },
+        "accepted": [
+          "{\"debits\":[{\"account\":\"消耗品費\",\"amount\":2800}],\"credits\":[{\"account\":\"現金\",\"amount\":2800}]}"
+        ],
+        "objectives": [
+          0,
+          2
+        ],
+        "targetObjectives": {
+          "bb2-voucher-control": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "id": "bb-upgrade-fs-subsidiary-ledgers-review-3",
+        "prompt": "得意先Dの正しい売掛金残高は15,000円、Eは23,000円です。Eからの回収6,000円を補助簿だけDに誤記しました。総勘定元帳は正しいとします。誤った補助簿に表示されるEの残高はいくらですか。",
+        "options": [],
+        "answer": 0,
+        "explanation": "Eでは本来減らす回収6,000円を減らしていないため、23,000＋6,000＝29,000円です。Dは9,000円となり、合計38,000円は変わらないので、相手先の照合が必要です。",
+        "lesson": "bb2-subsidiary-ledgers",
+        "field": "basics",
+        "input": "number",
+        "accepted": [
+          "29000"
+        ],
+        "strictNumber": true,
+        "objectives": [
+          1
+        ],
+        "targetObjectives": {
+          "bb2-subsidiary-ledgers": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "bb-upgrade-fs-sales-returns-review-4",
+        "prompt": "商品代36,000円と当店負担の引取り運賃1,500円を現金で払って仕入れました。商品9,000円分を返品し、同額を普通預金で返してもらいました。運賃の返金はありません。三分法、消費税なしです。返品時の仕訳を入力してください。",
+        "options": [],
+        "answer": 0,
+        "explanation": "返金先は普通預金で、貸方は仕入の取消し9,000円です。運賃1,500円は返らないので今回の仕訳に含めません。差引仕入は36,000＋1,500−9,000＝28,500円となります。",
+        "lesson": "bb2-sales-returns",
+        "field": "basics",
+        "input": "journal",
+        "journal": {
+          "accounts": [
+            "普通預金",
+            "仕入",
+            "現金",
+            "売掛金",
+            "買掛金",
+            "売上",
+            "支払手数料"
+          ],
+          "debits": [
+            {
+              "account": "普通預金",
+              "amount": 9000
+            }
+          ],
+          "credits": [
+            {
+              "account": "仕入",
+              "amount": 9000
+            }
+          ]
+        },
+        "accepted": [
+          "{\"debits\":[{\"account\":\"普通預金\",\"amount\":9000}],\"credits\":[{\"account\":\"仕入\",\"amount\":9000}]}"
+        ],
+        "objectives": [
+          0,
+          2
+        ],
+        "targetObjectives": {
+          "bb2-sales-returns": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "id": "bb-upgrade-fs-subsidiary-recording-review",
+        "lesson": "bb2-subsidiary-ledgers",
+        "field": "basics",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "32000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "得意先甲の月初売掛金14,000円、乙は19,000円です。甲への掛売上22,000円、入金明細に乙と記された回収8,000円、甲の未回収商品に関する返品4,000円があり、他の増減はありません。甲の月末売掛金を円で求めてください。",
+        "explanation": "甲は14,000＋22,000−4,000＝32,000円です。乙の回収8,000円を甲から引きません。乙は19,000−8,000＝11,000円で、二社の残高合計は43,000円。全体の月初33,000円から33,000＋22,000−8,000−4,000＝43,000円と計算した総勘定元帳の残高へ照合できます。",
+        "objectives": [
+          0
+        ],
+        "targetObjectives": {
+          "bb2-subsidiary-ledgers": [
+            0
+          ]
+        }
+      },
+      {
+        "id": "bb-upgrade-fs-subsidiary-source-review",
+        "lesson": "bb2-subsidiary-ledgers",
+        "field": "basics",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "31000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "入金を記入した後の補助元帳は甲10,000円、乙24,000円、合計34,000円です。原資料の入金明細は甲から7,000円でしたが、補助元帳では乙からの回収として記入していました。総勘定元帳は正しいとします。原資料に合わせて直した後の乙の残高を円で求めてください。",
+        "explanation": "誤って減らした乙へ7,000円を戻し、24,000＋7,000＝31,000円です。同時に甲は10,000−7,000＝3,000円。3,000＋31,000＝34,000円と総額は変わりません。合計一致だけでなく、入金相手を原資料へ戻って照合します。",
+        "objectives": [
+          1,
+          2
+        ],
+        "targetObjectives": {
+          "bb2-subsidiary-ledgers": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "id": "bb-upgrade-fs-voucher-day-total-review",
+        "lesson": "bb2-voucher-control",
+        "field": "basics",
+        "input": "number",
+        "strictNumber": true,
+        "accepted": [
+          "19000"
+        ],
+        "options": [],
+        "answer": 0,
+        "prompt": "同じ日の有効な伝票は、現金売上12,000円、売掛金の現金回収7,000円、消耗品費の現金払い2,000円、通信費の現金払い4,100円です。通信費3,000円とした旧伝票は未記帳のまま取消し、4,100円で再発行済みです。この日の伝票日計表で現金勘定の借方合計を円で求めてください。",
+        "explanation": "現金が増えた12,000＋7,000＝19,000円が借方合計です。出金2,000＋4,100＝6,100円は貸方へ別に集めます。取消済み3,000円は含めず、純増12,900円を借方合計と取り違えないようにします。",
+        "objectives": [
+          1
+        ],
+        "targetObjectives": {
+          "bb2-voucher-control": [
+            1
+          ]
+        }
+      }
+    ]
+  }
+}

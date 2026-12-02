@@ -1,6 +1,56 @@
 ---
-{"stableId":"bb2-trade-case","qualification":"boki-beginner","title":"証ひょうから元帳までつなぐ売買の総合演習","description":"納品書、返品連絡、入金記録から仕訳と伝票を作り、得意先元帳と仕入先元帳を照合する日商簿記初級ユニット2の総合演習です。","order":11,"minutes":110,"sample":false,"updated":"2026-11-18","unit":2,"syllabus":[1,2],"scopeLabel":"2026年度適用範囲・帳簿、証ひょう、商品売買、現金預金の総合演習","subject":"basics","objectives":["資料を突き合わせて重複を除き、記録する日と伝票を決める","仕入・売上・返品・決済を仕訳し、必要な勘定へ転記する","取引先ごとの残高と総勘定元帳を照合し、誤りの場所を見付ける"],"prerequisite":"仕訳帳と元帳、証ひょうと伝票、現金と預金、三分法と返品の各レッスンを確認してください。","keywords":["簿記初級 総合問題","証ひょう 仕訳","得意先元帳 売掛金","仕入先元帳 買掛金","仕訳帳 総勘定元帳 転記"],"glossary":[],
-  "inlineGlossary": [{"id": "glossary-7521a51e1f", "term": "証ひょう", "definition": "取引の日付・金額・内容の根拠を確かめる書類です。"}, {"id": "glossary-da848a2092", "term": "売掛金", "definition": "商品を売った代金を後日受け取る権利を記録する資産の勘定です。"}, {"id": "glossary-1a072ce5bc", "term": "買掛金", "definition": "仕入れた商品代金を後日支払う義務を記録する負債の勘定です。"}, {"id": "glossary-445fdce417", "term": "仕訳", "definition": "取引の内容を借方と貸方に分けて記録することです。"}]
+{
+  "stableId": "bb2-trade-case",
+  "qualification": "boki-beginner",
+  "title": "証ひょうから元帳までつなぐ売買の総合演習",
+  "description": "納品書、返品連絡、入金記録から仕訳と伝票を作り、得意先元帳と仕入先元帳を照合する日商簿記初級ユニット2の総合演習です。",
+  "order": 13,
+  "minutes": 110,
+  "sample": false,
+  "updated": "2026-12-02",
+  "unit": 2,
+  "syllabus": [
+    1,
+    2
+  ],
+  "scopeLabel": "2026年度適用範囲・帳簿、証ひょう、商品売買、現金預金の総合演習",
+  "subject": "basics",
+  "objectives": [
+    "資料を突き合わせて重複を除き、記録する日と伝票を決める",
+    "仕入・売上・返品・決済を仕訳し、必要な勘定へ転記する",
+    "取引先ごとの残高と総勘定元帳を照合し、誤りの場所を見付ける"
+  ],
+  "prerequisite": "仕訳帳と元帳、証ひょうと伝票、現金と預金、三分法と返品の各レッスンを確認してください。",
+  "keywords": [
+    "簿記初級 総合問題",
+    "証ひょう 仕訳",
+    "得意先元帳 売掛金",
+    "仕入先元帳 買掛金",
+    "仕訳帳 総勘定元帳 転記"
+  ],
+  "glossary": [],
+  "inlineGlossary": [
+    {
+      "id": "glossary-7521a51e1f",
+      "term": "証ひょう",
+      "definition": "取引の日付・金額・内容の根拠を確かめる書類です。"
+    },
+    {
+      "id": "glossary-da848a2092",
+      "term": "売掛金",
+      "definition": "商品を売った代金を後日受け取る権利を記録する資産の勘定です。"
+    },
+    {
+      "id": "glossary-1a072ce5bc",
+      "term": "買掛金",
+      "definition": "仕入れた商品代金を後日支払う義務を記録する負債の勘定です。"
+    },
+    {
+      "id": "glossary-445fdce417",
+      "term": "仕訳",
+      "definition": "取引の内容を借方と貸方に分けて記録することです。"
+    }
+  ]
 }
 ---
 
@@ -31,6 +81,10 @@
 <span id="worked-1"></span>
 
 納品書R23と現金受領控えは、6日の同じ販売を別の面から示しています。納品書が示す販売額は36,000円、入金控えが示す回収済み額は8,000円。差額28,000円が売掛金です。12日の請求額は28,000−7,000＝21,000円。既に記録した販売と返品の差額なので、新しい売上にしません。18日には、請求した額のうち13,000円を回収しました。請求と入金を分けて読むと、どの日に売掛金を減らすかが決まります。
+
+<figure id="bb2-trade-case-teaching-object" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216" width="720" height="432" role="img" aria-label="そら店：売掛金の内訳。借方は6日 売上 28,000。貸方は8日 売上 7,000、18日 普通預金 13,000。残高 8,000円" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">そら店：売掛金の内訳</text><path d="M10 40h340M180 40v142" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">6日 売上 28,000</text><text x="198" y="95" font-size="16" text-anchor="start">8日 売上 7,000</text><text x="198" y="131" font-size="16"><tspan x="198">18日</tspan><tspan x="198" dy="18">普通預金 13,000</tspan></text><text x="180" y="204" font-size="16" text-anchor="middle">残高 8,000円</text></g></svg><figcaption>請求書を送った12日には、権利の増減はありません。相手先と番号を固定して、納品・返品・回収の各行をたどります。</figcaption></figure>
+
+<section class="bb-visual-lab" id="bb2-trade-case-visual-lab" data-bb-lab aria-labelledby="bb2-trade-case-visual-lab-heading"><h3 id="bb2-trade-case-visual-lab-heading">R23の記録を、段階ごとの未回収額で追う</h3><p>本文のそら店への販売R23を使います。商品代36,000円のうち販売時に現金8,000円を受け取り、返品7,000円、後日の振込13,000円という順に進みます。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-trade-case-visual-case-delivery"><input type="radio" name="bb2-trade-case-visual-case" id="bb2-trade-case-visual-case-delivery" value="delivery" data-bb-lab-choice checked>6日：商品を渡した後</label><label for="bb2-trade-case-visual-case-return"><input type="radio" name="bb2-trade-case-visual-case" id="bb2-trade-case-visual-case-return" value="return" data-bb-lab-choice>8日：返品を受けた後</label><label for="bb2-trade-case-visual-case-collect"><input type="radio" name="bb2-trade-case-visual-case" id="bb2-trade-case-visual-case-collect" value="collect" data-bb-lab-choice>18日：振込を受けた後</label></fieldset><div data-bb-lab-state="delivery" data-bb-lab-label="6日：商品を渡した後" data-bb-lab-summary="現金8,000円と売掛金28,000円を合わせると売上36,000円です。"><figure id="bb2-trade-case-visual-state-delivery" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236" width="720" height="472" role="img" aria-label="販売時の代金の内訳。受取済み8000円、売掛金残高28000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">販売時の代金の内訳</text><text x="15" y="55" font-size="17" text-anchor="start">受取済み</text><text x="343" y="55" font-size="17" text-anchor="end">8,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="72.89" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">売掛金残高</text><text x="343" y="133" font-size="17" text-anchor="end">28,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="255.11" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="228" font-size="15" text-anchor="start">0円</text><text x="344" y="228" font-size="15" text-anchor="end">上限 36,000円</text></g></svg><figcaption>6日：商品を渡した後</figcaption></figure><p>現金8,000円と売掛金28,000円を合わせると売上36,000円です。</p></div><div data-bb-lab-state="return" data-bb-lab-label="8日：返品を受けた後" data-bb-lab-summary="売上と売掛金を7,000円ずつ減らします。差引売上29,000円は、受取済み8,000円と売掛金21,000円の合計です。" hidden><figure id="bb2-trade-case-visual-state-return" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236" width="720" height="472" role="img" aria-label="返品後の代金の内訳。受取済み8000円、売掛金残高21000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">返品後の代金の内訳</text><text x="15" y="55" font-size="17" text-anchor="start">受取済み</text><text x="343" y="55" font-size="17" text-anchor="end">8,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="72.89" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">売掛金残高</text><text x="343" y="133" font-size="17" text-anchor="end">21,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="191.33" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="228" font-size="15" text-anchor="start">0円</text><text x="344" y="228" font-size="15" text-anchor="end">上限 36,000円</text></g></svg><figcaption>8日：返品を受けた後</figcaption></figure><p>売上と売掛金を7,000円ずつ減らします。差引売上29,000円は、受取済み8,000円と売掛金21,000円の合計です。</p></div><div data-bb-lab-state="collect" data-bb-lab-label="18日：振込を受けた後" data-bb-lab-summary="現金8,000円と普通預金13,000円で21,000円回収済みです。売掛金8,000円を足すと差引売上29,000円へ戻ります。" hidden><figure id="bb2-trade-case-visual-state-collect" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236" width="720" height="472" role="img" aria-label="回収後の代金の内訳。受取済み合計21000円、売掛金残高8000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">回収後の代金の内訳</text><text x="15" y="55" font-size="17" text-anchor="start">受取済み合計</text><text x="343" y="55" font-size="17" text-anchor="end">21,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="191.33" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">売掛金残高</text><text x="343" y="133" font-size="17" text-anchor="end">8,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="72.89" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="228" font-size="15" text-anchor="start">0円</text><text x="344" y="228" font-size="15" text-anchor="end">上限 36,000円</text></g></svg><figcaption>18日：振込を受けた後</figcaption></figure><p>現金8,000円と普通預金13,000円で21,000円回収済みです。売掛金8,000円を足すと差引売上29,000円へ戻ります。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>6日：商品を渡した後</dt><dd>現金8,000円と売掛金28,000円を合わせると売上36,000円です。</dd><dt>8日：返品を受けた後</dt><dd>売上と売掛金を7,000円ずつ減らします。差引売上29,000円は、受取済み8,000円と売掛金21,000円の合計です。</dd><dt>18日：振込を受けた後</dt><dd>現金8,000円と普通預金13,000円で21,000円回収済みです。売掛金8,000円を足すと差引売上29,000円へ戻ります。</dd></dl></details></section>
 
 <span id="objective-2"></span>
 

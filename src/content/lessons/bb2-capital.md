@@ -1,24 +1,87 @@
 ---
 {
-  "stableId":"bb2-capital","qualification":"boki-beginner","title":"追加元入・引出と事業主の所得税を資本金で記録する",
-  "description":"事業と事業主個人を分けて、追加元入、生活費の引出、所得税の支払いを処理します。資本金の増減と当月利益を混同せず、月次残高から元入額を逆算する練習をします。",
-  "order": 22,"minutes":85,"sample":false,"unit":5,"subject":"basics","syllabus":[2],"scopeLabel":"2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）","updated":"2026-11-18",
-  "objectives":["追加元入と事業の収益を区別して仕訳する","引出と事業主個人の所得税を資本金の減少として処理する","元入・引出の資料から資本金の残高と追加元入額を計算する"],
-  "prerequisite":"資産・負債・純資産と、収益・費用の違い、資本金の貸方増加を復習してください。",
-  "keywords":["資本金","追加元入","引出","所得税","純資産","事業と個人の区別"],
-  "glossary":[
-    {"term":"資本金","definition":"事業主が事業へ拠出した元手を記録する純資産の勘定。この初級教材では追加元入・引出もこの勘定で扱う。"},
-    {"term":"追加元入","definition":"すでに営んでいる事業に、事業主が個人の資金などを追加で拠出すること。事業の収益とは分ける。"},
-    {"term":"引出","definition":"事業主が生活費など個人の目的で、事業の財産を取り出すこと。この課では資本金の減少として記録する。"},
-    {"term":"事業主個人の所得税","definition":"事業主個人に課される所得税。事業用の資金から支払う場合、この課では事業の費用にせず資本金を減らす。"},
-    {"term":"純資産","definition":"資産総額から負債総額を引いた差額。資本金や事業活動による損益との関係を確認して読む。"},
-    {"term":"元入額と収益の違い","definition":"元入は事業主から事業への拠出で、収益は事業活動による成果を表すため、同じ入金でも区別する。"},
-    {"term":"資本金の月次増減","definition":"この課の条件で、資本金の当月の動きとして追加元入から個人目的の引出を差し引いた額。月末残高は月初資本金にこの増減額を加えて求める"}
+  "stableId": "bb2-capital",
+  "qualification": "boki-beginner",
+  "title": "追加元入・引出と事業主の所得税を資本金で記録する",
+  "description": "事業と事業主個人を分けて、追加元入、生活費の引出、所得税の支払いを処理します。資本金の増減と当月利益を混同せず、月次残高から元入額を逆算する練習をします。",
+  "order": 26,
+  "minutes": 100,
+  "sample": false,
+  "unit": 5,
+  "subject": "basics",
+  "syllabus": [
+    2
   ],
-  "inlineGlossary": [{"id": "glossary-98e0e7f9f5", "term": "事業主個人の所得税"}, {"id": "glossary-f0061d92a4", "term": "追加元入"}, {"id": "glossary-62c156bd6b", "term": "純資産"}, {"id": "glossary-0c3e7528a0", "term": "資本金"}, {"id": "glossary-b1d59f7b93", "term": "引出"}]
+  "scopeLabel": "2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）",
+  "updated": "2026-12-02",
+  "objectives": [
+    "追加元入と事業の収益を区別して仕訳する",
+    "引出と事業主個人の所得税を資本金の減少として処理する",
+    "元入・引出の資料から資本金の残高と追加元入額を計算する"
+  ],
+  "prerequisite": "資産・負債・純資産と、収益・費用の違い、資本金の貸方増加を復習してください。",
+  "keywords": [
+    "資本金",
+    "追加元入",
+    "引出",
+    "所得税",
+    "純資産",
+    "事業と個人の区別"
+  ],
+  "glossary": [
+    {
+      "term": "資本金",
+      "definition": "事業主が事業へ拠出した元手を記録する純資産の勘定。この初級教材では追加元入・引出もこの勘定で扱う。"
+    },
+    {
+      "term": "追加元入",
+      "definition": "すでに営んでいる事業に、事業主が個人の資金などを追加で拠出すること。事業の収益とは分ける。"
+    },
+    {
+      "term": "引出",
+      "definition": "事業主が生活費など個人の目的で、事業の財産を取り出すこと。この課では資本金の減少として記録する。"
+    },
+    {
+      "term": "事業主個人の所得税",
+      "definition": "事業主個人に課される所得税。事業用の資金から支払う場合、この課では事業の費用にせず資本金を減らす。"
+    },
+    {
+      "term": "純資産",
+      "definition": "資産総額から負債総額を引いた差額。資本金や事業活動による損益との関係を確認して読む。"
+    },
+    {
+      "term": "元入額と収益の違い",
+      "definition": "元入は事業主から事業への拠出で、収益は事業活動による成果を表すため、同じ入金でも区別する。"
+    },
+    {
+      "term": "資本金の月次増減",
+      "definition": "この課の条件で、資本金の当月の動きとして追加元入から個人目的の引出を差し引いた額。月末残高は月初資本金にこの増減額を加えて求める"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-98e0e7f9f5",
+      "term": "事業主個人の所得税"
+    },
+    {
+      "id": "glossary-f0061d92a4",
+      "term": "追加元入"
+    },
+    {
+      "id": "glossary-62c156bd6b",
+      "term": "純資産"
+    },
+    {
+      "id": "glossary-0c3e7528a0",
+      "term": "資本金"
+    },
+    {
+      "id": "glossary-b1d59f7b93",
+      "term": "引出"
+    }
+  ]
 }
 ---
-
 個人で商売を始めるとき、店主が自分のお金を事業に入れることがあります。このお金は、商品を売ったり、仕事を引き受けたりして得た代金とは出どころが違います。簿記初級で扱う個人事業の設例では、このように事業主が入れた元手を「<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-0c3e7528a0">資本金</a>」で記録します。開業した後で元手を追加するのが**<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-f0061d92a4">追加元入れ</a>**です。店主が事業用のお金を私用のために持ち出すことを**<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-b1d59f7b93">引出し</a>**といい、ここでは資本金を減らして記録します。
 
 入出金を見ただけでは、どの科目を使うかは決められません。店主が資金を追加すれば資本金が増え、販売して代金を受け取れば売上や売掛金の回収に関わり、銀行から借りれば返済義務が増えます。お金の出どころと、何のために受け渡したかを読んでから、事業の利益に含めるかを判断します。
@@ -76,6 +139,12 @@
 
 この二つの取引だけによる資本金の増加は120,000円です。商品の仕入に関する情報がないため、30,000円をそのまま利益と断定することはしません。売上高と利益の区別も残しておきます。入金の分類を正しくしてから、必要な費用資料を使って損益を計算します。
 
+
+
+同じ口座から出たお金でも、誰の何の負担かで相手勘定が変わります。金額欄を先に足す前に、目的欄と負担者欄を読み取ります。次の二つは同日に支払っても別の記録です。
+
+<figure id="bb2-capital-purpose-record" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 196" width="540" height="294" role="img" aria-label="支払依頼の見本"><g font-family="sans-serif" font-size="17" fill="currentColor"><rect x="12" y="4" width="336" height="182" rx="3" fill="var(--paper)" stroke="currentColor"/><text x="30" y="34" font-size="18" text-anchor="start">支払依頼の見本</text><text x="30" y="67" font-size="16" text-anchor="start">家計の生活費</text><text x="330" y="67" font-size="17" text-anchor="end">20,000円</text><path d="M30 77H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="109" font-size="16" text-anchor="start">店で使った当月家賃</text><text x="330" y="109" font-size="17" text-anchor="end">30,000円</text><path d="M30 119H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="171" font-size="15" text-anchor="start">前者は引出し、後者は事業費用</text></g></svg><figcaption>借方は資本金20,000円と支払家賃30,000円。預金の減少は合計50,000円です。</figcaption></figure>
+
 <span id="objective-2"></span>
 
 ## 個人目的の支払いは、事業の費用と分ける
@@ -105,6 +174,14 @@
 所得税の仕訳は、借方「資本金42,000」、貸方「普通預金42,000」です。固定資産税の仕訳は、借方「租税公課18,000」、貸方「普通預金18,000」です。預金は合計60,000円減りますが、当月費用は18,000円増え、資本金は42,000円減ります。
 
 ここで所得税を租税公課へ入れると費用が過大になります。また、すべてを資本金にすれば事業の固定資産税18,000円が費用から漏れます。支払元が同じ口座でも、税の対象と目的を読んで区別する必要があります。税額の計算自体はこの例で行わず、与えられた金額を処理します。
+
+
+
+元入れと引出しは、差し引く前の二つの額を残します。月初200,000円へ50,000円を追加し、20,000円を引き出すと、月末は230,000円です。純増30,000円を追加元入額50,000円と取り違えないようにします。
+
+<figure id="bb2-capital-capital-ledger" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" width="540" height="321" role="img" aria-label="資本金"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="180" y="26" font-size="18" text-anchor="middle">資本金</text><path d="M12 40H348 M180 40V179" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="65" font-size="17" text-anchor="start">借方</text><text x="196" y="65" font-size="17" text-anchor="start">貸方</text><text x="22" y="94" font-size="16" text-anchor="start">家計への引出し</text><text x="22" y="115" font-size="17" text-anchor="start">20,000円</text><text x="196" y="94" font-size="16" text-anchor="start">月初</text><text x="196" y="115" font-size="17" text-anchor="start">200,000円</text><text x="196" y="145" font-size="16" text-anchor="start">追加元入</text><text x="196" y="166" font-size="17" text-anchor="start">50,000円</text><text x="180" y="206" font-size="17" text-anchor="middle">貸方残高230,000円</text></g></svg><figcaption>資本金への追加50,000円と引出し20,000円を、別々の事実として記録します。</figcaption></figure>
+
+<figure id="bb2-capital-gross-versus-net" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 269" width="540" height="403.5" role="img" aria-label="元入れ・引出し・純増"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">元入れ・引出し・純増</text><text x="16" y="52" font-size="17" text-anchor="start">追加元入</text><text x="344" y="52" font-size="17" text-anchor="end">50,000円</text><rect x="16" y="64" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">家計への引出し</text><text x="344" y="121" font-size="17" text-anchor="end">20,000円</text><rect x="16" y="133" width="120.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="190" font-size="17" text-anchor="start">資本金の純増</text><text x="344" y="190" font-size="17" text-anchor="end">30,000円</text><rect x="16" y="202" width="180.000" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>月初200,000円から月末230,000円へ増えても、追加元入そのものは50,000円です。</figcaption></figure>
 
 <span id="objective-3"></span>
 
@@ -166,6 +243,10 @@
 <p data-guided-solution>資本金は8,500円増えました。途中の引出し4,200円を戻すと、追加で入れた金額は12,700円です。</p>
 </details>
 </section>
+
+
+<section class="bb-visual-lab" id="bb2-capital-visual-lab" data-bb-lab aria-labelledby="bb2-capital-visual-heading"><h3 id="bb2-capital-visual-heading">支払目的だけを変え、科目と利益を比べる</h3><p>独立した三つの条件を比べます。いずれも普通預金から10,000円を支払い、期首資本金は200,000円です。ほかの元入れ・引出しや資本金への利益振替はありません。</p><p>出金額が同じでも、相手科目と、その科目の増減は同じでしょうか。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-capital-case-0"><input type="radio" id="bb2-capital-case-0" name="bb2-capital-case" data-bb-lab-choice value="0" checked>家計の支払い</label><label for="bb2-capital-case-1"><input type="radio" id="bb2-capital-case-1" name="bb2-capital-case" data-bb-lab-choice value="1">事業の通信費</label><label for="bb2-capital-case-2"><input type="radio" id="bb2-capital-case-2" name="bb2-capital-case" data-bb-lab-choice value="2">借入元本の返済</label></fieldset><div data-bb-lab-state="0" data-bb-lab-label="家計の支払い" data-bb-lab-summary="借方資本金10,000円／貸方普通預金10,000円。"><figure id="bb2-capital-state-0" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 163" width="540" height="244.5" role="img" aria-label="支払いの相手勘定"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="180" y="26" font-size="18" text-anchor="middle">支払いの相手勘定</text><path d="M12 40H348 M180 40V128" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="65" font-size="17" text-anchor="start">借方</text><text x="196" y="65" font-size="17" text-anchor="start">貸方</text><text x="22" y="94" font-size="16" text-anchor="start">資本金</text><text x="22" y="115" font-size="17" text-anchor="start">10,000円</text><text x="196" y="94" font-size="16" text-anchor="start">普通預金</text><text x="196" y="115" font-size="17" text-anchor="start">10,000円</text><text x="180" y="155" font-size="17" text-anchor="middle">支出10,000円は三つとも同じ</text></g></svg><figcaption>借方資本金10,000円／貸方普通預金10,000円。</figcaption></figure><p>家計の支払いは事業主の引出しです。資本金を借方へ記録し、事業の費用へ含めません。 期首資本金200,000円で他の元入・引出しがないなら、資本金残高は190,000円です。</p></div><div data-bb-lab-state="1" data-bb-lab-label="事業の通信費" data-bb-lab-summary="借方通信費10,000円／貸方普通預金10,000円。" hidden><figure id="bb2-capital-state-1" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 163" width="540" height="244.5" role="img" aria-label="支払いの相手勘定"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="180" y="26" font-size="18" text-anchor="middle">支払いの相手勘定</text><path d="M12 40H348 M180 40V128" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="65" font-size="17" text-anchor="start">借方</text><text x="196" y="65" font-size="17" text-anchor="start">貸方</text><text x="22" y="94" font-size="16" text-anchor="start">通信費</text><text x="22" y="115" font-size="17" text-anchor="start">10,000円</text><text x="196" y="94" font-size="16" text-anchor="start">普通預金</text><text x="196" y="115" font-size="17" text-anchor="start">10,000円</text><text x="180" y="155" font-size="17" text-anchor="middle">支出10,000円は三つとも同じ</text></g></svg><figcaption>借方通信費10,000円／貸方普通預金10,000円。</figcaption></figure><p>事業で使った当月の通信費を初めて記録する条件です。費用は増えますが、この期中仕訳で資本金を直接減らしません。 期首資本金200,000円で他の元入・引出しがないなら、資本金残高は200,000円です。</p></div><div data-bb-lab-state="2" data-bb-lab-label="借入元本の返済" data-bb-lab-summary="借方借入金10,000円／貸方普通預金10,000円。" hidden><figure id="bb2-capital-state-2" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 163" width="540" height="244.5" role="img" aria-label="支払いの相手勘定"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="180" y="26" font-size="18" text-anchor="middle">支払いの相手勘定</text><path d="M12 40H348 M180 40V128" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="65" font-size="17" text-anchor="start">借方</text><text x="196" y="65" font-size="17" text-anchor="start">貸方</text><text x="22" y="94" font-size="16" text-anchor="start">借入金</text><text x="22" y="115" font-size="17" text-anchor="start">10,000円</text><text x="196" y="94" font-size="16" text-anchor="start">普通預金</text><text x="196" y="115" font-size="17" text-anchor="start">10,000円</text><text x="180" y="155" font-size="17" text-anchor="middle">支出10,000円は三つとも同じ</text></g></svg><figcaption>借方借入金10,000円／貸方普通預金10,000円。</figcaption></figure><p>利息を含まない元本だけの返済です。負債が減るため借入金を借方へ記録し、費用や引出しへ混ぜません。 期首資本金200,000円で他の元入・引出しがないなら、資本金残高は200,000円です。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>家計の支払い</dt><dd>借方資本金10,000円／貸方普通預金10,000円。 家計の支払いは事業主の引出しです。資本金を借方へ記録し、事業の費用へ含めません。 期首資本金200,000円で他の元入・引出しがないなら、資本金残高は190,000円です。</dd><dt>事業の通信費</dt><dd>借方通信費10,000円／貸方普通預金10,000円。 事業で使った当月の通信費を初めて記録する条件です。費用は増えますが、この期中仕訳で資本金を直接減らしません。 期首資本金200,000円で他の元入・引出しがないなら、資本金残高は200,000円です。</dd><dt>借入元本の返済</dt><dd>借方借入金10,000円／貸方普通預金10,000円。 利息を含まない元本だけの返済です。負債が減るため借入金を借方へ記録し、費用や引出しへ混ぜません。 期首資本金200,000円で他の元入・引出しがないなら、資本金残高は200,000円です。</dd></dl></details><p class="bb-lab-note">図の操作は得点や完了記録を変えません。理解度チェックの結果は別に保存します。</p></section>
+
 
 ### 条件を変えて確かめる
 

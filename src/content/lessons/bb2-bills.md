@@ -4,10 +4,10 @@
   "qualification": "boki-beginner",
   "title": "受取手形・支払手形と電子記録債権・債務",
   "description": "受取手形・支払手形と電子記録債権・債務を、取引の読み取り、仕訳、残高の検算から学びます。具体例と独自問題で処理の理由まで確認できます。",
-  "order": 19,
+  "order": 22,
   "minutes": 91,
   "sample": false,
-  "updated":"2026-11-18",
+  "updated": "2026-12-02",
   "unit": 4,
   "syllabus": [
     2
@@ -59,15 +59,37 @@
       "definition": "同じ受取権利について決済方法などが変わったとき、旧勘定を減らし新勘定へ移す記録。"
     }
   ],
-  "inlineGlossary": [{"id": "glossary-71e4fe279e", "term": "電子記録債務"}, {"id": "glossary-4ff16752df", "term": "電子記録債権"}, {"id": "glossary-f5484d43aa", "term": "受取手形"}, {"id": "glossary-060b68b58f", "term": "支払手形"}, {"id": "glossary-de48f11a6d", "term": "振出し"}]
+  "inlineGlossary": [
+    {
+      "id": "glossary-71e4fe279e",
+      "term": "電子記録債務"
+    },
+    {
+      "id": "glossary-4ff16752df",
+      "term": "電子記録債権"
+    },
+    {
+      "id": "glossary-f5484d43aa",
+      "term": "受取手形"
+    },
+    {
+      "id": "glossary-060b68b58f",
+      "term": "支払手形"
+    },
+    {
+      "id": "glossary-de48f11a6d",
+      "term": "振出し"
+    }
+  ]
 }
 ---
-
 約束手形とは、決めた期日に一定の額を支払うと約束した書面です。支払う側が手形を作って相手に渡すことを<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-de48f11a6d">振出し</a>といいます。手形を受け取った店は、決めた期日に代金を受け取る権利を、資産の<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-f5484d43aa">受取手形</a>に記録します。手形を振り出した店は、支払う義務を負債の<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-060b68b58f">支払手形</a>に記録します。
 
 代金を受け取る権利や支払う義務を電子記録で管理する場合には、受け取る側が<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-4ff16752df">電子記録債権</a>、支払う側が電子記録債務を使います。すでに売掛金に記録した代金を電子記録へ切り替えたときは、切り替えた額を売掛金から電子記録債権へ移します。普通預金が増えるのは、代金が実際に口座へ入った日です。この二つの日を分けると、未回収の権利がいくら残っているかを追えます。
 
 紙の手形の例は、2027年3月31日までの出題範囲を対象とします。2027年4月1日以降の範囲では電子記録債権・電子記録債務を学びます。以下では、振出し・受取り・支払いと電子記録への切替を扱い、手形の割引、裏書、不渡り、消費税、手数料は省きます。
+
+手形などで約束した支払期日を満期といいます。満期が来る前に権利や義務が帳簿に残るのは、まだ代金を受け取ったり支払ったりしていないためです。手形や電子記録へ切り替える日には「どの勘定から、どの勘定へ移ったか」を追い、満期の決済日には「どの権利・義務が預金に置き換わったか」を追います。日付だけでなく、各資料が何を証明しているかで仕訳を選びます。
 
 <span id="objective-1"></span>
 ## 約束手形を受け取る側と振り出す側を区別する
@@ -84,6 +106,8 @@
 | 支払手形が決済され、当座預金から引落し | 支払手形 | 当座預金 |
 
 約束手形と小切手を取り違えないようにします。小切手の現金・当座預金処理を、そのまま手形へ当てはめてはいけません。まず証ひょうや取引文に「約束手形」「振り出した」「受け取った」「満期に決済された」と書かれた事実を確認し、いつ資産・負債が発生するかを読みます。
+
+<figure id="bb2-bills-promissory-note" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 298" width="540" height="447" role="img" aria-label="約束手形（学習用模式図）" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><path d="M22 10 H308 L338 40 V286 H22 Z M308 10 V40 H338" fill="var(--surface)" stroke="currentColor" stroke-width="1.5" /><text x="38" y="48" font-size="20" text-anchor="start">約束手形（学習用模式図）</text><text x="38" y="76" font-size="15" text-anchor="start">学習用の架空資料</text><text x="38" y="112" font-size="16" text-anchor="start">受取人：自店</text><text x="320" y="134" font-size="18" text-anchor="end">受取手形の資産</text><text x="38" y="159" font-size="16" text-anchor="start">金額</text><text x="320" y="181" font-size="18" text-anchor="end">80,000円</text><text x="38" y="206" font-size="16" text-anchor="start">支払期日（満期）</text><text x="320" y="228" font-size="18" text-anchor="end">12月20日</text><text x="38" y="253" font-size="16" text-anchor="start">振出人：得意先</text><text x="320" y="275" font-size="18" text-anchor="end">支払手形の負債</text></g></svg><figcaption>実際の手形様式や法的な要件を示す見本ではなく、受取人・振出人・額・期日を読み分けるための模式図です。紙の手形は2026年度の出題範囲として扱います。</figcaption></figure>
 
 <span id="worked-1"></span>
 ### 例題1：商品の代金を手形で決済する
@@ -117,6 +141,8 @@
 電子記録債権は資産、<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-71e4fe279e">電子記録債務</a>は負債です。既存の売掛金を電子記録債権へ切り替えたことが確認できた場合は、電子記録債権／売掛金です。買掛金を電子記録債務へ切り替える場合は、買掛金／電子記録債務です。
 
 単に「電子記録を請求した」と書かれただけで、必ず権利・義務が発生済みとは限りません。この教材の仕訳問題では「発生記録が行われた」「切替えが成立した」と明示します。実務上の手続の詳細を推測せず、発生・振替・決済のどの事実が与えられているかを確認してください。
+
+<section class="bb-visual-lab" id="bb2-bills-visual-lab" data-bb-lab aria-labelledby="bb2-bills-visual-lab-title"><h3 id="bb2-bills-visual-lab-title">支払方法の変更だけか、決済まで済んだか</h3><p>買掛金120,000円のうち80,000円を、自店振出しの約束手形に切り替えます。手形の決済口座は当座預金です。三つの時点を順に確かめてください。</p><div data-bb-lab-controls hidden><fieldset><legend>比較する条件</legend><label for="bb2-bills-visual-lab-choice-0"><input type="radio" name="bb2-bills-visual-lab-case" id="bb2-bills-visual-lab-choice-0" value="0" data-bb-lab-choice checked /> 切替前</label><label for="bb2-bills-visual-lab-choice-1"><input type="radio" name="bb2-bills-visual-lab-case" id="bb2-bills-visual-lab-choice-1" value="1" data-bb-lab-choice /> 80,000円の手形を交付</label><label for="bb2-bills-visual-lab-choice-2"><input type="radio" name="bb2-bills-visual-lab-case" id="bb2-bills-visual-lab-choice-2" value="2" data-bb-lab-choice /> 満期に80,000円を支払</label></fieldset></div><div data-bb-lab-state="0" data-bb-lab-label="切替前" data-bb-lab-summary="買掛金120,000円、支払手形0円です。"><figure id="bb2-bills-visual-lab-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="540" height="375" role="img" aria-label="未決済の義務120,000円" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">未決済の義務120,000円</text><text x="12" y="57" font-size="18" text-anchor="start">全体 120,000円</text><rect x="20.000" y="86" width="320.000" height="32" fill="var(--teal)" opacity=".55" stroke="currentColor" /><rect x="20" y="139" width="15" height="15" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="43" y="153" font-size="17" text-anchor="start">買掛金 120,000円</text><rect x="340.000" y="86" width="0.000" height="32" fill="var(--navy)" opacity=".55" stroke="currentColor" /><rect x="20" y="174" width="15" height="15" fill="var(--navy)" opacity=".55" stroke="currentColor" /><text x="43" y="188" font-size="17" text-anchor="start">支払手形 0円</text></g></svg><figcaption>商品はすでに仕入れ、代金の全額が買掛金として残っています。</figcaption></figure><p>商品を受け取った日の仕入は記録済みです。手形をこれから作る予定だけでは、支払手形へ切り替え済みとは扱いません。</p></div><div data-bb-lab-state="1" data-bb-lab-label="80,000円の手形を交付" data-bb-lab-summary="買掛金40,000円、支払手形80,000円です。" hidden><figure id="bb2-bills-visual-lab-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="540" height="375" role="img" aria-label="未決済の義務120,000円" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">未決済の義務120,000円</text><text x="12" y="57" font-size="18" text-anchor="start">全体 120,000円</text><rect x="20.000" y="86" width="106.667" height="32" fill="var(--teal)" opacity=".55" stroke="currentColor" /><rect x="20" y="139" width="15" height="15" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="43" y="153" font-size="17" text-anchor="start">買掛金 40,000円</text><rect x="126.667" y="86" width="213.333" height="32" fill="var(--navy)" opacity=".55" stroke="currentColor" /><rect x="20" y="174" width="15" height="15" fill="var(--navy)" opacity=".55" stroke="currentColor" /><text x="43" y="188" font-size="17" text-anchor="start">支払手形 80,000円</text></g></svg><figcaption>合計は120,000円で同じです。未決済の義務の形式が変わりました。</figcaption></figure><p>買掛金80,000円／支払手形80,000円です。この日に当座預金は減りません。買掛金40,000円と支払手形80,000円は、それぞれ別の科目で残ります。</p></div><div data-bb-lab-state="2" data-bb-lab-label="満期に80,000円を支払" data-bb-lab-summary="買掛金40,000円だけが未決済です。" hidden><figure id="bb2-bills-visual-lab-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="540" height="375" role="img" aria-label="もとの120,000円の状態" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">もとの120,000円の状態</text><text x="12" y="57" font-size="18" text-anchor="start">全体 120,000円</text><rect x="20.000" y="86" width="106.667" height="32" fill="var(--teal)" opacity=".55" stroke="currentColor" /><rect x="20" y="139" width="15" height="15" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="43" y="153" font-size="17" text-anchor="start">買掛金が残る 40,000円</text><rect x="126.667" y="86" width="213.333" height="32" fill="var(--navy)" opacity=".55" stroke="currentColor" /><rect x="20" y="174" width="15" height="15" fill="var(--navy)" opacity=".55" stroke="currentColor" /><text x="43" y="188" font-size="17" text-anchor="start">預金で決済済み 80,000円</text></g></svg><figcaption>後半の区間は負債ではなく、当座預金を使って支払った部分を示します。</figcaption></figure><p>支払手形80,000円／当座預金80,000円です。支払手形は0円となり、買掛金40,000円が残ります。切替日にも当座預金を減らしていれば、同じ支出を二度記録したことになります。</p></div><p data-bb-lab-status role="status" aria-atomic="true"></p><details class="bb-lab-static"><summary>全条件の比較を文章で読む</summary><p><strong>切替前</strong>：商品を受け取った日の仕入は記録済みです。手形をこれから作る予定だけでは、支払手形へ切り替え済みとは扱いません。</p><p><strong>80,000円の手形を交付</strong>：買掛金80,000円／支払手形80,000円です。この日に当座預金は減りません。買掛金40,000円と支払手形80,000円は、それぞれ別の科目で残ります。</p><p><strong>満期に80,000円を支払</strong>：支払手形80,000円／当座預金80,000円です。支払手形は0円となり、買掛金40,000円が残ります。切替日にも当座預金を減らしていれば、同じ支出を二度記録したことになります。</p></details></section>
 
 <span id="worked-3"></span>
 ### 例題3：買掛金を電子記録債務へ切り替え、決済する
@@ -278,6 +304,20 @@
 
 42,000円の売掛金のうち30,000円を電子記録債権へ切り替えました。切替日に売掛金は12,000円となり、電子記録債権が30,000円増えます。店がまだ受け取っていない代金の合計は42,000円のままです。翌月に電子記録債権の30,000円を普通預金で回収したら、電子記録債権が消えます。同じ回収で売掛金まで減らすと、権利を二度消してしまいます。
 
+
+
+<span id="bb2-bills-transfer-check"></span>
+
+### 自力演習：回収したのは、どちらの権利か
+
+売掛金86,000円のうち、31,000円を先方振出しの約束手形、27,000円を電子記録債権へ切り替えました。切替えはいずれも成立済みです。その後、電子記録分だけが普通預金へ入金されました。三つの債権の残高、未回収合計、当月の追加売上を答えてください。新しい商品販売はありません。
+
+<details><summary>解答と検算</summary>
+
+売掛金は86,000−31,000−27,000＝28,000円、受取手形31,000円、電子記録債権0円です。未回収は59,000円で、86,000−27,000とも一致します。切替時にも決済時にも新しい販売はないため追加売上は0円。入金の貸方は電子記録債権27,000円で、受取手形や売掛金をさらに減らしません。
+
+</details>
+
 ## 参照した公式範囲
 
-[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年10月28日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。
+[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年12月2日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。

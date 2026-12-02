@@ -1,6 +1,89 @@
 ---
-{"stableId":"bb2-ledger","qualification":"boki-beginner","title":"仕訳帳から総勘定元帳へ転記し、残高を確かめる","description":"日付順の仕訳と勘定別の記録を、一続きの取引から作ります。借方・貸方を保って転記し、借方残高と貸方残高、補助簿との突合せ、重複・漏れの調べ方を練習します。","order":6,"minutes":105,"sample":false,"updated":"2026-11-18","unit":2,"syllabus":[1],"scopeLabel":"2026年度適用範囲・主要簿と補助簿","subject":"basics","objectives":["仕訳帳と総勘定元帳の役割を区別して同じ取引を追う","仕訳と同じ側へ転記し、勘定の合計と残高を求める","補助簿の内訳合計と元帳を突き合わせて誤りを調べる"],"prerequisite":"前の仕訳レッスンで、単純仕訳と複合仕訳を紙に書けることを確認してください。","keywords":["仕訳帳","総勘定元帳","転記","借方残高","貸方残高","補助簿"],"glossary":[{"term":"主要簿","definition":"簿記の中心となる仕訳帳と総勘定元帳"},{"term":"仕訳帳","definition":"取引を発生した日付の順に仕訳で記録する帳簿"},{"term":"総勘定元帳","definition":"すべての取引を勘定科目ごとに分類して記録する帳簿"},{"term":"借方残高","definition":"勘定の借方合計が貸方合計を上回る場合の差額"},{"term":"貸方残高","definition":"勘定の貸方合計が借方合計を上回る場合の差額"},{"term":"補助簿","definition":"主要簿を補い、相手先や取引種類などの内訳を詳しく記録する帳簿の総称。得意先元帳や仕入先元帳などを含む"},{"term":"得意先元帳","definition":"売掛金などを得意先別に記録して内訳を管理する補助簿"},{"term":"仕入先元帳","definition":"買掛金などを仕入先別に記録して内訳を管理する補助簿"}],
-  "inlineGlossary": [{"id": "glossary-1cb5d8eac9", "term": "仕入先元帳"}, {"id": "glossary-7a8bdb615d", "term": "得意先元帳"}, {"id": "glossary-66286e1222", "term": "総勘定元帳"}, {"id": "glossary-6e92b18d3c", "term": "借方残高"}, {"id": "glossary-bfed7bdad2", "term": "貸方残高"}]
+{
+  "stableId": "bb2-ledger",
+  "qualification": "boki-beginner",
+  "title": "仕訳帳から総勘定元帳へ転記し、残高を確かめる",
+  "description": "日付順の仕訳と勘定別の記録を、一続きの取引から作ります。借方・貸方を保って転記し、借方残高と貸方残高、補助簿との突合せ、重複・漏れの調べ方を練習します。",
+  "order": 6,
+  "minutes": 105,
+  "sample": false,
+  "updated": "2026-12-02",
+  "unit": 2,
+  "syllabus": [
+    1
+  ],
+  "scopeLabel": "2026年度適用範囲・主要簿と補助簿",
+  "subject": "basics",
+  "objectives": [
+    "仕訳帳と総勘定元帳の役割を区別して同じ取引を追う",
+    "仕訳と同じ側へ転記し、勘定の合計と残高を求める",
+    "補助簿の内訳合計と元帳を突き合わせて誤りを調べる"
+  ],
+  "prerequisite": "前の仕訳レッスンで、単純仕訳と複合仕訳を紙に書けることを確認してください。",
+  "keywords": [
+    "仕訳帳",
+    "総勘定元帳",
+    "転記",
+    "借方残高",
+    "貸方残高",
+    "補助簿"
+  ],
+  "glossary": [
+    {
+      "term": "主要簿",
+      "definition": "簿記の中心となる仕訳帳と総勘定元帳"
+    },
+    {
+      "term": "仕訳帳",
+      "definition": "取引を発生した日付の順に仕訳で記録する帳簿"
+    },
+    {
+      "term": "総勘定元帳",
+      "definition": "すべての取引を勘定科目ごとに分類して記録する帳簿"
+    },
+    {
+      "term": "借方残高",
+      "definition": "勘定の借方合計が貸方合計を上回る場合の差額"
+    },
+    {
+      "term": "貸方残高",
+      "definition": "勘定の貸方合計が借方合計を上回る場合の差額"
+    },
+    {
+      "term": "補助簿",
+      "definition": "主要簿を補い、相手先や取引種類などの内訳を詳しく記録する帳簿の総称。得意先元帳や仕入先元帳などを含む"
+    },
+    {
+      "term": "得意先元帳",
+      "definition": "売掛金などを得意先別に記録して内訳を管理する補助簿"
+    },
+    {
+      "term": "仕入先元帳",
+      "definition": "買掛金などを仕入先別に記録して内訳を管理する補助簿"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-1cb5d8eac9",
+      "term": "仕入先元帳"
+    },
+    {
+      "id": "glossary-7a8bdb615d",
+      "term": "得意先元帳"
+    },
+    {
+      "id": "glossary-66286e1222",
+      "term": "総勘定元帳"
+    },
+    {
+      "id": "glossary-6e92b18d3c",
+      "term": "借方残高"
+    },
+    {
+      "id": "glossary-bfed7bdad2",
+      "term": "貸方残高"
+    }
+  ]
 }
 ---
 
@@ -47,6 +130,10 @@
 閉店後に「今日、何を支払ったか」と聞かれたら、今日の仕訳を順に読みます。「レジにはいくら残っているか」と聞かれたら、現金勘定に集めた入金と出金を読みます。「どの得意先がまだ払っていないか」まで知るには、売掛金を相手先別に分けた補助簿が要ります。この三つの問いを一枚の帳簿で解こうとすると、どの行を足すべきか迷います。
 
 <figure id="bb2-ledger-aid-1"><svg viewBox="0 0 326 138" width="326" height="138" role="img" aria-label="仕訳帳は日付別、総勘定元帳は勘定別、補助簿は相手先などの内訳別に記録を調べる。" style="display:block;max-width:100%;height:auto"><g fill="none" stroke="currentColor"><rect x="4" y="6" width="318" height="35" rx="4"/><rect x="4" y="50" width="318" height="35" rx="4"/><rect x="4" y="94" width="318" height="35" rx="4"/></g><g fill="currentColor" font-size="14"><text x="15" y="28">何日に何を記録？　仕訳帳</text><text x="15" y="72">勘定にいくら残る？　総勘定元帳</text><text x="15" y="116">どの得意先の未回収？　補助簿</text></g></svg><figcaption>確認したいことから帳簿を選びます。一件の取引を帳簿の間で追うときは、日付・科目・金額を照合します。</figcaption></figure>
+
+<figure id="bb2-ledger-teaching-object" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 314" width="720" height="628" role="img" aria-label="月初と当月の額を分ける。月初現金20000円、当月受取12000円、当月支払3000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">月初と当月の額を分ける</text><text x="15" y="55" font-size="17" text-anchor="start">月初現金</text><text x="343" y="55" font-size="17" text-anchor="end">20,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="205.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">当月受取</text><text x="343" y="133" font-size="17" text-anchor="end">12,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="123.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="211" font-size="17" text-anchor="start">当月支払</text><text x="343" y="211" font-size="17" text-anchor="end">3,000円</text><rect x="16" y="223" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="223" width="30.75" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="306" font-size="15" text-anchor="start">0円</text><text x="344" y="306" font-size="15" text-anchor="end">上限 32,000円</text></g></svg><figcaption>この三本は別々の区分で、長さは金額に比例します。月末現金は20,000＋12,000−3,000＝29,000円です。月初を当月受取へ混ぜません。</figcaption></figure>
+
+<section class="bb-visual-lab" id="bb2-ledger-visual-lab" data-bb-lab aria-labelledby="bb2-ledger-visual-lab-heading"><h3 id="bb2-ledger-visual-lab-heading">仕訳の向きを変えずに現金元帳へ転記する</h3><p>月初現金20,000円です。以下は互いに独立した一件の取引を加えた元帳です。相手科目を読みながら、現金が借方か貸方かを確かめます。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-ledger-visual-case-sale"><input type="radio" name="bb2-ledger-visual-case" id="bb2-ledger-visual-case-sale" value="sale" data-bb-lab-choice checked>現金売上12,000円</label><label for="bb2-ledger-visual-case-rent"><input type="radio" name="bb2-ledger-visual-case" id="bb2-ledger-visual-case-rent" value="rent" data-bb-lab-choice>現金で家賃3,000円</label><label for="bb2-ledger-visual-case-mixed"><input type="radio" name="bb2-ledger-visual-case" id="bb2-ledger-visual-case-mixed" value="mixed" data-bb-lab-choice>仕入の一部6,000円を払う</label></fieldset><div data-bb-lab-state="sale" data-bb-lab-label="現金売上12,000円" data-bb-lab-summary="現金の増加は借方です。相手欄の売上は現金を受け取った理由を示し、売上勘定自体をこの元帳へ移す意味ではありません。"><figure id="bb2-ledger-visual-state-sale" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216" width="720" height="432" role="img" aria-label="現金勘定。借方は前月繰越 20,000、売上 12,000。貸方は。借方残高 32,000円" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">現金勘定</text><path d="M10 40h340M180 40v142" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">前月繰越 20,000</text><text x="18" y="131" font-size="16" text-anchor="start">売上 12,000</text><text x="180" y="204" font-size="16" text-anchor="middle">借方残高 32,000円</text></g></svg><figcaption>現金売上12,000円</figcaption></figure><p>現金の増加は借方です。相手欄の売上は現金を受け取った理由を示し、売上勘定自体をこの元帳へ移す意味ではありません。</p></div><div data-bb-lab-state="rent" data-bb-lab-label="現金で家賃3,000円" data-bb-lab-summary="現金の減少は貸方です。仕訳の現金が貸方だった向きを、そのまま現金元帳の貸方へ写します。" hidden><figure id="bb2-ledger-visual-state-rent" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="720" height="360" role="img" aria-label="現金勘定。借方は前月繰越 20,000。貸方は支払家賃 3,000。借方残高 17,000円" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">現金勘定</text><path d="M10 40h340M180 40v106" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">前月繰越 20,000</text><text x="198" y="95" font-size="16" text-anchor="start">支払家賃 3,000</text><text x="180" y="168" font-size="16" text-anchor="middle">借方残高 17,000円</text></g></svg><figcaption>現金で家賃3,000円</figcaption></figure><p>現金の減少は貸方です。仕訳の現金が貸方だった向きを、そのまま現金元帳の貸方へ写します。</p></div><div data-bb-lab-state="mixed" data-bb-lab-label="仕入の一部6,000円を払う" data-bb-lab-summary="商品代の全額が24,000円でも、現金元帳へ写すのは現金6,000円です。残額18,000円の買掛金は別の勘定へ写します。" hidden><figure id="bb2-ledger-visual-state-mixed" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="720" height="360" role="img" aria-label="現金勘定。借方は前月繰越 20,000。貸方は仕入 6,000。借方残高 14,000円" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">現金勘定</text><path d="M10 40h340M180 40v106" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">前月繰越 20,000</text><text x="198" y="95" font-size="16" text-anchor="start">仕入 6,000</text><text x="180" y="168" font-size="16" text-anchor="middle">借方残高 14,000円</text></g></svg><figcaption>仕入の一部6,000円を払う</figcaption></figure><p>商品代の全額が24,000円でも、現金元帳へ写すのは現金6,000円です。残額18,000円の買掛金は別の勘定へ写します。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>現金売上12,000円</dt><dd>現金の増加は借方です。相手欄の売上は現金を受け取った理由を示し、売上勘定自体をこの元帳へ移す意味ではありません。</dd><dt>現金で家賃3,000円</dt><dd>現金の減少は貸方です。仕訳の現金が貸方だった向きを、そのまま現金元帳の貸方へ写します。</dd><dt>仕入の一部6,000円を払う</dt><dd>商品代の全額が24,000円でも、現金元帳へ写すのは現金6,000円です。残額18,000円の買掛金は別の勘定へ写します。</dd></dl></details></section>
 
 <span id="objective-2"></span>
 

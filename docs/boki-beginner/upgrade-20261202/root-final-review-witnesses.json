@@ -1,0 +1,21 @@
+{
+  "verifiedOn": "2026-12-02",
+  "method": "キーを含まない3問から別に解答を求め、保存してから実際の問題データへ照合。",
+  "results": [
+    {
+      "id": "bb-upgrade-fs-subsidiary-recording-review",
+      "expected": 32000,
+      "reason": "甲の残高は14,000+22,000-返品4,000=32,000。乙からの8,000回収は甲を減らさない。"
+    },
+    {
+      "id": "bb-upgrade-fs-subsidiary-source-review",
+      "expected": 31000,
+      "reason": "誤って乙から7,000を減らしたので乙へ7,000を戻す。24,000+7,000=31,000。甲は10,000-7,000=3,000となり合計34,000を保つ。"
+    },
+    {
+      "id": "bb-upgrade-fs-voucher-day-total-review",
+      "expected": 19000,
+      "reason": "現金借方は現金売上12,000+売掛回収7,000=19,000。現金支払2,000と再発行4,100は貸方。取消した旧3,000は集計しない。"
+    }
+  ]
+}

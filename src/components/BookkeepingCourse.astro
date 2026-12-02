@@ -2,7 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import type { Qualification } from '../data/qualifications';
 import { bokiCourse, bokiCourses, bokiAssessments, bokiFieldNames } from '../data/bookkeeping';
-import { beginnerReviewed, beginnerWorkload } from '../data/boki-beginner';
+import { beginnerReviewed, beginnerWorkload, beginnerLearningStages } from '../data/boki-beginner';
 import { costReviewed, costWorkload } from '../data/cost-beginner';
 import { boki3Reviewed, boki3Workload } from '../data/boki3';
 import { href } from '../lib/site';
@@ -149,6 +149,7 @@ const workload = beginner
           </span>
         </div>
         <p>学習済みの印とテストの得点は別に保存します。前の内容が曖昧なら、リンクから戻って復習できます。</p>
+        {beginner && <p>基礎の理解から標準の処理、条件を変える応用、資料を組み合わせる演習へ進みます。各記事の段階表示は当サイトの学習順を示すもので、公式の級や試験区分ではありません。図の条件を変える練習と、自分で入力する理解度チェックを使い分けてください。</p>}
         {course.groups.map((group, i) => (
           <details class="curriculum-unit" open>
             <summary>
@@ -166,6 +167,7 @@ const workload = beginner
                       </h3>
                       <div class="lesson-meta">
                         <span>{l.data.minutes}分の目安</span>
+                        {beginner && <span>{beginnerLearningStages[l.data.stableId]}</span>}
                         <span>{bokiFieldNames[l.data.subject ?? 'basics']}</span>
                         <span data-status-label={l.data.stableId}>未学習</span>
                       </div>

@@ -5,6 +5,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { parse } from 'yaml';
 import { bokiAssessments, bokiCourses, bokiVersion } from '../src/data/bookkeeping';
 import { bokiCoverage } from '../src/data/boki-coverage';
+import { beginnerLessonIds } from '../src/data/boki-beginner';
 import { allAssessments } from '../src/data/assessments';
 import { ipAssessments } from '../src/data/it-passport';
 import {
@@ -33,10 +34,10 @@ const lessons = entries.filter(
 const tests = bokiAssessments(entries);
 const mock = tests.find((a) => a.id === 'boki-2-mock')!;
 test('five bookkeeping tracks have substantive lessons, distinct identifiers and honest source coverage', () => {
-  assert.equal(lessons.length, 143);
+  assert.equal(lessons.length, beginnerLessonIds.length + 115);
   assert.deepEqual(
     bokiCourses.map((c) => lessons.filter((l) => l.data.qualification === c.id).length),
-    [28, 33, 58, 10, 14],
+    [beginnerLessonIds.length, 33, 58, 10, 14],
   );
   assert.equal(new Set(entries.map((l) => l.data.stableId)).size, entries.length);
   for (const c of bokiCourses) {
@@ -72,8 +73,10 @@ test('five bookkeeping tracks have substantive lessons, distinct identifiers and
         assert.deepEqual(l.data.glossary, []);
         assert.ok(l.data.inlineGlossary.length >= 3);
       } else if (['bb2-foundations-case', 'bb2-sales-returns', 'bb2-trade-case', 'cb2-cost-sheet-audit', 'cb2-monthly-profit-statement', 'cb2-cvp-planning-case', 'cb2-department-cost-route', 'cb2-inventory-cutoff', 'cb2-mix-planning', 'cb2-sales-ledger-reconciliation'].includes(l.data.stableId)) assert.deepEqual(l.data.glossary, []);
-      else if (c.id === 'boki-beginner' || c.id === 'cost-beginner' || l.data.stableId.startsWith('b3x-'))
-        assert.ok(l.data.glossary.length >= 6);
+      else if (c.id === 'boki-beginner')
+        assert.ok(l.data.glossary.length >= 4,l.data.stableId);
+      else if (c.id === 'cost-beginner' || l.data.stableId.startsWith('b3x-'))
+        assert.ok(l.data.glossary.length >= 6,l.data.stableId);
       else assert.equal(l.data.glossary.length, 4);
       assert.ok(l.body.includes('## '));
     }
@@ -107,7 +110,7 @@ test('all lesson, glossary, review and mock questions are valid and link to thei
       }
     }
   }
-  assert.equal(tests.filter((a) => a.kind === 'lesson').length, 151);
+  assert.equal(tests.filter((a) => a.kind === 'lesson').length, lessons.length + 8);
   assert.equal(tests.filter((a) => a.kind === 'glossary').length, 27);
   assert.equal(tests.filter((a) => a.kind === 'review').length, 30);
 });

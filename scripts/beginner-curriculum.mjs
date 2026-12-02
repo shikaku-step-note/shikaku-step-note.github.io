@@ -1,4 +1,5 @@
-import { beginnerGroups, beginnerLessonQuestions, beginnerReaderReviewVersion, beginnerLessonVersion, beginnerMockVersion, beginnerReviewBank, beginnerSources, beginnerReviewed, beginnerWorkload } from '../src/data/boki-beginner.ts';
+import { readFileSync } from 'node:fs';
+import { beginnerGroups, beginnerLessonQuestions, beginnerReaderReviewVersion, beginnerLessonVersion, beginnerMockVersion, beginnerReviewBank, beginnerSources, beginnerReviewed, beginnerWorkload, beginnerLearningStages } from '../src/data/boki-beginner.ts';
 import coverage from '../src/data/boki-beginner-coverage.json' with {type:'json'};
 export function beginnerCurriculum(rows) {
   const workload=beginnerWorkload(rows);
@@ -22,9 +23,14 @@ export function beginnerCurriculum(rows) {
     const unitRows=rows.filter(l=>l.data.unit===i+1);
     for(const l of unitRows) {
       const next=rows[rows.indexOf(l)+1];
+      const body=readFileSync('src/content/lessons/'+l.data.stableId+'.md','utf8');
+      const activity=l.data.stableId+'-visual-lab';
+      if(!body.includes('id="'+activity+'"'))throw Error('Missing visual activity '+l.data.stableId);
       lines.push(`    ${l.data.order}. [${l.data.stableId}] ${l.data.title}／${l.data.minutes}分`,
+        `      学習段階：${beginnerLearningStages[l.data.stableId]}`,
         `      目標：${l.data.objectives.join('／')}`,`      前提：${l.data.prerequisite}`,
         `      本文：/qualifications/boki-beginner/${l.data.stableId}/`,
+        `      図・資料で確かめる練習：${l.data.stableId}#${activity}（一時的な操作。得点・完了とは別）`,
         `      理解度チェック：[${l.data.stableId}-check] ${beginnerLessonQuestions(l.data.stableId).length}問（${beginnerLessonVersion(l.data.stableId)}）`,
         `      用語：${[...new Set([...l.data.glossary, ...(l.data.inlineGlossary ?? [])].map(g=>g.term))].join('・')}`,
         `      次：${next?.data.stableId ?? 'boki-beginner-review-all'}`,

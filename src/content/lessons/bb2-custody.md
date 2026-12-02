@@ -4,10 +4,10 @@
   "qualification": "boki-beginner",
   "title": "立替金・預り金と給与支給の仕訳",
   "description": "立替金・預り金と給与支給の仕訳を、取引の読み取り、仕訳、残高の検算から学びます。具体例と独自問題で処理の理由まで確認できます。",
-  "order": 18,
+  "order": 21,
   "minutes": 90,
   "sample": false,
-  "updated":"2026-11-18",
+  "updated": "2026-12-02",
   "unit": 4,
   "syllabus": [
     2
@@ -59,15 +59,37 @@
       "definition": "預かった税金などを、定められた納付先へ支払うこと。"
     }
   ],
-  "inlineGlossary": [{"id": "glossary-d4734a5c09", "term": "源泉徴収"}, {"id": "glossary-46333fafd4", "term": "給与総額"}, {"id": "glossary-98b2097ca6", "term": "手取額"}, {"id": "glossary-f701487efb", "term": "立替金"}, {"id": "glossary-aaf87e1841", "term": "預り金"}]
+  "inlineGlossary": [
+    {
+      "id": "glossary-d4734a5c09",
+      "term": "源泉徴収"
+    },
+    {
+      "id": "glossary-46333fafd4",
+      "term": "給与総額"
+    },
+    {
+      "id": "glossary-98b2097ca6",
+      "term": "手取額"
+    },
+    {
+      "id": "glossary-f701487efb",
+      "term": "立替金"
+    },
+    {
+      "id": "glossary-aaf87e1841",
+      "term": "預り金"
+    }
+  ]
 }
 ---
-
 従業員本人が負担する代金を店が代わりに払うと、店はそのお金を後で従業員から受け取れます。この権利が、資産の<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-f701487efb">立替金</a>です。店の負担分と本人の負担分が同じ領収書にあるときは、店が負担する分を費用にし、本人から返してもらう分を立替金に記録します。
 
 給与の支払いでは、店が税金などを給与から差し引き、後で納付することがあります。差し引いた税金について店に残るのは、本人に代わって納付する義務です。この義務は負債の<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-aaf87e1841">預り金</a>に記録します。後で納付した分だけ、預り金の残高が減ります。
 
 店が仕事の対価として負担する給与の総額から、税金や立替分などを差し引いて本人に渡す額が<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-98b2097ca6">手取額</a>です。給与の仕訳では、総額を費用とし、差し引いた額を理由ごとに分けたあと、手取額を普通預金の減少として記録します。ここでは、税や控除の金額は例題で与えます。税率や税額表から求める練習は扱いません。
+
+給与から税額などを差し引くことを控除といいます。源泉徴収は、給与などを支払う側が、受け取る人の所得税をあらかじめ差し引いて預かり、納付する仕組みです。この章では仕組みと仕訳の区分を学び、税額そのものは問題の指定額を使います。立替金の回収も振込額を減らしますが、こちらはすでにある資産の減少なので、税金を預かる処理とは区別します。
 
 <span id="objective-1"></span>
 ## 他者負担の支払いは回収する権利になる
@@ -84,6 +106,8 @@
 | 入金はあるが理由が未確認 | 仮受金 |
 
 「従業員へ払った」「従業員のために払った」という言葉だけでは科目を決められません。店が負担する給与や業務費用なのか、本人が返すべき立替分なのかを読みます。問題文に返還義務や本人負担の指定がある場合、その条件も科目の判定へ反映します。
+
+<figure id="bb2-custody-payroll-slip" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 298" width="540" height="447" role="img" aria-label="給与支給明細　P-06" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><path d="M22 10 H308 L338 40 V286 H22 Z M308 10 V40 H338" fill="var(--surface)" stroke="currentColor" stroke-width="1.5" /><text x="38" y="48" font-size="20" text-anchor="start">給与支給明細　P-06</text><text x="38" y="76" font-size="15" text-anchor="start">学習用の架空資料</text><text x="38" y="112" font-size="16" text-anchor="start">総支給額（給料）</text><text x="320" y="134" font-size="18" text-anchor="end">200,000円</text><text x="38" y="159" font-size="16" text-anchor="start">源泉所得税の預り</text><text x="320" y="181" font-size="18" text-anchor="end">8,000円</text><text x="38" y="206" font-size="16" text-anchor="start">以前の立替分を回収</text><text x="320" y="228" font-size="18" text-anchor="end">12,000円</text><text x="38" y="253" font-size="16" text-anchor="start">本人への振込額</text><text x="320" y="275" font-size="18" text-anchor="end">180,000円</text></g></svg><figcaption>総支給額のうち、税金は後で納付する義務、立替分は以前の資産の回収です。20,000円の控除を一つの預り金にまとめないようにします。</figcaption></figure>
 
 <span id="worked-1"></span>
 ### 例題1：従業員個人の代金を立て替えて回収する
@@ -137,6 +161,8 @@
 ## 立替金を給与から回収する場合
 
 従業員が現金を持ってきて返す代わりに、給与支払額から立替金を差し引いて回収することがあります。この場合、給与の総額を減らすのではなく、立替金という資産の回収として貸方へ記録します。税金の控除は預り金という負債の増加なので、同じ控除でも科目の性質が違います。
+
+<section class="bb-visual-lab" id="bb2-custody-visual-lab" data-bb-lab aria-labelledby="bb2-custody-visual-lab-title"><h3 id="bb2-custody-visual-lab-title">給与支給と納付の前後で、残る義務を読む</h3><p>給料総額200,000円、所得税の預り8,000円、立替金回収12,000円は共通です。月初の立替金12,000円、預り金0円から始めます。</p><div data-bb-lab-controls hidden><fieldset><legend>比較する条件</legend><label for="bb2-custody-visual-lab-choice-0"><input type="radio" name="bb2-custody-visual-lab-case" id="bb2-custody-visual-lab-choice-0" value="0" data-bb-lab-choice checked /> 給与支給前</label><label for="bb2-custody-visual-lab-choice-1"><input type="radio" name="bb2-custody-visual-lab-case" id="bb2-custody-visual-lab-choice-1" value="1" data-bb-lab-choice /> 給与180,000円を振込</label><label for="bb2-custody-visual-lab-choice-2"><input type="radio" name="bb2-custody-visual-lab-case" id="bb2-custody-visual-lab-choice-2" value="2" data-bb-lab-choice /> 預り税額8,000円を納付</label></fieldset></div><div data-bb-lab-state="0" data-bb-lab-label="給与支給前" data-bb-lab-summary="立替金12,000円、預り金0円です。"><figure id="bb2-custody-visual-lab-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" width="540" height="321" role="img" aria-label="資産と負債を別々に追う" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">資産と負債を別々に追う</text><text x="342" y="54" font-size="16" text-anchor="end">単位：円</text><text x="12" y="80" font-size="17" text-anchor="start">立替金</text><rect x="90" y="88" width="240.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="104" font-size="17" text-anchor="end">12,000</text><text x="12" y="142" font-size="17" text-anchor="start">預り金</text><rect x="90" y="150" width="0.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="166" font-size="17" text-anchor="end">0</text></g></svg><figcaption>この給与についての費用も納付義務も、まだ記録していない段階です。</figcaption></figure><p>以前に本人のために代払いした12,000円が、回収する権利として残っています。本人へ給与を支給する前なので、今回の税金8,000円をまだ預かっていません。</p></div><div data-bb-lab-state="1" data-bb-lab-label="給与180,000円を振込" data-bb-lab-summary="立替金0円、預り金8,000円です。" hidden><figure id="bb2-custody-visual-lab-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" width="540" height="321" role="img" aria-label="資産と負債を別々に追う" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">資産と負債を別々に追う</text><text x="342" y="54" font-size="16" text-anchor="end">単位：円</text><text x="12" y="80" font-size="17" text-anchor="start">立替金</text><rect x="90" y="88" width="0.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="104" font-size="17" text-anchor="end">0</text><text x="12" y="142" font-size="17" text-anchor="start">預り金</text><rect x="90" y="150" width="160.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="166" font-size="17" text-anchor="end">8,000</text></g></svg><figcaption>回収は資産を減らし、税額の控除は負債を増やします。</figcaption></figure><p>給料200,000円／立替金12,000円、預り金8,000円、普通預金180,000円です。本人へ現金12,000円を別に返してもらわなくても、給与からの控除で立替金は回収されます。</p></div><div data-bb-lab-state="2" data-bb-lab-label="預り税額8,000円を納付" data-bb-lab-summary="立替金・預り金とも0円です。" hidden><figure id="bb2-custody-visual-lab-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" width="540" height="321" role="img" aria-label="資産と負債を別々に追う" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">資産と負債を別々に追う</text><text x="342" y="54" font-size="16" text-anchor="end">単位：円</text><text x="12" y="80" font-size="17" text-anchor="start">立替金</text><rect x="90" y="88" width="0.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="104" font-size="17" text-anchor="end">0</text><text x="12" y="142" font-size="17" text-anchor="start">預り金</text><rect x="90" y="150" width="0.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="166" font-size="17" text-anchor="end">0</text></g></svg><figcaption>納付で減るのは預り金です。給料の費用は支給時の200,000円から増えません。</figcaption></figure><p>預り金8,000円／普通預金8,000円です。以前の立替支出12,000円、給与振込180,000円、納付8,000円を合わせると200,000円となり、全期間の預金支出が給与総額と対応します。</p></div><p data-bb-lab-status role="status" aria-atomic="true"></p><details class="bb-lab-static"><summary>全条件の比較を文章で読む</summary><p><strong>給与支給前</strong>：以前に本人のために代払いした12,000円が、回収する権利として残っています。本人へ給与を支給する前なので、今回の税金8,000円をまだ預かっていません。</p><p><strong>給与180,000円を振込</strong>：給料200,000円／立替金12,000円、預り金8,000円、普通預金180,000円です。本人へ現金12,000円を別に返してもらわなくても、給与からの控除で立替金は回収されます。</p><p><strong>預り税額8,000円を納付</strong>：預り金8,000円／普通預金8,000円です。以前の立替支出12,000円、給与振込180,000円、納付8,000円を合わせると200,000円となり、全期間の預金支出が給与総額と対応します。</p></details></section>
 
 <span id="worked-3"></span>
 ### 例題3：立替金回収と源泉徴収を同時に行う
@@ -279,6 +305,20 @@
 
 給与総額160,000円から税金7,000円と以前の立替金4,500円を引くと、振込額は148,500円です。借方には給料160,000円、貸方には預り金7,000円、立替金4,500円、普通預金148,500円を記録します。納付時に減るのは預り金なので、納付時に新たな給料は計上しません。
 
+
+
+<span id="bb2-custody-transfer-check"></span>
+
+### 自力演習：給与の振込額が合っていても科目を点検する
+
+月初立替金9,000円、預り金2,000円があります。給与総額174,000円から立替分4,000円と指定された税金6,000円を控除し、164,000円を振り込みました。後日、預り税額5,000円を納付します。二つの残高を求め、控除10,000円をすべて預り金にした場合の誤りも説明してください。
+
+<details><summary>解答と検算</summary>
+
+正しくは立替金5,000円、預り金2,000＋6,000−5,000＝3,000円です。すべて預り金にすると立替金9,000円、預り金7,000円となり、両方とも4,000円過大です。振込額164,000円は合っているため、給与明細の控除理由と元帳の両方を見て検出します。
+
+</details>
+
 ## 参照した公式範囲
 
-[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年10月28日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。
+[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年12月2日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。

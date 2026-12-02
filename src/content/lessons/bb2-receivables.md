@@ -4,10 +4,10 @@
   "qualification": "boki-beginner",
   "title": "売掛金・買掛金の発生と回収・支払い",
   "description": "売掛金・買掛金の発生と回収・支払いを、取引の読み取り、仕訳、残高の検算から学びます。具体例と独自問題で処理の理由まで確認できます。",
-  "order": 12,
+  "order": 14,
   "minutes": 90,
   "sample": false,
-  "updated":"2026-11-18",
+  "updated": "2026-12-02",
   "unit": 3,
   "syllabus": [
     2
@@ -59,15 +59,37 @@
       "definition": "仕入先ごとに買掛金の発生・支払い・残高などを記録する補助元帳。"
     }
   ],
-  "inlineGlossary": [{"id": "glossary-ce3c1d35ba", "term": "売掛金元帳"}, {"id": "glossary-4cff260853", "term": "買掛金元帳"}, {"id": "glossary-da848a2092", "term": "売掛金"}, {"id": "glossary-1a072ce5bc", "term": "買掛金"}, {"id": "glossary-bdef6a24e6", "term": "回収"}]
+  "inlineGlossary": [
+    {
+      "id": "glossary-ce3c1d35ba",
+      "term": "売掛金元帳"
+    },
+    {
+      "id": "glossary-4cff260853",
+      "term": "買掛金元帳"
+    },
+    {
+      "id": "glossary-da848a2092",
+      "term": "売掛金"
+    },
+    {
+      "id": "glossary-1a072ce5bc",
+      "term": "買掛金"
+    },
+    {
+      "id": "glossary-bdef6a24e6",
+      "term": "回収"
+    }
+  ]
 }
 ---
-
 商品を引き渡してから代金を受け取る約束で販売することを、掛けで売る、または掛売りといいます。販売した店には、商品を渡した日に代金を受け取る権利が生じます。まだ受け取っていないこの代金が<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-da848a2092">売掛金</a>です。代金を求める権利を債権と呼び、売掛金は店の資産に含めます。
 
 同じ取引を商品を受け取った店から見ると、後で代金を支払う義務が残ります。支払う義務は債務と呼び、商品を仕入れたときに生じた債務は<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-1a072ce5bc">買掛金</a>という負債に記録します。仕訳の問題では、まずどちらの店の帳簿をつけているかを確かめると、売掛金と買掛金を選び分けられます。
 
 代金を受け取って売掛金を減らすことを<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-bdef6a24e6">回収</a>といいます。商品が動く日、返品で請求額が変わる日、現金や預金が動く日を取引ごとに分けると、相手からあといくら受け取るか、あるいはいくら支払うかが分かります。以下の例では三分法を使い、消費税の処理は省きます。解答の際は、設問に示された記帳方法と税の条件を確認してください。
+
+元帳の各行で、相手勘定は同じ仕訳の反対側に書いた勘定を指します。売掛金の貸方が同じ20,000円でも、相手が普通預金なら代金を受け取った記録、売上なら返品で販売を取り消した記録です。残高を求めるときはどちらも減少に含めますが、回収額を求めるときは代金を受け取った行だけを集めます。この違いを先に押さえると、元帳の貸方合計をそのまま入金額にする誤りを防げます。
 
 <span id="objective-1"></span>
 ## 商品の受渡しと代金の決済を分ける
@@ -82,6 +104,8 @@
 | 買掛代金を普通預金から支払い | 買掛金 | 普通預金 |
 
 売掛金を回収したとき、現金で受け取る場合も、普通預金へ入金される場合も、売上の発生は増えません。売上は商品販売時に一度記録しています。回収時にもう一度「売上」を記録すると、同じ販売を二回数えることになります。買掛金の支払いでも、すでに記録した仕入を再度計上しません。
+
+<figure id="bb2-receivables-t-account" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" width="540" height="405" role="img" aria-label="売掛金：高瀬店" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="180" y="28" font-size="19" text-anchor="middle">売掛金：高瀬店</text><path d="M16 43 H344 M180 43 V247" fill="none" stroke="currentColor" stroke-width="2" /><text x="24" y="70" font-size="17" text-anchor="start">借方</text><text x="190" y="70" font-size="17" text-anchor="start">貸方</text><text x="24" y="108" font-size="16" text-anchor="start">月初の残高</text><text x="24" y="132" font-size="18" text-anchor="start">28,000円</text><text x="24" y="165" font-size="16" text-anchor="start">掛売り</text><text x="24" y="189" font-size="18" text-anchor="start">42,000円</text><text x="190" y="108" font-size="16" text-anchor="start">返品</text><text x="190" y="132" font-size="18" text-anchor="start">6,000円</text><text x="190" y="165" font-size="16" text-anchor="start">振込回収</text><text x="190" y="189" font-size="18" text-anchor="start">24,000円</text><text x="190" y="222" font-size="16" text-anchor="start">月末の残高</text><text x="190" y="246" font-size="18" text-anchor="start">40,000円</text></g></svg><figcaption>左の発生額70,000円を、右の返品6,000円・回収24,000円・未回収40,000円に分けたT字の照合です。「月末の残高」は検算のために置いた表示で、新しい取引仕訳ではありません。</figcaption></figure>
 
 <span id="worked-1"></span>
 ### 例題1：掛売りから一部回収まで
@@ -125,6 +149,8 @@
 
 売掛金の月末残高を求める資料に売上高の総額が載っていても、その全額が掛売上とは限りません。問題文に現金販売40,000円、掛販売100,000円とあれば、売掛金の増加は100,000円です。仕訳から元帳へ転記するなら、売掛金が実際に現れる行だけを集めると取り違えを防げます。
 
+<section class="bb-visual-lab" id="bb2-receivables-visual-lab" data-bb-lab aria-labelledby="bb2-receivables-visual-lab-title"><h3 id="bb2-receivables-visual-lab-title">返品と回収のどちらが変わったかを比べる</h3><p>月初28,000円、当月の掛売り42,000円は共通です。まず残高を予想し、返品と入金の条件を切り替えてください。棒の長さは共通の70,000円を上限にしています。</p><div data-bb-lab-controls hidden><fieldset><legend>比較する条件</legend><label for="bb2-receivables-visual-lab-choice-0"><input type="radio" name="bb2-receivables-visual-lab-case" id="bb2-receivables-visual-lab-choice-0" value="0" data-bb-lab-choice checked /> 返品なし・回収24,000円</label><label for="bb2-receivables-visual-lab-choice-1"><input type="radio" name="bb2-receivables-visual-lab-case" id="bb2-receivables-visual-lab-choice-1" value="1" data-bb-lab-choice /> 返品6,000円・回収24,000円</label><label for="bb2-receivables-visual-lab-choice-2"><input type="radio" name="bb2-receivables-visual-lab-case" id="bb2-receivables-visual-lab-choice-2" value="2" data-bb-lab-choice /> 返品6,000円・回収34,000円</label></fieldset></div><div data-bb-lab-state="0" data-bb-lab-label="返品なし・回収24,000円" data-bb-lab-summary="未回収額は46,000円です。"><figure id="bb2-receivables-visual-lab-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 276" width="540" height="414" role="img" aria-label="同じ売掛金を三つに分ける" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">同じ売掛金を三つに分ける</text><text x="342" y="54" font-size="16" text-anchor="end">単位：円</text><text x="12" y="80" font-size="17" text-anchor="start">返品</text><rect x="90" y="88" width="0.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="104" font-size="17" text-anchor="end">0</text><text x="12" y="142" font-size="17" text-anchor="start">回収</text><rect x="90" y="150" width="82.286" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="166" font-size="17" text-anchor="end">24,000</text><text x="12" y="204" font-size="17" text-anchor="start">残高</text><rect x="90" y="212" width="157.714" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="228" font-size="17" text-anchor="end">46,000</text></g></svg><figcaption>70,000円の権利のうち24,000円が預金に変わり、46,000円が未回収です。</figcaption></figure><p>28,000＋42,000−24,000＝46,000円です。売上は42,000円、入金は24,000円。月初からの回収も含み得るので、二つの金額が一致する必要はありません。</p></div><div data-bb-lab-state="1" data-bb-lab-label="返品6,000円・回収24,000円" data-bb-lab-summary="未回収額は40,000円です。" hidden><figure id="bb2-receivables-visual-lab-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 276" width="540" height="414" role="img" aria-label="同じ売掛金を三つに分ける" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">同じ売掛金を三つに分ける</text><text x="342" y="54" font-size="16" text-anchor="end">単位：円</text><text x="12" y="80" font-size="17" text-anchor="start">返品</text><rect x="90" y="88" width="20.571" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="104" font-size="17" text-anchor="end">6,000</text><text x="12" y="142" font-size="17" text-anchor="start">回収</text><rect x="90" y="150" width="82.286" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="166" font-size="17" text-anchor="end">24,000</text><text x="12" y="204" font-size="17" text-anchor="start">残高</text><rect x="90" y="212" width="137.143" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="228" font-size="17" text-anchor="end">40,000</text></g></svg><figcaption>返品が6,000円増え、残高が同額減ります。入金の棒は変わりません。</figcaption></figure><p>残高は28,000＋42,000−6,000−24,000＝40,000円です。返品は販売を取り消すので当月の純売上も36,000円へ減りますが、預金へ入った額は24,000円のままです。</p></div><div data-bb-lab-state="2" data-bb-lab-label="返品6,000円・回収34,000円" data-bb-lab-summary="未回収額は30,000円です。" hidden><figure id="bb2-receivables-visual-lab-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 276" width="540" height="414" role="img" aria-label="同じ売掛金を三つに分ける" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">同じ売掛金を三つに分ける</text><text x="342" y="54" font-size="16" text-anchor="end">単位：円</text><text x="12" y="80" font-size="17" text-anchor="start">返品</text><rect x="90" y="88" width="20.571" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="104" font-size="17" text-anchor="end">6,000</text><text x="12" y="142" font-size="17" text-anchor="start">回収</text><rect x="90" y="150" width="116.571" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="166" font-size="17" text-anchor="end">34,000</text><text x="12" y="204" font-size="17" text-anchor="start">残高</text><rect x="90" y="212" width="102.857" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="228" font-size="17" text-anchor="end">30,000</text></g></svg><figcaption>回収を10,000円増やすと、残高は10,000円減り、預金は10,000円多く増えます。</figcaption></figure><p>28,000＋42,000−6,000−34,000＝30,000円です。追加の10,000円はすでにある売掛金の回収なので、純売上36,000円は変わりません。</p></div><p data-bb-lab-status role="status" aria-atomic="true"></p><details class="bb-lab-static"><summary>全条件の比較を文章で読む</summary><p><strong>返品なし・回収24,000円</strong>：28,000＋42,000−24,000＝46,000円です。売上は42,000円、入金は24,000円。月初からの回収も含み得るので、二つの金額が一致する必要はありません。</p><p><strong>返品6,000円・回収24,000円</strong>：残高は28,000＋42,000−6,000−24,000＝40,000円です。返品は販売を取り消すので当月の純売上も36,000円へ減りますが、預金へ入った額は24,000円のままです。</p><p><strong>返品6,000円・回収34,000円</strong>：28,000＋42,000−6,000−34,000＝30,000円です。追加の10,000円はすでにある売掛金の回収なので、純売上36,000円は変わりません。</p></details></section>
+
 <span id="worked-3"></span>
 ### 例題3：残高から回収額を逆算する
 
@@ -159,6 +185,8 @@
 <a class="lesson-term" data-lesson-term href="#lesson-term-glossary-ce3c1d35ba">売掛金元帳</a>では得意先別、<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-4cff260853">買掛金元帳</a>では仕入先別に発生と決済を記録します。総勘定元帳の売掛金は自店全体の残高です。得意先別残高を合計した金額が、総勘定元帳の売掛金残高と合うかを確かめます。
 
 月末に得意先Aの残高が36,000円、Bが25,000円、Cが18,000円なら合計は79,000円です。総勘定元帳が84,000円なら差額5,000円があります。差額を雑費にして帳尻を合わせず、転記の漏れや金額の誤りを調べます。例えばAからの回収5,000円が補助元帳にだけ記録され、総勘定元帳へ転記されていなければ、この差が生じます。
+
+互いに持つ債権と債務を差し引いて決済することを、相殺といいます。相手とそのように決済する事実があるかを、取引の条件から確認します。
 
 同じ取引先に売掛金と買掛金がある場合も、問題の指示なしに相殺しません。売掛金30,000円と買掛金18,000円は、それぞれ資産30,000円、負債18,000円です。「差額12,000円だけ受け取ることで合意した」といった事実がなければ、別々の権利と義務として残します。
 
@@ -297,6 +325,20 @@
 
 売掛金は月初9,000円に当月の掛け販売24,000円を加え、売上返品4,000円を差し引くと29,000円になるはずです。月末の残高が17,000円で、他に増減がなければ、差の12,000円が回収額です。返品は売掛金を減らしますが、現金が入ったことにはなりません。いったん返品を別に取り除くと、当月の入金のうち回収による額が残ります。
 
+
+
+<span id="bb2-receivables-transfer-check"></span>
+
+### 自力演習：貸方合計から入金だけを取り出す
+
+月初売掛金31,000円、当月掛売上52,000円です。元帳の貸方には返品7,000円、電子記録への切替12,000円、普通預金への入金29,000円があり、ほかの増減はありません。月末の売掛金、当月回収額、切替後も未回収である電子記録分を含めた権利合計を求めてください。電子記録は未決済です。
+
+<details><summary>解答と検算</summary>
+
+売掛金は31,000＋52,000−7,000−12,000−29,000＝35,000円です。入金した回収額は29,000円だけで、貸方合計48,000円ではありません。未回収の権利合計は売掛金35,000円と電子記録債権12,000円の計47,000円。別の検算では31,000＋52,000−7,000−29,000＝47,000円となり、切替が合計を変えないことを確認できます。
+
+</details>
+
 ## 参照した公式範囲
 
-[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年11月14日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。
+[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年12月2日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。

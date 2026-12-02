@@ -1,6 +1,54 @@
 ---
-{"stableId":"bb2-foundations-case","qualification":"boki-beginner","title":"財産・利益・仕訳をつなぐ総合演習","description":"小さな店の開業から月末までを追い、取引の判定、仕訳、財産と利益の照合を一つの事例で練習します。","order":5,"minutes":100,"sample":false,"updated":"2026-11-18","unit":1,"syllabus":[1],"subject":"basics","objectives":["取引の有無を判断して日付順に仕訳する","現金の増減と利益を別に求める","二つの方法で利益を検算する"],"prerequisite":"ユニット1の財産・損益・取引・仕訳の4レッスンを先に学びます。","keywords":["貸借対照表","損益計算書","取引判定","複合仕訳","利益の検算"],"glossary":[],
-  "inlineGlossary": [{"id": "glossary-7521a51e1f", "term": "証ひょう", "definition": "取引の日付・金額・内容の根拠を確かめる書類です。"}, {"id": "glossary-da848a2092", "term": "売掛金", "definition": "商品を売った代金を後日受け取る権利を記録する資産の勘定です。"}, {"id": "glossary-62c156bd6b", "term": "純資産", "definition": "事業が持つ資産から負債を差し引いた残りです。"}, {"id": "glossary-445fdce417", "term": "仕訳", "definition": "取引の内容を借方と貸方に分けて記録することです。"}]
+{
+  "stableId": "bb2-foundations-case",
+  "qualification": "boki-beginner",
+  "title": "財産・利益・仕訳をつなぐ総合演習",
+  "description": "小さな店の開業から月末までを追い、取引の判定、仕訳、財産と利益の照合を一つの事例で練習します。",
+  "order": 5,
+  "minutes": 100,
+  "sample": false,
+  "updated": "2026-12-02",
+  "unit": 1,
+  "syllabus": [
+    1
+  ],
+  "subject": "basics",
+  "objectives": [
+    "取引の有無を判断して日付順に仕訳する",
+    "現金の増減と利益を別に求める",
+    "二つの方法で利益を検算する"
+  ],
+  "prerequisite": "ユニット1の財産・損益・取引・仕訳の4レッスンを先に学びます。",
+  "keywords": [
+    "貸借対照表",
+    "損益計算書",
+    "取引判定",
+    "複合仕訳",
+    "利益の検算"
+  ],
+  "glossary": [],
+  "inlineGlossary": [
+    {
+      "id": "glossary-7521a51e1f",
+      "term": "証ひょう",
+      "definition": "取引の日付・金額・内容の根拠を確かめる書類です。"
+    },
+    {
+      "id": "glossary-da848a2092",
+      "term": "売掛金",
+      "definition": "商品を売った代金を後日受け取る権利を記録する資産の勘定です。"
+    },
+    {
+      "id": "glossary-62c156bd6b",
+      "term": "純資産",
+      "definition": "事業が持つ資産から負債を差し引いた残りです。"
+    },
+    {
+      "id": "glossary-445fdce417",
+      "term": "仕訳",
+      "definition": "取引の内容を借方と貸方に分けて記録することです。"
+    }
+  ]
 }
 ---
 
@@ -21,6 +69,10 @@
 | 28日 | 修理代の一部8,000円を普通預金で受け取った |
 
 4日にはまだ、修理をしたことで代金を受け取る権利が生じていません。この例では、修理が終わった9日に売上を記録します。金額が書かれた資料でも、見積り、作業完了、入金では意味が異なります。「約束した日」「仕事が終わった日」「入金日」をまず分けてください。
+
+<figure id="bb2-foundations-case-teaching-object" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 278" width="720" height="556" role="img" aria-label="銀行明細の見本 B-6。6日　入金20,000円。摘要：融資入金。貸付人：銀行。対応する資料：借入契約。独自見本" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><path d="M26 10h276l30 30v223H26Z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><path d="M302 10v30h30" fill="none" stroke="currentColor"/><text x="43" y="42" font-size="18" text-anchor="start" font-weight="700">銀行明細の見本 B-6</text><text x="44" y="79" font-size="17" text-anchor="start">6日　入金20,000円</text><text x="44" y="118" font-size="17" text-anchor="start">摘要：融資入金</text><text x="44" y="157" font-size="17" text-anchor="start">貸付人：銀行</text><text x="44" y="196" font-size="17" text-anchor="start">対応する資料：借入契約</text><g transform="translate(221 244) rotate(-12)"><rect x="-28" y="-24" width="112" height="34" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="28" y="0" font-size="17" text-anchor="middle">独自見本</text></g></g></svg><figcaption>条件を比べる練習の「20,000円を借入れ」に対応する独自資料です。入金の事実だけで売上とせず、摘要と契約から返済義務を確かめます。</figcaption></figure>
+
+<section class="bb-visual-lab" id="bb2-foundations-case-visual-lab" data-bb-lab aria-labelledby="bb2-foundations-case-visual-lab-heading"><h3 id="bb2-foundations-case-visual-lab-heading">記録漏れを直すと、どの残高が変わるか</h3><p>修正前の資産100,000円、負債40,000円、純資産60,000円を出発点とします。互いに独立した三つの未記録取引を比べます。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-foundations-case-visual-case-collect"><input type="radio" name="bb2-foundations-case-visual-case" id="bb2-foundations-case-visual-case-collect" value="collect" data-bb-lab-choice checked>売掛金10,000円を回収</label><label for="bb2-foundations-case-visual-case-loan"><input type="radio" name="bb2-foundations-case-visual-case" id="bb2-foundations-case-visual-case-loan" value="loan" data-bb-lab-choice>20,000円を借入れ</label><label for="bb2-foundations-case-visual-case-expense"><input type="radio" name="bb2-foundations-case-visual-case" id="bb2-foundations-case-visual-case-expense" value="expense" data-bb-lab-choice>当月家賃5,000円を支払</label></fieldset><div data-bb-lab-state="collect" data-bb-lab-label="売掛金10,000円を回収" data-bb-lab-summary="売掛金が10,000円減り現金が10,000円増えます。資産の内訳だけが変わり、資産総額100,000円は変わりません。"><figure id="bb2-foundations-case-visual-state-collect" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 314" width="720" height="628" role="img" aria-label="回収を記録した後。資産100000円、負債40000円、純資産60000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">回収を記録した後</text><text x="15" y="55" font-size="17" text-anchor="start">資産</text><text x="343" y="55" font-size="17" text-anchor="end">100,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="273.33" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">負債</text><text x="343" y="133" font-size="17" text-anchor="end">40,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="109.33" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="211" font-size="17" text-anchor="start">純資産</text><text x="343" y="211" font-size="17" text-anchor="end">60,000円</text><rect x="16" y="223" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="223" width="164.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="306" font-size="15" text-anchor="start">0円</text><text x="344" y="306" font-size="15" text-anchor="end">上限 120,000円</text></g></svg><figcaption>売掛金10,000円を回収</figcaption></figure><p>売掛金が10,000円減り現金が10,000円増えます。資産の内訳だけが変わり、資産総額100,000円は変わりません。</p></div><div data-bb-lab-state="loan" data-bb-lab-label="20,000円を借入れ" data-bb-lab-summary="現金と返済義務が20,000円ずつ増えます。純資産を増やすと、借入れを利益や元入れと取り違えています。" hidden><figure id="bb2-foundations-case-visual-state-loan" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 314" width="720" height="628" role="img" aria-label="借入れを記録した後。資産120000円、負債60000円、純資産60000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">借入れを記録した後</text><text x="15" y="55" font-size="17" text-anchor="start">資産</text><text x="343" y="55" font-size="17" text-anchor="end">120,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="328.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">負債</text><text x="343" y="133" font-size="17" text-anchor="end">60,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="164.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="211" font-size="17" text-anchor="start">純資産</text><text x="343" y="211" font-size="17" text-anchor="end">60,000円</text><rect x="16" y="223" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="223" width="164.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="306" font-size="15" text-anchor="start">0円</text><text x="344" y="306" font-size="15" text-anchor="end">上限 120,000円</text></g></svg><figcaption>20,000円を借入れ</figcaption></figure><p>現金と返済義務が20,000円ずつ増えます。純資産を増やすと、借入れを利益や元入れと取り違えています。</p></div><div data-bb-lab-state="expense" data-bb-lab-label="当月家賃5,000円を支払" data-bb-lab-summary="費用として計上する当月家賃の支払いです。現金と利益が5,000円減り、その結果純資産も5,000円減ります。" hidden><figure id="bb2-foundations-case-visual-state-expense" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 314" width="720" height="628" role="img" aria-label="家賃支払いを記録した後。資産95000円、負債40000円、純資産55000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">家賃支払いを記録した後</text><text x="15" y="55" font-size="17" text-anchor="start">資産</text><text x="343" y="55" font-size="17" text-anchor="end">95,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="259.67" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">負債</text><text x="343" y="133" font-size="17" text-anchor="end">40,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="109.33" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="211" font-size="17" text-anchor="start">純資産</text><text x="343" y="211" font-size="17" text-anchor="end">55,000円</text><rect x="16" y="223" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="223" width="150.33" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="306" font-size="15" text-anchor="start">0円</text><text x="344" y="306" font-size="15" text-anchor="end">上限 120,000円</text></g></svg><figcaption>当月家賃5,000円を支払</figcaption></figure><p>費用として計上する当月家賃の支払いです。現金と利益が5,000円減り、その結果純資産も5,000円減ります。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>売掛金10,000円を回収</dt><dd>売掛金が10,000円減り現金が10,000円増えます。資産の内訳だけが変わり、資産総額100,000円は変わりません。</dd><dt>20,000円を借入れ</dt><dd>現金と返済義務が20,000円ずつ増えます。純資産を増やすと、借入れを利益や元入れと取り違えています。</dd><dt>当月家賃5,000円を支払</dt><dd>費用として計上する当月家賃の支払いです。現金と利益が5,000円減り、その結果純資産も5,000円減ります。</dd></dl></details></section>
 
 ## 科目を選び、左右を決める
 

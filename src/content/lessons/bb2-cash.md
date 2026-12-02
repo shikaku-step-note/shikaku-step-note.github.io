@@ -1,6 +1,89 @@
 ---
-{"stableId":"bb2-cash","qualification":"boki-beginner","title":"現金・小切手・預金を区別して記録する","description":"現金、他人振出小切手、当店振出小切手、普通預金、当座預金、定期預金を取引から区別します。預入れ・引出し・振込・小切手の決済を、一連の仕訳と残高で確かめます。","order":8,"minutes":100,"sample":false,"updated":"2026-11-18","unit":2,"syllabus":[2],"scopeLabel":"2026年度適用範囲・現金、当座預金、その他の預貯金","subject":"basics","objectives":["現金と他人振出小切手を、預金や当店振出小切手と区別する","現金・普通預金・当座預金・定期預金の振替を仕訳する","複数の入出金から科目別残高を求め、二重計上を見付ける"],"prerequisite":"仕訳と伝票を確認してください。資産の増加は借方、減少は貸方です。紙の小切手は2026年度の現行範囲として扱います。","keywords":["現金","他人振出小切手","当店振出小切手","普通預金","当座預金","定期預金"],"glossary":[{"term":"現金","definition":"通貨や他人振出小切手などを記録する資産の勘定"},{"term":"普通預金","definition":"普通預金口座の入出金と残高を記録する資産の勘定"},{"term":"当座預金","definition":"当座預金口座への預入れや小切手振出し等による増減を記録する資産の勘定"},{"term":"定期預金","definition":"一定期間を定めて預け入れた預金を記録する資産の勘定"},{"term":"他人振出小切手","definition":"取引先など他者が振り出し、当店が受け取った小切手"},{"term":"当店振出小切手","definition":"当店が銀行に支払いを指図して振り出した小切手"},{"term":"預入れ","definition":"現金などを銀行口座へ入れ、預金として記録する取引"},{"term":"振込","definition":"銀行口座から別の口座へ資金を移す決済方法"}],
-  "inlineGlossary": [{"id": "glossary-d2f3354cb6", "term": "他人振出小切手"}, {"id": "glossary-ecf87fae64", "term": "当店振出小切手"}, {"id": "glossary-c86d62a856", "term": "定期預金"}, {"id": "glossary-3653c3cbe6", "term": "当座預金"}, {"id": "glossary-c60e8be203", "term": "普通預金"}]
+{
+  "stableId": "bb2-cash",
+  "qualification": "boki-beginner",
+  "title": "現金・小切手・預金を区別して記録する",
+  "description": "現金、他人振出小切手、当店振出小切手、普通預金、当座預金、定期預金を取引から区別します。預入れ・引出し・振込・小切手の決済を、一連の仕訳と残高で確かめます。",
+  "order": 10,
+  "minutes": 100,
+  "sample": false,
+  "updated": "2026-12-02",
+  "unit": 2,
+  "syllabus": [
+    2
+  ],
+  "scopeLabel": "2026年度適用範囲・現金、当座預金、その他の預貯金",
+  "subject": "basics",
+  "objectives": [
+    "現金と他人振出小切手を、預金や当店振出小切手と区別する",
+    "現金・普通預金・当座預金・定期預金の振替を仕訳する",
+    "複数の入出金から科目別残高を求め、二重計上を見付ける"
+  ],
+  "prerequisite": "仕訳と伝票を確認してください。資産の増加は借方、減少は貸方です。紙の小切手は2026年度の現行範囲として扱います。",
+  "keywords": [
+    "現金",
+    "他人振出小切手",
+    "当店振出小切手",
+    "普通預金",
+    "当座預金",
+    "定期預金"
+  ],
+  "glossary": [
+    {
+      "term": "現金",
+      "definition": "通貨や他人振出小切手などを記録する資産の勘定"
+    },
+    {
+      "term": "普通預金",
+      "definition": "普通預金口座の入出金と残高を記録する資産の勘定"
+    },
+    {
+      "term": "当座預金",
+      "definition": "当座預金口座への預入れや小切手振出し等による増減を記録する資産の勘定"
+    },
+    {
+      "term": "定期預金",
+      "definition": "一定期間を定めて預け入れた預金を記録する資産の勘定"
+    },
+    {
+      "term": "他人振出小切手",
+      "definition": "取引先など他者が振り出し、当店が受け取った小切手"
+    },
+    {
+      "term": "当店振出小切手",
+      "definition": "当店が銀行に支払いを指図して振り出した小切手"
+    },
+    {
+      "term": "預入れ",
+      "definition": "現金などを銀行口座へ入れ、預金として記録する取引"
+    },
+    {
+      "term": "振込",
+      "definition": "銀行口座から別の口座へ資金を移す決済方法"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-d2f3354cb6",
+      "term": "他人振出小切手"
+    },
+    {
+      "id": "glossary-ecf87fae64",
+      "term": "当店振出小切手"
+    },
+    {
+      "id": "glossary-c86d62a856",
+      "term": "定期預金"
+    },
+    {
+      "id": "glossary-3653c3cbe6",
+      "term": "当座預金"
+    },
+    {
+      "id": "glossary-c60e8be203",
+      "term": "普通預金"
+    }
+  ]
 }
 ---
 
@@ -11,6 +94,8 @@
 <span id="objective-1"></span>
 
 ## 現金として記録するものを確かめる
+
+小切手は、振り出した人が銀行に支払いを委託するための証券です。この章の「振出し」は自店がその小切手を作って相手に渡すこと、「受取り」は他人が振り出した小切手を自店が受け取ることです。どちらも紙を扱いますが、自店の現金と当座預金のどちらが変わるかは、誰が振り出したかで区別します。
 
 現金勘定には、紙幣や硬貨などの通貨に加え、受け取った<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-d2f3354cb6">他人振出小切手</a>などを記録します。たとえば得意先が振り出した小切手で売掛金を回収し、それを店で保管している場合、借方現金、貸方売掛金です。小切手を受け取る時点で当店の当座預金が増えるわけではありません。
 
@@ -48,6 +133,10 @@
 現金を普通預金へ預け入れれば、借方普通預金、貸方現金です。普通預金から現金を引き出せば、その逆になります。普通預金から定期預金へ移す場合は、借方定期預金、貸方普通預金です。資産同士の入替えなので、この振替だけで収益や費用は発生しません。
 
 普通預金から振込手数料を払う場合は、預金の減少とは別に、支払手数料という費用が生じます。「銀行口座を使った取引は全部資産間の入替え」ということにはなりません。振替本体と、手数料など別の内容が付いていないかを読みます。
+
+<figure id="bb2-cash-teaching-object" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 278" width="720" height="556" role="img" aria-label="他人振出しの小切手。金額　10,000円。振出人：相手店。当店が売掛代金として受取。直ちに換金できる条件。換金不可の見本" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><path d="M26 10h276l30 30v223H26Z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><path d="M302 10v30h30" fill="none" stroke="currentColor"/><text x="43" y="42" font-size="18" text-anchor="start" font-weight="700">他人振出しの小切手</text><text x="44" y="79" font-size="17" text-anchor="start">金額　10,000円</text><text x="44" y="118" font-size="17" text-anchor="start">振出人：相手店</text><text x="44" y="157" font-size="17" text-anchor="start">当店が売掛代金として受取</text><text x="44" y="196" font-size="17" text-anchor="start">直ちに換金できる条件</text><g transform="translate(221 244) rotate(-12)"><rect x="-28" y="-24" width="112" height="34" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="28" y="0" font-size="17" text-anchor="middle">換金不可の見本</text></g></g></svg><figcaption>条件を比べる練習の最初の状態に対応します。2026年度の現行範囲の設例で、他人振出しの小切手を現金として受け取る場面です。学習に必要な項目だけを描き、実物の券面や取扱規則は再現していません。</figcaption></figure>
+
+<section class="bb-visual-lab" id="bb2-cash-visual-lab" data-bb-lab aria-labelledby="bb2-cash-visual-lab-heading"><h3 id="bb2-cash-visual-lab-heading">小切手の持ち方で、現金と当座預金を分ける</h3><p>2026年度の現行範囲の例です。開始時点の現金30,000円、当座預金50,000円から、それぞれ独立した10,000円の取引を比較します。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-cash-visual-case-receive"><input type="radio" name="bb2-cash-visual-case" id="bb2-cash-visual-case-receive" value="receive" data-bb-lab-choice checked>他店の小切手を受取</label><label for="bb2-cash-visual-case-deposit"><input type="radio" name="bb2-cash-visual-case" id="bb2-cash-visual-case-deposit" value="deposit" data-bb-lab-choice>現金を当座預金へ預入</label><label for="bb2-cash-visual-case-issue"><input type="radio" name="bb2-cash-visual-case" id="bb2-cash-visual-case-issue" value="issue" data-bb-lab-choice>自店の小切手で支払</label></fieldset><div data-bb-lab-state="receive" data-bb-lab-label="他店の小切手を受取" data-bb-lab-summary="直ちに換金できる他人振出しの小切手を、売掛金回収として受け取った条件です。現金が10,000円増え、売掛金は同額減ります。"><figure id="bb2-cash-visual-state-receive" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236" width="720" height="472" role="img" aria-label="受取後の資産の内訳。現金40000円、当座預金50000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">受取後の資産の内訳</text><text x="15" y="55" font-size="17" text-anchor="start">現金</text><text x="343" y="55" font-size="17" text-anchor="end">40,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="218.67" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">当座預金</text><text x="343" y="133" font-size="17" text-anchor="end">50,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="273.33" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="228" font-size="15" text-anchor="start">0円</text><text x="344" y="228" font-size="15" text-anchor="end">上限 60,000円</text></g></svg><figcaption>他店の小切手を受取</figcaption></figure><p>直ちに換金できる他人振出しの小切手を、売掛金回収として受け取った条件です。現金が10,000円増え、売掛金は同額減ります。</p></div><div data-bb-lab-state="deposit" data-bb-lab-label="現金を当座預金へ預入" data-bb-lab-summary="預けた10,000円は店頭の現金から当座預金へ移ります。資産全体が10,000円増えたわけではありません。" hidden><figure id="bb2-cash-visual-state-deposit" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236" width="720" height="472" role="img" aria-label="預入後の資産の内訳。現金20000円、当座預金60000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">預入後の資産の内訳</text><text x="15" y="55" font-size="17" text-anchor="start">現金</text><text x="343" y="55" font-size="17" text-anchor="end">20,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="109.33" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">当座預金</text><text x="343" y="133" font-size="17" text-anchor="end">60,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="328.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="228" font-size="15" text-anchor="start">0円</text><text x="344" y="228" font-size="15" text-anchor="end">上限 60,000円</text></g></svg><figcaption>現金を当座預金へ預入</figcaption></figure><p>預けた10,000円は店頭の現金から当座預金へ移ります。資産全体が10,000円増えたわけではありません。</p></div><div data-bb-lab-state="issue" data-bb-lab-label="自店の小切手で支払" data-bb-lab-summary="買掛金の支払いとして自店が小切手を振り出した条件です。当座預金を減らし、現金勘定は動かしません。" hidden><figure id="bb2-cash-visual-state-issue" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236" width="720" height="472" role="img" aria-label="振出し後の資産の内訳。現金30000円、当座預金40000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">振出し後の資産の内訳</text><text x="15" y="55" font-size="17" text-anchor="start">現金</text><text x="343" y="55" font-size="17" text-anchor="end">30,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="164.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">当座預金</text><text x="343" y="133" font-size="17" text-anchor="end">40,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="218.67" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="228" font-size="15" text-anchor="start">0円</text><text x="344" y="228" font-size="15" text-anchor="end">上限 60,000円</text></g></svg><figcaption>自店の小切手で支払</figcaption></figure><p>買掛金の支払いとして自店が小切手を振り出した条件です。当座預金を減らし、現金勘定は動かしません。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>他店の小切手を受取</dt><dd>直ちに換金できる他人振出しの小切手を、売掛金回収として受け取った条件です。現金が10,000円増え、売掛金は同額減ります。</dd><dt>現金を当座預金へ預入</dt><dd>預けた10,000円は店頭の現金から当座預金へ移ります。資産全体が10,000円増えたわけではありません。</dd><dt>自店の小切手で支払</dt><dd>買掛金の支払いとして自店が小切手を振り出した条件です。当座預金を減らし、現金勘定は動かしません。</dd></dl></details></section>
 
 <span id="worked-2"></span>
 

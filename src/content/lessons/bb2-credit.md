@@ -4,10 +4,10 @@
   "qualification": "boki-beginner",
   "title": "クレジット売掛金と決済手数料",
   "description": "クレジット売掛金と決済手数料を、取引の読み取り、仕訳、残高の検算から学びます。具体例と独自問題で処理の理由まで確認できます。",
-  "order": 13,
+  "order": 15,
   "minutes": 90,
   "sample": false,
-  "updated":"2026-11-18",
+  "updated": "2026-12-02",
   "unit": 3,
   "syllabus": [
     2
@@ -54,15 +54,39 @@
       "definition": "売上と費用を差し引かず、それぞれの金額を別の勘定へ記録すること。"
     }
   ],
-  "inlineGlossary": [{"id": "glossary-09d27c67d9", "term": "クレジット売掛金"}, {"id": "glossary-c3684ad975", "term": "差引入金額"}, {"id": "glossary-252b7ce2cb", "term": "支払手数料"}, {"id": "glossary-2508a0fefe", "term": "決済手数料"}, {"id": "glossary-9551bf8f59", "term": "料率"}]
+  "inlineGlossary": [
+    {
+      "id": "glossary-09d27c67d9",
+      "term": "クレジット売掛金"
+    },
+    {
+      "id": "glossary-c3684ad975",
+      "term": "差引入金額"
+    },
+    {
+      "id": "glossary-252b7ce2cb",
+      "term": "支払手数料"
+    },
+    {
+      "id": "glossary-2508a0fefe",
+      "term": "決済手数料"
+    },
+    {
+      "id": "glossary-9551bf8f59",
+      "term": "料率"
+    }
+  ]
 }
 ---
-
-カードで支払われた商品を店が引き渡すと、その日の売上が立ちます。代金は、後日カード決済の事業者から振り込まれます。売上を記録した日から振込日までの間、事業者に対して代金を受け取る権利を表す勘定が、資産の<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-09d27c67d9">クレジット売掛金</a>です。請求先である決済事業者が分かれば、得意先へ直接請求する通常の売掛金とも区別できます。
+顧客が代金をカードで支払う場合も、店は商品を引き渡した日に売上を記録します。代金は、後日カード決済の事業者から振り込まれます。売上を記録した日から振込日までの間、事業者に対して代金を受け取る権利を表す勘定が、資産の<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-09d27c67d9">クレジット売掛金</a>です。請求先である決済事業者が分かれば、得意先へ直接請求する通常の売掛金とも区別できます。
 
 決済事業者が振込額から差し引く手数料は、店がサービスを利用するために負担する費用です。たとえば商品を20,000円で売り、手数料600円が差し引かれると、預金に入るのは19,400円です。販売額20,000円は商品の代金、19,400円は実際に受け取る金額なので、それぞれの欄に記録します。
 
 手数料を販売時に記録するか入金時に記録するかは、例題ごとの指定に従います。この時点の違いが、振込まで帳簿に残るクレジット売掛金の額に表れます。以下では販売店の帳簿を使い、消費税や手数料以外の控除は省きます。
+
+売上の記録と入金の照合では、二つの資料の役割が違います。販売記録は「どの日に、いくらの商品を渡したか」、決済明細は「そのうち、どの販売分を、手数料いくらで振り込んだか」を示します。明細の取引番号を販売記録へ戻して対象を特定してから計算すれば、未入金の販売まで消してしまうことを防げます。
+
+<figure id="bb2-credit-original-scene" class="bb-generated-illustration" data-bb-visual-type="scene"><img src="/images/boki-beginner/cashless-clearing-600.webp" srcset="/images/boki-beginner/cashless-clearing-600.webp 600w, /images/boki-beginner/cashless-clearing-1200.webp 1200w" sizes="(max-width:700px) 100vw, 720px" width="1200" height="800" loading="lazy" decoding="async" alt="店頭でカード決済を受け付ける場面と、後日入金の明細を照合する場面" /><figcaption>売上を記録する時点と、決済事業者から入金される時点は異なります。図は役割を見分けるための模式画で、正確な金額と処理条件は本文の例題で確認します。</figcaption></figure>
 
 <span id="objective-1"></span>
 ## 代金の請求先と費用の発生を読む
@@ -77,6 +101,8 @@
 | 入金時に記録 | 販売代金の総額 | 入金時の借方に支払手数料 |
 
 二つの方法を同じ取引に重ねて使うと、費用を二回記録してしまいます。取引文の「手数料は販売時に計上した」「手数料は入金時に処理する」を先に確認しましょう。方法が違っても、販売から回収までの全体を通した売上、手数料、実入金は一致します。
+
+<figure id="bb2-credit-clearing-note" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 298" width="540" height="447" role="img" aria-label="決済明細　C-014" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><path d="M22 10 H308 L338 40 V286 H22 Z M308 10 V40 H338" fill="var(--surface)" stroke="currentColor" stroke-width="1.5" /><text x="38" y="48" font-size="20" text-anchor="start">決済明細　C-014</text><text x="38" y="76" font-size="15" text-anchor="start">学習用の架空資料</text><text x="38" y="112" font-size="16" text-anchor="start">対象の販売代金</text><text x="320" y="134" font-size="18" text-anchor="end">64,000円</text><text x="38" y="159" font-size="16" text-anchor="start">手数料率</text><text x="320" y="181" font-size="18" text-anchor="end">2.5％</text><text x="38" y="206" font-size="16" text-anchor="start">差し引く手数料</text><text x="320" y="228" font-size="18" text-anchor="end">1,600円</text><text x="38" y="253" font-size="16" text-anchor="start">普通預金への振込</text><text x="320" y="275" font-size="18" text-anchor="end">62,400円</text></g></svg><figcaption>明細は架空の教材用様式です。64,000円は売上の対象、62,400円は預金の増加額です。金額が違うのは決済サービスの費用1,600円を差し引くためです。</figcaption></figure>
 
 <span id="worked-1"></span>
 ### 例題1：販売時に手数料を記録する
@@ -141,6 +167,8 @@
 ## 入金対象の販売分を特定して残高を計算する
 
 複数回の販売が一回にまとめて入金される場合は、どの販売の代金かを確認します。当月の販売分が全額当月に入金されるとは限りません。決済事業者の明細と販売記録を照合し、未入金分を残高として残します。
+
+<section class="bb-visual-lab" id="bb2-credit-visual-lab" data-bb-lab aria-labelledby="bb2-credit-visual-lab-title"><h3 id="bb2-credit-visual-lab-title">売上の大きさを保ったまま手数料を比べる</h3><p>同じ販売64,000円が全額決済される場合を比べます。手数料は入金時に記録し、ほかの控除はありません。まず、変わるのが売上・費用・入金のどれかを予想してください。</p><div data-bb-lab-controls hidden><label for="bb2-credit-visual-lab-choice">条件の段階</label><input type="range" id="bb2-credit-visual-lab-choice" min="0" max="2" step="1" value="0" data-bb-lab-choice /></div><div data-bb-lab-state="0" data-bb-lab-label="手数料率2％" data-bb-lab-summary="手数料1,280円、入金62,720円です。"><figure id="bb2-credit-visual-lab-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="540" height="375" role="img" aria-label="64,000円の行き先" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">64,000円の行き先</text><text x="12" y="57" font-size="18" text-anchor="start">全体 64,000円</text><rect x="20.000" y="86" width="313.600" height="32" fill="var(--teal)" opacity=".55" stroke="currentColor" /><rect x="20" y="139" width="15" height="15" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="43" y="153" font-size="17" text-anchor="start">預金への入金 62,720円</text><rect x="333.600" y="86" width="6.400" height="32" fill="var(--navy)" opacity=".55" stroke="currentColor" /><rect x="20" y="174" width="15" height="15" fill="var(--navy)" opacity=".55" stroke="currentColor" /><text x="43" y="188" font-size="17" text-anchor="start">支払手数料 1,280円</text></g></svg><figcaption>棒全体の販売代金は64,000円で固定しています。細い区間も下の金額で確かめられます。</figcaption></figure><p>64,000×0.02＝1,280円が手数料で、62,720円が振り込まれます。借方は普通預金62,720円と支払手数料1,280円、貸方はクレジット売掛金64,000円です。</p></div><div data-bb-lab-state="1" data-bb-lab-label="手数料率2.5％" data-bb-lab-summary="手数料1,600円、入金62,400円です。" hidden><figure id="bb2-credit-visual-lab-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="540" height="375" role="img" aria-label="64,000円の行き先" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">64,000円の行き先</text><text x="12" y="57" font-size="18" text-anchor="start">全体 64,000円</text><rect x="20.000" y="86" width="312.000" height="32" fill="var(--teal)" opacity=".55" stroke="currentColor" /><rect x="20" y="139" width="15" height="15" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="43" y="153" font-size="17" text-anchor="start">預金への入金 62,400円</text><rect x="332.000" y="86" width="8.000" height="32" fill="var(--navy)" opacity=".55" stroke="currentColor" /><rect x="20" y="174" width="15" height="15" fill="var(--navy)" opacity=".55" stroke="currentColor" /><text x="43" y="188" font-size="17" text-anchor="start">支払手数料 1,600円</text></g></svg><figcaption>手数料の区間が320円増え、その分だけ入金の区間が短くなります。</figcaption></figure><p>64,000×0.025＝1,600円。普通預金62,400円と支払手数料1,600円を合わせ、64,000円の債権を全額消します。販売額は条件を変える前と同じです。</p></div><div data-bb-lab-state="2" data-bb-lab-label="手数料率4％" data-bb-lab-summary="手数料2,560円、入金61,440円です。" hidden><figure id="bb2-credit-visual-lab-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="540" height="375" role="img" aria-label="64,000円の行き先" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">64,000円の行き先</text><text x="12" y="57" font-size="18" text-anchor="start">全体 64,000円</text><rect x="20.000" y="86" width="307.200" height="32" fill="var(--teal)" opacity=".55" stroke="currentColor" /><rect x="20" y="139" width="15" height="15" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="43" y="153" font-size="17" text-anchor="start">預金への入金 61,440円</text><rect x="327.200" y="86" width="12.800" height="32" fill="var(--navy)" opacity=".55" stroke="currentColor" /><rect x="20" y="174" width="15" height="15" fill="var(--navy)" opacity=".55" stroke="currentColor" /><text x="43" y="188" font-size="17" text-anchor="start">支払手数料 2,560円</text></g></svg><figcaption>手数料が増えても、過去に商品を販売した額そのものは変わりません。</figcaption></figure><p>手数料は2,560円、入金は61,440円です。三つの条件とも貸方で減るクレジット売掛金は64,000円。入金額だけを貸方にすると手数料分が債権に残るため、費用と預金を借方で分けます。</p></div><p data-bb-lab-status role="status" aria-atomic="true"></p><details class="bb-lab-static"><summary>全条件の比較を文章で読む</summary><p><strong>手数料率2％</strong>：64,000×0.02＝1,280円が手数料で、62,720円が振り込まれます。借方は普通預金62,720円と支払手数料1,280円、貸方はクレジット売掛金64,000円です。</p><p><strong>手数料率2.5％</strong>：64,000×0.025＝1,600円。普通預金62,400円と支払手数料1,600円を合わせ、64,000円の債権を全額消します。販売額は条件を変える前と同じです。</p><p><strong>手数料率4％</strong>：手数料は2,560円、入金は61,440円です。三つの条件とも貸方で減るクレジット売掛金は64,000円。入金額だけを貸方にすると手数料分が債権に残るため、費用と預金を借方で分けます。</p></details></section>
 
 <span id="worked-3"></span>
 ### 例題3：複数日の販売と一部の回収
@@ -278,6 +306,20 @@
 
 カード販売32,000円の手数料が3％のとき、手数料は960円で<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-c3684ad975">差引入金額</a>は31,040円です。入金時に手数料を記録する条件なら、販売日にクレジット売掛金32,000円、入金日に普通預金31,040円と手数料960円を記録して全額の債権を消します。販売日に手数料をすでに記録した条件では、債権を差引額で記録済みなので入金時に手数料をもう一度書きません。
 
+
+
+<span id="bb2-credit-transfer-check"></span>
+
+### 自力演習：入金の対象外の一件を残す
+
+販売台帳にはA18が72,000円、A25が48,000円あります。月末に振り込まれたのはA18だけで、手数料率は2.5％。手数料は入金時に記録し、月初残高とほかの控除はありません。入金の仕訳と入金後のクレジット売掛金を求めてください。
+
+<details><summary>解答と検算</summary>
+
+A18の手数料は72,000×0.025＝1,800円、預金入金は70,200円です。仕訳は普通預金70,200円、支払手数料1,800円／クレジット売掛金72,000円。残高は120,000−72,000＝48,000円で、A25の未入金額と一致します。120,000円全体へ料率を掛けると、今回の対象でないA25の費用まで先に計上してしまいます。
+
+</details>
+
 ## 参照した公式範囲
 
-[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年11月14日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。
+[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年12月2日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。

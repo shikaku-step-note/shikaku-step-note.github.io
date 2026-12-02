@@ -1,6 +1,85 @@
 ---
-{"stableId":"bb2-profit","qualification":"boki-beginner","title":"収益・費用から利益を求め、現金の増減と区別する","description":"売上、家賃、利息などの収益・費用を集計し、利益を求めます。掛売り、借入れ、出資、元金返済を比較し、損益計算書と貸借対照表のつながりを計算で確かめます。","order":2,"minutes":105,"sample":false,"updated":"2026-11-18","unit":1,"syllabus":[1],"scopeLabel":"2026年度適用範囲・基礎概念と財務諸表の関係","subject":"basics","objectives":["収益と費用を分類して利益または損失を求める","入出金を伴う取引と損益の発生を区別する","出資・引出しを除いて純資産の増減から損益を求める"],"prerequisite":"前の「店の財産を資産・負債・純資産に分ける」で資産＝負債＋純資産を確認してください。","keywords":["収益","費用","利益","損失","損益計算書","現金増減"],"glossary":[{"term":"収益","definition":"売上や受取手数料など、企業の活動から生じて利益を増やす要因"},{"term":"費用","definition":"給料や支払家賃など、収益を得る活動に伴って利益を減らす要因"},{"term":"当期純利益","definition":"対象期間の収益が費用を上回るときの差額"},{"term":"当期純損失","definition":"対象期間の費用が収益を上回るときの差額"},{"term":"損益計算書","definition":"ある期間の収益、費用、損益を示す表"},{"term":"受取手数料","definition":"仲介などの役務の対価として得る収益を記録する勘定"},{"term":"支払利息","definition":"金銭の借入れに伴う利息の費用を記録する勘定"}],
-  "inlineGlossary": [{"id": "glossary-9d72a53460", "term": "受取手数料"}, {"id": "glossary-71c50f7fc9", "term": "損益計算書"}, {"id": "glossary-833a4944f5", "term": "支払利息"}, {"id": "glossary-8dd4eef508", "term": "収益"}, {"id": "glossary-014f66a7e6", "term": "費用"}]
+{
+  "stableId": "bb2-profit",
+  "qualification": "boki-beginner",
+  "title": "収益・費用から利益を求め、現金の増減と区別する",
+  "description": "売上、家賃、利息などの収益・費用を集計し、利益を求めます。掛売り、借入れ、出資、元金返済を比較し、損益計算書と貸借対照表のつながりを計算で確かめます。",
+  "order": 2,
+  "minutes": 105,
+  "sample": false,
+  "updated": "2026-12-02",
+  "unit": 1,
+  "syllabus": [
+    1
+  ],
+  "scopeLabel": "2026年度適用範囲・基礎概念と財務諸表の関係",
+  "subject": "basics",
+  "objectives": [
+    "収益と費用を分類して利益または損失を求める",
+    "入出金を伴う取引と損益の発生を区別する",
+    "出資・引出しを除いて純資産の増減から損益を求める"
+  ],
+  "prerequisite": "前の「店の財産を資産・負債・純資産に分ける」で資産＝負債＋純資産を確認してください。",
+  "keywords": [
+    "収益",
+    "費用",
+    "利益",
+    "損失",
+    "損益計算書",
+    "現金増減"
+  ],
+  "glossary": [
+    {
+      "term": "収益",
+      "definition": "売上や受取手数料など、企業の活動から生じて利益を増やす要因"
+    },
+    {
+      "term": "費用",
+      "definition": "給料や支払家賃など、収益を得る活動に伴って利益を減らす要因"
+    },
+    {
+      "term": "当期純利益",
+      "definition": "対象期間の収益が費用を上回るときの差額"
+    },
+    {
+      "term": "当期純損失",
+      "definition": "対象期間の費用が収益を上回るときの差額"
+    },
+    {
+      "term": "損益計算書",
+      "definition": "ある期間の収益、費用、損益を示す表"
+    },
+    {
+      "term": "受取手数料",
+      "definition": "仲介などの役務の対価として得る収益を記録する勘定"
+    },
+    {
+      "term": "支払利息",
+      "definition": "金銭の借入れに伴う利息の費用を記録する勘定"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-9d72a53460",
+      "term": "受取手数料"
+    },
+    {
+      "id": "glossary-71c50f7fc9",
+      "term": "損益計算書"
+    },
+    {
+      "id": "glossary-833a4944f5",
+      "term": "支払利息"
+    },
+    {
+      "id": "glossary-8dd4eef508",
+      "term": "収益"
+    },
+    {
+      "id": "glossary-014f66a7e6",
+      "term": "費用"
+    }
+  ]
 }
 ---
 
@@ -22,6 +101,10 @@
 
 <figure id="bb2-profit-aid-1"><svg viewBox="0 0 338 145" width="338" height="145" role="img" aria-label="修理代1万2千円は利益を求める側へ入り、借入れ1万円は現金を求める側へ入る。家賃3千円は両方で減少。結果は利益9千円、現金増加7千円。" style="display:block;width:100%;max-width:34rem;height:auto"><g fill="none" stroke="currentColor"><rect x="4" y="6" width="158" height="129" rx="5"/><rect x="176" y="6" width="158" height="129" rx="5"/><path d="M4 35h158m14 0h158M13 104h139m33 0h139"/></g><g fill="currentColor" font-size="13"><text x="14" y="25">損益の計算</text><text x="186" y="25">現金増減の計算</text><text x="14" y="56">修理代 ＋12,000円</text><text x="14" y="83">家賃 −3,000円</text><text x="14" y="124">利益 9,000円</text><text x="186" y="56">借入れ ＋10,000円</text><text x="186" y="83">家賃 −3,000円</text><text x="186" y="124">増加 7,000円</text></g></svg><figcaption>家賃が両方の欄に入ります。請求書と借入れの入金記録が、それぞれどちらの欄に入るかを確認してください。</figcaption></figure>
 
+<figure id="bb2-profit-teaching-object" data-bb-visual-type="timeline"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="720" height="440" role="img" aria-label="仕事と回収が別の月にある。6月28日・仕事を完了：12,000円・6月の収益と受取る権利。7月3日・代金12,000円が入る・7月は権利から預金へ" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="14" y="26" font-size="20" text-anchor="start" font-weight="700">仕事と回収が別の月にある</text><path d="M44 47v140" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="44" cy="66" r="7" fill="var(--teal-bright)" stroke="currentColor"/><text x="64" y="66" font-size="18" text-anchor="start" font-weight="700">6月28日</text><text x="64" y="92" font-size="17" text-anchor="start">仕事を完了：12,000円</text><text x="64" y="116" font-size="16" text-anchor="start">6月の収益と受取る権利</text><circle cx="44" cy="146" r="7" fill="var(--teal-bright)" stroke="currentColor"/><text x="64" y="146" font-size="18" text-anchor="start" font-weight="700">7月3日</text><text x="64" y="172" font-size="17" text-anchor="start">代金12,000円が入る</text><text x="64" y="196" font-size="16" text-anchor="start">7月は権利から預金へ</text></g></svg><figcaption>完了日と回収日は別の事実を表します。7月に入金があっても、同じ仕事の収益を7月に繰り返して記録しません。</figcaption></figure>
+
+<section class="bb-visual-lab" id="bb2-profit-visual-lab" data-bb-lab aria-labelledby="bb2-profit-visual-lab-heading"><h3 id="bb2-profit-visual-lab-heading">入金の理由だけを変えて、利益を比較する</h3><p>ここでは当月に家賃3,000円を現金で払い、ほかの費用はありません。12,000円の入金が何に対応するかを切り替えてください。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-profit-visual-case-sale"><input type="radio" name="bb2-profit-visual-case" id="bb2-profit-visual-case-sale" value="sale" data-bb-lab-choice checked>当月の仕事の代金</label><label for="bb2-profit-visual-case-collect"><input type="radio" name="bb2-profit-visual-case" id="bb2-profit-visual-case-collect" value="collect" data-bb-lab-choice>先月の売掛金を回収</label><label for="bb2-profit-visual-case-borrow"><input type="radio" name="bb2-profit-visual-case" id="bb2-profit-visual-case-borrow" value="borrow" data-bb-lab-choice>銀行から借りる</label></fieldset><div data-bb-lab-state="sale" data-bb-lab-label="当月の仕事の代金" data-bb-lab-summary="当月の仕事が完了したため収益12,000円、費用3,000円で利益9,000円です。その場で代金を受け取る条件なので、以前の売掛金や負債は動きません。現金も差引9,000円増えます。"><figure id="bb2-profit-visual-state-sale" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 392" width="720" height="784" role="img" aria-label="当月の仕事を完了し現金回収。当月収益12000円、当月費用3000円、売掛金の減少0円、負債の増加0円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">当月の仕事を完了し現金回収</text><text x="15" y="55" font-size="17" text-anchor="start">当月収益</text><text x="343" y="55" font-size="17" text-anchor="end">12,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="328.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">当月費用</text><text x="343" y="133" font-size="17" text-anchor="end">3,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="82.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="211" font-size="17" text-anchor="start">売掛金の減少</text><text x="343" y="211" font-size="17" text-anchor="end">0円</text><rect x="16" y="223" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="223" width="0.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="289" font-size="17" text-anchor="start">負債の増加</text><text x="343" y="289" font-size="17" text-anchor="end">0円</text><rect x="16" y="301" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="301" width="0.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="384" font-size="15" text-anchor="start">0円</text><text x="344" y="384" font-size="15" text-anchor="end">上限 12,000円</text></g></svg><figcaption>当月の仕事の代金</figcaption></figure><p>当月の仕事が完了したため収益12,000円、費用3,000円で利益9,000円です。その場で代金を受け取る条件なので、以前の売掛金や負債は動きません。現金も差引9,000円増えます。</p></div><div data-bb-lab-state="collect" data-bb-lab-label="先月の売掛金を回収" data-bb-lab-summary="収益は先月に記録済みです。当月は売掛金12,000円が現金へ替わり、当月損益は3,000円の損失です。現金の差引増加9,000円と区別します。" hidden><figure id="bb2-profit-visual-state-collect" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 392" width="720" height="784" role="img" aria-label="先月の仕事の代金を回収。当月収益0円、当月費用3000円、売掛金の減少12000円、負債の増加0円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">先月の仕事の代金を回収</text><text x="15" y="55" font-size="17" text-anchor="start">当月収益</text><text x="343" y="55" font-size="17" text-anchor="end">0円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="0.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">当月費用</text><text x="343" y="133" font-size="17" text-anchor="end">3,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="82.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="211" font-size="17" text-anchor="start">売掛金の減少</text><text x="343" y="211" font-size="17" text-anchor="end">12,000円</text><rect x="16" y="223" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="223" width="328.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="289" font-size="17" text-anchor="start">負債の増加</text><text x="343" y="289" font-size="17" text-anchor="end">0円</text><rect x="16" y="301" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="301" width="0.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="384" font-size="15" text-anchor="start">0円</text><text x="344" y="384" font-size="15" text-anchor="end">上限 12,000円</text></g></svg><figcaption>先月の売掛金を回収</figcaption></figure><p>収益は先月に記録済みです。当月は売掛金12,000円が現金へ替わり、当月損益は3,000円の損失です。現金の差引増加9,000円と区別します。</p></div><div data-bb-lab-state="borrow" data-bb-lab-label="銀行から借りる" data-bb-lab-summary="借入れは負債12,000円も増やすため収益ではありません。当月損益は3,000円の損失です。回収と損益は同じでも、図の売掛金・負債の動きは異なります。" hidden><figure id="bb2-profit-visual-state-borrow" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 392" width="720" height="784" role="img" aria-label="借入金が現金で入った。当月収益0円、当月費用3000円、売掛金の減少0円、負債の増加12000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">借入金が現金で入った</text><text x="15" y="55" font-size="17" text-anchor="start">当月収益</text><text x="343" y="55" font-size="17" text-anchor="end">0円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="0.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">当月費用</text><text x="343" y="133" font-size="17" text-anchor="end">3,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="82.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="211" font-size="17" text-anchor="start">売掛金の減少</text><text x="343" y="211" font-size="17" text-anchor="end">0円</text><rect x="16" y="223" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="223" width="0.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="289" font-size="17" text-anchor="start">負債の増加</text><text x="343" y="289" font-size="17" text-anchor="end">12,000円</text><rect x="16" y="301" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="301" width="328.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="384" font-size="15" text-anchor="start">0円</text><text x="344" y="384" font-size="15" text-anchor="end">上限 12,000円</text></g></svg><figcaption>銀行から借りる</figcaption></figure><p>借入れは負債12,000円も増やすため収益ではありません。当月損益は3,000円の損失です。回収と損益は同じでも、図の売掛金・負債の動きは異なります。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>当月の仕事の代金</dt><dd>当月の仕事が完了したため収益12,000円、費用3,000円で利益9,000円です。その場で代金を受け取る条件なので、以前の売掛金や負債は動きません。現金も差引9,000円増えます。</dd><dt>先月の売掛金を回収</dt><dd>収益は先月に記録済みです。当月は売掛金12,000円が現金へ替わり、当月損益は3,000円の損失です。現金の差引増加9,000円と区別します。</dd><dt>銀行から借りる</dt><dd>借入れは負債12,000円も増やすため収益ではありません。当月損益は3,000円の損失です。回収と損益は同じでも、図の売掛金・負債の動きは異なります。</dd></dl></details></section>
+
 <span id="objective-1"></span>
 
 ## 収益と費用を同じ期間で集める
@@ -37,6 +120,8 @@
 <span id="worked-1"></span>
 
 ### 例題1：売上以外の収益も含めて損益を計算する
+
+売上原価は、その期間に売れた商品の仕入原価など、売上に対応する原価です。買った商品が月末に残るなら、買った額のすべてがその期間に売れた商品の原価になるとは限りません。次の例は原価の金額が問題で与えられている条件で計算し、原価の求め方そのものは後の月次集計で確かめます。
 
 1か月の売上は260,000円、受取手数料は8,000円、受取利息は2,000円でした。この月の費用は、問題の条件によって与えられた売上原価150,000円、給料50,000円、支払家賃30,000円、通信費6,000円、支払利息4,000円です。他の収益・費用はありません。
 

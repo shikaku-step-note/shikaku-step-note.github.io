@@ -4,10 +4,10 @@
   "qualification": "boki-beginner",
   "title": "前払金・前受金と一部決済",
   "description": "前払金・前受金と一部決済を、取引の読み取り、仕訳、残高の検算から学びます。具体例と独自問題で処理の理由まで確認できます。",
-  "order": 14,
+  "order": 16,
   "minutes": 90,
   "sample": false,
-  "updated":"2026-11-18",
+  "updated": "2026-12-02",
   "unit": 3,
   "syllabus": [
     2
@@ -54,15 +54,37 @@
       "definition": "先に授受した代金のうち、まだ商品の受渡しに対応させていない額。"
     }
   ],
-  "inlineGlossary": [{"id": "glossary-cf4013bebb", "term": "未充当残高"}, {"id": "glossary-d67c6a4961", "term": "前受金"}, {"id": "glossary-42b1db7b39", "term": "前払金"}, {"id": "glossary-6a6c7ab603", "term": "残代金"}, {"id": "glossary-d8c217124f", "term": "充当"}]
+  "inlineGlossary": [
+    {
+      "id": "glossary-cf4013bebb",
+      "term": "未充当残高"
+    },
+    {
+      "id": "glossary-d67c6a4961",
+      "term": "前受金"
+    },
+    {
+      "id": "glossary-42b1db7b39",
+      "term": "前払金"
+    },
+    {
+      "id": "glossary-6a6c7ab603",
+      "term": "残代金"
+    },
+    {
+      "id": "glossary-d8c217124f",
+      "term": "充当"
+    }
+  ]
 }
 ---
-
 商品の注文時に内金を払うと、買い手は、渡したお金を受渡しの日に商品代へ充てる権利を持ちます。その権利を記録する資産の勘定が<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-42b1db7b39">前払金</a>です。同じ内金を受け取った売り手には、受け取った分について商品を引き渡す義務が残ります。売り手は、この義務を負債の<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-d67c6a4961">前受金</a>に記録します。
 
 受渡しの日に、先に渡した金額をその回の商品代の一部として使うことを<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-d8c217124f">充当</a>といいます。たとえば10,000円を先に払い、最初の納品分に4,000円を充てる取り決めなら、残りの6,000円は次の納品分に使えます。帳簿でも、使った4,000円だけ前払金を減らします。売り手の前受金も、同じ額だけ義務を果たしたとして減らします。
 
 以下では、商品の代金に充てる内金を扱います。前払いの家賃や保険料をどの期間の費用にするかは、期間の配分に関する別の処理です。計算では消費税と違約金を省き、内金は最終の商品代金に全額充てられるものとします。
+
+残高を読み分けるには、前払金と買掛金を別々に説明します。前払金は、まだ商品代金に使っていない先払い分です。買掛金は、すでに受け取った商品について、これから払う分です。一つの注文に両方が残っても矛盾しません。注文書、納品書、入出金の記録を日付順に対応させ、どちらが生じた額かを確かめます。
 
 <span id="objective-1"></span>
 ## 先にお金が動いた時点では商品を受け渡していない
@@ -79,6 +101,8 @@
 「前」の付く二つの勘定は、自分が支払った側か、受け取った側かで区別します。相手方が前受金として記録している金額でも、自店が支払った金額なら自店では前払金です。仕訳は常に自店の立場で作成します。
 
 注文しただけで金銭を授受していない場合、通常の仕入注文ならこの段階で前払金は発生しません。「注文した」と「内金を支払った」を一つに読まないでください。実際にいくら払い、何をまだ受け取っていないのかを確認します。
+
+<figure id="bb2-prepayments-order-timeline" data-bb-visual-type="timeline"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 309" width="540" height="463" role="img" aria-label="注文A：お金と商品の順序" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="30" font-size="18" text-anchor="start">注文A：お金と商品の順序</text><path d="M38 60 V284" stroke="currentColor" fill="none" stroke-width="2" /><circle cx="38" cy="72" r="7" fill="var(--teal)" stroke="currentColor" /><text x="58" y="78" font-size="17" text-anchor="start">2日　内金30,000円を払う</text><text x="58" y="106" font-size="17" text-anchor="start">前払金30,000円が増える</text><circle cx="38" cy="145" r="7" fill="var(--teal)" stroke="currentColor" /><text x="58" y="151" font-size="17" text-anchor="start">12日　商品100,000円を受取</text><text x="58" y="179" font-size="17" text-anchor="start">前払金30,000円を充当</text><circle cx="38" cy="218" r="7" fill="var(--teal)" stroke="currentColor" /><text x="58" y="224" font-size="17" text-anchor="start">20日　残り70,000円を支払</text><text x="58" y="252" font-size="17" text-anchor="start">買掛金70,000円が減る</text></g></svg><figcaption>時間軸の間隔は日数に比例しない模式図です。12日の充当では預金は動かず、2日の支払分を商品代へ対応させます。</figcaption></figure>
 
 <span id="worked-1"></span>
 ### 例題1：内金を支払い、商品受取り時に残額を掛けにする
@@ -136,6 +160,8 @@
 ## 一部の受渡しでは未充当分が残る
 
 一度に商品を全部受け取るとは限りません。分割納品で、前払金のうちいくらを今回の商品代金へ充当するかが指定されている場合、その指定額だけ前払金を減らします。注文総額に対する内金の割合を使う場合も、問題の条件に従います。自分で一律の配分規則を作ってはいけません。
+
+<section class="bb-visual-lab" id="bb2-prepayments-visual-lab" data-bb-lab aria-labelledby="bb2-prepayments-visual-lab-title"><h3 id="bb2-prepayments-visual-lab-title">同じ内金を、どの納品へ使ったか確かめる</h3><p>前払金40,000円を先に払っています。今月受け取る商品は60,000円で、残額は掛けです。今回の充当額だけを変えたとき、前払金と買掛金を別々に予想してください。</p><div data-bb-lab-controls hidden><fieldset><legend>比較する条件</legend><label for="bb2-prepayments-visual-lab-choice-0"><input type="radio" name="bb2-prepayments-visual-lab-case" id="bb2-prepayments-visual-lab-choice-0" value="0" data-bb-lab-choice checked /> 今回10,000円を充当</label><label for="bb2-prepayments-visual-lab-choice-1"><input type="radio" name="bb2-prepayments-visual-lab-case" id="bb2-prepayments-visual-lab-choice-1" value="1" data-bb-lab-choice /> 今回25,000円を充当</label><label for="bb2-prepayments-visual-lab-choice-2"><input type="radio" name="bb2-prepayments-visual-lab-case" id="bb2-prepayments-visual-lab-choice-2" value="2" data-bb-lab-choice /> 今回40,000円を全額充当</label></fieldset></div><div data-bb-lab-state="0" data-bb-lab-label="今回10,000円を充当" data-bb-lab-summary="前払金30,000円、買掛金50,000円が残ります。"><figure id="bb2-prepayments-visual-lab-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" width="540" height="321" role="img" aria-label="二つの残高は別の理由" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">二つの残高は別の理由</text><text x="342" y="54" font-size="16" text-anchor="end">単位：円</text><text x="12" y="80" font-size="17" text-anchor="start">前払金</text><rect x="90" y="88" width="120.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="104" font-size="17" text-anchor="end">30,000</text><text x="12" y="142" font-size="17" text-anchor="start">買掛金</text><rect x="90" y="150" width="200.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="166" font-size="17" text-anchor="end">50,000</text></g></svg><figcaption>前払金は次の納品へ使う額、買掛金は今回受け取った分の未払額です。</figcaption></figure><p>仕訳は仕入60,000円／前払金10,000円、買掛金50,000円。先払いの残りは40,000−10,000＝30,000円です。二つを差し引いた20,000円だけを買掛金にする条件ではありません。</p></div><div data-bb-lab-state="1" data-bb-lab-label="今回25,000円を充当" data-bb-lab-summary="前払金15,000円、買掛金35,000円が残ります。" hidden><figure id="bb2-prepayments-visual-lab-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" width="540" height="321" role="img" aria-label="二つの残高は別の理由" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">二つの残高は別の理由</text><text x="342" y="54" font-size="16" text-anchor="end">単位：円</text><text x="12" y="80" font-size="17" text-anchor="start">前払金</text><rect x="90" y="88" width="60.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="104" font-size="17" text-anchor="end">15,000</text><text x="12" y="142" font-size="17" text-anchor="start">買掛金</text><rect x="90" y="150" width="140.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="166" font-size="17" text-anchor="end">35,000</text></g></svg><figcaption>充当額を15,000円増やすと、両方の残高が15,000円ずつ減ります。</figcaption></figure><p>仕入60,000円／前払金25,000円、買掛金35,000円です。仕入の総額60,000円と、この日に動いた預金0円は、最初の条件と変わりません。変わったのは、すでに払った権利を今回いくら使ったかです。</p></div><div data-bb-lab-state="2" data-bb-lab-label="今回40,000円を全額充当" data-bb-lab-summary="前払金0円、買掛金20,000円が残ります。" hidden><figure id="bb2-prepayments-visual-lab-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" width="540" height="321" role="img" aria-label="二つの残高は別の理由" style="max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif" font-size="18"><text x="12" y="28" font-size="18" text-anchor="start">二つの残高は別の理由</text><text x="342" y="54" font-size="16" text-anchor="end">単位：円</text><text x="12" y="80" font-size="17" text-anchor="start">前払金</text><rect x="90" y="88" width="0.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="104" font-size="17" text-anchor="end">0</text><text x="12" y="142" font-size="17" text-anchor="start">買掛金</text><rect x="90" y="150" width="80.000" height="18" fill="var(--teal)" opacity=".55" stroke="currentColor" /><text x="342" y="166" font-size="17" text-anchor="end">20,000</text></g></svg><figcaption>内金を使い切っても、商品代金の未払分は20,000円残ります。</figcaption></figure><p>仕入60,000円／前払金40,000円、買掛金20,000円です。前払金0円は先払い分を使い切ったことを示し、代金すべての支払いが済んだことを示すわけではありません。</p></div><p data-bb-lab-status role="status" aria-atomic="true"></p><details class="bb-lab-static"><summary>全条件の比較を文章で読む</summary><p><strong>今回10,000円を充当</strong>：仕訳は仕入60,000円／前払金10,000円、買掛金50,000円。先払いの残りは40,000−10,000＝30,000円です。二つを差し引いた20,000円だけを買掛金にする条件ではありません。</p><p><strong>今回25,000円を充当</strong>：仕入60,000円／前払金25,000円、買掛金35,000円です。仕入の総額60,000円と、この日に動いた預金0円は、最初の条件と変わりません。変わったのは、すでに払った権利を今回いくら使ったかです。</p><p><strong>今回40,000円を全額充当</strong>：仕入60,000円／前払金40,000円、買掛金20,000円です。前払金0円は先払い分を使い切ったことを示し、代金すべての支払いが済んだことを示すわけではありません。</p></details></section>
 
 <span id="worked-3"></span>
 ### 例題3：二度の前渡しと分割納品
@@ -266,6 +292,20 @@
 
 18,000円を前払いし、最初に30,000円分の商品を受け取りました。そのうち10,000円だけを前払金から充当する条件なら、仕入は30,000円、前払金の減少は10,000円です。残り20,000円を後で払う約束なら買掛金が増えます。次回の代金に使える前払金8,000円は残るので、前払金の全額を消す仕訳にしてはいけません。
 
+
+
+<span id="bb2-prepayments-transfer-check"></span>
+
+### 自力演習：充当と返金を区別して残す
+
+注文Aに前払金26,000円、注文Bに前払金14,000円があります。Aの商品48,000円を受け取り、Aの内金18,000円だけを充当し、残額は掛けとしました。Bは商品を受け取る前に取消し、内金が全額返金されました。Aの残る前払金、Bの返金仕訳、買掛金を求めてください。
+
+<details><summary>解答と検算</summary>
+
+Aの前払金は26,000−18,000＝8,000円、買掛金は48,000−18,000＝30,000円です。Bの返金は普通預金14,000円／前払金14,000円。AとBを合わせた前払金は40,000−18,000−14,000＝8,000円となります。Bは未納品なので仕入や仕入返品を記録しません。
+
+</details>
+
 ## 参照した公式範囲
 
-[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年11月14日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。
+[日本商工会議所「簿記初級 出題範囲・内容」](https://www.kentei.ne.jp/wp/wp-content/uploads/2018/01/h30bokishokyu.pdf)の「2．期中取引の処理」と使用勘定科目を参照しています。確認日：2026年12月2日。説明、金額、会社名、設問は当サイトの独自教材で、公式問題の転載ではありません。2027年度以降の改定とは区別して学習してください。

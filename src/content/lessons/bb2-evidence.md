@@ -1,6 +1,89 @@
 ---
-{"stableId":"bb2-evidence","qualification":"boki-beginner","title":"証ひょうを読み、3種類の伝票を集計する","description":"請求書・領収書・納品書から取引日、内容、金額、決済方法を読みます。入金・出金・振替伝票を区別し、現金を含む複合取引、伝票集計、二重計上の防止まで練習します。","order":7,"minutes":105,"sample":false,"updated":"2026-11-18","unit":2,"syllabus":[1],"scopeLabel":"2026年度適用範囲・証ひょう、3伝票、集計・管理","subject":"basics","objectives":["複数の証ひょうから取引の内容・金額・支払状況を読み取る","現金の入出金に基づき入金・出金・振替伝票を選ぶ","複数伝票を科目別に集計し重複と漏れを防ぐ"],"prerequisite":"仕訳と転記を確認してください。「現金」と「普通預金」は別の勘定です。伝票の分類でもこの区別を使います。","keywords":["証ひょう","領収書","請求書","入金伝票","出金伝票","振替伝票"],"glossary":[{"term":"証ひょう","definition":"領収書や請求書など、取引が起きた内容や金額を裏付ける資料"},{"term":"入金伝票","definition":"現金の入金を記録する伝票"},{"term":"出金伝票","definition":"現金の出金を記録する伝票"},{"term":"振替伝票","definition":"現金の入出金を伴わない取引を記録する伝票"},{"term":"納品書","definition":"納品に際して、商品の名称や数量などの引渡内容を相手先へ知らせる書類"},{"term":"請求書","definition":"代金の請求内容、金額、支払条件などを示す資料"},{"term":"領収書","definition":"代金を受け取った事実を示す資料"},{"term":"伝票集計","definition":"複数の伝票にある借貸の金額を科目別などにまとめる作業"}],
-  "inlineGlossary": [{"id": "glossary-196a58c454", "term": "入金伝票"}, {"id": "glossary-7806573239", "term": "出金伝票"}, {"id": "glossary-aaeae32b10", "term": "振替伝票"}, {"id": "glossary-7521a51e1f", "term": "証ひょう"}, {"id": "glossary-5ef332090a", "term": "納品書"}]
+{
+  "stableId": "bb2-evidence",
+  "qualification": "boki-beginner",
+  "title": "証ひょうを読み、3種類の伝票を集計する",
+  "description": "請求書・領収書・納品書から取引日、内容、金額、決済方法を読みます。入金・出金・振替伝票を区別し、現金を含む複合取引、伝票集計、二重計上の防止まで練習します。",
+  "order": 8,
+  "minutes": 105,
+  "sample": false,
+  "updated": "2026-12-02",
+  "unit": 2,
+  "syllabus": [
+    1
+  ],
+  "scopeLabel": "2026年度適用範囲・証ひょう、3伝票、集計・管理",
+  "subject": "basics",
+  "objectives": [
+    "複数の証ひょうから取引の内容・金額・支払状況を読み取る",
+    "現金の入出金に基づき入金・出金・振替伝票を選ぶ",
+    "複数伝票を科目別に集計し重複と漏れを防ぐ"
+  ],
+  "prerequisite": "仕訳と転記を確認してください。「現金」と「普通預金」は別の勘定です。伝票の分類でもこの区別を使います。",
+  "keywords": [
+    "証ひょう",
+    "領収書",
+    "請求書",
+    "入金伝票",
+    "出金伝票",
+    "振替伝票"
+  ],
+  "glossary": [
+    {
+      "term": "証ひょう",
+      "definition": "領収書や請求書など、取引が起きた内容や金額を裏付ける資料"
+    },
+    {
+      "term": "入金伝票",
+      "definition": "現金の入金を記録する伝票"
+    },
+    {
+      "term": "出金伝票",
+      "definition": "現金の出金を記録する伝票"
+    },
+    {
+      "term": "振替伝票",
+      "definition": "現金の入出金を伴わない取引を記録する伝票"
+    },
+    {
+      "term": "納品書",
+      "definition": "納品に際して、商品の名称や数量などの引渡内容を相手先へ知らせる書類"
+    },
+    {
+      "term": "請求書",
+      "definition": "代金の請求内容、金額、支払条件などを示す資料"
+    },
+    {
+      "term": "領収書",
+      "definition": "代金を受け取った事実を示す資料"
+    },
+    {
+      "term": "伝票集計",
+      "definition": "複数の伝票にある借貸の金額を科目別などにまとめる作業"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-196a58c454",
+      "term": "入金伝票"
+    },
+    {
+      "id": "glossary-7806573239",
+      "term": "出金伝票"
+    },
+    {
+      "id": "glossary-aaeae32b10",
+      "term": "振替伝票"
+    },
+    {
+      "id": "glossary-7521a51e1f",
+      "term": "証ひょう"
+    },
+    {
+      "id": "glossary-5ef332090a",
+      "term": "納品書"
+    }
+  ]
 }
 ---
 
@@ -8,9 +91,13 @@
 
 伝票は、証ひょうで確認した取引を帳簿へ移すための記録です。三伝票式では、現金勘定が増える取引に<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-196a58c454">入金伝票</a>、減る取引に<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-7806573239">出金伝票</a>を使います。現金勘定が動かないときは<a class="lesson-term" data-lesson-term href="#lesson-term-glossary-aaeae32b10">振替伝票</a>です。口座にお金が入る場合に動くのは普通預金などの勘定なので、日常の言い方で「入金」と呼んでも入金伝票になるとは限りません。
 
+<figure id="bb2-evidence-original-scene" class="bb-generated-illustration" data-bb-visual-type="scene"><img src="/images/boki-beginner/store-evidence-1200.webp" srcset="/images/boki-beginner/store-evidence-600.webp 600w, /images/boki-beginner/store-evidence-1200.webp 1200w" sizes="(max-width:700px) 100vw, 720px" width="1200" height="800" loading="lazy" decoding="async" alt="文具の納品を受け取り、納品書と請求書、帳簿を照合する店主"><figcaption>商品の受取りを確かめる書類と、代金の請求を示す書類は、同じ一回の納品に対応する場合があります。図は資料を照らし合わせる場面の模式画です。実際の帳票や記入内容は、本文の独自資料で確かめてください。</figcaption></figure>
+
 <span id="objective-1"></span>
 
 ## 資料の名称に加え、内容と支払状況を読む
+
+証ひょうの「取引先」は売買や支払いの相手、「受領」は物やお金を受け取ったことを指します。請求書は支払いを求める資料であり、それだけで支払済みとはいえません。帳簿へ入れる事実を決めるときは、書類の名称に加えて、商品の受取りや金銭の受渡しが実際に済んだかを確かめます。
 
 証ひょうは、取引を裏付ける資料です。納品書は商品の引渡し、請求書は代金の請求、領収書は代金の受領を確認する資料として使います。ただし、名称だけで記録を決めず、日付、相手先、品名、数量、単価、合計、決済条件、受領の記載などを読みます。
 
@@ -25,6 +112,10 @@
 | 金額 | 単価、数量、送料、税額、支払合計 | 内訳と合計を両方足さない |
 | 決済条件 | 現金、預金振込、掛け等 | 請求額を支払済みとみなさない |
 | 記録済みの印・番号 | 既存仕訳・伝票との対応 | 同じ取引を重ねて記録しない |
+
+<figure id="bb2-evidence-teaching-object" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 278" width="720" height="556" role="img" aria-label="納品書の見本 D-18。引渡日 3日。商品 6個 × 3,000円。合計 18,000円。決済：後日銀行振込。独自見本" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><path d="M26 10h276l30 30v223H26Z" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><path d="M302 10v30h30" fill="none" stroke="currentColor"/><text x="43" y="42" font-size="18" text-anchor="start" font-weight="700">納品書の見本 D-18</text><text x="44" y="79" font-size="17" text-anchor="start">引渡日 3日</text><text x="44" y="118" font-size="17" text-anchor="start">商品 6個 × 3,000円</text><text x="44" y="157" font-size="17" text-anchor="start">合計 18,000円</text><text x="44" y="196" font-size="17" text-anchor="start">決済：後日銀行振込</text><g transform="translate(221 244) rotate(-12)"><rect x="-28" y="-24" width="112" height="34" rx="3" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="28" y="0" font-size="17" text-anchor="middle">独自見本</text></g></g></svg><figcaption>品名・数量・単価・引渡日・決済条件を一つの資料で照合します。後日届く請求書と同じ取引かは番号や内容で確認します。</figcaption></figure>
+
+<section class="bb-visual-lab" id="bb2-evidence-visual-lab" data-bb-lab aria-labelledby="bb2-evidence-visual-lab-heading"><h3 id="bb2-evidence-visual-lab-heading">書類の追加だけで、新しい売上は生じるか</h3><p>同じ商品を3日に18,000円で掛け販売し、10日に全額を回収する例です。消費税は考えず、各段階までの売掛金勘定を表示します。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-evidence-visual-case-delivery"><input type="radio" name="bb2-evidence-visual-case" id="bb2-evidence-visual-case-delivery" value="delivery" data-bb-lab-choice checked>3日：納品済み</label><label for="bb2-evidence-visual-case-invoice"><input type="radio" name="bb2-evidence-visual-case" id="bb2-evidence-visual-case-invoice" value="invoice" data-bb-lab-choice>5日：請求書を送る</label><label for="bb2-evidence-visual-case-payment"><input type="radio" name="bb2-evidence-visual-case" id="bb2-evidence-visual-case-payment" value="payment" data-bb-lab-choice>10日：預金で回収</label></fieldset><div data-bb-lab-state="delivery" data-bb-lab-label="3日：納品済み" data-bb-lab-summary="商品を渡したため、売上と売掛金を記録します。納品書はこの引渡しを確かめる資料です。"><figure id="bb2-evidence-visual-state-delivery" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="720" height="360" role="img" aria-label="売掛金勘定。借方は3日 売上 18,000。貸方は。残高 18,000円" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">売掛金勘定</text><path d="M10 40h340M180 40v106" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">3日 売上 18,000</text><text x="180" y="168" font-size="16" text-anchor="middle">残高 18,000円</text></g></svg><figcaption>3日：納品済み</figcaption></figure><p>商品を渡したため、売上と売掛金を記録します。納品書はこの引渡しを確かめる資料です。</p></div><div data-bb-lab-state="invoice" data-bb-lab-label="5日：請求書を送る" data-bb-lab-summary="同じ販売の請求書です。既に記録した代金を知らせるため、売掛金をさらに18,000円増やしません。" hidden><figure id="bb2-evidence-visual-state-invoice" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="720" height="360" role="img" aria-label="売掛金勘定。借方は3日 売上 18,000。貸方は。残高は18,000円のまま" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">売掛金勘定</text><path d="M10 40h340M180 40v106" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">3日 売上 18,000</text><text x="180" y="168" font-size="16" text-anchor="middle">残高は18,000円のまま</text></g></svg><figcaption>5日：請求書を送る</figcaption></figure><p>同じ販売の請求書です。既に記録した代金を知らせるため、売掛金をさらに18,000円増やしません。</p></div><div data-bb-lab-state="payment" data-bb-lab-label="10日：預金で回収" data-bb-lab-summary="入金資料から回収を確かめ、売掛金を減らします。ここで売上を再計上せず、資産を売掛金から普通預金へ替えます。" hidden><figure id="bb2-evidence-visual-state-payment" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="720" height="360" role="img" aria-label="売掛金勘定。借方は3日 売上 18,000。貸方は10日 普通預金 18,000。残高 0円" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">売掛金勘定</text><path d="M10 40h340M180 40v106" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">3日 売上 18,000</text><text x="198" y="95" font-size="16"><tspan x="198">10日</tspan><tspan x="198" dy="18">普通預金 18,000</tspan></text><text x="180" y="168" font-size="16" text-anchor="middle">残高 0円</text></g></svg><figcaption>10日：預金で回収</figcaption></figure><p>入金資料から回収を確かめ、売掛金を減らします。ここで売上を再計上せず、資産を売掛金から普通預金へ替えます。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>3日：納品済み</dt><dd>商品を渡したため、売上と売掛金を記録します。納品書はこの引渡しを確かめる資料です。</dd><dt>5日：請求書を送る</dt><dd>同じ販売の請求書です。既に記録した代金を知らせるため、売掛金をさらに18,000円増やしません。</dd><dt>10日：預金で回収</dt><dd>入金資料から回収を確かめ、売掛金を減らします。ここで売上を再計上せず、資産を売掛金から普通預金へ替えます。</dd></dl></details></section>
 
 <span id="worked-1"></span>
 

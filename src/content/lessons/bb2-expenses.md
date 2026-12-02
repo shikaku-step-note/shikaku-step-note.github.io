@@ -1,25 +1,92 @@
 ---
 {
-  "stableId":"bb2-expenses","qualification":"boki-beginner","title":"収益・費用を分類し、消耗品と事業の税金を記録する",
-  "description":"売上以外の収益、営業に使う費用、消耗品の支払い時処理を学びます。固定資産税・印紙税と個人の所得税を区別し、未払固定資産税の支払いで費用を二重計上しないよう練習します。",
-  "order": 23,"minutes":90,"sample":false,"unit":5,"subject":"basics","syllabus":[2],"scopeLabel":"2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）","updated":"2026-11-18",
-  "objectives":["収益・費用と資産・負債の増減を区別して科目を選ぶ","消耗品を支払い時に消耗品費で処理する","固定資産税・印紙税と未払固定資産税の支払いを区別する"],
-  "prerequisite":"仕訳の基本、未払金、資本金で処理する事業主個人の支払いを復習してください。",
-  "keywords":["収益","費用","消耗品費","租税公課","固定資産税","印紙税","未払固定資産税"],
-  "glossary":[
-    {"term":"収益","definition":"事業活動による成果を表す区分。売上のほか、受取手数料や受取利息などを含み、増加を貸方へ記録する。"},
-    {"term":"費用","definition":"収益を得るために要した負担などを表す区分。給料、通信費、支払家賃などがあり、増加を借方へ記録する。"},
-    {"term":"消耗品費","definition":"事業用の文房具などの支出を記録する費用。この初級教材では支払い時に費用処理する。"},
-    {"term":"租税公課","definition":"事業に関する税金や公的負担を記録する費用の科目。この課では事業用固定資産税や印紙税などを扱う。"},
-    {"term":"固定資産税","definition":"土地・建物などに関する税。ここでは与えられた事業用資産の税額について、当月費用か既計上の負債の支払いかを区別する。"},
-    {"term":"印紙税","definition":"一定の文書に関する税。この課では問題に示された事業用文書の印紙税額を租税公課として処理する。"},
-    {"term":"未払固定資産税","definition":"すでに費用として記録した固定資産税のうち、未払いの額を記録する負債。支払い時にこの負債を減らす。"},
-    {"term":"費用の二重計上","definition":"すでに記録した同じ費用を支払い時などに再び費用とし、費用合計を過大にする誤り。"}
+  "stableId": "bb2-expenses",
+  "qualification": "boki-beginner",
+  "title": "収益・費用を分類し、消耗品と事業の税金を記録する",
+  "description": "売上以外の収益、営業に使う費用、消耗品の支払い時処理を学びます。固定資産税・印紙税と個人の所得税を区別し、未払固定資産税の支払いで費用を二重計上しないよう練習します。",
+  "order": 27,
+  "minutes": 105,
+  "sample": false,
+  "unit": 5,
+  "subject": "basics",
+  "syllabus": [
+    2
   ],
-  "inlineGlossary": [{"id": "glossary-f8e8d525fe", "term": "未払固定資産税"}, {"id": "glossary-42ba622af6", "term": "固定資産税"}, {"id": "glossary-37c3c0cf31", "term": "消耗品費"}, {"id": "glossary-fb961b1389", "term": "租税公課"}, {"id": "glossary-5946adfed4", "term": "印紙税"}]
+  "scopeLabel": "2026年度適用範囲に基づく独自教材（2027年3月31日までの範囲）",
+  "updated": "2026-12-02",
+  "objectives": [
+    "収益・費用と資産・負債の増減を区別して科目を選ぶ",
+    "消耗品を支払い時に消耗品費で処理する",
+    "固定資産税・印紙税と未払固定資産税の支払いを区別する"
+  ],
+  "prerequisite": "仕訳の基本、未払金、資本金で処理する事業主個人の支払いを復習してください。",
+  "keywords": [
+    "収益",
+    "費用",
+    "消耗品費",
+    "租税公課",
+    "固定資産税",
+    "印紙税",
+    "未払固定資産税"
+  ],
+  "glossary": [
+    {
+      "term": "収益",
+      "definition": "事業活動による成果を表す区分。売上のほか、受取手数料や受取利息などを含み、増加を貸方へ記録する。"
+    },
+    {
+      "term": "費用",
+      "definition": "収益を得るために要した負担などを表す区分。給料、通信費、支払家賃などがあり、増加を借方へ記録する。"
+    },
+    {
+      "term": "消耗品費",
+      "definition": "事業用の文房具などの支出を記録する費用。この初級教材では支払い時に費用処理する。"
+    },
+    {
+      "term": "租税公課",
+      "definition": "事業に関する税金や公的負担を記録する費用の科目。この課では事業用固定資産税や印紙税などを扱う。"
+    },
+    {
+      "term": "固定資産税",
+      "definition": "土地・建物などに関する税。ここでは与えられた事業用資産の税額について、当月費用か既計上の負債の支払いかを区別する。"
+    },
+    {
+      "term": "印紙税",
+      "definition": "一定の文書に関する税。この課では問題に示された事業用文書の印紙税額を租税公課として処理する。"
+    },
+    {
+      "term": "未払固定資産税",
+      "definition": "すでに費用として記録した固定資産税のうち、未払いの額を記録する負債。支払い時にこの負債を減らす。"
+    },
+    {
+      "term": "費用の二重計上",
+      "definition": "すでに記録した同じ費用を支払い時などに再び費用とし、費用合計を過大にする誤り。"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-f8e8d525fe",
+      "term": "未払固定資産税"
+    },
+    {
+      "id": "glossary-42ba622af6",
+      "term": "固定資産税"
+    },
+    {
+      "id": "glossary-37c3c0cf31",
+      "term": "消耗品費"
+    },
+    {
+      "id": "glossary-fb961b1389",
+      "term": "租税公課"
+    },
+    {
+      "id": "glossary-5946adfed4",
+      "term": "印紙税"
+    }
+  ]
 }
 ---
-
 店が1か月の商売でいくらもうけたかを調べるときは、その月の**収益**から、その月の**費用**を差し引きます。収益には商品の販売による売上などがあり、費用には商品の販売や仕事をするために負担した金額が入ります。たとえば、店で使った電気の料金は水道光熱費です。店がお金を受け取ったか、支払ったかを見た後で、どの月に何のために生じた負担なのかを確かめます。
 
 前に販売した商品の代金を受け取れば、まだ受け取っていなかった権利である売掛金が減ります。同じ販売を再び収益にする必要はありません。前月に記録した買掛金を支払う場合も、後払いの義務が減り、支払いだけで当月の費用が増えることはありません。店主個人のための支払いは、前の章と同様に事業の費用から分けます。
@@ -82,6 +149,12 @@
 
 逆に、借入金50,000円と当月分利息500円を支払うなら、借方「借入金50,000／支払利息500」、貸方「普通預金50,500」です。費用になるのは500円です。二つの取引を比べ、元本と利息を同じ科目にまとめない理由を説明できるようにしましょう。
 
+
+
+納税通知で記録した負担を、領収書でもう一度費用へ入れると二重計上になります。通知書で発生額を確かめ、領収書ではすでにある未払額のうち、どの部分を支払ったかを確かめます。
+
+<figure id="bb2-expenses-tax-documents" data-bb-visual-type="artifact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 238" width="540" height="357" role="img" aria-label="固定資産税の照合見本"><g font-family="sans-serif" font-size="17" fill="currentColor"><rect x="12" y="4" width="336" height="224" rx="3" fill="var(--paper)" stroke="currentColor"/><text x="30" y="34" font-size="18" text-anchor="start">固定資産税の照合見本</text><text x="30" y="67" font-size="16" text-anchor="start">当月費用として計上</text><text x="330" y="67" font-size="17" text-anchor="end">30,000円</text><path d="M30 77H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="109" font-size="16" text-anchor="start">先に支払った額</text><text x="330" y="109" font-size="17" text-anchor="end">12,000円</text><path d="M30 119H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="151" font-size="16" text-anchor="start">今回の残額支払い</text><text x="330" y="151" font-size="17" text-anchor="end">18,000円</text><path d="M30 161H330" stroke="currentColor" stroke-opacity=".35"/><text x="30" y="213" font-size="15" text-anchor="start">税額と時期は問題の明示条件</text></g></svg><figcaption>今回18,000円を支払う直前の未払残高は18,000円です。</figcaption></figure>
+
 <span id="objective-2"></span>
 
 ## 消耗品は、支払ったときに消耗品費へ記録する
@@ -99,6 +172,12 @@
 消耗品費は12,000＋3,000＝15,000円です。仕訳は借方「消耗品費15,000」、貸方「現金15,000」です。未使用分1,000円を差し引いて14,000円にする計算は、今回求める購入時処理に合いません。15,000円の支払いを記録した後で、残り1,000円をさらに費用にすることもありません。
 
 比較として、同日に取得原価90,000円の事務用備品を買ったと問題が明示すれば、その取引は借方「備品90,000」です。固定資産として扱う指示を、税法上の少額という思い込みで消耗品費へ変更しないでください。初級で問う条件を丁寧に読み取ります。
+
+
+
+未払額を表す負債の口座に並べると、通知による増加と、支払いによる減少を同じ額の別方向として追えます。費用勘定へ書く30,000円は最初の計上一回です。
+
+<figure id="bb2-expenses-tax-liability-ledger" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" width="540" height="321" role="img" aria-label="未払固定資産税"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="180" y="26" font-size="18" text-anchor="middle">未払固定資産税</text><path d="M12 40H348 M180 40V179" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="65" font-size="17" text-anchor="start">借方</text><text x="196" y="65" font-size="17" text-anchor="start">貸方</text><text x="22" y="94" font-size="16" text-anchor="start">前の支払い</text><text x="22" y="115" font-size="17" text-anchor="start">12,000円</text><text x="22" y="145" font-size="16" text-anchor="start">今回の支払い</text><text x="22" y="166" font-size="17" text-anchor="start">18,000円</text><text x="196" y="94" font-size="16" text-anchor="start">当月の計上</text><text x="196" y="115" font-size="17" text-anchor="start">30,000円</text><text x="180" y="206" font-size="17" text-anchor="middle">貸方残高0円</text></g></svg><figcaption>借方12,000＋18,000円と貸方30,000円が一致し、支払い義務は残りません。</figcaption></figure>
 
 <span id="objective-3"></span>
 
@@ -199,6 +278,10 @@
 </details>
 </section>
 
+
+<section class="bb-visual-lab" id="bb2-expenses-visual-lab" data-bb-lab aria-labelledby="bb2-expenses-visual-heading"><h3 id="bb2-expenses-visual-heading">通知から支払いまで、費用と残りを追う</h3><p>事業用建物について当月費用30,000円を最初に未払計上し、同じ月に12,000円、18,000円の順に支払う独立例です。月初残高や別の税金はありません。</p><p>領収書が増えるたびに、費用も同じ額だけ増えるかを予測してください。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-expenses-case-0"><input type="radio" id="bb2-expenses-case-0" name="bb2-expenses-case" data-bb-lab-choice value="0" checked>当月分を未払計上</label><label for="bb2-expenses-case-1"><input type="radio" id="bb2-expenses-case-1" name="bb2-expenses-case" data-bb-lab-choice value="1">12,000円支払済み</label><label for="bb2-expenses-case-2"><input type="radio" id="bb2-expenses-case-2" name="bb2-expenses-case" data-bb-lab-choice value="2">残額も支払済み</label></fieldset><div data-bb-lab-state="0" data-bb-lab-label="当月分を未払計上" data-bb-lab-summary="費用は計30,000円、未払残高30,000円。"><figure id="bb2-expenses-state-0" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="540" height="300" role="img" aria-label="費用と未払は別の金額"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">費用と未払は別の金額</text><text x="16" y="52" font-size="17" text-anchor="start">当月費用の累計</text><text x="344" y="52" font-size="17" text-anchor="end">30,000円</text><rect x="16" y="64" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">未払固定資産税</text><text x="344" y="121" font-size="17" text-anchor="end">30,000円</text><rect x="16" y="133" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>費用は計30,000円、未払残高30,000円。</figcaption></figure><p>最初に当月の租税公課30,000円を記録しています。まだ支払っていないため、未払固定資産税30,000円が残ります。</p></div><div data-bb-lab-state="1" data-bb-lab-label="12,000円支払済み" data-bb-lab-summary="費用は計30,000円、未払残高18,000円。" hidden><figure id="bb2-expenses-state-1" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="540" height="300" role="img" aria-label="費用と未払は別の金額"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">費用と未払は別の金額</text><text x="16" y="52" font-size="17" text-anchor="start">当月費用の累計</text><text x="344" y="52" font-size="17" text-anchor="end">30,000円</text><rect x="16" y="64" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">未払固定資産税</text><text x="344" y="121" font-size="17" text-anchor="end">18,000円</text><rect x="16" y="133" width="180.000" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>費用は計30,000円、未払残高18,000円。</figcaption></figure><p>最初に当月の租税公課30,000円を記録しています。支払いは未払固定資産税を12,000円取り崩す決済で、同じ税額を費用へもう一度入れません。</p></div><div data-bb-lab-state="2" data-bb-lab-label="残額も支払済み" data-bb-lab-summary="費用は計30,000円、未払残高0円。" hidden><figure id="bb2-expenses-state-2" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="540" height="300" role="img" aria-label="費用と未払は別の金額"><g font-family="sans-serif" font-size="17" fill="currentColor"><text x="16" y="26" font-size="18" text-anchor="start">費用と未払は別の金額</text><text x="16" y="52" font-size="17" text-anchor="start">当月費用の累計</text><text x="344" y="52" font-size="17" text-anchor="end">30,000円</text><rect x="16" y="64" width="300.000" height="22" fill="var(--mint)" stroke="currentColor"/><text x="16" y="121" font-size="17" text-anchor="start">未払固定資産税</text><text x="344" y="121" font-size="17" text-anchor="end">0円</text><rect x="16" y="133" width="0.000" height="22" fill="var(--mint)" stroke="currentColor"/></g></svg><figcaption>費用は計30,000円、未払残高0円。</figcaption></figure><p>最初に当月の租税公課30,000円を記録しています。支払いは未払固定資産税を30,000円取り崩す決済で、同じ税額を費用へもう一度入れません。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>当月分を未払計上</dt><dd>費用は計30,000円、未払残高30,000円。 最初に当月の租税公課30,000円を記録しています。まだ支払っていないため、未払固定資産税30,000円が残ります。</dd><dt>12,000円支払済み</dt><dd>費用は計30,000円、未払残高18,000円。 最初に当月の租税公課30,000円を記録しています。支払いは未払固定資産税を12,000円取り崩す決済で、同じ税額を費用へもう一度入れません。</dd><dt>残額も支払済み</dt><dd>費用は計30,000円、未払残高0円。 最初に当月の租税公課30,000円を記録しています。支払いは未払固定資産税を30,000円取り崩す決済で、同じ税額を費用へもう一度入れません。</dd></dl></details><p class="bb-lab-note">図の操作は得点や完了記録を変えません。理解度チェックの結果は別に保存します。</p></section>
+
+
 ### 条件を変えて確かめる
 
 前月に計上した固定資産税が24,000円あり、今月にそのうち10,000円を支払いました。同じ日に6,000円の印紙税を事業用の現金から支払いました。二件による当月費用と、残っている未払固定資産税を答えてください。
@@ -225,14 +308,14 @@
 
 <figure id="bb2-expenses-aid-2"><svg viewBox="0 0 350 140" width="350" height="140" role="img" aria-label="通知 36,000円、支払 12,000円、未払 24,000円" style="max-width:100%;height:auto"><g fill="none" stroke="currentColor"><rect x="12" y="8" width="326" height="32" rx="5"/><rect x="12" y="54" width="326" height="32" rx="5"/><rect x="12" y="100" width="326" height="32" rx="5"/><path d="M175 40v14m-4-5 4 5 4-5m-4 37v14m-4-5 4 5 4-5"/></g><g fill="currentColor" text-anchor="middle" font-size="16"><text x="175" y="29">通知 36,000円</text><text x="175" y="75">支払 12,000円</text><text x="175" y="121">未払 24,000円</text></g></svg><figcaption>通知 36,000円 → 支払 12,000円 → 未払 24,000円</figcaption></figure>
 
-店舗宛ての固定資産税の通知36,000円を受け取り、未払額を帳簿に記録するよう指示されました。後日、同じ税のうち12,000円を普通預金から納付しました。さらに、事業用の文房具2,400円と、事業の契約に必要な印紙1,200円を現金で支払いました。文房具は簿記初級の範囲に沿い、支払い時に消耗品費で処理します。
+店舗宛ての固定資産税の通知36,000円を受け取り、未払額を帳簿に記録するよう指示されました。後日、同じ税のうち12,000円を普通預金から納付しました。さらに、事業用の文房具2,400円と、事業用の契約書に当月使用した収入印紙1,200円を現金で支払いました。文房具は簿記初級の範囲に沿い、支払い時に消耗品費で処理します。
 
 | 資料の内容 | 借方 | 貸方 |
 | --- | --- | --- |
 | 固定資産税の通知 | 租税公課36,000円 | 未払固定資産税36,000円 |
 | すでに記録した税の一部を納付 | 未払固定資産税12,000円 | 普通預金12,000円 |
 | 文房具を支払い | 消耗品費2,400円 | 現金2,400円 |
-| 印紙を支払い | 租税公課1,200円 | 現金1,200円 |
+| 当月使用した印紙の支払い | 租税公課1,200円 | 現金1,200円 |
 
 通知で費用と負債を増やし、支払いで負債と預金を減らします。未払残高は36,000−12,000＝24,000円です。ここで扱う費用は36,000＋2,400＋1,200＝39,600円。支払総額15,600円とは一致しません。12,000円の納付も租税公課にしてしまうと、費用が12,000円多く、未払額も12,000円多く残ります。
 

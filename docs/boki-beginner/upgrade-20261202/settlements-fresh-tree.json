@@ -1,0 +1,132 @@
+[
+  {
+    "id": "bb2-receivables",
+    "unit": 3,
+    "action": "retain-deepen",
+    "outcomes": [
+      "商品取引の発生と決済を分けて売掛金・買掛金の仕訳を作れる",
+      "一部決済・返品を含む連続取引の残高を求められる",
+      "相手先別の記録と総勘定元帳を照合して誤りを説明できる"
+    ],
+    "prerequisite": "資産・負債・費用・収益の増減と借方・貸方、および三分法による商品の仕入・売上を理解してから進みます。",
+    "orderNote": "retain relative order",
+    "evidence": "settlements-lesson-audit.json"
+  },
+  {
+    "id": "bb2-credit",
+    "unit": 3,
+    "action": "retain-deepen",
+    "outcomes": [
+      "クレジット販売時と入金時の仕訳を作り手数料の認識時点を区別できる",
+      "料率から手数料と入金額を計算し売上総額と照合できる",
+      "複数日の販売と一部入金からクレジット売掛金残高を求められる"
+    ],
+    "prerequisite": "資産・負債・費用・収益の増減と借方・貸方、および三分法による商品の仕入・売上を理解してから進みます。",
+    "orderNote": "retain relative order",
+    "evidence": "settlements-lesson-audit.json"
+  },
+  {
+    "id": "bb2-prepayments",
+    "unit": 3,
+    "action": "retain-deepen",
+    "outcomes": [
+      "商品を受け渡す前の支払い・受取りを前払金・前受金に分類できる",
+      "商品の受渡し時に前払金・前受金を充当し残額を仕訳できる",
+      "複数回の前渡しと一部充当から未充当残高を検算できる"
+    ],
+    "prerequisite": "資産・負債・費用・収益の増減と借方・貸方、および三分法による商品の仕入・売上を理解してから進みます。",
+    "orderNote": "retain relative order",
+    "evidence": "settlements-lesson-audit.json"
+  },
+  {
+    "id": "bb2-other-claims",
+    "unit": 3,
+    "action": "retain-deepen",
+    "outcomes": [
+      "商品代金と商品以外の代金を読み分けて未収入金・未払金を選べる",
+      "土地の売却代金と帳簿価額から売却損益を求め仕訳できる",
+      "一部決済や複数取引を区別して債権・債務残高を検算できる"
+    ],
+    "prerequisite": "資産・負債・費用・収益の増減と借方・貸方、および三分法による商品の仕入・売上を理解してから進みます。",
+    "orderNote": "retain relative order",
+    "evidence": "settlements-lesson-audit.json"
+  },
+  {
+    "id": "bb2-loans",
+    "unit": 4,
+    "action": "retain-deepen",
+    "outcomes": [
+      "金銭貸借と商品代金を区別し貸付金・借入金の仕訳を作れる",
+      "年利と期間から利息を計算し元金と分けて決済を記録できる",
+      "一部返済と元金残高の変化を反映して残高・利息を検算できる"
+    ],
+    "prerequisite": "資産・負債・費用・収益の増減と借方・貸方、および三分法による商品の仕入・売上を理解してから進みます。",
+    "orderNote": "retain relative order",
+    "evidence": "settlements-lesson-audit.json"
+  },
+  {
+    "id": "bb2-temporary",
+    "unit": 4,
+    "action": "retain-deepen",
+    "outcomes": [
+      "使途や内容が未確定の支払い・受取りを仮払金・仮受金に分類できる",
+      "内容判明時に仮勘定を適切な費用・債権などへ振り替えられる",
+      "現金の返却や追加払いを伴う精算を計算し残高を照合できる"
+    ],
+    "prerequisite": "資産・負債・費用・収益の増減と借方・貸方、および三分法による商品の仕入・売上を理解してから進みます。",
+    "orderNote": "retain relative order",
+    "evidence": "settlements-lesson-audit.json"
+  },
+  {
+    "id": "bb2-custody",
+    "unit": 4,
+    "action": "retain-deepen",
+    "outcomes": [
+      "最終負担者や返還先を読み取り立替金・預り金を分類できる",
+      "給与総額と控除額を区別し預金支払額を計算できる",
+      "立替回収・給与控除・預り金納付を通じて残高と費用を照合できる"
+    ],
+    "prerequisite": "資産・負債・費用・収益の増減と借方・貸方、および三分法による商品の仕入・売上を理解してから進みます。",
+    "orderNote": "retain relative order",
+    "evidence": "settlements-lesson-audit.json"
+  },
+  {
+    "id": "bb2-bills",
+    "unit": 4,
+    "action": "retain-deepen",
+    "outcomes": [
+      "手形を受け取る側と振り出す側を区別して発生時の仕訳を作れる",
+      "掛代金を手形・電子記録へ切り替えた取引と満期決済を仕訳できる",
+      "種類ごとの債権・債務を集計し切替時の二重計上を検算できる"
+    ],
+    "prerequisite": "資産・負債・費用・収益の増減と借方・貸方、および三分法による商品の仕入・売上を理解してから進みます。",
+    "orderNote": "retain relative order",
+    "evidence": "settlements-lesson-audit.json"
+  },
+  {
+    "id": "bb2-settlement-case",
+    "unit": 3,
+    "action": "add",
+    "outcomes": [
+      "納品日・請求日・入金日の違いから新しい取引事実を特定する",
+      "内金・分割納品・一括入金を注文別の仕訳と残高へ対応させる",
+      "総額だけでは発見できない消込み先の誤りを検算する"
+    ],
+    "prerequisite": "売掛金・クレジット売掛金・前受金・未収入金と、補助元帳による相手先別管理を学習してから進みます。",
+    "orderNote": "after bb2-other-claims, before bb2-loans",
+    "evidence": "settlements-lesson-audit.json"
+  },
+  {
+    "id": "bb2-electronic-records",
+    "unit": 4,
+    "action": "add",
+    "outcomes": [
+      "電子記録の成立と口座の決済を異なる事実として読む",
+      "複数の発生記録から決済済みの対象を特定し残高を求める",
+      "債権と債務の振替・新しい売買・実際の入出金を分けて検算する"
+    ],
+    "prerequisite": "売掛金・買掛金と、手形・電子記録債権債務の基本仕訳を学んでから進みます。",
+    "orderNote": "after bb2-bills",
+    "evidence": "settlements-lesson-audit.json"
+  }
+]

@@ -1,6 +1,52 @@
 ---
-{"stableId":"bb2-sales-returns","qualification":"boki-beginner","title":"仕入返品・売上返品を掛代金と現金に分ける","description":"買手と売手を見分け、買掛金・売掛金の減額と現金返金の仕訳、部分決済後の残高を練習します。","order":10,"minutes":80,"sample":false,"updated":"2026-11-18","unit":2,"syllabus":[2],"scopeLabel":"2026年度適用範囲・仕入返品と売上返品","subject":"basics","objectives":["買手と売手の現金・掛けの返品を仕訳できる","一部決済後の返品を掛代金の減額と返金に分けられる","返品と送料を区別して差引額と残高を検算できる"],"prerequisite":"三分法の仕入・売上と現金・掛けの区別を確認してください。","keywords":["仕入返品","売上返品","仕入戻し","売上戻り","現金返金","買掛金","売掛金"],"glossary":[],
-  "inlineGlossary": [{"id": "glossary-da848a2092", "term": "売掛金", "definition": "商品を売った代金を後日受け取る権利を記録する資産の勘定です。"}, {"id": "glossary-1a072ce5bc", "term": "買掛金", "definition": "仕入れた商品代金を後日支払う義務を記録する負債の勘定です。"}, {"id": "glossary-445fdce417", "term": "仕訳", "definition": "取引の内容を借方と貸方に分けて記録することです。"}]
+{
+  "stableId": "bb2-sales-returns",
+  "qualification": "boki-beginner",
+  "title": "仕入返品・売上返品を掛代金と現金に分ける",
+  "description": "買手と売手を見分け、買掛金・売掛金の減額と現金返金の仕訳、部分決済後の残高を練習します。",
+  "order": 12,
+  "minutes": 80,
+  "sample": false,
+  "updated": "2026-12-02",
+  "unit": 2,
+  "syllabus": [
+    2
+  ],
+  "scopeLabel": "2026年度適用範囲・仕入返品と売上返品",
+  "subject": "basics",
+  "objectives": [
+    "買手と売手の現金・掛けの返品を仕訳できる",
+    "一部決済後の返品を掛代金の減額と返金に分けられる",
+    "返品と送料を区別して差引額と残高を検算できる"
+  ],
+  "prerequisite": "三分法の仕入・売上と現金・掛けの区別を確認してください。",
+  "keywords": [
+    "仕入返品",
+    "売上返品",
+    "仕入戻し",
+    "売上戻り",
+    "現金返金",
+    "買掛金",
+    "売掛金"
+  ],
+  "glossary": [],
+  "inlineGlossary": [
+    {
+      "id": "glossary-da848a2092",
+      "term": "売掛金",
+      "definition": "商品を売った代金を後日受け取る権利を記録する資産の勘定です。"
+    },
+    {
+      "id": "glossary-1a072ce5bc",
+      "term": "買掛金",
+      "definition": "仕入れた商品代金を後日支払う義務を記録する負債の勘定です。"
+    },
+    {
+      "id": "glossary-445fdce417",
+      "term": "仕訳",
+      "definition": "取引の内容を借方と貸方に分けて記録することです。"
+    }
+  ]
 }
 ---
 
@@ -28,6 +74,10 @@
 教科書によって、仕入返品を「仕入戻し」、売上返品を「売上戻り」と呼ぶことがあります。この教材の三分法の例では「仕入」「売上」の勘定を使い、元の記録を反対側で取り消します。返品する商品に対して購入・販売時に使った金額を読みます。同じ商品でも、自店が仕入れた金額と得意先へ売った金額は違うため、仕入単価を売上返品の金額に使うことはできません。
 
 返品額は取り消す商品の代金です。返金額を出すには、代金のうちまだ払っていない額を確かめます。掛けですべて残っていれば、返品額の分だけ請求を減らせます。支払済みなら減らす掛代金がないため、設問で指定された方法で返金します。一部が支払済みの場合に両方の処理が生じるのは、返品額がまだ払っていない代金を上回るときです。以下では、残っている掛代金から先に差し引くという条件で比べます。
+
+<figure id="bb2-sales-returns-teaching-object" data-bb-visual-type="scene"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 282" width="720" height="564" role="img" aria-label="買い手が商品を売り手の店へ返品する場面。代金については、掛代金の減額と現金の返金を条件に従って分ける。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="26" font-size="20" text-anchor="middle" font-weight="700">返品では商品を売り手へ戻す</text><path d="M22 93 66 64 110 93v80H22Z" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><rect x="41" y="116" width="27" height="57" fill="var(--paper)" stroke="currentColor"/><text x="66" y="201" font-size="18" text-anchor="middle">売り手</text><circle cx="300" cy="87" r="16" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><path d="M276 151v-27q0-18 24-18t24 18v48m-24-49v75m0-47-17 47" fill="none" stroke="currentColor" stroke-width="2"/><rect x="228" y="122" width="43" height="35" fill="var(--mint)" stroke="currentColor"/><text x="298" y="222" font-size="18" text-anchor="middle">買い手</text><path d="M224 136H126m8-7-8 7 8 7" fill="none" stroke="currentColor" stroke-width="2"/><text x="180" y="112" font-size="17" text-anchor="middle">商品を戻す</text><text x="180" y="260" font-size="17" text-anchor="middle">掛代金の減額・返金は条件で分ける</text></g></svg><figcaption>返品では元の商品と販売額を特定します。掛代金から減らす部分と、受取済み代金を返す部分の合計が返品額になります。</figcaption></figure>
+
+<section class="bb-visual-lab" id="bb2-sales-returns-visual-lab" data-bb-lab aria-labelledby="bb2-sales-returns-visual-lab-heading"><h3 id="bb2-sales-returns-visual-lab-heading">返品額を、掛代金の減額と返金に分ける</h3><p>売り手の立場です。返品直前の売掛金は5,000円。返品額を未回収分から先に差し引き、超える分だけ現金で返す条件で比較します。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-sales-returns-visual-case-small"><input type="radio" name="bb2-sales-returns-visual-case" id="bb2-sales-returns-visual-case-small" value="small" data-bb-lab-choice checked>返品額3,000円</label><label for="bb2-sales-returns-visual-case-equal"><input type="radio" name="bb2-sales-returns-visual-case" id="bb2-sales-returns-visual-case-equal" value="equal" data-bb-lab-choice>返品額5,000円</label><label for="bb2-sales-returns-visual-case-large"><input type="radio" name="bb2-sales-returns-visual-case" id="bb2-sales-returns-visual-case-large" value="large" data-bb-lab-choice>返品額8,000円</label></fieldset><div data-bb-lab-state="small" data-bb-lab-label="返品額3,000円" data-bb-lab-summary="未回収5,000円から返品3,000円を引き、売掛金が2,000円残ります。まだ受け取っていない代金の減額なので現金を返しません。"><figure id="bb2-sales-returns-visual-state-small" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236" width="720" height="472" role="img" aria-label="返品後に残るもの。売掛金の残高2000円、現金返金0円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">返品後に残るもの</text><text x="15" y="55" font-size="17" text-anchor="start">売掛金の残高</text><text x="343" y="55" font-size="17" text-anchor="end">2,000円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="82.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">現金返金</text><text x="343" y="133" font-size="17" text-anchor="end">0円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="0.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="228" font-size="15" text-anchor="start">0円</text><text x="344" y="228" font-size="15" text-anchor="end">上限 8,000円</text></g></svg><figcaption>返品額3,000円</figcaption></figure><p>未回収5,000円から返品3,000円を引き、売掛金が2,000円残ります。まだ受け取っていない代金の減額なので現金を返しません。</p></div><div data-bb-lab-state="equal" data-bb-lab-label="返品額5,000円" data-bb-lab-summary="返品額が未回収額と一致するため、売掛金を全額減らします。現金の返金はありません。" hidden><figure id="bb2-sales-returns-visual-state-equal" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236" width="720" height="472" role="img" aria-label="返品後に残るもの。売掛金の残高0円、現金返金0円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">返品後に残るもの</text><text x="15" y="55" font-size="17" text-anchor="start">売掛金の残高</text><text x="343" y="55" font-size="17" text-anchor="end">0円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="0.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">現金返金</text><text x="343" y="133" font-size="17" text-anchor="end">0円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="0.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="228" font-size="15" text-anchor="start">0円</text><text x="344" y="228" font-size="15" text-anchor="end">上限 8,000円</text></g></svg><figcaption>返品額5,000円</figcaption></figure><p>返品額が未回収額と一致するため、売掛金を全額減らします。現金の返金はありません。</p></div><div data-bb-lab-state="large" data-bb-lab-label="返品額8,000円" data-bb-lab-summary="売掛金を減らせるのは5,000円までです。超える3,000円は受取済みの代金を現金で返し、売上の取消しは合計8,000円になります。" hidden><figure id="bb2-sales-returns-visual-state-large" data-bb-visual-type="graph"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236" width="720" height="472" role="img" aria-label="返品後に残るもの。売掛金の残高0円、現金返金3000円。長さは金額に比例。各横軸は0円から同じ上限。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="15" y="27" font-size="20" text-anchor="start" font-weight="700">返品後に残るもの</text><text x="15" y="55" font-size="17" text-anchor="start">売掛金の残高</text><text x="343" y="55" font-size="17" text-anchor="end">0円</text><rect x="16" y="67" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="67" width="0.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="15" y="133" font-size="17" text-anchor="start">現金返金</text><text x="343" y="133" font-size="17" text-anchor="end">3,000円</text><rect x="16" y="145" width="328" height="22" fill="none" stroke="currentColor"/><rect x="16" y="145" width="123.00" height="22" fill="var(--teal-bright)" fill-opacity=".65" stroke="currentColor"/><text x="16" y="228" font-size="15" text-anchor="start">0円</text><text x="344" y="228" font-size="15" text-anchor="end">上限 8,000円</text></g></svg><figcaption>返品額8,000円</figcaption></figure><p>売掛金を減らせるのは5,000円までです。超える3,000円は受取済みの代金を現金で返し、売上の取消しは合計8,000円になります。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>返品額3,000円</dt><dd>未回収5,000円から返品3,000円を引き、売掛金が2,000円残ります。まだ受け取っていない代金の減額なので現金を返しません。</dd><dt>返品額5,000円</dt><dd>返品額が未回収額と一致するため、売掛金を全額減らします。現金の返金はありません。</dd><dt>返品額8,000円</dt><dd>売掛金を減らせるのは5,000円までです。超える3,000円は受取済みの代金を現金で返し、売上の取消しは合計8,000円になります。</dd></dl></details></section>
 
 <span id="returns-partly-settled"></span>
 

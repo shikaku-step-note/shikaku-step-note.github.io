@@ -1,6 +1,89 @@
 ---
-{"stableId":"bb2-sales","qualification":"boki-beginner","title":"三分法で仕入・売上・返品を記録する","description":"三分法の仕入・売上・繰越商品を区別し、現金・掛け・複合決済を仕訳します。仕入諸掛、販売時の発送費、返品前後の債権債務、記録を二重にしない考え方を練習します。","order":9,"minutes":117,"sample":false,"updated":"2026-11-18","unit":2,"syllabus":[2],"scopeLabel":"2026年度適用範囲・商品の三分法、仕入返品・売上返品","subject":"basics","objectives":["三分法の各勘定の役割を理解して現金・掛売買を仕訳する","仕入諸掛と発送費を指定された負担条件から記録する","返品を元の取引の取消しとして処理し未決済残高を求める"],"prerequisite":"前の章で仕訳と現金・預金の違いを確かめてください。掛け、売掛金、買掛金は本文で扱います。練習では消費税を考慮しません。","keywords":["三分法","仕入","売上","繰越商品","仕入諸掛","返品"],"glossary":[{"term":"三分法","definition":"商品売買を仕入、売上、繰越商品の三つの勘定で記録する方法"},{"term":"仕入","definition":"三分法で期中の商品購入を記録する勘定"},{"term":"売上","definition":"通常の商品販売による収益を記録する勘定"},{"term":"繰越商品","definition":"保有する商品の繰越額を記録する資産の勘定"},{"term":"仕入諸掛","definition":"商品の仕入れに伴い、運送費などとして追加で発生する費用"},{"term":"発送費","definition":"商品の販売に伴い当店が負担する発送等の費用を記録する勘定"},{"term":"仕入返品","definition":"仕入れた商品を返し、元の仕入取引を取り消すこと"},{"term":"売上返品","definition":"販売した商品が返され、元の売上取引を取り消すこと"}],
-  "inlineGlossary": [{"id": "glossary-f723c1f87f", "term": "仕入諸掛"}, {"id": "glossary-7bd0dc29bb", "term": "仕入返品"}, {"id": "glossary-23153eb6ff", "term": "売上返品"}, {"id": "glossary-73246008a4", "term": "繰越商品"}, {"id": "glossary-05ff730a73", "term": "三分法"}]
+{
+  "stableId": "bb2-sales",
+  "qualification": "boki-beginner",
+  "title": "三分法で仕入・売上・返品を記録する",
+  "description": "三分法の仕入・売上・繰越商品を区別し、現金・掛け・複合決済を仕訳します。仕入諸掛、販売時の発送費、返品前後の債権債務、記録を二重にしない考え方を練習します。",
+  "order": 11,
+  "minutes": 117,
+  "sample": false,
+  "updated": "2026-12-02",
+  "unit": 2,
+  "syllabus": [
+    2
+  ],
+  "scopeLabel": "2026年度適用範囲・商品の三分法、仕入返品・売上返品",
+  "subject": "basics",
+  "objectives": [
+    "三分法の各勘定の役割を理解して現金・掛売買を仕訳する",
+    "仕入諸掛と発送費を指定された負担条件から記録する",
+    "返品を元の取引の取消しとして処理し未決済残高を求める"
+  ],
+  "prerequisite": "前の章で仕訳と現金・預金の違いを確かめてください。掛け、売掛金、買掛金は本文で扱います。練習では消費税を考慮しません。",
+  "keywords": [
+    "三分法",
+    "仕入",
+    "売上",
+    "繰越商品",
+    "仕入諸掛",
+    "返品"
+  ],
+  "glossary": [
+    {
+      "term": "三分法",
+      "definition": "商品売買を仕入、売上、繰越商品の三つの勘定で記録する方法"
+    },
+    {
+      "term": "仕入",
+      "definition": "三分法で期中の商品購入を記録する勘定"
+    },
+    {
+      "term": "売上",
+      "definition": "通常の商品販売による収益を記録する勘定"
+    },
+    {
+      "term": "繰越商品",
+      "definition": "保有する商品の繰越額を記録する資産の勘定"
+    },
+    {
+      "term": "仕入諸掛",
+      "definition": "商品の仕入れに伴い、運送費などとして追加で発生する費用"
+    },
+    {
+      "term": "発送費",
+      "definition": "商品の販売に伴い当店が負担する発送等の費用を記録する勘定"
+    },
+    {
+      "term": "仕入返品",
+      "definition": "仕入れた商品を返し、元の仕入取引を取り消すこと"
+    },
+    {
+      "term": "売上返品",
+      "definition": "販売した商品が返され、元の売上取引を取り消すこと"
+    }
+  ],
+  "inlineGlossary": [
+    {
+      "id": "glossary-f723c1f87f",
+      "term": "仕入諸掛"
+    },
+    {
+      "id": "glossary-7bd0dc29bb",
+      "term": "仕入返品"
+    },
+    {
+      "id": "glossary-23153eb6ff",
+      "term": "売上返品"
+    },
+    {
+      "id": "glossary-73246008a4",
+      "term": "繰越商品"
+    },
+    {
+      "id": "glossary-05ff730a73",
+      "term": "三分法"
+    }
+  ]
 }
 ---
 
@@ -78,6 +161,10 @@
 相手負担の運送料を一時的に立て替える条件では、当店の費用とは別です。立替金等の扱いは債権債務のレッスンでも学びます。このレッスンの例題は当店負担と明示しているので、その条件で解いてください。運送料の負担者が変われば、仕訳も変わります。
 
 たとえば店が販売用の商品を40,000円で仕入れ、入荷に必要な運賃2,000円を負担した場合、その商品を仕入れるためにかかった額は42,000円です。一方、店が売った商品を客へ送るために負担した運賃2,000円は発送費に当たります。同じ運送会社への支払いでも、商品を入荷するための支出か、購入した客へ届けるための支出かによって、使う科目が変わります。
+
+<figure id="bb2-sales-teaching-object" data-bb-visual-type="scene"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 258" width="720" height="516" role="img" aria-label="商品と運送の代金を分ける。物の箱と代金資料を別々に示し、引渡しと受取り・支払を区別する。" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="26" font-size="20" text-anchor="middle" font-weight="700">商品と運送の代金を分ける</text><path d="M26 61h91v74H26Z M26 61l24-17h92l-25 17 M117 61l25-17v75l-25 16 M71 44v72" fill="var(--mint)" stroke="currentColor" stroke-width="2"/><text x="74" y="99" font-size="19" text-anchor="middle">商品</text><path d="M206 65h121v66H206Z M206 80h121 M218 97h97 M218 115h59" fill="var(--paper)" stroke="currentColor" stroke-width="2"/><text x="266" y="56" font-size="17" text-anchor="middle">代金の資料</text><path d="M135 165h63m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="2"/><text x="75" y="198" font-size="18" text-anchor="middle">引渡し</text><text x="267" y="198" font-size="18" text-anchor="middle">受取り・支払</text><text x="180" y="235" font-size="17" text-anchor="middle">商品の動きと決済を別に確かめる</text></g></svg><figcaption>商品を買う代金と運送会社への支払いは、内容と相手が異なります。当店の負担か、誰が実際に払ったかも確かめます。</figcaption></figure>
+
+<section class="bb-visual-lab" id="bb2-sales-visual-lab" data-bb-lab aria-labelledby="bb2-sales-visual-lab-heading"><h3 id="bb2-sales-visual-lab-heading">商品代と送料は、負担する側から記録する</h3><p>商品代24,000円は掛け、運賃2,000円はその場で現金払いです。三分法、消費税なしとし、当店が買い手か売り手か、誰が送料を負担するかを比べます。</p><fieldset data-bb-lab-controls hidden><legend>条件を比べる</legend><label for="bb2-sales-visual-case-buyer"><input type="radio" name="bb2-sales-visual-case" id="bb2-sales-visual-case-buyer" value="buyer" data-bb-lab-choice checked>買い手が引取り運賃負担</label><label for="bb2-sales-visual-case-seller"><input type="radio" name="bb2-sales-visual-case" id="bb2-sales-visual-case-seller" value="seller" data-bb-lab-choice>売り手が発送費負担</label><label for="bb2-sales-visual-case-no-freight"><input type="radio" name="bb2-sales-visual-case" id="bb2-sales-visual-case-no-freight" value="no-freight" data-bb-lab-choice>売り手は送料を負担しない</label></fieldset><div data-bb-lab-state="buyer" data-bb-lab-label="買い手が引取り運賃負担" data-bb-lab-summary="仕入商品を引き取るための当店負担の運賃を仕入に含める条件です。商品代の未払と運賃の現金払いは別の決済です。"><figure id="bb2-sales-visual-state-buyer" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216" width="720" height="432" role="img" aria-label="買い手の仕訳。借方は仕入 26,000。貸方は買掛金 24,000、現金 2,000。24,000＋2,000＝26,000" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">買い手の仕訳</text><path d="M10 40h340M180 40v142" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">仕入 26,000</text><text x="198" y="95" font-size="16" text-anchor="start">買掛金 24,000</text><text x="198" y="131" font-size="16" text-anchor="start">現金 2,000</text><text x="180" y="204" font-size="16" text-anchor="middle">24,000＋2,000＝26,000</text></g></svg><figcaption>買い手が引取り運賃負担</figcaption></figure><p>仕入商品を引き取るための当店負担の運賃を仕入に含める条件です。商品代の未払と運賃の現金払いは別の決済です。</p></div><div data-bb-lab-state="seller" data-bb-lab-label="売り手が発送費負担" data-bb-lab-summary="販売代金は売上24,000円です。当店負担で払った発送費2,000円を別に記録し、売上から直接差し引きません。" hidden><figure id="bb2-sales-visual-state-seller" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216" width="720" height="432" role="img" aria-label="売り手の仕訳。借方は売掛金 24,000、発送費 2,000。貸方は売上 24,000、現金 2,000。二つの仕訳を併記" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">売り手の仕訳</text><path d="M10 40h340M180 40v142" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">売掛金 24,000</text><text x="18" y="131" font-size="16" text-anchor="start">発送費 2,000</text><text x="198" y="95" font-size="16" text-anchor="start">売上 24,000</text><text x="198" y="131" font-size="16" text-anchor="start">現金 2,000</text><text x="180" y="204" font-size="16" text-anchor="middle">二つの仕訳を併記</text></g></svg><figcaption>売り手が発送費負担</figcaption></figure><p>販売代金は売上24,000円です。当店負担で払った発送費2,000円を別に記録し、売上から直接差し引きません。</p></div><div data-bb-lab-state="no-freight" data-bb-lab-label="売り手は送料を負担しない" data-bb-lab-summary="当店は送料を払わず、立替えもしていない条件です。売り手の帳簿に発送費や現金の減少は生じません。" hidden><figure id="bb2-sales-visual-state-no-freight" data-bb-visual-type="ledger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="720" height="360" role="img" aria-label="売り手の仕訳。借方は売掛金 24,000。貸方は売上 24,000。送料は買い手が運送会社へ払う" style="display:block;max-width:100%;height:auto"><g fill="currentColor" font-family="sans-serif"><text x="180" y="27" font-size="20" text-anchor="middle" font-weight="700">売り手の仕訳</text><path d="M10 40h340M180 40v106" fill="none" stroke="currentColor" stroke-width="2"/><text x="18" y="65" font-size="17" text-anchor="start">借方</text><text x="198" y="65" font-size="17" text-anchor="start">貸方</text><text x="18" y="95" font-size="16" text-anchor="start">売掛金 24,000</text><text x="198" y="95" font-size="16" text-anchor="start">売上 24,000</text><text x="180" y="168" font-size="16" text-anchor="middle">送料は買い手が運送会社へ払う</text></g></svg><figcaption>売り手は送料を負担しない</figcaption></figure><p>当店は送料を払わず、立替えもしていない条件です。売り手の帳簿に発送費や現金の減少は生じません。</p></div><p data-bb-lab-status role="status"></p><details class="bb-lab-static"><summary>条件ごとの結果を読む</summary><dl><dt>買い手が引取り運賃負担</dt><dd>仕入商品を引き取るための当店負担の運賃を仕入に含める条件です。商品代の未払と運賃の現金払いは別の決済です。</dd><dt>売り手が発送費負担</dt><dd>販売代金は売上24,000円です。当店負担で払った発送費2,000円を別に記録し、売上から直接差し引きません。</dd><dt>売り手は送料を負担しない</dt><dd>当店は送料を払わず、立替えもしていない条件です。売り手の帳簿に発送費や現金の減少は生じません。</dd></dl></details></section>
 
 <span id="worked-2"></span>
 

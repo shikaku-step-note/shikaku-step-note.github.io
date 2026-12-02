@@ -1,0 +1,410 @@
+{
+  "verifiedOn": "2026-12-02",
+  "method": "キーと解説を除いた36問を読み、全解答と理由を作成して保存した後に著者JSONへ照合。journalの科目の並びは同側で交換可能とする。",
+  "results": [
+    {
+      "id": "bb-upgrade-settlement-case-1",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "納品と売上記録は4月に完了。請求のみで新規売上なし。"
+    },
+    {
+      "id": "bb-upgrade-settlement-case-2",
+      "kind": "number",
+      "expected": 65000,
+      "reason": "当月引渡額65,000だけ売上。内金と未納品を別にする。"
+    },
+    {
+      "id": "bb-upgrade-settlement-case-3",
+      "kind": "number",
+      "expected": 15000,
+      "reason": "A41,000-26,000=15,000。"
+    },
+    {
+      "id": "bb-upgrade-settlement-case-4",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "前受金",
+            23000
+          ],
+          [
+            "売掛金",
+            41000
+          ]
+        ],
+        "credit": [
+          [
+            "売上",
+            64000
+          ]
+        ]
+      },
+      "reason": "64,000-23,000=売掛41,000。前受の消去と売上全額を仕訳。"
+    },
+    {
+      "id": "bb-upgrade-settlement-case-5",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "普通預金",
+            49000
+          ]
+        ],
+        "credit": [
+          [
+            "売掛金",
+            21000
+          ],
+          [
+            "未収入金",
+            28000
+          ]
+        ]
+      },
+      "reason": "入金49,000は商品21,000と土地28,000の権利回収。"
+    },
+    {
+      "id": "bb-upgrade-settlement-case-6",
+      "kind": "number",
+      "expected": 12000,
+      "reason": "Bは正しくは26,000-12,000=14,000。誤記では26,000のままで12,000過大。"
+    },
+    {
+      "id": "bb-upgrade-settlement-case-7",
+      "kind": "number",
+      "expected": 32000,
+      "reason": "回収19,000+内金13,000=預金32,000増。新規掛売45,000に入金なし。"
+    },
+    {
+      "id": "bb-upgrade-settlement-case-8",
+      "kind": "number",
+      "expected": 58000,
+      "reason": "18,000+64,000-6,000-18,000=58,000。請求の再発行は売上に加えない。"
+    },
+    {
+      "id": "bb-upgrade-settlement-case-9",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "普通預金",
+            17000
+          ]
+        ],
+        "credit": [
+          [
+            "前受金",
+            17000
+          ]
+        ]
+      },
+      "reason": "未引渡し商品の内金を預金/前受金で記録。"
+    },
+    {
+      "id": "bb-upgrade-settlement-case-10",
+      "kind": "choice",
+      "expected": 2,
+      "reason": "資料がない配分を推測しない。相手と担当者に確認する。"
+    },
+    {
+      "id": "bb-upgrade-settlement-case-11",
+      "kind": "number",
+      "expected": 49000,
+      "reason": "販売の二重計上なので同額49,000過大。"
+    },
+    {
+      "id": "bb-upgrade-settlement-case-12",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "普通預金",
+            46000
+          ]
+        ],
+        "credit": [
+          [
+            "未収入金",
+            28000
+          ],
+          [
+            "売掛金",
+            18000
+          ]
+        ]
+      },
+      "reason": "入金46,000を商品権利18,000と土地権利28,000へ配分。"
+    },
+    {
+      "id": "bb-upgrade-electronic-records-1",
+      "kind": "choice",
+      "expected": 3,
+      "reason": "発生記録未了・入金なしなので予定だけで資産を移さない。"
+    },
+    {
+      "id": "bb-upgrade-electronic-records-2",
+      "kind": "number",
+      "expected": 37000,
+      "reason": "E-B37,000が未決済で残る。"
+    },
+    {
+      "id": "bb-upgrade-electronic-records-3",
+      "kind": "number",
+      "expected": 39000,
+      "reason": "買掛83,000-切替52,000+仕入24,000-買掛支払16,000=39,000。電子分52,000は全額決済。"
+    },
+    {
+      "id": "bb-upgrade-electronic-records-4",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "買掛金",
+            48000
+          ]
+        ],
+        "credit": [
+          [
+            "電子記録債務",
+            48000
+          ]
+        ]
+      },
+      "reason": "既存買掛48,000を電子義務へ移す。資金の減少はない。"
+    },
+    {
+      "id": "bb-upgrade-electronic-records-5",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "普通預金",
+            63000
+          ]
+        ],
+        "credit": [
+          [
+            "電子記録債権",
+            63000
+          ]
+        ]
+      },
+      "reason": "電子記録権利63,000の決済で預金が増え権利が減る。売上追加なし。"
+    },
+    {
+      "id": "bb-upgrade-electronic-records-6",
+      "kind": "number",
+      "expected": 54000,
+      "reason": "通常掛37,000だけ回収。電子54,000は未決済。"
+    },
+    {
+      "id": "bb-upgrade-electronic-records-7",
+      "kind": "number",
+      "expected": 105000,
+      "reason": "内訳変更なので総額105,000は変わらない。"
+    },
+    {
+      "id": "bb-upgrade-electronic-records-8",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "電子記録債権",
+            39000
+          ]
+        ],
+        "credit": [
+          [
+            "売上",
+            39000
+          ]
+        ]
+      },
+      "reason": "売上未記帳の新規販売39,000で電子債権/売上。既存売掛の振替と分ける。"
+    },
+    {
+      "id": "bb-upgrade-electronic-records-9",
+      "kind": "choice",
+      "expected": 1,
+      "reason": "切替と回収は資産内訳の変化であり追加売上なし。"
+    },
+    {
+      "id": "bb-upgrade-electronic-records-10",
+      "kind": "number",
+      "expected": 33000,
+      "reason": "切替額33,000を元の権利から減らさなければ同額二重に残る。"
+    },
+    {
+      "id": "bb-upgrade-electronic-records-11",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "電子記録債務",
+            47000
+          ]
+        ],
+        "credit": [
+          [
+            "普通預金",
+            47000
+          ]
+        ]
+      },
+      "reason": "電子義務の支払47,000を電子債務/預金で記録。"
+    },
+    {
+      "id": "bb-upgrade-electronic-records-12",
+      "kind": "number",
+      "expected": 9000,
+      "reason": "28,000-19,000=預金9,000純増。"
+    },
+    {
+      "id": "bb-upgrade-unit-3-review-1",
+      "kind": "number",
+      "expected": 57000,
+      "reason": "当月の新規引渡57,000だけ売上。過去請求と回収を混ぜない。"
+    },
+    {
+      "id": "bb-upgrade-unit-3-review-2",
+      "kind": "number",
+      "expected": 14000,
+      "reason": "86,000-32,000-19,000-21,000=売掛14,000。"
+    },
+    {
+      "id": "bb-upgrade-unit-3-review-3",
+      "kind": "number",
+      "expected": 15000,
+      "reason": "Aの正しい減少15,000が未反映で、Aは同額過大。"
+    },
+    {
+      "id": "bb-upgrade-unit-3-review-4",
+      "kind": "number",
+      "expected": 42680,
+      "reason": "未回収Y44,000の手数料1,320を販売時費用化し、債権42,680を残す。"
+    },
+    {
+      "id": "bb-upgrade-unit-3-review-5",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "前受金",
+            18000
+          ],
+          [
+            "普通預金",
+            25000
+          ],
+          [
+            "売掛金",
+            30000
+          ]
+        ],
+        "credit": [
+          [
+            "売上",
+            73000
+          ]
+        ]
+      },
+      "reason": "売上73,000=前受18,000+当日預金25,000+売掛30,000。"
+    },
+    {
+      "id": "bb-upgrade-unit-3-review-6",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "普通預金",
+            60000
+          ]
+        ],
+        "credit": [
+          [
+            "売掛金",
+            26000
+          ],
+          [
+            "未収入金",
+            34000
+          ]
+        ]
+      },
+      "reason": "既存権利の商品26,000と土地34,000を同時回収、預金60,000。"
+    },
+    {
+      "id": "bb-upgrade-unit-4-review-1",
+      "kind": "number",
+      "expected": 74000,
+      "reason": "電子債権74,000は未決済のまま。通常掛50,000の回収と区別。"
+    },
+    {
+      "id": "bb-upgrade-unit-4-review-2",
+      "kind": "number",
+      "expected": 58000,
+      "reason": "100,000-決済42,000=58,000。"
+    },
+    {
+      "id": "bb-upgrade-unit-4-review-3",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "買掛金",
+            57000
+          ]
+        ],
+        "credit": [
+          [
+            "電子記録債務",
+            57000
+          ]
+        ]
+      },
+      "reason": "買掛57,000を電子債務へ移し、仕入や預金を増減しない。"
+    },
+    {
+      "id": "bb-upgrade-unit-4-review-4",
+      "kind": "number",
+      "expected": 4500,
+      "reason": "240,000×.05×3/12=3,000。残元金180,000×.05×2/12=1,500。計4,500。"
+    },
+    {
+      "id": "bb-upgrade-unit-4-review-5",
+      "kind": "number",
+      "expected": 5000,
+      "reason": "46,000-31,600-2,400-7,000=未返金5,000。"
+    },
+    {
+      "id": "bb-upgrade-unit-4-review-6",
+      "kind": "journal",
+      "expected": {
+        "debit": [
+          [
+            "給料",
+            204000
+          ]
+        ],
+        "credit": [
+          [
+            "預り金",
+            7000
+          ],
+          [
+            "立替金",
+            6000
+          ],
+          [
+            "普通預金",
+            191000
+          ]
+        ]
+      },
+      "reason": "手取204,000-7,000-6,000=191,000。給料は控除前、預り負債と立替回収を分ける。"
+    }
+  ]
+}
